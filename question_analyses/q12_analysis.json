@@ -1,0 +1,1419 @@
+{
+  "question": {
+    "question_number": "12",
+    "question": "Do you consider the cross-industry metric disclosures set out in paragraphs 29(b)-29(g) of IFRS S2 (and [draft] ASRS 2) would provide useful information to users about an entity's performance in relation to its climate-related risks and opportunities?",
+    "expected_answer": "Yes or No (with reasons).",
+    "other_context": "These paragraphs relate to cross-industry metrics such as assets vulnerable to transition and physical risks, climate-related opportunities, capital deployment, internal carbon prices, and remuneration."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The cross-industry metric disclosures would provide useful information to users about climate-related performance.",
+        "They support transparency in public money expenditure and demonstrate due diligence by Council in line with the Local Government Act requirements."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Entities may find the cross-industry metrics difficult to develop due to reliance on rigorous quantitative climate risk and opportunity assessments.",
+        "Practical expedients and allowances for not-for-profit entities mean entities should not be expected to disclose the metrics where not practicable or where costs exceed benefits.",
+        "A size threshold could be considered below which an entity is not required to provide the proposed cross-industry metrics."
+      ],
+      "key_rationale": [
+        "The proposed cross-industry metric disclosures would provide useful information to users of public sector general purpose financial reports by promoting comparability and transparency.",
+        "These disclosures support drivers of good corporate governance.",
+        "Practical expedients and allowances (including for not-for-profit entities) help ensure disclosures are not required where not practicable or where costs exceed benefits."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The organization sees value in the cross-industry metric disclosures for providing useful information to users.",
+        "The metrics would assist in developing government policy initiatives supporting businesses investing in climate-related opportunities and risks or facing climate-related risks."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that the issue is not explicitly addressed in ACCA's submission.",
+        "No view is provided on whether the cross-industry metric disclosures would be useful to users."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The organization supports the cross-industry metric disclosures as providing useful information about performance in relation to climate-related risks and opportunities.",
+        "They support maintaining consistency with ISSB Standards."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Develop guidance to clarify expected level of detail for unlisted superannuation funds, given their universal owner nature.",
+        "Allow sector-level reporting for location-based physical risks to support comprehensibility."
+      ],
+      "key_rationale": [
+        "The cross-industry metric disclosures would provide useful information to investors about issuers’ exposure to climate risks and opportunities and their responses.",
+        "For unlisted superannuation funds, there is insufficient clarity on the expected detail; guidance is needed to ensure disclosures are comprehensible."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "They endorse mandating disclosure of climate-related factors in executive (KMP) remuneration as a valuable metric for users.",
+        "Integrating climate considerations into remuneration is expected to enhance the effectiveness of climate management.",
+        "They encourage further elaboration on best practices and governance around such metrics."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Seek clarification and further guidance on the definitions of “vulnerable to climate-related risks” and “aligned with climate-related opportunities” to improve comparability."
+      ],
+      "key_rationale": [
+        "Cross-industry metrics can provide useful comparisons between entities.",
+        "Additional clarification is needed to improve comparability through clearer definitions."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Opposes including paragraphs 29(b)–29(d due to subjectivity and lack of clear guidance, leading to varying interpretations and difficult, potentially misleading cross-industry comparisons.",
+        "Opposes paragraph 29(f because internal carbon prices are commercially sensitive and mandatory disclosure could reveal cost structures, operational efficiencies, and strategic decision-making."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Ampol considers the cross-industry metric disclosures to be useful to users.",
+        "The scope of the metrics is appropriate and aligned with IFRS S2, supporting the aim of international alignment."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Metrics should be supplemented with industry-based metrics consistent with IFRS S2 paragraph 32.",
+        "Consider applicability of updated SASB industry-specific metrics in the Australian context to enhance decision-usefulness."
+      ],
+      "key_rationale": [
+        "The cross-industry metrics align with TCFD recommendations, are familiar to many reporters, and largely build on analysis already required under Strategy disclosures, so they should not substantially increase burden.",
+        "They provide useful and comparable information about how entities assess and respond to climate-related risks and opportunities."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address whether the cross-industry metric disclosures in IFRS S2 paragraphs 29(b)-29(g would provide useful information to users.",
+        "APRA instead states a preference for industry-based guidance (SASB/IFRS S2 industry guidance) for high-quality, comparable disclosures, without directly engaging the cross-industry metrics question."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The baseline metrics would support high-quality, comparable disclosures.",
+        "They would facilitate efficient capital allocation and investor decision-making."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Disclosures should be considered in the context of reporting as part of a global consolidated group.",
+        "Further AASB guidance is requested on potential market-sensitive implications of forward-looking disclosures."
+      ],
+      "key_rationale": [
+        "Cross-industry metric disclosures, as collective information across industry, may provide useful information to stakeholders.",
+        "The usefulness and implications of disclosures depend on how they are applied within a global consolidated group reporting context, including considerations for forward-looking, potentially market-sensitive information."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Address divergent views on the inclusion/use of 29(g) (executive remuneration).",
+        "Provide clarification on the use of the term 'vulnerable' in 29(b)–29(c) to avoid confusion and inconsistent application."
+      ],
+      "key_rationale": [
+        "The metrics in 29(b)–29(f) would provide useful information to users about performance in relation to climate-related risks and opportunities.",
+        "They would improve comparability, including across not-for-profit and public sector entities.",
+        "There are concerns/need for clarification regarding 29(g) and the term 'vulnerable' in 29(b)–29(c)."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Clarification needed on the reporting period (e.g., NGER timing versus financial statement period).",
+        "Flexibility will be needed initially due to data quality and availability challenges as systems and processes develop."
+      ],
+      "key_rationale": [
+        "The ABA supports the proposal and considers the cross-industry metrics useful and helpful for standardising disclosures.",
+        "They highlight practical implementation considerations, including aligning reporting periods and addressing early data quality/availability constraints."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about the usefulness of the cross-industry metric disclosures in IFRS S2/ASRS 2.",
+        "No supporting, opposing, or conditional statements are provided regarding the proposed disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not state a clear position on whether the cross-industry metric disclosures would provide useful information to users.",
+        "AFMA did not comment specifically on the usefulness of the disclosures in IFRS S2 paragraphs 29(b)-29(g (and [draft] ASRS 2)."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "AFPA disagrees with the AASB’s view that cross-industry metric disclosures would provide useful information to users.",
+        "While a universal baseline is useful, AFPA argues that industry-specific metrics are extremely important to stakeholders.",
+        "AFPA contends that in forestry, sector-specific metrics improve comparability compared with many cross-industry metrics."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Supports prioritising cross-industry, financially material disclosures over industry-specific criteria, arguing multi-industry companies may find industry-based requirements less relevant or comparable.",
+        "Cross-industry metrics are said to improve comparability for investors.",
+        "Highlights the value of metrics such as emissions intensity for providing more comparable insights."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Industry-based metrics should be initially voluntary to allow entities to upskill and focus on the cross-industry metrics."
+      ],
+      "key_rationale": [
+        "Cross-industry disclosures are the appropriate and useful foundation for users at the outset.",
+        "Making industry-based metrics initially voluntary helps entities build capability and concentrate on the cross-industry metrics."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states the issue was not addressed.",
+        "No view is provided on whether the cross-industry metric disclosures would be useful to users."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Implemented in a staged manner",
+        "Harmonised with Treasury policy and other regimes",
+        "Supported by clearer requirements to reduce burden, especially around Scope 3, due to current data and capability gaps in agriculture"
+      ],
+      "key_rationale": [
+        "The disclosures can provide meaningful insight to investors about performance in relation to climate-related risks and opportunities",
+        "Implementation should be phased and aligned with existing policy/regulatory regimes to manage burden",
+        "Scope 3 requirements should be clarified to address current data and capability gaps in agriculture"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Cross-industry metrics improve comparability across companies operating in multiple sectors.",
+        "They reduce confusion and reporting burden compared with industry-specific standards.",
+        "ARA indicates GHG emissions intensity should be a required disclosure, implying these metrics are useful to users."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide clearer guidance on what information is expected to be disclosed for the cross-industry metric disclosures (and scenario analysis).",
+        "If required, amend the standard so reporting focuses on superannuation funds’ investments rather than their operations.",
+        "Ensure metric design reflects that most material emissions are Scope 3 financed emissions."
+      ],
+      "key_rationale": [
+        "ART finds it unclear what information superannuation funds are expected to disclose under the cross-industry metric disclosures, reducing usefulness without further guidance.",
+        "ART suggests changes to shift reporting focus from operations to investments, implying the current framing may not provide useful performance information for these entities.",
+        "ART notes that most material emissions for super funds are Scope 3 financed emissions, so metrics should be designed to match that emissions profile."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states there is no explicit position on whether the cross-industry metric disclosures would provide useful information.",
+        "No supporting or opposing arguments regarding the usefulness of IFRS S2 paragraphs 29(b)–29(g) are provided."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide an explicit view on whether the cross-industry metric disclosures in IFRS S2 paragraphs 29(b)-29(g) would be useful to users.",
+        "AustralianSuper only broadly supports high-quality, comparable disclosures aligned with ISSB, without addressing the specific question or the specific paragraph set."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The organization states that the contemplated cross-industry metrics provide useful guidance to reporting entities.",
+        "The organization states that the metrics would provide useful information to users about performance in relation to climate-related risks and opportunities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The organization explicitly agrees that the cross-industry metric disclosures would provide useful information to users about an entity's performance in relation to climate-related risks and opportunities."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "BDO agrees that the cross-industry metric disclosures would provide useful information to users.",
+        "The response indicates the metrics are beneficial for understanding entity performance in relation to climate-related risks and opportunities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Aggregated metrics on assets/business activities vulnerable to risks or aligned with opportunities can be misleading because risks and opportunities differ in severity, importance, and value, reducing comparability and usefulness.",
+        "The capital deployment metric lacks clear definitions, and climate-related spend increasingly overlaps with business-as-usual.",
+        "Additional, context-specific application guidance is strongly recommended."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Bloomberg broadly agrees that the cross-industry metric categories would provide useful information to users about performance in relation to climate-related risks and opportunities.",
+        "They support the approach with emphasis on measurement and assurance, including applying the GHG Protocol and independent validation.",
+        "They stress the importance of high-quality underlying data (e.g., comprehensive Scope 1–3, detailed emissions breakdowns, gross vs net, coverage, energy consumption, and asset location/value data) to enable effective risk identification."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Consistent, comparable, and reliable disclosures are important for assessing risk and performance as an institutional investor.",
+        "IFRS S2 cross-industry metrics improve comparability across sectors and provide useful inputs for investment decision-making."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports a robust, investor-focused disclosure framework and endorses expanding disclosures linked to climate metrics.",
+        "Argues cross-industry metrics improve comparability and decision-usefulness for investors across sectors."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "mixed",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "BCA members hold mixed views on the proposed cross-industry metric disclosures in the draft Australian Standards.",
+        "The response does not indicate clear support or opposition, suggesting uncertainty about usefulness for users."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly address whether the cross-industry metric disclosures would provide useful information to users.",
+        "CBA only commented on remuneration-related disclosures (paragraph 29(g)) and cautioned against prescriptive requirements, without taking a clear position on the overall usefulness of the cross-industry metrics in 29(b)–29(g)."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide Central Coast Council’s position on whether the IFRS S2/ASRS 2 cross-industry metric disclosures would be useful to users.",
+        "The response only reproduces the question and background without any substantive commentary or evaluation."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it was not addressed and that no view was provided on usefulness.",
+        "There is no support, opposition, or alternative proposal regarding the cross-industry metric disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "CN questions the usefulness of cross-industry climate metric disclosures for local government users, noting that the primary users are the Office of Local Government rather than investors.",
+        "CN raises concerns about the significant burden and cost of additional disclosure requirements within financial statements.",
+        "CN suggests that climate opportunity reporting needs to be clearer and more defined (e.g., specific renewable energy generation and adaptation actions), implying the proposed metrics may not be sufficiently useful in their context."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Standardized cross-industry metrics enhance transparency, comparability, and consistency across industries.",
+        "They improve users’ ability to assess an entity’s performance regarding climate-related risks and opportunities.",
+        "They encourage climate investment."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that no explicit position is provided on whether the cross-industry metric disclosures would be useful to users.",
+        "It references alignment with IFRS S2 and cross-industry metrics but does not directly address the usefulness question."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports disclosures that enable investors and other users to assess climate-related risks, opportunities and actions.",
+        "Endorses linking remuneration to climate metrics and calls for expanding disclosures, indicating the cross-industry metrics are useful and should be built upon."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text states that the issue was not addressed and no position was found.",
+        "There is no discussion of whether IFRS S2 cross-industry metric disclosures would be useful to users."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports implementing IFRS S2 to provide investors and capital market participants with decision-useful information.",
+        "Cross-industry metrics improve comparability and transparency across entities, including transition/physical risk exposure, opportunities, capital deployment, internal carbon price, and remuneration.",
+        "Aligns with the CFR’s emphasis on international alignment and market integrity."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the specific question about the usefulness of cross-industry metric disclosures under IFRS S2/ASRS 2.",
+        "No support, opposition, or conditional views are provided in the provided response text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states the issue was not addressed.",
+        "No view is provided on whether the cross-industry metric disclosures would be useful to users."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response text to the question.",
+        "No position, reasoning, or evaluation of the proposed IFRS S2/ASRS 2 cross-industry metric disclosures is provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states the cross-industry metric disclosures would provide useful information to users.",
+        "It highlights that the information would be particularly valuable for international investors regarding climate-related risks and opportunities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The cross-industry metrics provide a minimum global baseline of comparability for users.",
+        "They align with Deloitte’s preference for full adoption of ISSB Standards."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Metrics should be accompanied by clear guidance and supplementary disclosures on governance and carbon accounting systems."
+      ],
+      "key_rationale": [
+        "Cross-industry metrics improve transparency and comparability, including on executive remuneration.",
+        "Detailed, quantifiable disclosure of financial implications helps investors assess performance, reduce information asymmetry, and mitigate greenwashing when supported by governance and carbon accounting disclosures."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that no position is stated.",
+        "It does not address the specific cross-industry metric disclosures in paragraphs 29(b)-29(g)."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit answer to whether the cross-industry metric disclosures would provide useful information.",
+        "No supporting, opposing, or conditional views are stated regarding the usefulness of the specified IFRS S2/ASRS 2 disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The cross-industry metric disclosures would provide useful information to users about an entity's performance in relation to climate-related risks and opportunities.",
+        "The AASB should not depart from IFRS S2 to support global standardisation and comparability across geographies."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "EY agrees the cross-industry metrics should remain consistent with IFRS S2.",
+        "EY sees no compelling reason for ASRS to depart from the ISSB baseline.",
+        "Maintaining consistency supports useful and comparable information for users."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address whether the cross-industry metric disclosures in IFRS S2 paragraphs 29(b)–29(g would provide useful information to users.",
+        "The FSC focuses on the value of industry-based metrics and guidance and the need for a balance between flexibility and consistency, without specifically evaluating the proposed cross-industry metrics."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Does not support paragraph 29(g) on remuneration, arguing it would be practically impossible for most entities to quantify how climate-related considerations are factored into executive remuneration.",
+        "The requirement lacks clarity and specificity, making it difficult to produce useful disclosures.",
+        "The information would be commercially sensitive and current industry maturity is insufficient to generate practically useful information at this time."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question.",
+        "No views are provided regarding the usefulness of the cross-industry metric disclosures in IFRS S2/ASRS 2."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive response to the question.",
+        "No views are provided on whether the cross-industry metric disclosures would be useful to users."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Additional guidance could support meaningful disclosures, as some quantitative measures may be challenging initially."
+      ],
+      "key_rationale": [
+        "The metrics build on TCFD All-Sector recommendations and would help users gauge the scale and context of climate-related issues and assess transition strategies.",
+        "Transparency around internal carbon prices and remuneration linkages would be particularly informative.",
+        "While some quantitative measures may be challenging initially, guidance can enable effective disclosure."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Relevance and appropriateness of several cross-industry metrics are unclear in the public sector context",
+        "Reliable scientific modelling would be needed to estimate assets vulnerable to climate risks",
+        "Alignment of whole-of-government metrics and targets with agency targets is a higher priority"
+      ],
+      "key_rationale": [
+        "Several cross-industry metrics are viewed as unclear or not appropriate for the public sector context (including how risks, opportunities, and capital deployment are assessed versus private sector ROI)",
+        "Practical and methodological concerns are raised, including the need for reliable scientific modelling to estimate assets vulnerable to climate risks",
+        "Comparability and internal carbon price relevance are questioned, limiting usefulness to users"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Disclosures are viewed as useful for understanding how companies manage climate risk exposures.",
+        "Particularly values metrics linking executive remuneration to climate-related considerations and sees structured disclosure as essential for stakeholders."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Disclosures should be proportionate to an entity’s costs/capacity.",
+        "Significant guidance is needed, especially for Group 3 entities."
+      ],
+      "key_rationale": [
+        "In principle, the cross-industry metric disclosures would be useful to users.",
+        "Practical effectiveness depends on proportionality to entity resources and the availability of significant implementation guidance, particularly for Group 3 entities."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The organization states the metrics would provide useful information to users about climate-related risks and opportunities.",
+        "It argues the disclosures would be consistent and transparent, improving comparability and clarity for users.",
+        "It suggests that even though the requirements focus on disclosure rather than direct action, transparency can create incentives to improve performance over time."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Mandatory, standalone standardized climate-related disclosures are not justified and would be burdensome, particularly for SMEs and agricultural entities.",
+        "The disclosures are forward-looking and open-ended, likely diverting resources from productive activities rather than improving outcomes.",
+        "Better outcomes would come from enforcing existing environmental legislation instead of adding new reporting obligations; investors should assess risks without additional reporting."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Recommend flexibility in how such disclosures are incorporated, including allowing cross-references to existing reports."
+      ],
+      "key_rationale": [
+        "The disclosures would provide useful information by maximising global consistency in reporting.",
+        "Flexibility should be allowed in incorporation, including cross-references to existing reports."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [
+        "Any requirements should be voluntary and phased due to significant cost and resourcing constraints for councils."
+      ],
+      "key_rationale": [
+        "LGNSW does not comment on the usefulness of the specific cross-industry metrics in paragraphs 29(b)-29(g).",
+        "The submission focuses on implementation feasibility, noting significant cost and resourcing constraints for councils.",
+        "LGNSW argues that any requirements should be voluntary and phased rather than mandatory and immediate."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Cross-industry metrics are useful for users in understanding an entity’s performance against climate-related risks and opportunities.",
+        "Supply chain approaches to assessing and disclosing risk have strong merit.",
+        "These metrics help identify risk vulnerabilities, supporting informed investor decision-making."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Cross-industry metrics under ISSB/IFRS S2 improve comparability across companies, enabling useful information for users about performance related to climate risks and opportunities.",
+        "Microsoft supports internationally aligned frameworks to enable accurate, consistent, and comparable reporting, while noting the value of complementary industry-based segmentation."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Reassess the executive remuneration percentage metric (29(g)(b)) due to comparability issues, such as variability from multi-year vesting of share-based payments."
+      ],
+      "key_rationale": [
+        "The cross-industry metric disclosures would be broadly useful for transparency and for users’ understanding of performance against climate-related risks and opportunities.",
+        "MCA has specific reservations about the executive remuneration percentage metric because it may not be comparable across entities due to factors like multi-year vesting of share-based payments."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states the cross-industry metric disclosures are appropriate.",
+        "They would provide useful information about performance in relation to climate-related risks and opportunities.",
+        "They facilitate comparison across industries."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "MSCI explicitly recommends mandating disclosure of the TCFD cross-industry metrics as decision-useful for investors.",
+        "The metrics help users understand an entity’s portfolio exposure to physical and transition risks, climate-related opportunities, and how issuers finance transition plans.",
+        "They provide a common, consistent, and comparable set of disclosures (e.g., capital deployment, internal carbon prices, remuneration)."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Need to align disclosures with BIS/Banking regulator guidance (e.g., Basel Committee Pillar 3).",
+        "Differences in preparedness and completeness across entities should be addressed.",
+        "May require system investments to capture capital deployment consistently.",
+        "Reliance on the evolving Australian Sustainable Finance Taxonomy may affect consistency.",
+        "Challenges quantifying the remuneration percentage should be managed.",
+        "Possible competition law considerations around internal carbon prices should be considered.",
+        "Illustrative examples may be needed to support consistent reporting."
+      ],
+      "key_rationale": [
+        "The metrics would likely provide useful insights into assets vulnerable to transition/physical risks and related opportunities.",
+        "They could improve transparency on capital deployment, internal carbon prices, and remuneration, supporting user understanding of performance against climate-related risks and opportunities.",
+        "Implementation and comparability may vary across entities, requiring regulatory alignment, system capability, and guidance to ensure consistent reporting."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address whether the cross-industry metric disclosures in IFRS S2/ASRS 2 would provide useful information to users.",
+        "NFF’s comments are focused on other implementation topics (e.g., scenario analysis burden, Scope 3 reporting, GHG conversion methodologies, and guidance needs) rather than the usefulness of the specified cross-industry metrics."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the position is not stated.",
+        "No information is provided regarding whether the cross-industry metric disclosures would be useful to users."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response or commentary on the cross-industry metric disclosures in IFRS S2/ASRS 2.",
+        "It does not assess whether the metrics would provide useful information to users."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Only if clear definitions for terms like “vulnerable” and “aligned” in metrics (b)-(d) are provided would the disclosures be more useful and comparable."
+      ],
+      "key_rationale": [
+        "Without clear definitions for key terms in the metrics, the disclosures may not provide useful or comparable information to users.",
+        "Ambiguity in the metrics could create compliance risk."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Clarify that capital deployment should explicitly include expenditure toward decarbonisation targets, strategies, and action plans."
+      ],
+      "key_rationale": [
+        "The metrics are decision-useful for understanding exposure to physical and transition risks and climate-related opportunities.",
+        "They capture information likely to be material across industries, including capital deployment, internal carbon pricing, and remuneration."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Cross-industry metrics in IFRS S2 are said to enhance decision-usefulness and improve analyst understanding of climate performance.",
+        "The submission argues that capital markets value sustainability disclosures, particularly when assured, and analysts use this information to reduce forecast errors."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The metrics provide useful guidance to preparers on the types of considerations to disclose.",
+        "They facilitate cross-industry comparability for users."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response explicitly agrees that the cross-industry metric disclosures would provide useful information to users.",
+        "It states alignment with IFRS S2, implying support for the proposed disclosure requirements."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "These metrics would provide useful information when relevant information is available.",
+        "If data limitations affect reliability, those limitations should be disclosed to provide proper context for users."
+      ],
+      "key_rationale": [
+        "QBE believes the cross-industry metrics would provide useful information about performance in relation to climate-related risks and opportunities when relevant information is available.",
+        "Disclosing data limitations that affect reliability is necessary to provide proper context for users."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address whether the IFRS S2 cross-industry metric disclosures (29(b)-29(g)) would provide useful information to users.",
+        "It references other industry-led frameworks (ABSF and SSF) and general measurement challenges but provides no explicit view on these specific metrics."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports including IFRS S2 cross-industry metrics because they provide useful information to users about climate-related risks and opportunities.",
+        "Emphasizes that the metrics improve comparability across industries, enhancing consistency and decision-usefulness."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not directly address whether the cross-industry metric disclosures would provide useful information to users.",
+        "It focuses on applicability across public sector entities and the need for aligned interpretation and quantification, rather than evaluating usefulness of the proposed metrics."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The metrics quantify exposure to transition and physical risks and opportunities, improving assessment of vulnerability and resilience.",
+        "They show how entities respond through capital deployment and enable comparability of internal carbon pricing assumptions.",
+        "They indicate integration of climate considerations into governance via remuneration, supporting evaluation of strategic effectiveness."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Some industry metrics may be commercially sensitive and will require significant transition planning (especially in early years).",
+        "Entities should be transparent with climate-related targets and carbon footprint data."
+      ],
+      "key_rationale": [
+        "The cross-industry metric disclosures would provide useful information to users about an entity's climate-related performance.",
+        "Despite potential commercial sensitivity and implementation challenges, transparency on targets and carbon footprint data is important."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it is not explicitly addressed and does not specifically opine on the usefulness of the IFRS S2 cross-industry metrics in paragraphs 29(b)–29(g).",
+        "It provides general support for ISSB-aligned disclosures and that sustainability information can be useful, but this does not directly answer the specific question about the cross-industry metric disclosures."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission did not address the specific question about the usefulness of cross-industry metric disclosures in IFRS S2/ASRS 2.",
+        "The response text indicates only general comments were provided, with no substantive position on the proposed disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Cross-industry metrics are useful because they help address the challenges of comparing industry-specific standards.",
+        "They are particularly helpful for businesses operating across multiple sectors."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Cross-sector metrics are well established via TCFD.",
+        "They enhance consistency and comparability across entities.",
+        "They improve decision-useful information for users about climate-related risks and opportunities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Cross-industry metrics are high level but would facilitate comparability and provide a useful starting point for measurement and reporting.",
+        "Disclosing an internal carbon price would help build industry data and support transition toward more standardized carbon pricing, improving how entities value carbon."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "UniSuper argues the cross-industry metrics are intended for owners/operators of specific assets and sectors, whereas superannuation funds are universal owners with aggregated exposures across many investees.",
+        "It contends the required granularity would be costly to produce and difficult to aggregate, and therefore not useful to superfund members.",
+        "UniSuper recommends alternative, RSE-specific metrics aligned to investment product strategies, stewardship activities, and real-world emissions outcomes."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the issue was not addressed.",
+        "No view is provided on whether the cross-industry metric disclosures would be useful to users."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address whether cross-industry metric disclosures would provide useful information to users.",
+        "It instead focuses on financed emissions disclosures and cost/benefit impacts, which are not responsive to the specific question."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Cross-industry metric disclosures are likely to discriminate against SMEs and do not adequately account for diversity in industry, entity type, size, employees, shareholders, supply-chain role, and compliance capacity.",
+        "Scope 3 requirements may shift reporting burdens onto small businesses, potentially excluding SMEs from supply chains if they cannot understand or provide the required disclosures."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that there is no explicit position on whether the cross-industry metric disclosures would provide useful information.",
+        "No supporting, opposing, or conditional views are provided regarding IFRS S2/ASRS 2 paragraph 29(b)-29(g."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that it is not stated in the submission.",
+        "No view is provided on whether the cross-industry metric disclosures would provide useful information to users."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that no explicit position is provided regarding the usefulness of the cross-industry metric disclosures.",
+        "There is no substantive discussion or evaluation of whether the disclosures would provide useful information to users."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Whitehaven does not support paragraph 29(g) on remuneration, arguing it would add complexity and fragment existing regulatory remuneration reporting.",
+        "The proposed ‘percentage of executive remuneration linked to climate’ metric is viewed as simplistic, not necessarily comparable, and may incentivise easy-to-measure but sub-optimal metrics.",
+        "The metric could be distorted by accounting treatments (e.g., share-based payment amortisation), reducing usefulness to users."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No views are provided regarding whether the cross-industry metric disclosures would be useful to users."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address whether the cross-industry metric disclosures in IFRS S2 paragraphs 29(b)-29(g would provide useful information.",
+        "It only provides general concerns about the likelihood that current proposals will produce useful information for MIS investors, without specifically engaging with the cross-industry metrics."
+      ],
+      "confidence": 0.86
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Support for cross-industry metrics as consistent with ISSB/IFRS-style climate disclosure expectations and investor needs.",
+        "Some respondents recommend flexibility in implementation (e.g., cross-referencing existing reports) to fit within existing reporting practices.",
+        "Metrics are viewed as useful for users and aligned with the broader IFRS/ISSB approach to climate-related reporting.",
+        "Others raise concerns that the way metrics are aggregated or defined may undermine comparability and usefulness, implying potential misalignment with decision-usefulness expectations even if the framework is broadly aligned.",
+        "AASB/ASRS should not depart from IFRS S2 to support standardisation across jurisdictions."
+      ],
+      "organizations": [
+        "KPMG",
+        "EY",
+        "Origin",
+        "Deakin University IR Centre",
+        "Environmental Defenders Office",
+        "NSW Treasury",
+        "IGCC",
+        "Thinkstep ANZ",
+        "BDO Australia_edsr1_bdo",
+        "Herbert Smith Freehills (HSF)",
+        "AALC",
+        "Insurance Council of Australia (ICA)",
+        "Bloomberg_edsr1_bloomberg",
+        "BCI_edsr1_bci",
+        "T. Rowe Price",
+        "National Australia Bank (NAB)",
+        "Department of Accounting and Corporate Governance at Macquarie University",
+        "SESIO Research Group (Swinburne)",
+        "Deloitte",
+        "MSCI ESG Research LLC",
+        "AI Group",
+        "BHP_edsr1_bhp",
+        "ABS",
+        "Principles for Responsible Investment (PRI)"
+      ],
+      "representative_quote": "AALC: “Yes – they support these cross-industry metric disclosures as providing useful information… and support maintaining consistency with ISSB Standards.”"
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Mandatory standardized disclosures are viewed as potentially burdensome, particularly for SMEs and agricultural entities.",
+        "Initial challenges with data quality and availability may affect feasibility.",
+        "Implementation may require significant transition planning, particularly in early years.",
+        "Concerns that some quantitative metrics may be challenging to produce initially, requiring scientific modelling or additional data.",
+        "Granularity and data requirements may be challenging for certain business models (e.g., universal owners aggregating exposures)."
+      ],
+      "organizations": [
+        "City of Newcastle_edsr1_cityofnewcastle",
+        "Australian Banking Association (ABA)",
+        "Institute of Public Accountants (IPA)",
+        "Herbert Smith Freehills (HSF)",
+        "Australian Retailers Association (ARA)",
+        "Origin",
+        "HoTARAC",
+        "Australasian Council of Auditors-General (ACAG)",
+        "National Farmers Federation (NFF)",
+        "Australian Finance Industry Association (AFIA)",
+        "Thinkstep ANZ",
+        "Kate McNicholl",
+        "Australian Pork Limited (APL)",
+        "Sustainability Compliance team USYD",
+        "UniSuper",
+        "National Australia Bank (NAB)"
+      ],
+      "representative_quote": "APL acknowledges the disclosures can provide meaningful insight, but argues they should be implemented in a staged manner and harmonised with Treasury policy and other regimes. It also calls for clearer requirements to reduce burden—especially around Scope 3—given current data and capability constraints. ABA similarly supports the proposal but flags initial challenges with data quality and availability, and requests clarification on the reporting period alignment (e.g., NGER timing versus the financial statement period)."
+    },
+    "industry_metrics": {
+      "theme_name": "industry_metrics",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Metrics are viewed as providing decision-useful, cross-industry information on exposure and actions.",
+        "Metrics quantify exposure to transition and physical risks/opportunities and show how entities respond through capital deployment.",
+        "Some support making industry-based metrics voluntary initially to allow upskilling and focus on cross-industry requirements.",
+        "Internal carbon price disclosure is viewed as a mechanism to build industry data and standardise measurement over time.",
+        "Cross-industry metrics improve comparability and are a useful baseline, especially for multi-industry entities."
+      ],
+      "organizations": [
+        "Australian Council of Auditors-General (ACAG)",
+        "AI Group",
+        "Australian Institute of Company Directors (AICD)",
+        "Australian Forrest Products Association (AFPA)",
+        "ACSI",
+        "Sustainability Compliance team USYD",
+        "Australian Retailers Association (ARA)",
+        "Professor Christine Jubb and Dr Zihan Liu",
+        "SESIO Research Group (Swinburne)",
+        "NSW Treasury",
+        "IGCC",
+        "MSCI ESG Research LLC",
+        "Property Council of Australia (PCA)",
+        "Australian Information Industry Association (AIIA)",
+        "AGL",
+        "Thinkstep ANZ",
+        "ABS",
+        "Principles for Responsible Investment (PRI)"
+      ],
+      "representative_quote": "AGL: “AGL agrees that cross-industry metrics can provide useful comparisons between entities, but seeks clarification and further guidance on the definitions of ‘vulnerable to climate-related risks’ and ‘aligned with climate-related opportunities’ to improve comparability.”"
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Emphasis on decision-usefulness for investors and analysts in assessing climate performance.",
+        "Link between metrics and how entities finance and manage transition plans (e.g., capital deployment).",
+        "Respondents argue the metrics are likely material across industries because they relate to physical/transition risk exposure and climate opportunities.",
+        "Aggregated cross-industry metrics may obscure differences in the severity, importance, and value of risks and opportunities, weakening decision-usefulness.",
+        "Materiality framing supports focusing disclosures on what is decision-useful rather than adopting overly broad industry requirements."
+      ],
+      "organizations": [
+        "Australian Council of Auditors-General (ACAG)",
+        "Australian Institute of Company Directors (AICD)",
+        "Institute of Public Accountants (IPA)",
+        "Australian Retailers Association (ARA)",
+        "Professor Christine Jubb and Dr Zihan Liu",
+        "HoTARAC",
+        "MSCI ESG Research LLC",
+        "Australian Pork Limited (APL)",
+        "BHP_edsr1_bhp",
+        "Australian Information Industry Association (AIIA)",
+        "Principles for Responsible Investment (PRI)"
+      ],
+      "representative_quote": "AIIA supports prioritising cross-industry, financially material disclosures over industry-specific criteria, noting that multi-industry companies may not find industry-based requirements more relevant or comparable. This approach is presented as improving the usefulness of disclosures for investors by focusing on decision-useful information rather than requiring potentially less relevant sector-specific measures."
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Public sector context raises questions about relevance and appropriateness of certain metrics.",
+        "Reliable scientific modelling may be needed to estimate assets vulnerable to climate risks, which may be difficult for public sector decision-making contexts.",
+        "Public sector context is highlighted as a key challenge for the relevance and appropriateness of several cross-industry metrics.",
+        "Local government/public sector users may not find the metrics as useful within financial statements compared with investor-focused audiences.",
+        "For unlisted superannuation funds, there is uncertainty about the expected level of detail due to their universal-owner nature."
+      ],
+      "organizations": [
+        "City of Newcastle_edsr1_cityofnewcastle",
+        "Australian Banking Association (ABA)",
+        "Australian Institute of Company Directors (AICD)",
+        "Local Government Association of Queensland (LGAQ)",
+        "ACSI",
+        "Australian Retailers Association (ARA)",
+        "NSW Treasury",
+        "HoTARAC",
+        "Australasian Council of Auditors-General (ACAG)",
+        "Australian Pork Limited (APL)"
+      ],
+      "representative_quote": "NSW Treasury: “HoTARAC members questioned the relevance and appropriateness of several metrics outlined in paragraph 29 in a public sector context.”"
+    }
+  },
+  "report": "# Question 12: Summary\n\n## Question\nDo you consider the cross-industry metric disclosures set out in paragraphs 29(b)-29(g) of IFRS S2 (and [draft] ASRS 2) would provide useful information to users about an entity's performance in relation to its climate-related risks and opportunities?\n\n## Response Overview\n- Total Responses: 107\n- Classifications Completed: 107\n\n## Position Breakdown\n- **agree**: 46 (43.0%)\n- **disagree**: 10 (9.3%)\n- **mixed**: 1 (0.9%)\n- **no_response**: 41 (38.3%)\n- **qualified_agree**: 7 (6.5%)\n- **qualified_disagree**: 2 (1.9%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: supportive\n- **Organizations**: 24\n- **Key Arguments**:\n  - Support for cross-industry metrics as consistent with ISSB/IFRS-style climate disclosure expectations and investor needs.\n  - Some respondents recommend flexibility in implementation (e.g., cross-referencing existing reports) to fit within existing reporting practices.\n  - Metrics are viewed as useful for users and aligned with the broader IFRS/ISSB approach to climate-related reporting.\n\n> AALC: “Yes – they support these cross-industry metric disclosures as providing useful information… and support maintaining consistency with ISSB Standards.”\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 16\n- **Key Arguments**:\n  - Mandatory standardized disclosures are viewed as potentially burdensome, particularly for SMEs and agricultural entities.\n  - Initial challenges with data quality and availability may affect feasibility.\n  - Implementation may require significant transition planning, particularly in early years.\n\n> APL acknowledges the disclosures can provide meaningful insight, but argues they should be implemented in a staged manner and harmonised with Treasury policy and other regimes. It also calls for clearer requirements to reduce burden—especially around Scope 3—given current data and capability constraints. ABA similarly supports the proposal but flags initial challenges with data quality and availability, and requests clarification on the reporting period alignment (e.g., NGER timing versus the financial statement period).\n\n### industry_metrics\n- **Sentiment**: supportive\n- **Organizations**: 18\n- **Key Arguments**:\n  - Metrics are viewed as providing decision-useful, cross-industry information on exposure and actions.\n  - Metrics quantify exposure to transition and physical risks/opportunities and show how entities respond through capital deployment.\n  - Some support making industry-based metrics voluntary initially to allow upskilling and focus on cross-industry requirements.\n\n> AGL: “AGL agrees that cross-industry metrics can provide useful comparisons between entities, but seeks clarification and further guidance on the definitions of ‘vulnerable to climate-related risks’ and ‘aligned with climate-related opportunities’ to improve comparability.”\n\n### materiality\n- **Sentiment**: supportive\n- **Organizations**: 11\n- **Key Arguments**:\n  - Emphasis on decision-usefulness for investors and analysts in assessing climate performance.\n  - Link between metrics and how entities finance and manage transition plans (e.g., capital deployment).\n  - Respondents argue the metrics are likely material across industries because they relate to physical/transition risk exposure and climate opportunities.\n\n> AIIA supports prioritising cross-industry, financially material disclosures over industry-specific criteria, noting that multi-industry companies may not find industry-based requirements more relevant or comparable. This approach is presented as improving the usefulness of disclosures for investors by focusing on decision-useful information rather than requiring potentially less relevant sector-specific measures.\n\n### not_for_profit\n- **Sentiment**: concerned\n- **Organizations**: 10\n- **Key Arguments**:\n  - Public sector context raises questions about relevance and appropriateness of certain metrics.\n  - Reliable scientific modelling may be needed to estimate assets vulnerable to climate risks, which may be difficult for public sector decision-making contexts.\n  - Public sector context is highlighted as a key challenge for the relevance and appropriateness of several cross-industry metrics.\n\n> NSW Treasury: “HoTARAC members questioned the relevance and appropriateness of several metrics outlined in paragraph 29 in a public sector context.”\n\n"
+}

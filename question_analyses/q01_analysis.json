@@ -1,0 +1,1453 @@
+{
+  "question": {
+    "question_number": "1",
+    "question": "In respect of presenting the core content disclosure requirements of IFRS S1, do you prefer: (a) Option 1 – one ASRS Standard that would combine the relevant contents of IFRS S1 relating to general requirements and judgements, uncertainties and errors (i.e. all relevant requirements other than those relating to the core content that are exactly the same as the requirements in IFRS S2) within an Australian equivalent of IFRS S2; (b) Option 2 – two ASRS Standards where the same requirements in respect to disclosures of governance, strategy and risk management would be included in both Standards; (c) Option 3 – two ASRS Standards, by including in [draft] ASRS 1 the requirements relating to disclosures of governance, strategy and risk management, and in [draft] ASRS 2, replacing duplicated content with Australian-specific paragraphs cross-referencing to the corresponding paragraphs in [draft] ASRS 1 (which is the option adopted by the AASB in developing the [draft] ASRS 1 and [draft] ASRS 2 in this Exposure Draft); or (d) another presentation approach (please provide details of that presentation method)?",
+    "expected_answer": "Option 1, Option 2, Option 3, or Another presentation approach (with details).",
+    "other_context": "The AASB is proposing to limit the scope of disclosure requirements based on IFRS S1 to climate-related financial disclosures. Therefore, in developing the [draft] ASRS Standards, all references to 'sustainability' in IFRS S1 have been replaced with 'climate'. After making that change, the requirements in IFRS S2 in respect to core content disclosures of governance, strategy and risk management duplicate the requirements in IFRS S1. To minimise unnecessary duplication, the AASB considered three possible options regarding how to present the core content disclosure requirements of IFRS S1 in [draft] ASRS Standards."
+  },
+  "classifications": [
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Preference to avoid duplication in two different standards.",
+        "Supports AASB's approach of cross-referencing to minimise unnecessary duplication."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Preference for Option 3, but acknowledges Option 2 or 3 would facilitate future amendments"
+      ],
+      "key_rationale": [
+        "Supports Option 3 as basis for Exposure Draft",
+        "Notes that Option 2 or 3 would facilitate future amendments to core content"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [
+        "If it is not possible to introduce a voluntary general sustainability ASRS 1 standard, Option 2 is preferred among the three provided options."
+      ],
+      "key_rationale": [
+        "Retaining ASRS 1 as a general sustainability standard maximises readability, supports future standards implementation, and enhances international alignment.",
+        "The current approach in the Exposure Draft is confusing, reduces readability, complicates identification of obligations, and impedes smooth adoption of additional sustainability standards."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Endorses maintaining distinct core content disclosure requirements for IFRS S1 and IFRS S2 within two ASRS Standards",
+        "Supports inclusion of the same requirements in respect to disclosures of governance, strategy and risk management in both Standards"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response provided in submission.",
+        "No substantive position or rationale stated."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "The standard must be drafted to allow evolution to broader sustainability issues beyond climate change without undue administrative burden.",
+        "Alignment with International Financial Reporting Standards (IFRS) must be ensured."
+      ],
+      "key_rationale": [
+        "Option 1 would remove duplicative requirements.",
+        "Option 1 would improve interpretation and useability compared to Option 2 and Option 3, given the subject matter is specific to climate change."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports Option 1 for a single ASRS Standard",
+        "Believes this would offer a simpler, streamlined approach"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Preference for an option that enables future adoption of ISSB IFRS S1 and S2",
+        "Desire to limit cross-referencing between standards to improve readability and interpretation",
+        "Need for supplementary guidelines to assist user comprehension"
+      ],
+      "key_rationale": [
+        "Current draft standards are challenging to interpret, even for experienced reporters",
+        "Clear and easily followed standards will impose the least burden on entities"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "alternative_proposal",
+      "strength": "moderate",
+      "conditions": [
+        "Minimize duplication",
+        "Align with ISSB standards",
+        "Limit modifications for interoperability",
+        "Future scope changes may require replacement"
+      ],
+      "key_rationale": [
+        "Preference for an IFRS S1-aligned general sustainability disclosure standard",
+        "Emphasis on alignment with ISSB standards and interoperability with financial reporting"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Support is contingent on there being no compelling reasons for departure from IFRS S2 (e.g., to ensure consistency with Australian government policy).",
+        "Encourages greater alignment with IFRS S2, particularly regarding industry-based metrics and financed emissions disclosure.",
+        "Supports proportionality mechanism for scalability to smaller entities."
+      ],
+      "key_rationale": [
+        "Advocates for full adoption of IFRS S2 unless compelling reasons for departure exist, emphasizing international alignment.",
+        "Highlights the importance of reducing regulatory burden and improving market efficiency for Australian entities operating globally."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Close alignment with ISSB standards enables valid comparisons between corporations in different jurisdictions.",
+        "Minimises compliance costs for preparers of disclosed information.",
+        "Ensures consistency and maintenance of business systems relating to technical and financial definitions across jurisdictions."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Support is contingent on replacing relevant content with Australian-specific references, particularly alignment with NGER Scheme legislation to reduce cost or effort for affected entities."
+      ],
+      "key_rationale": [
+        "Option 3 assists with future proofing the standards and removes significant duplication.",
+        "Replacing content with Australian-specific references, such as alignment with NGER Scheme legislation, reduces undue cost or effort for entities under that scheme."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "mixed",
+      "strength": "strong",
+      "conditions": [
+        "Majority support for option 3 with suggestions for improved clarity regarding 'sustainability' vs 'climate' terminology.",
+        "Minority (two jurisdictions) support for option 2, citing international alignment and digital reporting benefits.",
+        "Recommendation for explicit references to specific aspects of the conceptual framework.",
+        "Request for additional guidance on materiality judgements for climate-related disclosures.",
+        "Recommendation for AASB to clarify potential contradictions between draft ASRS standards and proposed section 296B of the Corporations Act."
+      ],
+      "key_rationale": [
+        "Option 3 minimizes duplication and aligns with AASB's rationale, but improvements are suggested for terminology and referencing.",
+        "Some jurisdictions prefer option 2 for international alignment and digital reporting benefits.",
+        "Support for referencing conceptual frameworks, but with a request for explicit specification.",
+        "Agreement with materiality disclosure requirements, but recommends additional guidance and clarification regarding legislative alignment."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Option 2 provides the greatest alignment with international standards and facilitates global comparability.",
+        "Option 2 offers futureproofing for incorporating additional sustainability standards, whereas Options 1 and 3 would create challenges with comparability, readability, and expansion."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Enhances interoperability and usability for users",
+        "Provides flexibility as the framework evolves over time"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "AFMA explicitly supports Option 2",
+        "No qualifications or alternative approaches are provided"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not express a preference for any of the options presented.",
+        "It raises questions about future incorporation of ISSB standards and potential impacts on ASRS 1, rather than addressing the core content disclosure requirements."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response was provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Recommends ASRS1 as an umbrella standard with dedicated standards for specific topics like climate",
+        "Suggests an alternative approach of adding a clarifying paragraph about substituting 'sustainability' with 'climate' in ASRS2"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not specify a preferred option or presentation approach.",
+        "Focuses on concerns about duplication, regulatory burden, and interim reporting flexibility rather than addressing the question directly."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly state a preference or provide substantive commentary on the options presented."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "alternative_proposal",
+      "strength": "moderate",
+      "conditions": [
+        "Minimise duplication",
+        "Ensure interoperability with existing regimes (ISSB, EU CSRD)",
+        "Reduce compliance burden via mechanisms such as parent-level reporting and subsidiary exemptions"
+      ],
+      "key_rationale": [
+        "Prioritises minimising duplication in disclosure requirements",
+        "Emphasises interoperability with existing reporting regimes to avoid redundant or conflicting obligations"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Further clarity needed on application to superannuation funds who are not issuers of capital",
+        "Modifications to the reporting standard and/or sector specific guidance required for superannuation entities"
+      ],
+      "key_rationale": [
+        "Supports mandatory climate-related financial reporting and inclusion of superannuation entities",
+        "Notes concerns about applicability of ISSB-based standards to superannuation funds and requests sector-specific guidance"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided to the question.",
+        "Submission does not state a preference or rationale."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response to the options was provided.",
+        "Submission focuses on general alignment and engagement, not on presentation approach."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [
+        "ASRS 1 should be a general sustainability standard adopting IFRS S1 and be voluntary until made mandatory by the Government.",
+        "Parts of S1 necessary for S2 to function as a standalone climate standard should be duplicated in S2 while S1 remains voluntary."
+      ],
+      "key_rationale": [
+        "Limited adoption of IFRS S1 reduces alignment with international standards and impedes comparability for organizations reporting in multiple jurisdictions.",
+        "The approach undermines the Government’s commitment to provide a platform for incorporating other sustainability-related issues over time."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [
+        "Does not support modifying IFRS S1 to limit to climate-related disclosures.",
+        "Alternative approach is preferred only if AASB proceeds with current direction."
+      ],
+      "key_rationale": [
+        "Limiting sustainability information to only climate-related disclosures causes overlap and duplication between standards.",
+        "Prefers deleting duplicated content in ASRS 1 rather than using cross-referencing paragraphs, for greater alignment with IFRS S2 and easier future amendments."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Belief that duplication of disclosures in both standards will save time for preparers and auditors by avoiding cumbersome cross-referencing.",
+        "Considers the benefit to preparers and auditors in terms of time saving will outweigh the cost to the Board of maintaining duplication."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [
+        "Preference for maximum alignment with ISSB standards",
+        "Support for phased implementation to maintain climate-first approach"
+      ],
+      "key_rationale": [
+        "Maximising alignment with ISSB standards is foundational for global consistency and comparability",
+        "Divergence from ISSB structure increases reporting burden and costs for Australian entities with overseas operations or investors"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Recommends Option 1 instead of the approach adopted in the Exposure Draft (Option 3)",
+        "Believes Option 1 would provide clearer understanding for companies regarding disclosure expectations"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [
+        "Closer alignment with ISSB standards than currently proposed",
+        "Extend transition period to report on all sustainability topics, not just climate"
+      ],
+      "key_rationale": [
+        "Global consistency and comparability are best achieved through full alignment with ISSB standards (IFRS S1 and S2) without carve-outs or deviations.",
+        "Limiting the scope to climate-related disclosures reduces comparability and increases burden and cost; IFRS S1 already provides sufficient flexibility and transition relief."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Preference for clarity and avoidance of redundancy",
+        "Alignment with international standards",
+        "Ease of interpretation and implementation for Australian entities"
+      ],
+      "key_rationale": [
+        "Supports structured approach that enhances clarity and avoids redundancy",
+        "Advocates for alignment with international standards and ease of interpretation"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "mixed",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "BCA members had mixed views regarding the relative merits of Option 1, Option 2 and Option 3",
+        "No clear preference or rationale provided"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [
+        "Additional considerations to any relevant jurisdictional requirements for Australia"
+      ],
+      "key_rationale": [
+        "Suggests direct replication of ISSB standards rather than any of the options presented",
+        "Advocates for mandatory adoption of ASRS 1 and ASRS 2 mirroring IFRS S1 and IFRS S2"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should explicitly note that ASRS 2 does not require disclosure of emissions associated with an insurer’s underwriting activities, following ISSB's approach."
+      ],
+      "key_rationale": [
+        "Alignment with ISSB standards ensures consistent and comparable reporting of climate-related financial information.",
+        "Current standards for Scope 3 emissions for insurers are not sufficiently well-established or accepted."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "alternative_proposal",
+      "strength": "moderate",
+      "conditions": [
+        "Calls for a flexible, pragmatic presentation approach",
+        "Concern about duplication",
+        "Concern about burden on not-for-profit sector"
+      ],
+      "key_rationale": [
+        "Raises concerns about duplication of requirements",
+        "Highlights the burden on the not-for-profit sector and requests flexibility"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports Option 1",
+        "Believes it will simplify the source of information"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Reduces duplication by referencing governance, strategy and risk management disclosures in ASRS 2",
+        "Aligns with climate-specific disclosures"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit preference stated for any option",
+        "General comments on reducing duplication and cross-referencing without endorsing a specific approach"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Modifications to IFRS S2 should be limited to those necessary to ensure standards are fit for purpose for Australia"
+      ],
+      "key_rationale": [
+        "Supports adoption of IFRS S2 in Australia",
+        "Emphasizes limiting modifications to essential Australian-specific needs"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not specify a preferred option among those presented.",
+        "No substantive position or rationale is provided regarding the options."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Clarification needed on how to produce and report scenario analysis, financed emissions, and data gap and assurance.",
+        "Recommendation to use Climate Active methodology for scope 1, 2, and 3 (non-financed emissions) instead of NGERS, and PCAF for scope 3 financed emissions."
+      ],
+      "key_rationale": [
+        "Strong support for alignment of Australian standards with ISSB to streamline reporting and facilitate implementation.",
+        "Adoption of IFRS S1 will ensure international alignment and prepare the market for future ISSB standards."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Option 2 is preferred for ease of future updating when transitioning from climate-first to sustainability reporting.",
+        "Option 2 is better for digital reporting and tagging, reducing confusion and the need for extensive changes in references and documentation."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Option 2 best achieves the objective.",
+        "No substantive need to diverge from including the same requirements in both Standards."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [
+        "Adopt ISSB Standards in full without modification",
+        "Make non-climate sustainability disclosures voluntary",
+        "Extend transition relief for climate-only reporting for up to five years"
+      ],
+      "key_rationale": [
+        "Maintaining the core content of IFRS S1 and S2 unchanged aligns with global standards and minimizes changes to ISSB Standards",
+        "A climate-first approach with voluntary non-climate disclosures ensures flexibility and scalability for future sustainability reporting"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response only restates the consultation context and does not express a preference or provide substantive feedback.",
+        "No arguments or rationale are provided regarding the options presented."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission did not address the question.",
+        "No substantive response was provided regarding the options for presenting core content disclosure requirements."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Option 3 provides greater detail and maintains alignment to International Financial Reporting Standards.",
+        "Option 3 allows for greater specificity, relevance to the Australian context, and potential to introduce additional standards for other environmental impacts."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports establishing a uniform structure to aid efficient reporting and user navigation/analysis.",
+        "Believes Option 3 aligns with global standards and prepares Australian companies for future sustainability reporting requirements."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [
+        "Preferred approach is to align ASRS 1 and ASRS 2 wording with IFRS S1 and IFRS S2 and extend 'climate first' transition relief indefinitely.",
+        "Less preferred alternative is to remove duplicative core content disclosure requirements from ASRS 1, co-locating all climate-related disclosures in ASRS 2, but this would require future amendments if sustainability topics are added."
+      ],
+      "key_rationale": [
+        "Does not support any of the three proposed options (1, 2, or 3).",
+        "Prefers indefinite application of 'climate first' transition relief and alignment with IFRS wording to avoid unnecessary duplication and facilitate future sustainability expansion."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "alternative_proposal",
+      "strength": "moderate",
+      "conditions": [
+        "Recommendation 1.1 for greater clarity on financed emissions reporting for RSELs/REs/MIS/RSEs and investment managers",
+        "Recommendation 1.2 that choice-based platforms be considered as ‘asset administration’ rather than ‘asset management’",
+        "Recommendation 2 advocating consolidated reporting at the RSEL/RE level with guidance on entity and fund-level disclosures"
+      ],
+      "key_rationale": [
+        "Avoiding duplication by promoting clarity and flexibility",
+        "Emphasis on practical guidance and definitions for reporting entities and platforms"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "alternative_proposal",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Advocates for an integrated approach and one standard, rather than the options presented",
+        "Concerns about short-term thinking and narrow scope limiting advancement of other sustainability issues"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [
+        "Implementation of a scope paragraph in ASRS 1 that refers ‘sustainability’ to mean ‘climate’ to give effect to ASRS 2",
+        "Prioritisation of alignment and interoperability with international standards"
+      ],
+      "key_rationale": [
+        "Supports inclusion of the same requirements in both Standards for disclosures of governance, strategy and risk management",
+        "Emphasizes alignment and interoperability with international standards to facilitate global investor risk assessment and decision making"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Preference for Option 2 is based on anticipated future expansion of sustainability reporting beyond climate.",
+        "Suggests an additional alternative (Option 4) to retain IFRS S1 language with limited scope."
+      ],
+      "key_rationale": [
+        "Option 2 allows for easier future revisions to encompass broader sustainability risks.",
+        "Option 1 would create international alignment challenges; Option 3's cross-referencing is frustrating for preparers and may require future amendments."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Recommends that the AASB prepares a consolidated checklist of the requirements under both Standards to assist directors during the initial phase-in."
+      ],
+      "key_rationale": [
+        "Option 3 assists multi-jurisdictional entities in maintaining consistency with existing IFRS S1 and S2 disclosures.",
+        "Replicating the structure of IFRS S1 and S2 with relevant modifications suits the Australian context."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Does not support replacement of 'sustainability' with 'climate' in [draft] ASRS 1.",
+        "Prefers disclosure requirements in [draft] ASRS 1 be limited to topics with a specific topic-based standard."
+      ],
+      "key_rationale": [
+        "Option 2 avoids the need for repeated amendments and cross-referencing if further sustainability topics are added.",
+        "[draft] ASRS 2 should be a standalone standard to reduce complexity and maintenance.",
+        "Concerns about limiting scope to 'climate' and not 'sustainability' as a whole."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Combining the relevant contents will make it easier for issuers.",
+        "Reduces the chance of missing key information when preparing sustainability reports under time pressure."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Prefers alignment with ISSB standards and opposes limiting ASRS 1 to climate-only content, advocating for a general sustainability standard.",
+        "Argues that the proposed approach would cause unnecessary deviation from IFRS S1, create confusion for entities, and be inefficient for future standard development."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Preference for Option 2 over Option 3 due to concerns about complexity and future updates.",
+        "If Option 3 is adopted, further implementation guidance is requested.",
+        "Clear timeline and consultation for integrating broader sustainability topics is needed."
+      ],
+      "key_rationale": [
+        "Option 2 is seen as better facilitating international interoperability and future integration of broader sustainability matters.",
+        "Option 3 adds complexity and may hinder future updates, especially if broader sustainability matters are incorporated."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "qualified_disagree",
+      "strength": "strong",
+      "conditions": [
+        "Minimize duplication and administrative burden",
+        "Consider cost/benefit for SMEs and agricultural sector"
+      ],
+      "key_rationale": [
+        "Concern about increased burden and cost of new disclosure requirements",
+        "Potential adverse impact on SMEs and competition in the agricultural sector"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Consideration needs to be taken as to how the approach is future proofed as more reporting standards are released"
+      ],
+      "key_rationale": [
+        "Supports the current approach to meet climate reporting obligations",
+        "Believes Option 2 would ensure future proofing as more standards are released"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [
+        "Requirements should be tailored for local government context",
+        "Should be cost-effective",
+        "Should be developed through genuine consultation with local government sector"
+      ],
+      "key_rationale": [
+        "Does not explicitly endorse or oppose any specific option",
+        "Emphasizes tailoring, cost-effectiveness, and consultation rather than selecting a presentation approach"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [
+        "Any amendments should be voluntary",
+        "Phased approaches to implementation",
+        "Provision of technical assistance and guidance if mandatory"
+      ],
+      "key_rationale": [
+        "Councils face capacity constraints and resource limitations, making compliance difficult",
+        "Proposed timeline may not be adequate for councils to implement changes"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "qualified_disagree",
+      "strength": "strong",
+      "conditions": [
+        "Support for Option 3 is contingent on broader opposition to limiting the scope of disclosure requirements to climate-related financial disclosures."
+      ],
+      "key_rationale": [
+        "The organization does not support limiting disclosure requirements to climate-related financial disclosures.",
+        "They favour Option 3 for presenting core content disclosure requirements, as it aligns with their stated principles."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit preference stated among the options",
+        "Submission focuses on policy points and feedback unrelated to the specific presentation approach"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Maintain focus on international alignment and interoperability for dual-listed and multinational entities"
+      ],
+      "key_rationale": [
+        "Option 3 minimizes duplication and ensures standards reflect the Australian context",
+        "Option 3 is most likely to achieve the aims of the legislation"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Option 1 aligns with reform principle 3 that disclosure requirements be well-understood.",
+        "Options 2 and 3 would increase complexity and likelihood of confusion for stakeholders."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Explicit selection of Option 3, which aligns with the proposal in the Exposure Draft.",
+        "No concerns or alternative approaches mentioned; response is direct and unqualified."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "If Option 1 is adopted, NAB recommends a detailed table of concordance with IFRS S1 and IFRS S2 to enable entities to assess compliance."
+      ],
+      "key_rationale": [
+        "Preference for Option 2 to ensure alignment with international standards and future-proofing of ASRS 1.",
+        "Acknowledges short-term duplication but sees benefit in ASRS 1 being capable of existing as a standalone reporting standard."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Duplication of language across ASRS 1 and ASRS 2 should be removed where applicable"
+      ],
+      "key_rationale": [
+        "Supports the development of two separate ASRS Standards",
+        "Emphasizes the importance of reducing or mitigating duplication to provide greater clarity and understanding"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "alternative_proposal",
+      "strength": "moderate",
+      "conditions": [
+        "Alignment with ISSB baseline",
+        "Minimizing duplication",
+        "Avoid narrowing scope to climate-only; use transition relief if needed"
+      ],
+      "key_rationale": [
+        "Global comparability and consistency are best achieved by aligning with ISSB standards and minimizing jurisdictional deviations.",
+        "Limiting ASRS 1 to climate-only undermines comparability; scope should not be narrowed but addressed via transition relief if necessary."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the options for presenting core content disclosure requirements (Options 1–3).",
+        "The response focuses on other topics such as timing, scope, and alignment with climate-related disclosures."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "mixed",
+      "strength": "moderate",
+      "conditions": [
+        "Supports Option 2 as per HoTARAC’s preference.",
+        "Acknowledges varying views within NSW public sector, with some agencies preferring Options 1 and 3.",
+        "Suggests Option 1 could be provided as a supporting document or appendix."
+      ],
+      "key_rationale": [
+        "Option 1 is seen as more user-friendly and reduces risk of users missing required disclosures.",
+        "Option 3 eliminates duplication and ensures core content disclosures are addressed appropriately."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Option 3 is considered unwieldy because it splits requirements across two standards, making it harder for users.",
+        "Proposes a new approach (Option 4) where ASRS 1 contains only general requirements and all core content requirements are in ASRS 2, which would be clearer and more user-friendly."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Option 1 is preferred for easy referencing",
+        "Option 1 is preferred for better understanding"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [
+        "Preference for maintaining wording as closely as possible to IFRS S1 and IFRS S2",
+        "Reliance on SASB industry categorisation as reflected in ISSB’s internationalised SASB industry versions"
+      ],
+      "key_rationale": [
+        "Option 2 is preferred over the approach taken (Option 3)",
+        "Maximising interoperability and reducing costs for global companies and their service providers"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Option 2 ensures closer alignment of the Australian standard with ISSB IFRS S1 and S2, which is critical for comparability across jurisdictions.",
+        "International alignment and interoperability with other ISSB-aligned reporting requirements are important for users to interpret and compare disclosures."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Supports a climate-first approach if transitional relief is provided for entities wishing to report on broader sustainability topics.",
+        "Prefers Option 2 over the AASB's proposed Option 3 for long-term alignment and future development."
+      ],
+      "key_rationale": [
+        "Option 2 provides greater consistency with international standards and supports future expansion to broader sustainability topics.",
+        "Option 3 minimizes duplication but may not support long-term alignment as new sustainability topics are developed."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "mixed",
+      "strength": "moderate",
+      "conditions": [
+        "Preference for either Option 2 or Option 3; Option 3 seen as a reasonable balance; Entities should not be precluded from voluntarily disclosing other material topics."
+      ],
+      "key_rationale": [
+        "Option 3 balances alignment with IFRS S1/S2, avoids repetition, and future-proofs for other sustainability topics.",
+        "Option 2 or 3 would facilitate future amendments as standards evolve."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided to the question.",
+        "RMAC submission did not state a preference or rationale."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [
+        "IFRS S1 and IFRS S2 should be adopted as separate standards, but IFRS S1 should not be limited to climate.",
+        "Any changes for the Australian context should be additive and reflect the government's ambition to lead in sustainability.",
+        "Avoiding duplication should not be the primary goal; some repetition may aid clarity."
+      ],
+      "key_rationale": [
+        "Current options move away from the global baseline and risk disadvantaging Australian investors.",
+        "Limiting standards to climate is overly restrictive and does not reflect the broader scope of sustainability.",
+        "Proper alignment with global standards is necessary to avoid additional reporting burdens and support Australia's transition to a net-zero economy."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Recommends establishing a public sector–focused working group to assess the impact of current jurisdictional guidance.",
+        "Emphasizes the need for a coordinated approach to facilitate the public sector's transition to a nationally aligned climate-reporting regime."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "mixed",
+      "strength": "moderate",
+      "conditions": [
+        "Preference for Options 2 or 3; no position on advantages/disadvantages between 2 and 3; clear opposition to Option 1"
+      ],
+      "key_rationale": [
+        "Options 2 and 3 align better with the demarcation of IFRSs S1 and S2 as established by the ISSB.",
+        "Option 1 is not consistent with the intended structure and future development of sustainability disclosure standards."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Option 1 avoids unnecessary duplication between IFRS S1 and IFRS S2.",
+        "There is a risk that broader sustainability issues could be misrepresented if 'sustainability' is replaced with 'climate'.",
+        "Option 3 would create an overly onerous precedent of two standards for every ESG issue."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Explicitly selects Option 3, which is the approach adopted in the Exposure Draft.",
+        "No qualifications, concerns, or alternative suggestions are stated."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit preference stated in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [
+        "AASB should adopt IFRS S1 and S2 separately without limiting S1's scope to climate change"
+      ],
+      "key_rationale": [
+        "Narrowing ASRS 1 to climate change risks misalignment with global standards and increases costs for Australian entities.",
+        "Limiting scope will not meet investor needs for broader sustainability information and hinders access to comparable data."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not provide a substantive answer to the question.",
+        "No clear preference or rationale is stated regarding the options presented."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the excerpt."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [
+        "Final SR1 should allow greater flexibility in the choice of reporting level, provided Australian climate-related risks and opportunities are captured"
+      ],
+      "key_rationale": [
+        "AASB considered but did not adopt the three presented options",
+        "Proposes a more flexible approach to reporting level to ensure relevant risks and opportunities are addressed"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Maintain wider references to 'sustainability-related' disclosures in IFRS S1 to promote voluntary adoption and prepare for future standards.",
+        "Do not remove or restructure parts of the Standards to avoid compromising baseline integrity and adding complexity.",
+        "Australian-specific considerations should be additive, not replacing or changing provisions.",
+        "Modifications and additional guidance needed for superannuation entities and asset managers."
+      ],
+      "key_rationale": [
+        "Option 2 best promotes international alignment and maintains integrity of ISSB baseline standards.",
+        "Avoiding removal or restructuring of standards prevents complexity and preserves consistency for entities operating across markets."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Option 3 removes unnecessary duplication.",
+        "It aligns with the global trend to integrate sustainability risks and opportunities into existing risk management and governance systems."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Option 3 may create confusion when future sustainability standards are released and could require amendments to ASRS 1.",
+        "Option 2 is preferred as it aligns with the original IASB design, supports future sustainability standards, reduces confusion, and enhances readability."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not indicate a preference among the options presented.",
+        "The submission focuses on alignment with ISSB standards and reducing duplication but does not address the specific presentation approach."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided to the question.",
+        "Submission did not address the options or provide any preference."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not directly address the options for presenting the core content disclosure requirements.",
+        "Focuses on the lack of industry-specific guidance and the role of WSAA in developing sector metrics, rather than expressing a preference among the proposed options."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Reporting template should be tailored for organisations with funding/resource constraints.",
+        "Single, science-based climate scenario should be mandated for not-for-profits.",
+        "Executive remuneration targets should extend beyond current employment.",
+        "Scope 3 emissions should be mandatory.",
+        "Clarification needed on alignment with existing legislative frameworks."
+      ],
+      "key_rationale": [
+        "Desire for clear, concise, and resource-appropriate reporting to facilitate compliance.",
+        "Support for robust, comparable, and holistic climate-related disclosures aligned with best practices and legislation."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Westpac did not explicitly state a preferred presentation option.",
+        "The submission does not commit to any of the proposed options or suggest an alternative."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit preference stated regarding any option for presenting the core content disclosures."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports the introduction of a mandatory, internationally-aligned framework for climate-related financial disclosures in Australia.",
+        "Emphasizes the importance of climate disclosures for investment decision-making and accountability.",
+        "Views the draft standards as an important policy lever for transparency and alignment with net zero ambitions."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Concerns about the definition and application of the 'Asset Owners' category, especially for MISs.",
+        "Belief that current proposals may not provide useful climate-related financial information for fund management industry investors.",
+        "Need for clarity on which entities are required to report and improved fit-for-purpose reporting for funds."
+      ],
+      "key_rationale": [
+        "Ambiguity around the 'Asset Owners' category and its application to MISs could lead to inconsistent and unclear reporting obligations.",
+        "Current design may not result in useful or accessible climate-related disclosures for investors in the funds management industry, undermining the objective of reducing information asymmetry."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Emphasis on interoperability with ISSB and IFRS standards to ensure consistency and comparability.",
+        "Concerns that future changes to international standards may create confusion if ASRS standards are not closely aligned.",
+        "Future-proofing is necessary as more international standards are released.",
+        "Alignment with international standards (ISSB, IFRS) is seen as important for comparability and credibility.",
+        "Deviation from international standards risks disadvantaging Australian entities in global markets."
+      ],
+      "organizations": [
+        "Clean Energy Investor Group (CEIG)",
+        "AGL_edsr1_agl",
+        "KPMG",
+        "Westpac Group",
+        "Australian Forrest Products Association (AFPA)",
+        "Investor Group on Climate Change (IGCC)",
+        "ASIC_edsr1_asic",
+        "Ampol_edsr1_ampol",
+        "Minerals Council of Australia (MCA)",
+        "Property Council of Australia (PCA)",
+        "Environmental Defenders Office",
+        "National Australia Bank (NAB)",
+        "QBE Insurance Group",
+        "British Columbia Investment Management Corporation (BCI)",
+        "SESIO Research Group (Swinburne)",
+        "Professor Christine Jubb and Dr Zihan Liu",
+        "Responsible Investment Association Australasia (RIAA)",
+        "UniSuper",
+        "Australian Retailers Association (ARA)",
+        "APRA_edsr1_apra",
+        "Council of Financial Regulators (CFR) Climate Working Group",
+        "EY",
+        "Monash University",
+        "Australian Institute of Company Directors (AICD)",
+        "Anthesis Australia Pty_edsr1_anthesis",
+        "University Pension Plan (UPP)",
+        "Business Council for Sustainable Development Australia (BCSDA)",
+        "Australian Super",
+        "CBA",
+        "MSCI ESG Research LLC",
+        "Thinkstep ANZ",
+        "Environment Institute of Australia and New Zealand (EIANZ)",
+        "Australian Financial Markets Association (AFMA)"
+      ],
+      "representative_quote": "APRA recommends (ultimately) a presentation approach that minimizes duplication and aligns with ISSB standards; Hence, APRA considers that ASRS 1 should be an IFRS S1-aligned general sustainability disclosure standard. APRA emphasises that the AASB should look to align with the ISSB standards as much as possible."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Simplification is seen as beneficial for prospective reporters and implementation.",
+        "Potential confusion and implementation challenges if standards are amended in the future.",
+        "Calls for clarity and flexibility to avoid unnecessary reporting burden.",
+        "Preference for structured approaches that avoid unnecessary overlap.",
+        "Preference for approaches that minimize implementation costs and streamline disclosures."
+      ],
+      "organizations": [
+        "Australian Lot Feeders Association (ALFA)",
+        "Clean Energy Investor Group (CEIG)",
+        "Sustainability Compliance team USYD",
+        "AGL_edsr1_agl",
+        "Kate McNicholl",
+        "Governance Institute of Australia",
+        "KPMG",
+        "Ampol_edsr1_ampol",
+        "Local Government Association of Queensland (LGAQ)",
+        "ABS_edsr1_abs",
+        "City of Newcastle",
+        "QBE Insurance Group",
+        "SESIO Research Group (Swinburne)",
+        "Financial Services Council (FSC)",
+        "UniSuper",
+        "Microsoft",
+        "Australian Retailers Association (ARA)",
+        "Australian Institute of Company Directors (AICD)",
+        "City of Ryde",
+        "ACSI_edsr1_acsi",
+        "Anthesis Australia Pty_edsr1_anthesis",
+        "Panasonic Australia Pty Ltd",
+        "Grant Thornton Australia",
+        "Business Council for Sustainable Development Australia (BCSDA)",
+        "Local Government NSW (LGNSW)",
+        "Waverly Council NSW",
+        "Climateworks Centre",
+        "Thinkstep ANZ",
+        "PwC",
+        "Australian Industry Group",
+        "Australian Financial Markets Association (AFMA)"
+      ],
+      "representative_quote": "The approach taken to presenting the core content IFRS S1 in the Exposure Draft is confusing. We consider that this presentation reduces the readability of disclosure requirements for prospective reporters, making the identification of obligations unnecessarily complex."
+    },
+    "industry_metrics": {
+      "theme_name": "industry_metrics",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Requests for greater clarity on industry-specific metrics, such as financed emissions reporting.",
+        "Some submissions highlight the importance of sectoral disclosures for investment managers and superannuation entities.",
+        "AASB's decision not to publish industry guidance accompanying IFRS S2 creates a gap for certain industries.",
+        "Need for specificity and relevance to the Australian context.",
+        "Alignment with international industry frameworks is preferred."
+      ],
+      "organizations": [
+        "Property Council of Australia (PCA)",
+        "Water Services Association of Australia (WSAA)",
+        "Financial Services Council (FSC)",
+        "Environment Institute of Australia and New Zealand (EIANZ)",
+        "Professor Christine Jubb and Dr Zihan Liu"
+      ],
+      "representative_quote": "Recommendation 1.1 for greater clarity on financed emissions reporting for RSELs/REs/MIS/RSEs and investment managers."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Disclosure requirements should avoid unnecessary reporting of immaterial items.",
+        "Materiality assessment is critical to ensure disclosures are relevant and not excessive.",
+        "Concerns that limiting scope to climate-related disclosures may restrict materiality assessment.",
+        "Recognition of the need for clear materiality thresholds to guide reporting.",
+        "Materiality assessment is seen as critical for meaningful sustainability reporting."
+      ],
+      "organizations": [
+        "Department of Accounting and Corporate Governance at Macquarie University",
+        "Minerals Council of Australia (MCA)",
+        "Monash University",
+        "Kate McNicholl",
+        "Gen Sustainability",
+        "Australian Retirement Trust (ART)"
+      ],
+      "representative_quote": "ART already undertakes climate-related reporting, and our 2023 Sustainable Investment Report demonstrates how we seek to strike an appropriate balance between quantitative and qualitative materiality in our disclosures."
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Need for tailored reporting templates for organizations with funding and resource constraints.",
+        "Capacity and resource constraints may limit ability to comply.",
+        "Recommendation for a single mandated climate scenario for not-for-profit entities.",
+        "Specific considerations are needed for not-for-profit and public sector entities.",
+        "Specific concerns raised about the reporting burden for not-for-profit and public sector entities."
+      ],
+      "organizations": [
+        "Local Government NSW (LGNSW)",
+        "Waverly Council NSW",
+        "Local Government Association of Queensland (LGAQ)",
+        "City of Newcastle",
+        "Scyne Advisory"
+      ],
+      "representative_quote": "The submission does not state a preferred option among Option 1–3; instead, it raises concerns about duplication and the burden on the not-for-profit sector and calls for a flexible, pragmatic presentation approach...."
+    }
+  },
+  "report": "# Question 1: Summary\n\n## Question\nIn respect of presenting the core content disclosure requirements of IFRS S1, do you prefer: (a) Option 1 – one ASRS Standard that would combine the relevant contents of IFRS S1 relating to general requirements and judgements, uncertainties and errors (i.e. all relevant requirements other than those relating to the core content that are exactly the same as the requirements in IFRS S2) within an Australian equivalent of IFRS S2; (b) Option 2 – two ASRS Standards where the same requirements in respect to disclosures of governance, strategy and risk management would be included in both Standards; (c) Option 3 – two ASRS Standards, by including in [draft] ASRS 1 the requirements relating to disclosures of governance, strategy and risk management, and in [draft] ASRS 2, replacing duplicated content with Australian-specific paragraphs cross-referencing to the corresponding paragraphs in [draft] ASRS 1 (which is the option adopted by the AASB in developing the [draft] ASRS 1 and [draft] ASRS 2 in this Exposure Draft); or (d) another presentation approach (please provide details of that presentation method)?\n\n## Response Overview\n- Total Responses: 103\n- Classifications Completed: 103\n\n## Position Breakdown\n- **agree**: 22 (21.4%)\n- **alternative_proposal**: 21 (20.4%)\n- **disagree**: 6 (5.8%)\n- **mixed**: 5 (4.9%)\n- **no_response**: 25 (24.3%)\n- **qualified_agree**: 20 (19.4%)\n- **qualified_disagree**: 4 (3.9%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: supportive\n- **Organizations**: 33\n- **Key Arguments**:\n  - Emphasis on interoperability with ISSB and IFRS standards to ensure consistency and comparability.\n  - Concerns that future changes to international standards may create confusion if ASRS standards are not closely aligned.\n  - Future-proofing is necessary as more international standards are released.\n\n> APRA recommends (ultimately) a presentation approach that minimizes duplication and aligns with ISSB standards; Hence, APRA considers that ASRS 1 should be an IFRS S1-aligned general sustainability disclosure standard. APRA emphasises that the AASB should look to align with the ISSB standards as much as possible.\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 31\n- **Key Arguments**:\n  - Simplification is seen as beneficial for prospective reporters and implementation.\n  - Potential confusion and implementation challenges if standards are amended in the future.\n  - Calls for clarity and flexibility to avoid unnecessary reporting burden.\n\n> The approach taken to presenting the core content IFRS S1 in the Exposure Draft is confusing. We consider that this presentation reduces the readability of disclosure requirements for prospective reporters, making the identification of obligations unnecessarily complex.\n\n### industry_metrics\n- **Sentiment**: concerned\n- **Organizations**: 5\n- **Key Arguments**:\n  - Requests for greater clarity on industry-specific metrics, such as financed emissions reporting.\n  - Some submissions highlight the importance of sectoral disclosures for investment managers and superannuation entities.\n  - AASB's decision not to publish industry guidance accompanying IFRS S2 creates a gap for certain industries.\n\n> Recommendation 1.1 for greater clarity on financed emissions reporting for RSELs/REs/MIS/RSEs and investment managers.\n\n### materiality\n- **Sentiment**: concerned\n- **Organizations**: 6\n- **Key Arguments**:\n  - Disclosure requirements should avoid unnecessary reporting of immaterial items.\n  - Materiality assessment is critical to ensure disclosures are relevant and not excessive.\n  - Concerns that limiting scope to climate-related disclosures may restrict materiality assessment.\n\n> ART already undertakes climate-related reporting, and our 2023 Sustainable Investment Report demonstrates how we seek to strike an appropriate balance between quantitative and qualitative materiality in our disclosures.\n\n### not_for_profit\n- **Sentiment**: concerned\n- **Organizations**: 5\n- **Key Arguments**:\n  - Need for tailored reporting templates for organizations with funding and resource constraints.\n  - Capacity and resource constraints may limit ability to comply.\n  - Recommendation for a single mandated climate scenario for not-for-profit entities.\n\n> The submission does not state a preferred option among Option 1–3; instead, it raises concerns about duplication and the burden on the not-for-profit sector and calls for a flexible, pragmatic presentation approach....\n\n"
+}

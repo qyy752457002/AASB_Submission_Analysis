@@ -1,0 +1,1473 @@
+{
+  "question": {
+    "question_number": "6",
+    "question": "Do you consider that ASRS Standards should expressly permit an entity to also provide voluntary disclosures based on other relevant frameworks or pronouncements (e.g. the SASB Standards)?",
+    "expected_answer": "Yes or No (with reasons).",
+    "other_context": "Entities are able to provide additional disclosures provided that they do not obscure or conflict with required disclosures."
+  },
+  "classifications": [
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Belief that removal of reference to SASB Standards reduces usefulness of disclosed information",
+        "Supports express permission for voluntary disclosures based on other relevant frameworks"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports enabling choice for entities relative to their business needs"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Additional disclosures should not obscure or conflict with required disclosures",
+        "Recognition that additional disclosures can increase provider burden"
+      ],
+      "key_rationale": [
+        "Providing additional information should not be discouraged and can assist comparable analysis",
+        "There is concern about increased provider burden and the need to avoid obscuring or conflicting with required disclosures"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Voluntary disclosures must not conflict with required disclosures"
+      ],
+      "key_rationale": [
+        "Permitting use of other relevant frameworks, especially ISSB/SASB, enhances clarity, comparability, and global alignment",
+        "Leveraging non-mandatory guidance and potentially requiring industry-based metrics over time would drive consistency and support implementation"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Additional information must contribute to users’ understanding of the entity’s climate-related position, performance, risks and opportunities",
+        "Voluntary disclosures must not obscure material information by hiding it among immaterial information"
+      ],
+      "key_rationale": [
+        "Permitting voluntary disclosures based on other relevant frameworks can enhance users’ understanding",
+        "Safeguards are needed to ensure material information is not obscured by immaterial disclosures"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Reporters must clearly and transparently state which frameworks they use.",
+        "Permission should clarify which industry metrics are within scope for assurance.",
+        "Voluntary disclosures beyond the assurance scope are not subject to assurance."
+      ],
+      "key_rationale": [
+        "Supports allowing voluntary disclosures based on other frameworks.",
+        "Emphasizes the need for transparency and clarity regarding frameworks and assurance scope."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission did not address the question."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address voluntary disclosures or the use of other frameworks.",
+        "Focus is solely on Table 2 application dates and NGER thresholds, with no explicit response to the question."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [
+        "Disclosures must not obscure or conflict with required ASRS disclosures"
+      ],
+      "key_rationale": [
+        "Entities should be permitted to report against other voluntary standards such as SASB.",
+        "Entities should have flexibility to determine the appropriate location for such disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No response found in the provided submission text."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Entities should be encouraged to provide voluntary information they consider useful to investors",
+        "ASRS should expressly permit voluntary disclosures based on other relevant frameworks or pronouncements"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports international comparability for investors",
+        "Reduces reporting burden by enabling integrated reporting",
+        "Aligns with international best practice and provides flexibility where ANZSIC classifications are not compatible"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Industry-based guidance (including SASB and IFRS S2) is integral to applying ISSB standards.",
+        "Allowing and encouraging SASB-based disclosures would improve quality, specificity, and comparability of sustainability-related information."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "ASIC did not explicitly address whether ASRS should permit voluntary disclosures based on other frameworks.",
+        "Submission focused on support for IFRS S2 alignment and historical encouragement of TCFD reporting, without commenting on the specific proposal."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Disclosure against other frameworks should be made clear in the standards",
+        "Potential conflicts with AASB and international standards should be acknowledged",
+        "Disclosures should remain voluntary"
+      ],
+      "key_rationale": [
+        "Entities should be permitted to disclose against other relevant standards and frameworks",
+        "There may be conflicts between AASB and other international standards, especially for entities reporting to global parents"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit answer found in the provided submission text."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "qualified_disagree",
+      "strength": "strong",
+      "conditions": [
+        "A minority would permit voluntary disclosures if they do not conflict with or obscure required disclosures",
+        "If permitted, such disclosures should be clearly distinguished/separated from audited information and be relevant, reliable, and non-conflicting"
+      ],
+      "key_rationale": [
+        "Risks of confusing users and obscuring required disclosures",
+        "Assurance challenges when disclosures are based on different frameworks",
+        "Lack of Australian due process and reduced comparability due to varying framework maturity"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Express permission is not necessary but explicit guidance could be helpful.",
+        "Clarity is needed on what constitutes 'other relevant frameworks or pronouncements' and the meaning of 'permitting' voluntary disclosures.",
+        "Caution against implying that voluntary reporting requires permission or is limited to cited examples."
+      ],
+      "key_rationale": [
+        "Many entities already provide voluntary disclosures without express permission, as long as they do not conflict with mandatory requirements.",
+        "Explicit guidance could help non-expert readers understand the scope of mandatory versus voluntary disclosures."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports flexibility for entities to provide additional voluntary disclosures",
+        "Assists international entities to streamline reporting"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Disclosures based on other frameworks must not conflict with required Australian disclosures"
+      ],
+      "key_rationale": [
+        "International consistency is emphasised, supporting use of globally acceptable frameworks.",
+        "Allowing such disclosures would reduce compliance burden and provide better insights for global institutions."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Industry-specific metrics and guidance improve comparability within sectors such as forestry.",
+        "Entities should be free to provide additional information or metrics beyond standard, consistent industry metrics."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports interoperability and flexibility across reporting regimes to help multinationals align reporting and avoid duplication",
+        "Allowing voluntary disclosures based on other frameworks enhances comparability, reduces compliance burden, and supports decision-useful reporting for investors"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Voluntary use of other frameworks must not obscure or conflict with required ASRS disclosures",
+        "No requirement to refer to or consider SASB due to lack of Australian-specific consultation and concerns about international applicability",
+        "Mandating specific classification systems (e.g., ANZSIC) for voluntary industry metrics is questioned"
+      ],
+      "key_rationale": [
+        "Supports voluntary industry-based disclosures but emphasizes that use of other frameworks should be optional and not mandated",
+        "Concerns about the international applicability of SASB and lack of Australian-specific consultation",
+        "Suggests focus on cross-industry metrics while entities upskill rather than mandating classification systems"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Enables fit-for-purpose, sector-specific information",
+        "Helps avoid duplication and undue burden given limited guidance and expertise in the agricultural sector"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Highlights the uniqueness of agriculture and ongoing development of industry sustainability frameworks",
+        "Supports collaboration with industry bodies and use of industry-appropriate metrics and reporting approaches to improve relevance and avoid unnecessary burden"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports interoperability with existing regimes and flexibility for companies to choose relevant disclosures.",
+        "Aims to avoid duplication, confusion, and unnecessary burden by allowing voluntary disclosures consistent with other frameworks."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "ART does not answer the question directly.",
+        "No explicit view provided on permitting additional voluntary disclosures."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Voluntary disclosures must not obscure or conflict with required disclosures",
+        "Reporting must be kept simple and not be an administrative burden, especially for Group 3 entities lacking specialised sustainability resources"
+      ],
+      "key_rationale": [
+        "Supports alignment with global best practice frameworks",
+        "Concern that reporting should not become overly complex or burdensome for smaller entities"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not specifically address the question regarding voluntary disclosures based on other frameworks.",
+        "Focus is on alignment with ISSB standards and comparability/interoperability, not the express permission for other frameworks."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports the ability for entities to disclose using other relevant reporting frameworks",
+        "Comfortable with ASRS Standards expressly permitting this"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [
+        "Disclosures based on other frameworks should be optional within ASRS, not just voluntary add-ons",
+        "Entities should be allowed to choose between ANZSIC or SASB industries for climate disclosures"
+      ],
+      "key_rationale": [
+        "Requiring ANZSIC with additional voluntary disclosures to achieve IFRS S1/S2 compliance is onerous",
+        "Entities should have the choice to use ANZSIC or SASB industries for climate disclosures in Australia"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Additional voluntary disclosures must not obscure or conflict with required disclosures."
+      ],
+      "key_rationale": [
+        "Supports allowing entities to provide additional voluntary disclosures.",
+        "ASRS should explicitly permit disclosures to meet other jurisdictions’ requirements for multinational corporations."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [
+        "Companies should include an appendix clearly showing where voluntary disclosures based on other frameworks can be found within the same report."
+      ],
+      "key_rationale": [
+        "Supports allowing voluntary disclosures based on other frameworks.",
+        "Recommends clear referencing (appendix) to enhance transparency and interoperability."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Voluntary disclosures under other frameworks must not obscure or conflict with required disclosures"
+      ],
+      "key_rationale": [
+        "Industry-specific, SASB-based disclosures are important for investor decision-making",
+        "Allowing voluntary disclosures under other frameworks enhances global consistency, comparability, and usefulness of information"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Advocates for flexibility in reporting standards to allow additional voluntary disclosures.",
+        "Supports alignment with international frameworks to enhance global comparability and credibility."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Voluntary disclosures must not obscure or conflict with required disclosures",
+        "References to specific frameworks should be indicative examples and not give implicit weight to any particular framework"
+      ],
+      "key_rationale": [
+        "Permitting voluntary disclosures based on other frameworks increases flexibility",
+        "Ensuring disclosures do not obscure or conflict with required disclosures maintains the integrity of the standards"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Permitting voluntary disclosures based on SASB supports meaningful comparisons on other sustainability topics.",
+        "Many Australian listed entities, including CBA, already disclose in line with SASB, indicating practical alignment."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not state a clear Yes/No position.",
+        "It only restates existing provisions without expressing Central Coast Council's view."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No response provided to the question.",
+        "Submission focuses on a different topic (financed emissions under ASRS 2)."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Voluntary disclosures using other frameworks (e.g., SASB) should be at the discretion of reporting entities",
+        "Use of SASB should remain voluntary to maintain IFRS alignment and avoid imposing non-contextualised requirements"
+      ],
+      "key_rationale": [
+        "Voluntary disclosures based on other frameworks can provide comprehensive insights, enhance transparency and investor confidence, and enable industry-based comparability",
+        "SASB is US-centric and was removed as a requirement; therefore, its use should not be mandatory to maintain IFRS alignment"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [
+        "provided they do not obscure or conflict with required disclosures"
+      ],
+      "key_rationale": [
+        "Permitting voluntary disclosures from other relevant frameworks supports decision-usefulness and flexibility.",
+        "This approach is consistent with the stated alignment to IFRS S1/S2 and allows additional voluntary information."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Voluntary disclosures must not conflict with mandatory requirements",
+        "Voluntary disclosures should enhance investor usefulness and comparability"
+      ],
+      "key_rationale": [
+        "Emphasizes international alignment and use of best-practice frameworks",
+        "Supports expanding disclosures to improve investor usefulness and comparability"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No response identified in the provided submission text.",
+        "The submission does not address whether voluntary disclosures based on other frameworks should be expressly permitted."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not address the question regarding permitting voluntary disclosures based on other frameworks.",
+        "Focus is on encouraging adoption of ISSB IFRS S2 with necessary modifications, not on voluntary disclosures."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission did not address the question."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Voluntary disclosures based on other frameworks should not obscure or conflict with mandated ASRS disclosures."
+      ],
+      "key_rationale": [
+        "Alignment with international practice and use of recognised frameworks improves clarity, comparability, and practicality.",
+        "Particularly beneficial for smaller and more resource-constrained entities."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Additional disclosures must not obscure or conflict with required disclosures",
+        "More detailed disclosures can be located via online repositories",
+        "Integrated reports must remain concise"
+      ],
+      "key_rationale": [
+        "Permitting voluntary disclosures based on other frameworks increases detail and relevance",
+        "Ensuring required disclosures are not obscured or conflicted maintains report clarity"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Voluntary disclosures must not obscure or conflict with required disclosures"
+      ],
+      "key_rationale": [
+        "Permitting voluntary disclosures using other frameworks enhances comparability with international peers",
+        "Support is contingent on removal of industry-based guidance and ensuring no conflict with required disclosures"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [
+        "Voluntary disclosures based on other frameworks should not conflict with required disclosures"
+      ],
+      "key_rationale": [
+        "Use of other frameworks enhances precision, comparability, and relevance",
+        "Industry-specific guidance (e.g., SASB) helps define material issues and time horizons, reducing greenwashing and improving decision-usefulness",
+        "Aligns Australian reporting with international best practice and provides more granular, decision-useful information"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response provided in the submission.",
+        "The letter does not address whether voluntary disclosures based on other frameworks should be expressly permitted."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Voluntary disclosures should be expressly permitted",
+        "Enabling voluntary reporting helps forge the reporting path and test new approaches"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Required disclosures must be readily located",
+        "No conflicting information should be provided",
+        "An index table for required disclosures should be included to assist clarity and accessibility"
+      ],
+      "key_rationale": [
+        "Supports voluntary disclosures based on other frameworks if required disclosures remain clear and accessible",
+        "Emphasizes the need to avoid conflicting information and improve clarity through an index table"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Voluntary disclosures must not obscure or conflict with required disclosures",
+        "AASB should clearly reference the availability of such guidance in the Standards or Basis for Conclusions"
+      ],
+      "key_rationale": [
+        "Entities should be able to provide additional voluntary disclosures using other frameworks if they do not conflict with required disclosures",
+        "Clear referencing by AASB will help preparers be aware of available guidance"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Clear guidance is needed to avoid inconsistencies as industry metrics mature"
+      ],
+      "key_rationale": [
+        "Supports flexibility to use industry-based or entity-developed metrics",
+        "Alignment with recognised external frameworks can improve comparability and reduce barriers to reporting"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Companies should know their impacts",
+        "Companies should manage and report on their impacts"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No response provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Voluntary disclosures must not obscure or conflict with required ASRS disclosures"
+      ],
+      "key_rationale": [
+        "Supports flexibility for entities to use internationally aligned methodologies and frameworks",
+        "Believes this approach enhances comparability across capital markets and reduces unnecessary burden"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "IFRS S1.57–58 provides useful principles and a hierarchy of sources for reporting policies, which should be retained.",
+        "[Draft] ASRS 1 Aus58.1 unduly limits sources, risking misinterpretation, reducing international alignment/interoperability, and increasing compliance costs."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The organization did not provide a response to the question.",
+        "The submission explicitly states it only comments on other matters and not voluntary disclosures under other frameworks."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the question regarding voluntary disclosures based on other frameworks.",
+        "Focus is solely on GHG emissions boundary definitions and product-level emissions intensities."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [
+        "provided they do not obscure or conflict with required disclosures"
+      ],
+      "key_rationale": [
+        "International alignment is a key intention of the Australian regime",
+        "SASB Standards underpin the ISSB’s disclosure topics and are required in other jurisdictions",
+        "Allowing voluntary disclosures supports consistency across regimes"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Voluntary disclosures must not obscure or conflict with required disclosures.",
+        "Examples of disclosures that could obscure or conflict should be included.",
+        "Voluntary disclosures should clearly identify their source and be separated from required ASRS disclosures to avoid confusion, reduced comparability, and greenwashing."
+      ],
+      "key_rationale": [
+        "Allows flexibility and innovation for entities.",
+        "Better meets diverse stakeholder needs and lets mature entities go beyond minimum requirements.",
+        "Helps entities, especially in the public/not-for-profit sector, meet objectives on a best-endeavours basis early on."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Expressly permitting voluntary disclosures based on other relevant frameworks enhances stakeholder understanding.",
+        "Support is given despite the removal of the requirement to consider SASB, acknowledging the ISSB absorption."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Voluntary disclosures must not obscure or conflict with required disclosures"
+      ],
+      "key_rationale": [
+        "Provides flexibility for entities able to make such disclosures",
+        "Referencing recognised frameworks limits divergence and enhances consistency and comparability"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Voluntary disclosures must not obscure or conflict with required disclosures"
+      ],
+      "key_rationale": [
+        "Permitting voluntary disclosures based on other frameworks promotes effective disclosures",
+        "Facilitates interoperability"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response provided to the question regarding voluntary disclosures.",
+        "Submission focuses on opposing additional reporting burdens and stand-alone standardized climate reporting, without addressing the permissibility of other frameworks."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Important for shareholders to understand the business and its prospects",
+        "Supports international comparability"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the question.",
+        "No view is expressed on permitting voluntary disclosures based on other frameworks."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the question of permitting voluntary disclosures from other frameworks.",
+        "Focus is on advocating for voluntary adoption of climate-related reporting for local councils due to cost and resourcing constraints."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Seeks maximum global reporting consistency",
+        "Prefers comparability of company disclosures rather than mixing frameworks"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Voluntary disclosures based on other frameworks must not obscure or conflict with required disclosures"
+      ],
+      "key_rationale": [
+        "Emphasizes interoperability and use of common international frameworks to improve clarity and comparability",
+        "Advocates for permitting comparable filings from other markets to avoid duplicative obligations"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Support is only for voluntary use, not for any requirement to consider other frameworks such as SASB.",
+        "If mandating consideration of SASB is proposed, a separate consultation is required."
+      ],
+      "key_rationale": [
+        "Supports flexibility for entities to use other frameworks voluntarily.",
+        "Opposes any requirement to consider SASB due to lack of industry-wide applicability and potential resource intensity."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Voluntary disclosures must not obscure or conflict with required disclosures"
+      ],
+      "key_rationale": [
+        "Encourages high-quality, comparable information",
+        "Aligns with international practices"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Alignment with widely accepted frameworks and metrics (e.g., TCFD, GHG Protocol, PCAF) is encouraged",
+        "Allowing additional, non-conflicting voluntary disclosures would improve consistency, comparability, and decision-useful information for investors"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Entities are already permitted to include voluntary disclosures that provide useful information and do not conflict with required disclosures.",
+        "Explicit permission is unnecessary and could create perceived inconsistencies in compliance."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Multiple competing frameworks create complexity.",
+        "A single national standard is needed to ensure transparent and comparable information for investors.",
+        "Permitting disclosures based on other frameworks risks re-introducing complexity and undermining comparability."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Investors value industry-specific disclosures and referencing SASB and similar frameworks will drive consistency and comparability.",
+        "Aligning ASRS with the ISSB global baseline by referencing SASB avoids deviation and ensures required industry-specific information."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Prefers referencing existing frameworks and tools to align with standard deliverables",
+        "Permitting voluntary disclosures based on other frameworks supports practicality and leverages established tools"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided by NSW Treasury.",
+        "Submission defers to HoTARAC views without elaboration."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Stakeholder expectations may drive voluntary reporting before regulatory requirements are in place.",
+        "Expressly permitting such disclosures provides comfort and clarity."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Aligning with international standards and permitting reporting against alternative frameworks reduces burden",
+        "Supports consistency, especially for Australian entities with foreign parents issuing global sustainability reports"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Provided such disclosures do not obscure or conflict with required disclosures"
+      ],
+      "key_rationale": [
+        "Supports entities reporting on wider sustainability issues beyond climate",
+        "Addresses growing investor needs for information on impacts and alignment with sustainability goals"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Maintaining alignment with IFRS S1/S2 and SASB industry categorisation maximises interoperability and reduces costs for global companies and service providers.",
+        "Allowing voluntary disclosures based on relevant frameworks like SASB helps avoid idiosyncratic deviations that could confuse analysts and harm capital market outcomes."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Further guidance is needed to ensure voluntary disclosures do not obscure or conflict with mandatory disclosures"
+      ],
+      "key_rationale": [
+        "Supports permitting voluntary disclosures",
+        "Emphasizes need for guidance to prevent confusion or conflict with mandatory disclosures"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Voluntary disclosures must not obscure or conflict with required disclosures",
+        "Voluntary disclosures should be verifiable"
+      ],
+      "key_rationale": [
+        "Entities may wish to provide voluntary disclosures to meet stakeholders’ needs",
+        "Clarification is helpful to permit such disclosures, provided certain conditions are met"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Voluntary disclosures must not obscure or conflict with required disclosures",
+        "Additional information should enhance users’ understanding and not hide material information with immaterial content"
+      ],
+      "key_rationale": [
+        "Supports voluntary disclosures if they do not conflict with or obscure required disclosures",
+        "Recommends guidance to ensure additional information is useful and does not hide material information"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Voluntary disclosures based on relevant frameworks enable sector-specific, decision-useful reporting.",
+        "Such disclosures would not conflict with mandatory ASRS disclosures and recognise existing reporting practices in the red meat and livestock sector."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Voluntary disclosures must not obscure or conflict with required disclosures"
+      ],
+      "key_rationale": [
+        "Flexibility supports entities already reporting across jurisdictions",
+        "Alignment with ISSB improves consistency and comparability",
+        "Restricting classifications would create confusion and additional burden",
+        "Acknowledging interrelated sustainability topics enhances decision-usefulness"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "alternative_proposal",
+      "strength": "moderate",
+      "conditions": [
+        "Recommends a coordinated approach",
+        "Seeks clarity on which guidance should take precedence"
+      ],
+      "key_rationale": [
+        "Notes complexity of overlapping jurisdictional and international frameworks",
+        "Highlights need for clarity and coordination rather than expressly permitting voluntary disclosures"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Provided such disclosures do not obscure or conflict with required disclosures"
+      ],
+      "key_rationale": [
+        "Flexibility enables entities to report on the full scope of their sustainability impacts",
+        "Encourages disclosure of climate-related impacts that may create longer-term risks not otherwise captured by ASRSs"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Voluntary disclosures must be provided separately from mandatory disclosures",
+        "Voluntary disclosures must be clearly labelled as voluntary",
+        "Voluntary disclosures must reference the frameworks or pronouncements they comply with"
+      ],
+      "key_rationale": [
+        "Permitting voluntary disclosures based on relevant frameworks reduces greenwashing risk",
+        "Clear separation and labelling ensures voluntary disclosures do not obscure or conflict with required disclosures"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Voluntary disclosures based on other frameworks should not obscure or conflict with required disclosures."
+      ],
+      "key_rationale": [
+        "Many companies have invested in SASB/TCFD reporting infrastructure and a rapid change would be an undue burden.",
+        "Allowing voluntary disclosures supports comparability and a smoother transition, as ISSB has incorporated and internationalized SASB and TCFD."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No response found in the Telstra submission.",
+        "No reasons or arguments provided."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Voluntary disclosures from other frameworks must not obscure or conflict with required ASRS disclosures",
+        "Preference for cross-industry metrics to aid comparability across sectors"
+      ],
+      "key_rationale": [
+        "Supports interoperability with international standards and flexibility for entities using internationally recognised methodologies",
+        "Voluntary disclosures from other frameworks would support comparability for entities operating across jurisdictions"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Disclosures from other frameworks must not obscure or conflict with required disclosures",
+        "Industry-based considerations should be maintained",
+        "Guidance or explanatory material should clarify inclusion of other frameworks"
+      ],
+      "key_rationale": [
+        "Allowing disclosures from a range of relevant frameworks enhances the quality and completeness of disclosures",
+        "Guidance is needed to ensure clarity and prevent conflicts with required disclosures"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Providing climate-related financial information that is transparent and comparable is fundamental, particularly for investors.",
+        "Growing interoperability across voluntary disclosure frameworks supports this aim."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Voluntary disclosures must not obscure or conflict with required disclosures"
+      ],
+      "key_rationale": [
+        "IFRS S1 contemplates referring to SASB Standards",
+        "SASB Standards have been updated to enhance international applicability",
+        "Allowing voluntary disclosures enables preparers to provide meaningful, decision‑useful information to users"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Referencing and considering SASB Standards and industry-specific information enhances consistency and comparability across entities and jurisdictions.",
+        "Permitting (and ideally requiring) disclosures based on SASB would better meet investor needs and align with ISSB Standards."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response text does not address voluntary disclosures based on other frameworks.",
+        "No substantive answer to the consultation question was provided."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No response to this question was found in the provided submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Permitting voluntary disclosures based on relevant frameworks would support alignment and consistency across the sector.",
+        "It would reduce unnecessary duplication and leverage well-established indicators."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address voluntary disclosures under other frameworks.",
+        "Focus is on other topics such as templates, scenario requirements, scope 3, executive remuneration, and legislative alignment."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response provided in this submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Voluntary disclosures from other frameworks should not obscure or conflict with required disclosures.",
+        "Inclusion of climate-related industry metrics in Australian standards should follow comprehensive consultation to ensure fitness for purpose."
+      ],
+      "key_rationale": [
+        "Supports flexibility for entities to include voluntary disclosures from other frameworks where useful.",
+        "Notes that some SASB metrics are too prescriptive and not fully aligned with IFRS S2, and stresses the need for consultation before including such metrics in Australian standards."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Voluntary disclosures must not conflict with or obscure required disclosures"
+      ],
+      "key_rationale": [
+        "Additional voluntary disclosures can be additive",
+        "Entities may provide useful, material information that complements AASB standards"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the question regarding voluntary disclosures.",
+        "Focus is on other topics such as MIS scope and 'Asset Owners' definition, not on the permissibility of other frameworks."
+      ],
+      "confidence": 1.0
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Explicit permission for voluntary disclosures helps entities align with global investor expectations.",
+        "Use of frameworks listed in IFRS S1 Appendix C is encouraged.",
+        "Alignment with international practice (e.g., ISSB, IFRS) is explicitly supported.",
+        "Multinational corporations benefit from the ability to meet other jurisdictions’ regulatory requirements.",
+        "Removal of SASB references reduces the usefulness of disclosures for stakeholders."
+      ],
+      "organizations": [
+        "British Columbia Investment Management Corporation (BCI)",
+        "Australian Financial Markets Association (AFMA)_edsr1_afma",
+        "Australian Information Industry Association (AIIA)_edsr1_aiia",
+        "Impax Asset Management",
+        "Panasonic Australia Pty Ltd_edsr1_panasonic",
+        "T. Rowe Price_edsr1_troweprice",
+        "UniSuper_edsr1_unisuper",
+        "The Australian Industry Group (AI)_edsr1_aigroup",
+        "Business Council for Sustainable Development Australia (BCSDA)",
+        "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+        "Insurance Council of Australia (ICA)",
+        "AGL_edsr1_agl",
+        "BHP",
+        "Deloitte_edsr1_deloitte",
+        "Professor Christine Jubb and Dr Zihan Liu_edsr1_jubbandliu",
+        "MSCI ESG Research LLC_edsr1_msci",
+        "Customer Owned Banking Association (COBA)_edsr1_coba",
+        "Principles for Responsible Investment (PRI)_edsr1_pri",
+        "Bloomberg",
+        "Basford Consulting_edsr1_basfordconsulting",
+        "Herbert Smith Freehills (HSF)",
+        "University Pension Plan (UPP)_edsr1_upp",
+        "Institute of Public Accountants (IPA)",
+        "EY_edsr1_ey",
+        "Australian Finance Industry Association (AFIA)_edsr1_afia",
+        "Business Council of Australia (BCA)",
+        "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+        "ACCA_edsr1_acca",
+        "Thinkstep ANZ_edsr1_thinkstepanz",
+        "KPMG"
+      ],
+      "representative_quote": "ACCA supports allowing entities to use other relevant frameworks, particularly ISSB’s industry-based guidance derived from the SASB Standards, to enhance clarity, comparability and global alignment."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Allowing voluntary disclosures may help entities leverage existing reporting infrastructure and reduce transition costs.",
+        "Multiple competing frameworks increase complexity and reporting burden for entities.",
+        "Entities should have flexibility to determine the appropriate location for voluntary disclosures.",
+        "Entities should have the choice to use relevant frameworks to avoid unnecessary complexity.",
+        "A coordinated approach and clarity on which guidance applies is needed to avoid duplication."
+      ],
+      "organizations": [
+        "AGL_edsr1_agl",
+        "Australian Financial Markets Association (AFMA)_edsr1_afma",
+        "Australian Finance Industry Association (AFIA)_edsr1_afia",
+        "National Farmers Federation (NFF)_edsr1_nff",
+        "Scyne Advisory_edsr1_scyneadvisory",
+        "Australian Information Industry Association (AIIA)_edsr1_aiia",
+        "BDO Australia",
+        "National Australia Bank (NAB)_edsr1_nab",
+        "ACSI_edsr1_acsi",
+        "ABS_edsr1_abs",
+        "T. Rowe Price_edsr1_troweprice"
+      ],
+      "representative_quote": "ABS agrees that entities can provide additional disclosures based on other relevant frameworks to assist comparable analysis, provided they do not obscure or conflict with required disclosures."
+    },
+    "industry_metrics": {
+      "theme_name": "industry_metrics",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Permitting voluntary disclosures enables meaningful comparisons on sustainability topics beyond climate.",
+        "Explicit permission for industry-specific disclosures supports alignment with international best practice.",
+        "Referencing industry metrics enhances comparability and usefulness of information.",
+        "Flexibility to use recognised frameworks supports relevance for diverse industries.",
+        "Industry-specific, SASB-based disclosures are important for investor decision-making."
+      ],
+      "organizations": [
+        "Australian Pork Limited (APL)_edsr1_apl",
+        "British Columbia Investment Management Corporation (BCI)",
+        "Yarra Capital Management",
+        "Impax Asset Management",
+        "T. Rowe Price_edsr1_troweprice",
+        "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+        "Whitehaven Coal",
+        "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+        "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+        "Deloitte_edsr1_deloitte",
+        "Professor Christine Jubb and Dr Zihan Liu_edsr1_jubbandliu",
+        "MSCI ESG Research LLC_edsr1_msci",
+        "CBA",
+        "Basford Consulting_edsr1_basfordconsulting",
+        "Herbert Smith Freehills (HSF)",
+        "University Pension Plan (UPP)_edsr1_upp",
+        "Institute of Public Accountants (IPA)",
+        "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+        "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+        "ACSI_edsr1_acsi",
+        "ACCA_edsr1_acca",
+        "KPMG"
+      ],
+      "representative_quote": "ACSI supports allowing reporters to provide additional voluntary disclosures based on other frameworks. Reporters should clearly and transparently state which frameworks they use, and the permission should clarify which industry metrics are within scope for assurance."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Disclosures should not obscure material information required by ASRS.",
+        "Materiality should guide the inclusion of additional disclosures to ensure relevance.",
+        "Industry-specific frameworks can help define material issues.",
+        "Voluntary disclosures should not obscure or conflict with required disclosures, supporting clarity on materiality.",
+        "Voluntary disclosures should provide useful, material information."
+      ],
+      "organizations": [
+        "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+        "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+        "Yarra Capital Management",
+        "Deakin University IR Centre_edsr1_deakinircentre",
+        "ABS_edsr1_abs",
+        "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni"
+      ],
+      "representative_quote": "AALC agrees entities should be permitted to provide voluntary disclosures based on other relevant frameworks (e.g., SASB), provided the additional information contributes to users’ understanding of the entity’s climate-related position, performance, risks and opportunities, and does not obscure required disclosures."
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Funding and external support are necessary for effective implementation in these sectors.",
+        "Complexity of overlapping frameworks is a particular concern for these entities.",
+        "Some public sector and not-for-profit entities may wish to comply with international guidance.",
+        "Not-for-profit and public sector entities may require access to additional resources and guidance to meet disclosure requirements."
+      ],
+      "organizations": [
+        "Northern Beaches Council_edsr1_northernbeacherscouncil",
+        "Scyne Advisory_edsr1_scyneadvisory"
+      ],
+      "representative_quote": "The Council notes the need for funding and access to external resources (e.g., Climate Active database) to support compliance with the standard."
+    }
+  },
+  "report": "# Question 6: Summary\n\n## Question\nDo you consider that ASRS Standards should expressly permit an entity to also provide voluntary disclosures based on other relevant frameworks or pronouncements (e.g. the SASB Standards)?\n\n## Response Overview\n- Total Responses: 108\n- Classifications Completed: 108\n\n## Position Breakdown\n- **agree**: 34 (31.5%)\n- **alternative_proposal**: 2 (1.9%)\n- **disagree**: 3 (2.8%)\n- **no_response**: 28 (25.9%)\n- **qualified_agree**: 40 (37.0%)\n- **qualified_disagree**: 1 (0.9%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: supportive\n- **Organizations**: 30\n- **Key Arguments**:\n  - Explicit permission for voluntary disclosures helps entities align with global investor expectations.\n  - Use of frameworks listed in IFRS S1 Appendix C is encouraged.\n  - Alignment with international practice (e.g., ISSB, IFRS) is explicitly supported.\n\n> ACCA supports allowing entities to use other relevant frameworks, particularly ISSB’s industry-based guidance derived from the SASB Standards, to enhance clarity, comparability and global alignment.\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 11\n- **Key Arguments**:\n  - Allowing voluntary disclosures may help entities leverage existing reporting infrastructure and reduce transition costs.\n  - Multiple competing frameworks increase complexity and reporting burden for entities.\n  - Entities should have flexibility to determine the appropriate location for voluntary disclosures.\n\n> ABS agrees that entities can provide additional disclosures based on other relevant frameworks to assist comparable analysis, provided they do not obscure or conflict with required disclosures.\n\n### industry_metrics\n- **Sentiment**: supportive\n- **Organizations**: 22\n- **Key Arguments**:\n  - Permitting voluntary disclosures enables meaningful comparisons on sustainability topics beyond climate.\n  - Explicit permission for industry-specific disclosures supports alignment with international best practice.\n  - Referencing industry metrics enhances comparability and usefulness of information.\n\n> ACSI supports allowing reporters to provide additional voluntary disclosures based on other frameworks. Reporters should clearly and transparently state which frameworks they use, and the permission should clarify which industry metrics are within scope for assurance.\n\n### materiality\n- **Sentiment**: supportive\n- **Organizations**: 6\n- **Key Arguments**:\n  - Disclosures should not obscure material information required by ASRS.\n  - Materiality should guide the inclusion of additional disclosures to ensure relevance.\n  - Industry-specific frameworks can help define material issues.\n\n> AALC agrees entities should be permitted to provide voluntary disclosures based on other relevant frameworks (e.g., SASB), provided the additional information contributes to users’ understanding of the entity’s climate-related position, performance, risks and opportunities, and does not obscure required disclosures.\n\n### not_for_profit\n- **Sentiment**: concerned\n- **Organizations**: 2\n- **Key Arguments**:\n  - Funding and external support are necessary for effective implementation in these sectors.\n  - Complexity of overlapping frameworks is a particular concern for these entities.\n  - Some public sector and not-for-profit entities may wish to comply with international guidance.\n\n> The Council notes the need for funding and access to external resources (e.g., Climate Active database) to support compliance with the standard.\n\n"
+}

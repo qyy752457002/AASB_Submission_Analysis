@@ -1,0 +1,1308 @@
+{
+  "question": {
+    "question_number": "28",
+    "question": "Unless already provided in response to Question 27, are there any other modifications or additions that could be made to the baseline of IFRS S1 and IFRS S2 as included in the [draft] ASRS to: (a) assist not-for-profit public sector entities to apply the concept of value chain and other climate-related financial disclosure requirements; and (b) better support alignment with public sector projects related to climate-related matters, such as the Australian Government's Australian Public Service (APS) Net Zero 2030 policy, which is a policy for the APS to reduce its greenhouse gas emissions to net zero by 2030? In your response, please specify: (a) which requirements in [draft] ASRS 1 and [draft] ASRS 2 you would suggest modifying, how those requirements could be modified and why you think the modifications would be helpful; and (b) which of the following levels of government entities should be subject to your suggested modifications or additional requirements. Please provide reasons to support your view. (i) Whole of Government: (ii) General Government Sector; (iii) Government departments; (iv) Government entities; and (v) Local governments.",
+    "expected_answer": "Open-ended (with details).",
+    "other_context": "Paragraphs BC105-BC106 set out a high-level overview of two matters raised by not-for-profit public sector stakeholders regarding applying climate-related financial disclosure requirements: (a) whether climate-related financial disclosures should be provided by public sector entities on a mandatory or voluntary basis, and by which level of government entities; and (b) how to determine the value chain of a government and public sector entities with multi-stakeholder groups."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide further guidance on how to interpret ‘value chain’ in the public sector.",
+        "Draft the overall objectives, concepts and definitions in ASRS 2 broadly enough to allow disclosures based on government climate change adaptation and mitigation policies (rather than aligning to frequently updated specific policies like APS Net Zero 2030).",
+        "Consider a longer phase-in period for reporting Scope 3 emissions for not-for-profit (including public sector) entities."
+      ],
+      "key_rationale": [
+        "Scope 3 emissions reporting in the public sector may need to be deferred until the analysis is complete and the definition of ‘value chain’ in a public sector context is clarified.",
+        "The breadth and range of government operations make the scope of what is included in an entity’s ‘value chain’ potentially significant and therefore require clearer interpretation guidance.",
+        "Because government climate policies change frequently, it is not useful to attempt alignment with specific policies; instead, ASRS 2 should be drafted broadly to accommodate different government approaches."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "It would be prudent to wait for the international process to conclude.",
+        "Reporting should be at the departmental/entity level for Commonwealth, State and Local governments.",
+        "General Government Sector and Whole of Government reporting for each level of government should be required in alignment with AASB 1049 (possibly requiring amendment of that standard)."
+      ],
+      "key_rationale": [
+        "ABS considers climate-related disclosures for public sector entities important.",
+        "A phased/structured approach to reporting (departmental/entity level, with additional whole-of-government/general government sector reporting aligned to AASB 1049) would support implementation.",
+        "Waiting for the international process to conclude is viewed as prudent to ensure alignment and avoid premature divergence."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states it was not addressed and does not propose specific modifications to [draft] ASRS 1 or [draft] ASRS 2 for public sector entities.",
+        "ACCA recommends generally avoiding sector-specific modifications and instead using supplementary guidance, rather than providing the requested requirement-level changes and coverage scope."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that no specific comments were provided.",
+        "No suggestions, modifications, or views on ASRS 1/ASRS 2 were offered."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response explicitly states that no modifications or additions were proposed for not-for-profit public sector entities or for alignment with public sector climate projects.",
+        "There is no substantive discussion of which IFRS S1/S2 requirements to modify, how to modify them, or which government entity levels should be subject to changes."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that no response was provided to the question.",
+        "It does not discuss any modifications or additions to IFRS S1/S2 for not-for-profit public sector entities or value chain/climate-related alignment."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "disagree",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The proposal is framed as applying to not-for-profit entities, and the respondent states that AGL does not fall into that category.",
+        "No suggestions are provided regarding modifications to IFRS S1/S2 or how they should be adapted for public sector entities."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text contains no response to the question and provides no substantive comments on modifying IFRS S1/S2 for not-for-profit public sector entities.",
+        "There is no indication of support, opposition, or alternative proposals, nor any suggested requirements or affected government levels."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it is not applicable to Ampol and provides no substantive suggestions or views on modifications to [draft] ASRS 1 and [draft] ASRS 2.",
+        "No information is provided regarding which requirements to modify, how to modify them, or which levels of government entities should be subject to changes."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it is not addressed in the response.",
+        "No suggestions, modifications, or views on applying IFRS S1/S2 to not-for-profit public sector entities are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states 'Not addressed in the submission,' providing no substantive views on modifications to IFRS S1/S2 for not-for-profit public sector entities.",
+        "No requirements, entity levels, or reasons are provided in response to the question."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address modifications or additions to the baseline IFRS S1 and IFRS S2 for not-for-profit public sector entities.",
+        "No specific ASRS 1/ASRS 2 requirements, proposed changes, or rationale are provided.",
+        "No guidance is given on which levels of government entities should be subject to any suggested modifications."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states 'Not Applicable (NA) – no response provided,' with no substantive content addressing the proposed modifications.",
+        "No requirements, entity levels, or reasons are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive response to the question.",
+        "No modifications, requirements, or rationale are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Undertake significant research on user needs, current practices, and challenges before mandating modifications (ED SR1 BC105–BC109).",
+        "Provide coordinated guidance across whole-of-government, general government sector, departments/government entities, and local governments to ensure transparent and comparable reporting."
+      ],
+      "key_rationale": [
+        "ACAG supports modifications in principle but recommends first conducting significant research into user needs and current practices to ensure changes are fit-for-purpose.",
+        "It recommends practical enhancements focused on leveraging existing environmental reporting practices, providing guidance on whole-of-government reporting/consolidation (including Scope 1–3 aggregation and avoiding double counting), and clarifying the public sector value chain boundary (including treatment of taxation/grants and whether extensive Scope 3 analysis is needed).",
+        "It emphasizes cross-jurisdiction coordination and consistency to meet accountability needs and improve comparability across states and nationally, aligned with policies such as APS Net Zero 2030."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No suggested modifications, rationale, or scope of affected government entities are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it is not addressed in the AFIA submission.",
+        "No modifications, requirements, or government entity scope are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it was not addressed in the AFMA submission.",
+        "No suggestions, modifications, or views were provided regarding amendments to [draft] ASRS 1 and [draft] ASRS 2 or which government entities should be subject to them."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text states that no explicit response was provided to the question.",
+        "There are no suggested modifications, supported entities, or reasons given in the provided response."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it was not addressed in the response.",
+        "No suggestions, modifications, or views were provided regarding ASRS 1/ASRS 2 or which government entities should be subject to changes."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission recommends simplified reporting standards for NFPs (and Group 3 entities) but does not address the specific question of modifications/additions to baseline IFRS S1 and IFRS S2 to support public sector value chain application or alignment with APS Net Zero 2030.",
+        "It does not identify which specific requirements in draft ASRS 1 and draft ASRS 2 should be modified, how they should be modified, or why, nor does it specify which levels of government entities should be subject to any changes."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states it is not explicitly addressed and provides no substantive comments on modifications to IFRS S1/S2.",
+        "No specific requirements, suggested changes, or rationale are provided, nor is any scope of government entities discussed."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states it is not explicitly addressed and does not propose any modifications for public sector entities.",
+        "The submission does not address alignment with the APS Net Zero 2030 policy or provide suggestions for changes to [draft] ASRS 1 and [draft] ASRS 2."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it is not addressed and does not propose any modifications or additions.",
+        "No suggestions are provided regarding changes to [draft] ASRS 1 or [draft] ASRS 2 for not-for-profit public sector entities or alignment with APS Net Zero 2030.",
+        "No government entity scope is specified for any potential additional requirements."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No suggested modifications, scope, or reasons are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about modifications to IFRS S1 and S2 for not-for-profit public sector entities or alignment with APS Net Zero 2030.",
+        "It does not specify any suggested changes to [draft] ASRS 1 or [draft] ASRS 2, nor which levels of government should be subject to such modifications."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states 'Not addressed' and does not provide any suggested modifications to [draft] ASRS 1 or [draft] ASRS 2.",
+        "It explains the submission focus is on asset owners and superannuation funds rather than public sector entities, so it does not engage with the consultation question."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The organization provided 'No comment' and did not address the requested modifications or government entity scope.",
+        "No substantive arguments, support, opposition, or conditions were stated."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no specific suggestions or modifications to [draft] ASRS 1 or [draft] ASRS 2.",
+        "No views are expressed regarding how baseline IFRS S1/S2 should be adapted for not-for-profit public sector entities or for alignment with APS Net Zero 2030."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text states 'No response provided (N/A)'.",
+        "There are no stated views, conditions, or rationales regarding modifications to IFRS S1 and IFRS S2 for not-for-profit public sector entities or alignment with APS Net Zero 2030."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text contains no substantive response to the question.",
+        "No modifications, requirements, or government-entity scope were suggested."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states: \"Not addressed in the submission.\"",
+        "No suggestions, modifications, or views are provided regarding changes to [draft] ASRS 1 and [draft] ASRS 2 or which government entities should be subject to them."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it was not addressed.",
+        "No suggestions, modifications, or views on the proposed changes to IFRS S1/S2 were provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that no specific response was provided regarding modifications or additions to IFRS S1 and IFRS S2 for not-for-profit public sector entities or alignment with APS Net Zero 2030.",
+        "No suggested changes to particular requirements in [draft] ASRS 1 or [draft] ASRS 2, no scope of government entities, and no reasons were provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No suggested modifications, rationale, or scope of government entities is provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Proposes specific local government–tailored amendments to better align disclosures with councils’ objectives and primary users, including clearer guidance on Scope 3/value chain in multi-stakeholder public sector contexts.",
+        "Recommends practical refinements to scenario analysis (including BAU and upper-range scenarios beyond 2°C with reduced reporting for higher ranges) and adds a post-implementation review to assess resourcing and efficiencies.",
+        "Specifies that the suggested modifications should be directed particularly at local governments."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about modifications or additions to the baseline of IFRS S1 and IFRS S2 for not-for-profit public sector entities or alignment with APS Net Zero 2030.",
+        "It does not specify any requirements to modify, propose any alternative wording, or identify which levels of government should be subject to changes."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not specify any modifications or additions to [draft] ASRS 1 or [draft] ASRS 2 for public sector entities.",
+        "The provided text indicates that the update does not outline any changes related to applying value chain concepts or aligning with APS Net Zero 2030."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Develop standards for Stream 1 and Stream 2 Commonwealth entities and Commonwealth companies that align closely with the transparency and integrity of AASB’s corporate standards.",
+        "The submission does not propose specific modifications to ASRS 1/2 to define public sector value chains or explicitly address APS Net Zero 2030."
+      ],
+      "key_rationale": [
+        "Climateworks recommends that the Department of Finance develop Stream 1 and Stream 2 standards for Commonwealth entities/companies aligned with AASB corporate standards to maintain transparency and integrity.",
+        "This approach is intended to ensure mandatory disclosure ambition is not compromised by using different reporting mechanisms.",
+        "The submission does not provide specific ASRS 1/2 modifications for public sector value chains or explicit APS Net Zero 2030 alignment."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text explicitly states it was not addressed in the provided submission.",
+        "No suggestions, modifications, or views on ASRS 1/ASRS 2 were provided, nor any indication of which government entities should be subject to changes."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not propose any modifications or additions to the baseline of IFRS S1 and IFRS S2 for not-for-profit public sector entities.",
+        "It does not address value chain guidance or alignment with public sector climate-related projects (e.g., APS Net Zero 2030).",
+        "It provides only general support for adopting IFRS S2 with minimal necessary modifications, without engaging the specific questions asked."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about modifications to IFRS S1 and IFRS S2.",
+        "No suggestions, rationale, or views on which government entities should be subject to changes are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive comments or suggestions regarding modifications to [draft] ASRS 1 and [draft] ASRS 2.",
+        "No views are provided on how requirements should be changed or which levels of government entities should be subject to any changes."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states: \"Not addressed in submission.\"",
+        "No modifications, additions, or views on applying IFRS S1/S2 to public sector entities were provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "qualified_agree",
+      "strength": "weak",
+      "conditions": [
+        "No specific modifications/additions are proposed; the view is only that there is no reason IFRS S1 and S2 would not be appropriate for public sector not-for-profit entities."
+      ],
+      "key_rationale": [
+        "The organization notes generally that it sees no reason IFRS S1 and S2 would not be appropriate for public sector not-for-profit entities.",
+        "No further modifications or additions to the baseline are suggested in the response."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not propose any specific modifications to [draft] ASRS 1 or [draft] ASRS 2.",
+        "It does not identify which levels of government entities should be subject to additional requirements.",
+        "It instead recommends deferring NFP public-sector requirements and focusing on for-profit implementation first."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address modifications tailored to public sector entities, value chain application, or alignment with APS Net Zero 2030.",
+        "No alternative proposals or supportive/critical arguments are provided regarding changes to IFRS S1 and IFRS S2 in the draft ASRS."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states 'Not addressed' and does not provide any specific modifications or additions to [draft] ASRS 1 and [draft] ASRS 2 for not-for-profit public sector entities.",
+        "While it mentions a 'report/collect once, multiple use' approach and alignment between CRFD and NGERS, it does not translate these into concrete changes to the IFRS S1/S2 baseline or explain how they would support public sector value chain and climate-related project alignment."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text states that no response was specified.",
+        "No suggested modifications, supporting arguments, or scope of government entities were provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question and explicitly notes that no feedback was provided.",
+        "There are no suggested modifications, support, opposition, or rationale presented."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "qualified_agree",
+      "strength": "weak",
+      "conditions": [
+        "A NFP-specific project should be undertaken to determine whether supplemental guidance is needed for the public sector."
+      ],
+      "key_rationale": [
+        "The value chain concept may be overly broad in the public sector, so it needs analysis to determine how it should be applied (e.g., considering taxpayers and recipients of government funding).",
+        "EY does not identify specific ASRS requirement modifications or specific government levels, indicating the approach should first be developed through further analysis and guidance development."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no explicit suggestions or proposed modifications to [draft] ASRS 1 or [draft] ASRS 2.",
+        "It does not address how the baseline could be adapted for not-for-profit public sector entities or for alignment with APS Net Zero 2030.",
+        "No guidance is given on which levels of government entities should be subject to any suggested changes."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response text to the question.",
+        "No views on modifying IFRS S1/S2, nor which public sector entities should be subject to changes, are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it was not addressed in the submission.",
+        "No modifications, requirements, or entity scope were provided in response to the question."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states: \"Not addressed in the submission,\" providing no substantive comments on modifications to IFRS S1/S2 for not-for-profit public sector entities.",
+        "No requirements, levels of government, or reasons are provided in response to the question."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states 'No comment' and does not provide any suggested modifications or additions.",
+        "There is no discussion of how to assist not-for-profit public sector entities with value chain/climate disclosure requirements or how to align with APS Net Zero 2030."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question or any suggested modifications to IFRS S1/IFRS S2.",
+        "No views are provided regarding which requirements to modify or which levels of government entities should be subject to changes."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response text to the question.",
+        "No modifications, additions, or views on IFRS S1/IFRS S2 for not-for-profit public sector entities are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Differential/tiered reporting should be implemented between whole-of-government/General Government Sector and agencies (departments/statutory authorities).",
+        "Scope 3 reporting should be deferred or phased in, with clarified public sector value chain concepts.",
+        "Relief should be provided to address double-counting (analogous to AASB 124) for government-related entities.",
+        "Practical guidance and expedients should be included for Machinery of Government changes, including temporary disclosure relief during restructures.",
+        "Local governments should be subject to reduced/modified requirements depending on jurisdictional policy."
+      ],
+      "key_rationale": [
+        "Tiered reporting would better reflect differing roles and responsibilities across government levels, improving usability and reducing unnecessary burden on agencies.",
+        "Deferring/phasing Scope 3 and clarifying the public sector value chain would make disclosures more practical and consistent, while relief for double-counting would improve comparability.",
+        "Providing guidance for Machinery of Government changes (including temporary relief) would support continuity and feasibility of disclosures during restructures."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly suggests no additional modifications, but does not engage with the requested public sector-specific value chain application or APS Net Zero 2030 alignment.",
+        "It does not identify any specific requirements in draft ASRS 1 or draft ASRS 2 to modify, nor does it address which levels of government should be subject to changes."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question or any suggested modifications to [draft] ASRS 1 and [draft] ASRS 2.",
+        "No views are provided on how requirements should be changed or which levels of government entities should be subject to any changes."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The organization states 'No comment – Not applicable' and does not provide any suggestions or modifications to IFRS S1/S2.",
+        "The response explicitly indicates ICA did not provide suggestions for not-for-profit public sector entities, leaving the proposal unaddressed."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No modifications, requirements, or views on which government entities should be subject to changes are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "agree",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "KPMG did not propose specific modifications, but expressed support for alignment of Australian Accounting Standards for not-for-profit public sector entities.",
+        "KPMG noted that separate government consultation is occurring and supports the AASB following IPSASB on related projects."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Any proposed requirements must be appropriately tailored for the local government context and implementable in a cost-effective and meaningful manner, developed through genuine consultation with the local government sector.",
+        "Requirements should retain the non-exhaustive-search/undue-cost-or-effort approach for councils.",
+        "Provide training, advice, templates and guidance for councils (and Queensland businesses/suppliers to government) prior to implementation.",
+        "Recognise that users’ main interest is climate-related impact reporting rather than financial disclosures.",
+        "Do not require the State to depart from the Federal Government’s position and mandate the standard for councils."
+      ],
+      "key_rationale": [
+        "Local governments need tailoring and genuine consultation to ensure requirements are cost-effective and meaningful in practice.",
+        "Maintaining the non-exhaustive-search/undue-cost-or-effort approach is important to avoid undue burden on councils.",
+        "Implementation support (training, templates, guidance) is necessary, and the focus should align with local users’ interest in climate-related impact reporting."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Any amendments for not-for-profit public sector entities should be voluntary.",
+        "A phased approach should be used, allowing more time for adoption.",
+        "The AASB should provide technical assistance and guidance to support councils due to cost and resourcing constraints."
+      ],
+      "key_rationale": [
+        "LGNSW supports voluntary and phased amendments to help not-for-profit public sector entities adopt climate-related value chain and disclosure requirements without undue burden.",
+        "Significant cost and resourcing constraints for councils require technical assistance and guidance from the AASB.",
+        "Alignment with broader government initiatives would require additional resourcing and technical expertise."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response text to the question.",
+        "No modifications, requirements, or government entity scope are suggested."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states: \"Not addressed in the submission,\" providing no substantive views on modifications to IFRS S1/S2 for not-for-profit public sector entities.",
+        "No requirements, levels of government, or reasons are provided in the response text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it was not addressed.",
+        "No suggestions, modifications, or views on the proposed amendments were provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No suggested modifications, rationale, or scope of government entities is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive comments or recommendations regarding modifications to IFRS S1/S2 or ASRS 1/2.",
+        "No views are expressed on which public sector entities should be subject to any suggested changes."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states there is no explicit position and does not propose any specific modifications to [draft] ASRS 1 or [draft] ASRS 2.",
+        "NAB indicates it refers to its response to Question 23 rather than addressing the requested modifications/additions for not-for-profit public sector entities and alignment with APS Net Zero 2030."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response provides no explicit suggestions or modifications to IFRS S1/S2 for not-for-profit public sector entities.",
+        "It does not address alignment with public sector climate policies such as the APS Net Zero 2030 policy.",
+        "The submission is focused on private sector agriculture and supply-chain issues rather than the requested public sector scope."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it was not addressed in the NBIM submission.",
+        "No modifications, additions, or views on IFRS S1/S2 for not-for-profit public sector entities or alignment with APS Net Zero 2030 were provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Council recommends practical modifications (guidance on materiality thresholds, quantification/presentation of climate risks and opportunities, and use of reasonable and supportable information/proxy data) to help not-for-profit public sector entities apply the value chain and disclosure requirements.",
+        "Council supports alignment with existing frameworks and tools (e.g., Climate Risk Ready NSW Guide, SDMP Guidelines, CDP) and highlights the need for access to external resources and training to ensure consistent understanding.",
+        "Council identifies local governments as the most relevant entities for the suggested modifications, with training support coordinated through the Office of Local Government."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text states only 'N/A to Origin' and provides no substantive comments on modifications to IFRS S1/S2 or ASRS 1/2.",
+        "No requirements, entity levels, or reasons are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it was not addressed in the response.",
+        "No suggestions, modifications, or views on ASRS 1/ASRS 2 or which government entities should be subject to changes were provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No suggested modifications, scope of entities, or reasons were provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The organization states it has no specific comments or suggestions on the question.",
+        "No modifications, requirements, or government entity scope are proposed or discussed."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it is not addressed and does not propose any modifications for public sector entities.",
+        "It does not address alignment with the Australian Government's APS Net Zero 2030 policy or related climate-related disclosure requirements."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text states that no submission was provided in the RIAA document.",
+        "There are no suggested modifications, reasons, or views expressed regarding ASRS 1/ASRS 2 or which government entities should be subject to changes."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "The level of application should be determined through a public-sector working group rather than prescribing a single level in advance.",
+        "Modifications should include alignment with existing jurisdictional guidance and clarification of precedence to minimise duplication and bridge gaps."
+      ],
+      "key_rationale": [
+        "Proposes practical public-sector tailoring: clarify reporting entity level/boundary, provide guidance and worked examples for value chain boundaries in multi-stakeholder settings, and address governance/metrics/targets differences between whole-of-government and entity-level.",
+        "Recommends implementation support mechanisms (exemptions, tailoring/transition relief, incremental implementation, and timing aligned to capability/capacity) to enable effective adoption.",
+        "Emphasises coordination and alignment (e.g., with AASB/HoTARAC and other stakeholders) to avoid overlap/duplication and ensure compatibility with existing requirements such as AASB 1049."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Recommends adopting double materiality for the government and not-for-profit sectors to better reflect public service obligations.",
+        "Argues primary users of government sector sustainability reports focus more on the impacts of the entity’s activities on the environment and society than on how climate change impacts the entity itself.",
+        "Claims double materiality would better align disclosures with user needs."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "qualified_agree",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response indicates that modified input-output analysis could help public sector entities identify value chains.",
+        "It implicitly supports the idea of tailoring IFRS S1/S2 concepts for not-for-profit public sector entities, but does not specify concrete ASRS 1/2 modifications or coverage levels."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states 'No comment' and does not propose any modifications or additions to the baseline IFRS S1 and IFRS S2 for public sector entities.",
+        "No views are provided on which levels of government entities should be subject to suggested modifications or additional requirements."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The provided Telstra submission text contains no explicit response to the question.",
+        "No suggested modifications to [draft] ASRS 1 or [draft] ASRS 2, nor any views on which levels of government should be subject to changes, are included."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states: \"Not addressed in the submission.\"",
+        "No modifications, additions, or views on ASRS 1/ASRS 2 for not-for-profit public sector entities are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response text to the question.",
+        "No modifications, support, opposition, or rationale are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive response to the question.",
+        "The provided text explicitly states that no response was found in the submission."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states: \"Not addressed in the submission,\" providing no view on modifications to IFRS S1/S2 or ASRS requirements.",
+        "No information is provided regarding which requirements to modify, how to modify them, or which levels of government entities should be subject to changes."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "qualified_agree",
+      "strength": "weak",
+      "conditions": [
+        "Education and training and the application of AI techniques to automate regulatory compliance should be used to reduce burden and support carbon emission reduction goals."
+      ],
+      "key_rationale": [
+        "The response argues that education and training can reduce regulatory burden for not-for-profits.",
+        "It suggests applying AI techniques to automate regulatory compliance to further reduce burden and support carbon emission reduction goals.",
+        "No specific modifications to particular [draft] ASRS 1 or [draft] ASRS 2 requirements, nor which public sector levels should be subject to changes, were identified."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Develop sector-specific water industry metrics/guidelines to ensure consistent and efficient disclosures across jurisdictions.",
+        "Allow flexible publication approaches (within corporate reports or separate disclosure documents) to suit state-based reporting constraints for government-owned water utilities."
+      ],
+      "key_rationale": [
+        "WSAA identifies a gap due to the lack of industry-based guidance accompanying IFRS S2 (and absence of SASB references), which could hinder consistent application in the water sector.",
+        "Sector-specific metrics/guidelines are recommended, leveraging existing frameworks (Urban Water Utilities National Performance Reporting Framework) and aligning with ISSB B39 indicators to support consistent disclosures.",
+        "Flexible disclosure publication options are needed to accommodate state-based reporting constraints affecting government-owned water utilities."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Modifications should include a clear, concise reporting template designed for organisations with limited funding and resources.",
+        "Scenario analysis for not-for-profit entities should use a single, science-based climate scenario aligned with the Paris Agreement."
+      ],
+      "key_rationale": [
+        "Resource constraints for not-for-profit public sector entities and local government mean they need practical tools (e.g., tailored reporting templates) to apply value chain and climate-related disclosure requirements efficiently.",
+        "Mandating a single, science-based climate scenario would improve consistency and comparability of scenario analysis across entities.",
+        "Mandatory Scope 3 emissions disclosure would better operationalise the value chain concept by capturing upstream and downstream impacts and identifying emission hotspots."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states 'Not addressed in the submission,' providing no substantive comments on modifications to IFRS S1/S2 or ASRS requirements.",
+        "No views are expressed regarding which public sector entities should be subject to any suggested changes."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it was not addressed.",
+        "No suggestions, modifications, or views on IFRS S1/S2 for public sector entities are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response text to the consultation question.",
+        "No modifications, additions, or views on IFRS S1/IFRS S2 for not-for-profit public sector entities are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No suggested modifications, scope, or reasons are provided."
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "neutral",
+      "key_arguments": [
+        "KPMG indicates support for alignment of Australian Accounting Standards for not-for-profit public sector entities with related international work.",
+        "Some jurisdictions view public sector Scope 3/value chain requirements as needing clarification before being required, implying misalignment risk with how IFRS/ISSB concepts translate to the public sector.",
+        "KPMG notes the AASB is following the IPSASB on related projects, implying an international standards pathway rather than proposing specific ASRS text changes.",
+        "Several other submissions do not address modifications, limiting evidence of broader alignment concerns or proposals.",
+        "ABS suggests it would be prudent to wait for the international process to conclude before finalising public sector climate-related disclosures."
+      ],
+      "organizations": [
+        "ABS_edsr1_abs",
+        "NSW Treasury_edsr1_nswtreasury",
+        "KPMG_edsr1_kpmg"
+      ],
+      "representative_quote": "HoTARAC notes that a number of jurisdictions are of the view that Scope 3 emissions reporting in the public sector should be deferred until that analysis is complete and the definition of ‘value chain’ in a public sector context is appropriately clarified. NSW recommends the AASB prov... ABS considers the development of climate-related disclosures for public sector entities to be important, noting it would be prudent to wait for the international process to conclude."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Recommend significant research and consultation on user needs and current practices before mandating modifications, implying caution about adding requirements without evidence of feasibility.",
+        "Some submissions avoid proposing detailed public-sector modifications, implying concern about added complexity and implementation effort.",
+        "Support simplified reporting standards for not-for-profits to improve usability and reduce complexity.",
+        "A deferral approach for NFP public-sector requirements is suggested to focus resources on for-profit implementation first.",
+        "Consideration of IPSASB project outcomes is raised, suggesting a desire to avoid duplicative or premature requirements."
+      ],
+      "organizations": [
+        "Australian Institute of Company Directors (AICD)",
+        "Australasian Council of Auditors-General (ACAG)",
+        "Deloitte"
+      ],
+      "representative_quote": "ACAG recommends significant research (per ED SR1 BC105–BC109) on user needs, current practices, and challenges before mandating modifications, including leveraging existing environmental reporting practices to understand challenges and solutions. AICD recommends adopting simplified reporting standards for NFPs (and Group 3 entities), developed via detailed consultation, with potential removal or simplification of scope 3, scenario analysis, and forward-looking financial impact disclosures to reduce burden and improve usability."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Suggests adding or strengthening guidance on how not-for-profit public sector entities should assess materiality for climate-related risks and opportunities.",
+        "Recommend adopting double materiality for the government and not-for-profit sectors.",
+        "Argues that primary users of government sector sustainability reports focus more on the impacts of the entity’s activities on the environment and society than on climate impacts on the entity itself.",
+        "Recommends guidance on presentation and quantification, including providing associated dollar values for climate-related risks and opportunities."
+      ],
+      "organizations": [
+        "Northern Beaches Council",
+        "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)"
+      ],
+      "representative_quote": "Council suggests practical modifications to assist not-for-profit public sector entities: (a) Provide more guidance on materiality thresholds and on the presentation and quantification (associated dollar value) of climate-related risks and opportunities; allow or reference alignment with existing fr..."
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "neutral",
+      "key_arguments": [
+        "Explicitly calls for simplified reporting standards tailored to not-for-profit entities to improve usability.",
+        "Most other submissions provide no explicit response, suggesting limited engagement with NFP-specific tailoring in the provided excerpts.",
+        "Proposes reducing or removing certain complex climate-related disclosures (e.g., scope 3, scenario analysis, forward-looking financial impacts) for NFPs/Group 3 to make requirements more workable.",
+        "Explicitly calls for tailored materiality treatment for the not-for-profit and government sectors.",
+        "At least one submission indicates there is no reason S1 and S2 would not be appropriate for public sector not-for-profit entities."
+      ],
+      "organizations": [
+        "Deakin University IR Centre",
+        "Australian Institute of Company Directors (AICD)",
+        "AGL_edsr1_agl",
+        "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)",
+        "Northern Beaches Council",
+        "Deloitte",
+        "KPMG_edsr1_kpmg",
+        "HoTARAC_edsr1_hotarac"
+      ],
+      "representative_quote": "This proposal refers to a requirement for not-for-profit entities. AGL does not fall into this category."
+    }
+  },
+  "report": "# Question 28: Summary\n\n## Question\nUnless already provided in response to Question 27, are there any other modifications or additions that could be made to the baseline of IFRS S1 and IFRS S2 as included in the [draft] ASRS to: (a) assist not-for-profit public sector entities to apply the concept of value chain and other climate-related financial disclosure requirements; and (b) better support alignment with public sector projects related to climate-related matters, such as the Australian Government's Australian Public Service (APS) Net Zero 2030 policy, which is a policy for the APS to reduce its greenhouse gas emissions to net zero by 2030? In your response, please specify: (a) which requirements in [draft] ASRS 1 and [draft] ASRS 2 you would suggest modifying, how those requirements could be modified and why you think the modifications would be helpful; and (b) which of the following levels of government entities should be subject to your suggested modifications or additional requirements. Please provide reasons to support your view. (i) Whole of Government: (ii) General Government Sector; (iii) Government departments; (iv) Government entities; and (v) Local governments.\n\n## Response Overview\n- Total Responses: 108\n- Classifications Completed: 108\n\n## Position Breakdown\n- **agree**: 4 (3.7%)\n- **disagree**: 1 (0.9%)\n- **no_response**: 89 (82.4%)\n- **qualified_agree**: 14 (13.0%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: neutral\n- **Organizations**: 3\n- **Key Arguments**:\n  - KPMG indicates support for alignment of Australian Accounting Standards for not-for-profit public sector entities with related international work.\n  - Some jurisdictions view public sector Scope 3/value chain requirements as needing clarification before being required, implying misalignment risk with how IFRS/ISSB concepts translate to the public sector.\n  - KPMG notes the AASB is following the IPSASB on related projects, implying an international standards pathway rather than proposing specific ASRS text changes.\n\n> HoTARAC notes that a number of jurisdictions are of the view that Scope 3 emissions reporting in the public sector should be deferred until that analysis is complete and the definition of ‘value chain’ in a public sector context is appropriately clarified. NSW recommends the AASB prov... ABS considers the development of climate-related disclosures for public sector entities to be important, noting it would be prudent to wait for the international process to conclude.\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 3\n- **Key Arguments**:\n  - Recommend significant research and consultation on user needs and current practices before mandating modifications, implying caution about adding requirements without evidence of feasibility.\n  - Some submissions avoid proposing detailed public-sector modifications, implying concern about added complexity and implementation effort.\n  - Support simplified reporting standards for not-for-profits to improve usability and reduce complexity.\n\n> ACAG recommends significant research (per ED SR1 BC105–BC109) on user needs, current practices, and challenges before mandating modifications, including leveraging existing environmental reporting practices to understand challenges and solutions. AICD recommends adopting simplified reporting standards for NFPs (and Group 3 entities), developed via detailed consultation, with potential removal or simplification of scope 3, scenario analysis, and forward-looking financial impact disclosures to reduce burden and improve usability.\n\n### materiality\n- **Sentiment**: supportive\n- **Organizations**: 2\n- **Key Arguments**:\n  - Suggests adding or strengthening guidance on how not-for-profit public sector entities should assess materiality for climate-related risks and opportunities.\n  - Recommend adopting double materiality for the government and not-for-profit sectors.\n  - Argues that primary users of government sector sustainability reports focus more on the impacts of the entity’s activities on the environment and society than on climate impacts on the entity itself.\n\n> Council suggests practical modifications to assist not-for-profit public sector entities: (a) Provide more guidance on materiality thresholds and on the presentation and quantification (associated dollar value) of climate-related risks and opportunities; allow or reference alignment with existing fr...\n\n### not_for_profit\n- **Sentiment**: neutral\n- **Organizations**: 8\n- **Key Arguments**:\n  - Explicitly calls for simplified reporting standards tailored to not-for-profit entities to improve usability.\n  - Most other submissions provide no explicit response, suggesting limited engagement with NFP-specific tailoring in the provided excerpts.\n  - Proposes reducing or removing certain complex climate-related disclosures (e.g., scope 3, scenario analysis, forward-looking financial impacts) for NFPs/Group 3 to make requirements more workable.\n\n> This proposal refers to a requirement for not-for-profit entities. AGL does not fall into this category.\n\n"
+}

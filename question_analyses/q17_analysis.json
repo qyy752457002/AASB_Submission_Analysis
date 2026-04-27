@@ -1,0 +1,1316 @@
+{
+  "question": {
+    "question_number": "17",
+    "question": "Do you agree with the proposals set out in [draft] ASRS 2 paragraphs Aus31.1(f) and AusC4.2?",
+    "expected_answer": "Agree or Disagree (with reasons).",
+    "other_context": "IFRS S2 paragraph 29(a)(v) requires an entity to disclose its location-based Scope 2 GHG emissions. However, the Treasury's second consultation paper proposed a phased-in approach to requiring an entity to also disclose market-based Scope 2 GHG emissions. The AASB added paragraphs Aus31.1(f) and AusC4.2 to propose requiring an entity that would be required by the Corporations Act 2001 to prepare climate-related financial disclosures to disclose its market-based Scope 2 GHG emissions in addition to its location-based Scope 2 GHG emissions, except for the first three annual reporting periods in which such an entity applies [draft] ASRS 2."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The City of Ryde supports the proposals.",
+        "The City of Ryde is already measuring Scopes 1, 2 and 3."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Include a reference to the National Inventory Report on GHG in paragraph Aus31.1(b)(i) of [draft] ASRS 2",
+        "Permit ISO 14064-1 as an alternative to GHG Protocol to provide flexibility for land and agriculture entities"
+      ],
+      "key_rationale": [
+        "Agrees that the proposals on emission scopes and the hierarchy of methods are appropriate, with GHG Protocol as a reference of last resort to reduce regulatory burden for entities already reporting under the NGER Act",
+        "Suggests additional references/alternatives (National Inventory Report on GHG; ISO 14064-1) to improve flexibility and consistency with ESRS"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Clarify the terminology of “location-based” and “market-based” emissions, as it is not well understood and may be inconsistent.",
+        "Clarify which offset instruments are in scope.",
+        "Report the number of offsets purchased.",
+        "Clarify whether emissions are reported on a net or gross basis."
+      ],
+      "key_rationale": [
+        "ABS raised concerns that the proposed terminology (“location-based” and “market-based”) is not well understood and could be inconsistent.",
+        "ABS suggested improving the proposals by clarifying in-scope offset instruments and reporting requirements (number of offsets purchased).",
+        "ABS recommended clarifying whether emissions should be treated as net versus gross."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that the proposals are not explicitly addressed in ACCA's submission.",
+        "No agreement, disagreement, or alternative position is provided."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports the phased-in approach for disclosing market-based Scope 2 emissions alongside location-based.",
+        "Phasing in reduces effort and burden on first adoption."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Requiring market-based Scope 2 emissions (with a phase-in) improves the accuracy of Scope 2 data.",
+        "A phase-in period is needed to allow sufficient time for reporters to build capability to disclose market-based Scope 2 emissions."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response argues that additional mandatory market-based Scope 2 disclosures beyond the IFRS S2 baseline would be a deviation from the ISSB framework.",
+        "It emphasizes maintaining consistency with ISSB to reduce compliance burden and preserve international comparability."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response explicitly states agreement with the proposals.",
+        "It confirms: 'AGL agrees with the proposal.'"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Add a materiality criterion allowing entities to estimate Scope 2 emissions if they are lower than 5% of total emissions."
+      ],
+      "key_rationale": [
+        "Supports disclosure of market-based Scope 2 GHG emissions in addition to location-based Scope 2 emissions.",
+        "Accurate measurement would significantly increase compliance costs with little benefit when Scope 2 emissions are below the proposed threshold."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Ampol supports the phased-in approach to disclose market-based Scope 2 emissions in addition to location-based emissions.",
+        "Ampol notes the approach (including verified instruments such as LGCs) supports the development of the renewable energy market."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Dual reporting should be mandated immediately if feasible",
+        "Mandated dual reporting should be supported by accurate publication of a residual mix factor (potentially at a state level) to improve accuracy"
+      ],
+      "key_rationale": [
+        "Supports dual reporting of Scope 2 using both market-based and location-based methods as best practice",
+        "Agrees with the staged approach but recommends earlier mandatory implementation if feasible",
+        "Emphasises improving accuracy through accurate publication of a residual mix factor (potentially at a state level)"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the phased-in requirement to disclose market-based Scope 2 emissions.",
+        "No agreement or disagreement with the proposals in ASRS 2 paragraphs Aus31.1(f) and AusC4.2 is stated."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Requiring market-based Scope 2 emissions with a sensible three-year phase-in aligns with the Government’s policy direction.",
+        "It enhances decision-usefulness for investors.",
+        "It preserves comparability by retaining IFRS S2’s location-based measure."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ATCO supports the Treasury’s phased approach.",
+        "ATCO supports disclosing market-based Scope 2 emissions in addition to location-based emissions.",
+        "ATCO supports providing transition relief."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Disclosing market-based Scope 2 GHG emissions in addition to location-based allows recognition of power purchase agreements for green energy.",
+        "Aurizon already reports both market-based and location-based Scope 2 emissions in its Sustainability Report."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ACAG opposes requiring market-based Scope 2 disclosures in addition to location-based disclosures.",
+        "ACAG cites a lack of compelling reasons for the proposed additional market-based requirement.",
+        "ACAG notes inherent challenges associated with implementing the market-based approach."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring disclosure of market-based Scope 2 emissions in addition to location-based emissions",
+        "Endorses the proposed phase-in approach"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No agreement, disagreement, or qualifications are provided regarding ASRS 2 paragraphs Aus31.1(f) and AusC4.2."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "AFMA explicitly supports a phase-in approach to market-based Scope 2 emissions.",
+        "AFMA considers transitional elements important and endorses not requiring market-based Scope 2 immediately.",
+        "They align with the proposed three-year phase-in before mandatory disclosure of market-based Scope 2."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Market-based Scope 2 disclosures depend on energy providers being transparent about tariff fuel mixes.",
+        "State-specific residual mix factors should be used where the source/provider is not known."
+      ],
+      "key_rationale": [
+        "AFPA agrees in principle with market-based Scope 2 disclosures.",
+        "The effectiveness of market-based disclosures relies on energy providers disclosing tariff fuel mixes.",
+        "Where the source/provider is unknown, AFPA recommends using state-specific residual mix factors."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address whether it agrees with the proposals in ASRS 2 paragraphs Aus31.1(f) and AusC4.2.",
+        "No supporting, opposing, or conditional statements are provided regarding the proposals."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states there is no explicit position in the AICD submission regarding phasing-in market-based Scope 2 disclosures alongside location-based disclosures.",
+        "No agreement, disagreement, or conditional support/opposition is expressed in the provided text."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states the issue was not addressed.",
+        "No agreement, disagreement, or alternative position is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports a staged approach to new disclosures and better harmonisation with Treasury’s phased proposals.",
+        "Deferring the requirement to disclose market-based Scope 2 initially is consistent with the need to stage implementation and manage compliance burden."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that no explicit position was provided.",
+        "It indicates the ARA submission does not address the proposal to disclose market-based Scope 2 GHG emissions."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it was not addressed in ART’s submission.",
+        "No agreement, disagreement, or alternative position is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states there is no explicit position on phasing in market-based Scope 2 disclosures in addition to location-based Scope 2.",
+        "It does not indicate agreement or disagreement with the proposals in ASRS 2 paragraphs Aus31.1(f) and AusC4.2."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit agreement or disagreement with the proposals in ASRS 2 paragraphs Aus31.1(f) and AusC4.2.",
+        "It states that it does not comment on phased requirements for market-based Scope 2 GHG emissions."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Market-based Scope 2 GHG emissions provide more accurate data based on specific power purchase contracts.",
+        "Supports deferring the requirement until the fourth annual reporting period with no comparatives for years 1–3."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "BHP supports disclosure of market-based Scope 2 emissions but opposes the proposed three-period phase-in, arguing that deferral harms comparability.",
+        "Deferral disadvantages entities procuring renewable energy.",
+        "BHP argues market-based Scope 2 should be reported from the first period, with flexibility to apply the GHG Protocol Scope 2 Guidance (and updates) and continued efforts to align NGER with the Protocol."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Bloomberg agrees with disclosing both market- and location-based Scope 2 GHG emissions.",
+        "Bloomberg argues this provides the most complete information.",
+        "Bloomberg states the approach is consistent with the GHG Protocol."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Requiring disclosure of market-based Scope 2 emissions in addition to location-based improves completeness and comparability.",
+        "It aligns with GHG Protocol Scope 2 guidance commonly used globally.",
+        "A phased approach provides pragmatic implementation relief for preparers."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Endorses structured, phased implementation approaches (e.g., assurance) to improve clarity and practicality for entities.",
+        "Supports a phased-in requirement for market-based Scope 2 disclosures to build readiness while improving comparability over time."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "BCA explicitly agrees with requiring disclosure of location-based scope 2 GHG emissions.",
+        "BCA supports phasing in the requirement to disclose market-based scope 2 GHG emissions."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Clarifications are needed to accommodate cases where customers report only location-based emissions."
+      ],
+      "key_rationale": [
+        "Mandating dual (location- and market-based) Scope 2 reporting with phase-in improves on current NGERs-only location-based reporting and aligns with voluntary CERT.",
+        "Data limitations for financed emissions require clarification to ensure the reporting requirements are workable."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide Central Coast Council’s position on the proposals.",
+        "The response only reproduces the question/background and contains no substantive agreement or disagreement."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it was not addressed and provides no comment on the proposed market-based Scope 2 disclosures.",
+        "No position is expressed regarding the phase-in approach in ASRS 2 paragraphs Aus31.1(f) and AusC4.2."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response explicitly states it was not addressed and that the organisation does not provide a view.",
+        "No agreement, disagreement, or conditional support is expressed regarding disclosing market-based Scope 2 emissions or phased-in requirements."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring market-based Scope 2 emissions disclosure in addition to location-based to improve comprehensiveness and transparency",
+        "Advocates a phased-in approach to acknowledge calculation complexities and allow time to adapt",
+        "Believes this will give investors a more accurate picture of impact and reduction efforts"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it is not addressed and provides no agreement or disagreement with the proposals.",
+        "It notes the absence of discussion on location-based versus market-based Scope 2 emissions and phasing, but does not explicitly take a position on ASRS 2 paragraphs Aus31.1(f) and AusC4.2."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Disclosure of market-based Scope 2 emissions alongside location-based emissions improves transparency and comparability for users.",
+        "The approach aligns with Treasury’s phased approach, including a transitional phase-in.",
+        "Climateworks supports timely implementation of the proposed mandatory standards."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text states the issue was not addressed and no position was found.",
+        "No agreement, disagreement, or conditional support is provided regarding disclosing market-based Scope 2 emissions with a phase-in."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports a phased requirement for market-based Scope 2 alongside location-based values as aligned with Treasury’s proposed approach",
+        "Argues it balances feasibility and readiness while improving comparability and investor decision-usefulness",
+        "Highlights consistency with the submission’s emphasis on international alignment and practical implementation"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports disclosure of both market-based and location-based Scope 2 GHG emissions.",
+        "Argues market-based figures better reflect procurement choices (including renewables) and incentivize cleaner energy.",
+        "States that using both market-based and location-based figures provides a comprehensive and transparent footprint."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states the issue was not addressed.",
+        "No agreement, disagreement, or alternative view is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring market-based Scope 2 emissions disclosures on a phased basis.",
+        "Argues this complements the existing location-based requirement and helps limit cherry-picking."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Deloitte opposes modifying the ISSB baseline to require market-based Scope 2 disclosures in addition to location-based.",
+        "Deloitte recommends any Australian-specific additions be placed in a supplementary disclosure appendix rather than in the baseline requirements.",
+        "Deloitte notes potential added cost and effort for Australian entities relative to global counterparts."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Endorses requiring market-based (MB) Scope 2 emissions alongside location-based (LB) reporting as it provides more entity-specific information.",
+        "MB reporting incentivises cleaner energy procurement and improves the quality of investor assessment.",
+        "Supports enhanced guidance for LB (e.g., state-based weighting) to improve accuracy and reliability."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that no position is stated.",
+        "The submission does not address the specific proposals regarding location-based versus market-based Scope 2 disclosures or the proposed phase-in."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "EIANZ agrees entities should disclose both market-based and location-based Scope 2 emissions.",
+        "Opposes a blanket three-year exemption; any extensions should be case-by-case."
+      ],
+      "key_rationale": [
+        "A blanket three-year exemption would delay information availability.",
+        "Delayed information could enable poorer decision-making.",
+        "Extensions should be handled case-by-case rather than applied universally."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring disclosure of both location-based and market-based Scope 2 GHG emissions.",
+        "Believes this improves transparency and comparability across entities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Broad support for requiring disclosure of market-based Scope 2 emissions in addition to location-based.",
+        "A three-year relief period is seen as helpful to aid transition.",
+        "Although it goes beyond IFRS S2, market-based measures are considered increasingly relevant in the near term."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states there is no explicit position on the proposals.",
+        "The FSC does not address the phased requirement for market-based Scope 2 GHG emissions disclosures."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question.",
+        "There is no stated agreement, disagreement, or qualification regarding ASRS 2 paragraphs Aus31.1(f) and AusC4.2."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposed fallback to GHG Protocol standards is problematic and contentious among experts, so it should not be applied to the land sector.",
+        "The land sector will trigger the 'not practical' component, and the proposed fallback options (Corporate and Value Chain Standards) are not appropriate for the land sector.",
+        "Instead, provision should be made for developing appropriate Australian land sector methodologies or referencing ISO 14064-1 rather than the GHG Protocol."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "GreenPower supports requiring disclosure of market-based Scope 2 emissions but opposes the three-year transition in AusC4.2, arguing market-based Scope 2 should be aligned with Scope 1 and location-based Scope 2 from the first reporting year.",
+        "Market-based Scope 2 better reflects the emissions intensity of electricity actually purchased and provides decision-useful data for investors on progress toward net zero and procurement risks/opportunities.",
+        "Earlier market-based Scope 2 disclosure is more feasible and aligns with widely used frameworks in Australia (GHG Protocol/CDP) and with ISSB IFRS S2, supporting government renewable targets and accelerating demand for renewable electricity."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question.",
+        "There is no stated agreement, disagreement, or qualification regarding ASRS 2 paragraphs Aus31.1(f) and AusC4.2."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Requiring disclosure of both location-based and market-based Scope 2 emissions provides complementary insights (physical grid emissions vs procurement choices).",
+        "The relief for market-based Scope 2 in the first three reporting periods is appropriate to allow entities to build capability.",
+        "Disclosure should clarify that these methods are not aggregated."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Market-based Scope 2 emissions with phased-in relief better reflects renewable electricity use via contractual instruments (e.g., LGCs).",
+        "It incentivizes lower-emission electricity procurement.",
+        "Clarification that contractual instruments meet the GHG Protocol Scope 2 Quality Criteria would support proper implementation."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports disclosure of both location-based and market-based Scope 2 emissions (where applicable).",
+        "Requiring market-based Scope 2 alongside location-based, with a phased approach, improves completeness and comparability while accommodating issuers new to the process."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports the phased requirement for entities to report market-based Scope 2 emissions in addition to location-based Scope 2 emissions.",
+        "Supports the inclusion of a three-year transition relief."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring disclosure of market-based Scope 2 emissions after a three-year phase-in.",
+        "Aligns with the Government’s proposed changes to the NGER Scheme.",
+        "Improves comparability once systems and data are in place."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit answer to whether the proposals are agreed with.",
+        "No substantive content is provided to indicate support, opposition, or qualifications."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports market-based Scope 2 disclosures as becoming common practice",
+        "Believes the approach appropriately reflects renewable energy procurement"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly agree or disagree with the specific proposals in ASRS 2 paragraphs Aus31.1(f) and AusC4.2.",
+        "It provides general commentary (supports phased approaches and notes the timeline may be inadequate) but does not state a clear position on the market-based Scope 2 disclosure requirements themselves."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to whether the organisation agrees with the proposals in draft ASRS 2 paragraphs Aus31.1(f) and AusC4.2.",
+        "No supporting, opposing, or qualified position is provided in the response text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Microsoft cautions against additional, potentially duplicative obligations beyond internationally recognized standards and prefers alignment with ISSB.",
+        "Mandating market-based Scope 2 with an Australian phased schedule would introduce Australian-specific requirements that may reduce interoperability with global filings and increase reporting burden."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states there is no explicit position stated regarding agreement with the proposals.",
+        "No supporting, opposing, or conditional views are provided in the response text."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide an explicit position on requiring market-based Scope 2 emissions in addition to location-based emissions.",
+        "The response only notes the absence of an explicit stance rather than agreeing, disagreeing, or offering a conditional view."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide an explicit position on the phased requirement to disclose market-based Scope 2 emissions.",
+        "The point is stated as not addressed, indicating no substantive engagement with the proposal."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports disclosing both location-based and market-based Scope 2 emissions, with a phased-in requirement for entities new to market-based reporting.",
+        "Dual disclosure is already common across initiatives (e.g., Climate Active, RE100, CDP) and improves users’ understanding of impacts from renewable energy procurement.",
+        "Requests guidance to harmonise differences among existing initiatives."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit position on the phased-in requirement to disclose market-based Scope 2 emissions in addition to location-based emissions.",
+        "The response does not indicate agreement, disagreement, or any conditional support for the proposed ASRS 2 paragraphs."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response addressing the proposals in ASRS 2 paragraphs Aus31.1(f) and AusC4.2.",
+        "It explicitly notes that the submission does not address disclosure of market-based Scope 2 emissions or any phase-in."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Support disclosure of market-based Scope 2 emissions, but prefer implementation as soon as possible rather than a three-year phase-in",
+        "Location-based only does not fully reflect organisations’ actions to reduce Scope 2 emissions"
+      ],
+      "key_rationale": [
+        "The organisation disagrees with the proposals as drafted, particularly the reliance on location-based only disclosure",
+        "They support disclosure of market-based Scope 2 emissions as it better reflects organisational actions to reduce Scope 2 emissions",
+        "They prefer faster implementation rather than a three-year phase-in"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Requiring market-based Scope 2 emissions alongside location-based (with a three-year phase-in) improves decision-usefulness.",
+        "It maintains proportionality while providing additional insight.",
+        "Location-based data shows exposure to jurisdictional policies, while market-based data adds insight into procurement choices and decarbonisation strategies."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Mandating market-based Scope 2 GHG emissions in addition to location-based (even with phase-in) goes beyond IFRS S2.",
+        "It would create Australian jurisdictional idiosyncrasy, reducing interoperability and increasing burdens for cross- and dual-listed companies and their assurance providers."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports including both location-based and market-based Scope 2 emissions.",
+        "Seeks alignment with the GHG Protocol, noting Treasury’s proposal to mirror NGER would exclude market-based accounting."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "PwC agrees with the additional requirement.",
+        "PwC considers the transitional relief helpful."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports the phased approach to requiring market-based Scope 2 disclosures alongside location-based disclosures, including a deferral for the first three reporting periods.",
+        "Supports permitting voluntary early adoption of market-based disclosures."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not comment on disclosing market-based Scope 2 emissions or the proposed phase-in approach.",
+        "It only notes general feasibility for Scope 1 and 2 and challenges with Scope 3, without an explicit position on the specific proposals in ASRS 2 paragraphs Aus31.1(f) and AusC4.2."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring disclosure of both market-based and location-based Scope 2 emissions, with phase-in",
+        "Views the requirement as additive to ISSB and improving information quality",
+        "Believes it better informs users"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states there is no explicit position stated.",
+        "It does not address the specific issue of location-based versus market-based Scope 2 disclosures or any related phasing."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Requiring market-based Scope 2 emissions in addition to location-based emissions supports alignment with Treasury proposals and IFRS practice.",
+        "A three-year phase-in is viewed as providing a reasonable transition for entities to adapt."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports aligning the transition relief with the global IFRS framework by using location-based Scope 2 initially and switching to market-based thereafter.",
+        "Maintains consistency with Australia’s NGER framework, where market-based reporting is currently optional."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address whether it agrees or disagrees with the proposals in ASRS 2 paragraphs Aus31.1(f) and AusC4.2.",
+        "It focuses on the timing of Scope 1–2 disclosures rather than the specific proposal regarding disclosing market-based Scope 2 emissions with a phase-in."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No response was found to the specific question about ASRS 2 paragraphs Aus31.1(f) and AusC4.2.",
+        "The submission contained only general comments and did not address whether Telstra agreed or disagreed with the proposals."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text states that no explicit position was provided on the question.",
+        "There is no indication of agreement, disagreement, or any conditions regarding the proposals."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring disclosure of market-based Scope 2 emissions alongside location-based figures to provide a fuller picture of procurement decisions and supplier-related risks.",
+        "Argues the approach is consistent with GHG Protocol guidance and improves transparency."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The GHG Protocol requires reporting both location-based and market-based Scope 2 emissions; adopting this approach is needed for comparability and completeness.",
+        "Releasing Australian residual grid mix factors from the Clean Energy Regulator is necessary and urgent to enable market-based reporting."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about agreeing with the proposals.",
+        "The provided text states that no explicit response was found, indicating absence of a substantive position."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no substantive response to the proposals in ASRS 2 paragraphs Aus31.1(f) and AusC4.2.",
+        "It states that it does not address market-based Scope 2 GHG emissions or the proposed phase-in, indicating non-engagement with the question."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states there is no explicit position stated regarding the proposals.",
+        "No agreement, disagreement, or alternative approach is provided in the response text."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that there is no explicit position stated regarding the proposals.",
+        "No agreement, disagreement, or conditional support is provided in the response text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit position on the proposals in draft ASRS 2 paragraphs Aus31.1(f) and AusC4.2.",
+        "The response text states that no explicit position was provided, indicating absence of substantive agreement or disagreement."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit agreement or disagreement with the proposals in ASRS 2 paragraphs Aus31.1(f) and AusC4.2.",
+        "It notes that the requirement to disclose market-based Scope 2 emissions and the proposed phase-in are not discussed, indicating no substantive position was provided."
+      ],
+      "confidence": 0.93
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Australian-specific deviations could reduce interoperability with international reporting frameworks.",
+        "One respondent links the proposal to alignment with Treasury proposals and IFRS practice.",
+        "Supporters frame the phased approach as improving comparability and investor decision-usefulness in a way consistent with the submission’s emphasis on international alignment.",
+        "Emphasises the need for consistency with ISSB requirements to reduce compliance burden and maintain international comparability.",
+        "Warns against deviations from the ISSB framework by adding mandatory market-based Scope 2 disclosures beyond the IFRS S2 baseline."
+      ],
+      "organizations": [
+        "The Adamantem Group",
+        "Department of Accounting and Corporate Governance at Macquarie University",
+        "Council of Financial Regulators (CFR) Climate Working Group",
+        "Deakin University IR Centre",
+        "Curtin University and Macquarie University",
+        "SESIO Research Group (Swinburne)",
+        "Deloitte",
+        "Investor Group on Climate Change (IGCC)",
+        "Bloomberg_edsr1_bloomberg",
+        "CBA_edsr1_cba",
+        "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)",
+        "BCI_edsr1_bci",
+        "Sustainability Compliance team USYD",
+        "Basford Consulting_edsr1_basfordconsulting"
+      ],
+      "representative_quote": "Disagree — Introducing additional mandatory market‑based Scope 2 disclosures beyond the IFRS S2 baseline is one of the kinds of deviations from the ISSB framework we caution against. We emphasise consistency with ISSB to reduce compliance burden and maintain international comparability."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Some respondents prefer implementation sooner to avoid prolonged partial disclosure.",
+        "Transition timing helps accommodate issuers new to the process and improves feasibility of implementation.",
+        "Concerns are raised that additional mandated disclosures increase compliance burden (implicitly via calls to minimize deviations).",
+        "Phase-in period should provide sufficient time for reporters to build capability to disclose market-based Scope 2.",
+        "Supports a phased-in approach for market-based Scope 2 disclosure to alleviate effort on first adoption."
+      ],
+      "organizations": [
+        "Australian Banking Association (ABA)",
+        "Impax Asset Management",
+        "Origin",
+        "CBA_edsr1_cba",
+        "Australian Finance Industry Association (AFIA)",
+        "BCSDA_edsr1_bcsda",
+        "Sustainability Compliance team USYD",
+        "Deakin University IR Centre",
+        "Institute of Public Accountants (IPA)",
+        "NSW Treasury",
+        "Thinkstep ANZ",
+        "BDO Australia_edsr1_bdo",
+        "Herbert Smith Freehills (HSF)",
+        "ACSI",
+        "AALC",
+        "Insurance Council of Australia (ICA)",
+        "HoTARAC",
+        "Aurizon",
+        "Australian Financial Markets Association (AFMA)",
+        "Australian Pork Limited (APL)",
+        "National Australia Bank (NAB)",
+        "Council of Financial Regulators (CFR) Climate Working Group",
+        "SESIO Research Group (Swinburne)",
+        "Deloitte",
+        "BCA_edsr1_bca",
+        "Environment Institute of Australia and New Zealand (EIANZ)",
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)",
+        "BHP_edsr1_bhp"
+      ],
+      "representative_quote": "HoTARAC agrees with the proposals relating to emission scopes and hierarchy of methods, and that the GHG Protocol standards provide a reference of last resort. This will reduce regulatory burden for those who have already reported under the NGER Act. NSW agrees with the view of HoTAR... Agree – they support the phased-in approach for disclosing market-based Scope 2 emissions alongside location-based, as it alleviates effort on first adoption. The phase-in period should allow sufficient time for reporters to build capability to disclose market-based Scope 2 emissions."
+    },
+    "industry_metrics": {
+      "theme_name": "industry_metrics",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Industry-specific feasibility depends on energy provider transparency regarding tariff fuel mixes.",
+        "Where source/provider information is not available, respondents recommend using state-specific residual mix factors.",
+        "Practical disclosure outcomes may vary by industry due to differing access to electricity contract details."
+      ],
+      "organizations": [
+        "Australian Forrest Products Association (AFPA)"
+      ],
+      "representative_quote": "AFPA agrees in principle with market-based Scope 2 disclosures but notes they depend on energy providers being transparent about tariff fuel mixes. It recommends state-specific residual mix factors where the source/provider is not known, highlighting that industry reporting will be constrained by the availability and granularity of supplier data."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Recommends adding a materiality criterion allowing estimation of Scope 2 emissions when they are below a specified threshold (e.g., 5%)."
+      ],
+      "organizations": [
+        "Alinta Energy"
+      ],
+      "representative_quote": "Alinta Energy supports the principle of requiring disclosure of market‑based Scope 2 GHG emissions in addition to location‑based Scope 2 GHG emissions. However, it recommends adding a materiality criterion: entities should be allowed to estimate Scope 2 emissions if they are lower than 5% of..."
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "neutral",
+      "key_arguments": [
+        "Market-based Scope 2 disclosure timing should align with related government changes to the NGER Scheme, improving comparability once systems and data are in place."
+      ],
+      "organizations": [
+        "Insurance Council of Australia (ICA)"
+      ],
+      "representative_quote": "The Insurance Council of Australia (ICA) agrees, stating that requiring disclosure of market-based Scope 2 emissions after a three-year phase-in aligns with the Government’s proposed changes to the NGER Scheme and supports better comparability once systems and data are in place."
+    }
+  },
+  "report": "# Question 17: Summary\n\n## Question\nDo you agree with the proposals set out in [draft] ASRS 2 paragraphs Aus31.1(f) and AusC4.2?\n\n## Response Overview\n- Total Responses: 107\n- Classifications Completed: 107\n\n## Position Breakdown\n- **agree**: 41 (38.3%)\n- **disagree**: 10 (9.3%)\n- **no_response**: 50 (46.7%)\n- **qualified_agree**: 5 (4.7%)\n- **qualified_disagree**: 1 (0.9%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: concerned\n- **Organizations**: 15\n- **Key Arguments**:\n  - Australian-specific deviations could reduce interoperability with international reporting frameworks.\n  - One respondent links the proposal to alignment with Treasury proposals and IFRS practice.\n  - Supporters frame the phased approach as improving comparability and investor decision-usefulness in a way consistent with the submission’s emphasis on international alignment.\n\n> Disagree — Introducing additional mandatory market‑based Scope 2 disclosures beyond the IFRS S2 baseline is one of the kinds of deviations from the ISSB framework we caution against. We emphasise consistency with ISSB to reduce compliance burden and maintain international comparability.\n\n### reporting_burden\n- **Sentiment**: supportive\n- **Organizations**: 28\n- **Key Arguments**:\n  - Some respondents prefer implementation sooner to avoid prolonged partial disclosure.\n  - Transition timing helps accommodate issuers new to the process and improves feasibility of implementation.\n  - Concerns are raised that additional mandated disclosures increase compliance burden (implicitly via calls to minimize deviations).\n\n> HoTARAC agrees with the proposals relating to emission scopes and hierarchy of methods, and that the GHG Protocol standards provide a reference of last resort. This will reduce regulatory burden for those who have already reported under the NGER Act. NSW agrees with the view of HoTAR... Agree – they support the phased-in approach for disclosing market-based Scope 2 emissions alongside location-based, as it alleviates effort on first adoption. The phase-in period should allow sufficient time for reporters to build capability to disclose market-based Scope 2 emissions.\n\n### industry_metrics\n- **Sentiment**: concerned\n- **Organizations**: 1\n- **Key Arguments**:\n  - Industry-specific feasibility depends on energy provider transparency regarding tariff fuel mixes.\n  - Where source/provider information is not available, respondents recommend using state-specific residual mix factors.\n  - Practical disclosure outcomes may vary by industry due to differing access to electricity contract details.\n\n> AFPA agrees in principle with market-based Scope 2 disclosures but notes they depend on energy providers being transparent about tariff fuel mixes. It recommends state-specific residual mix factors where the source/provider is not known, highlighting that industry reporting will be constrained by the availability and granularity of supplier data.\n\n### materiality\n- **Sentiment**: supportive\n- **Organizations**: 1\n- **Key Arguments**:\n  - Recommends adding a materiality criterion allowing estimation of Scope 2 emissions when they are below a specified threshold (e.g., 5%).\n\n> Alinta Energy supports the principle of requiring disclosure of market‑based Scope 2 GHG emissions in addition to location‑based Scope 2 GHG emissions. However, it recommends adding a materiality criterion: entities should be allowed to estimate Scope 2 emissions if they are lower than 5% of...\n\n### not_for_profit\n- **Sentiment**: neutral\n- **Organizations**: 1\n- **Key Arguments**:\n  - Market-based Scope 2 disclosure timing should align with related government changes to the NGER Scheme, improving comparability once systems and data are in place.\n\n> The Insurance Council of Australia (ICA) agrees, stating that requiring disclosure of market-based Scope 2 emissions after a three-year phase-in aligns with the Government’s proposed changes to the NGER Scheme and supports better comparability once systems and data are in place.\n\n"
+}

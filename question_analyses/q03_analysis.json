@@ -1,0 +1,1366 @@
+{
+  "question": {
+    "question_number": "3",
+    "question": "Do you agree with the proposed requirements in [draft] ASRS 1 paragraph Aus6.2 and [draft] ASRS 2 paragraph Aus4.2?",
+    "expected_answer": "Agree or Disagree (with reasons).",
+    "other_context": "Treasury's second consultation paper indicated that, where an entity assesses climate-related risks and opportunities as not material, disclosing that fact would be useful information to users. Accordingly, the AASB is proposing that if an entity determines that there are no material climate-related risks and opportunities that could reasonably be expected to affect the entity's prospects, the entity shall disclose that fact and explain how it came to that conclusion."
+  },
+  "classifications": [
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Disclosure that an entity has assessed and found no material climate-related risks or opportunities, along with reasons, increases clarity that all reporting requirements have been considered.",
+        "Aligns with the view that referencing the Conceptual Frameworks (which are not legislative instruments) should not make them enforceable, and supports the AASB's approach to replace relevant IFRS paragraphs with Australian-specific requirements."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [
+        "AASB should note in the Basis for Conclusions that this disclosure requirement is not a precedent for financial reporting requirements generally."
+      ],
+      "key_rationale": [
+        "Ensures entities have given full consideration to climate-related risks and opportunities.",
+        "Requires entities to document their rationale for assessing climate-related risks and opportunities as not material."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ACSI supports the requirement for entities to disclose and explain if they assess climate-related risks and opportunities as not material.",
+        "Climate-related risks are considered financially material risks economy-wide, so entities not subject to material climate risks should explain why."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit position or substantive response provided in the submission text."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response provided in submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Disclosure and explanation of immaterial climate-related risks and opportunities is necessary for robust reporting with high integrity.",
+        "Such disclosures support useful decision-making for investors, the Government, and the broader public."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Entities concluding no material climate risks or opportunities must demonstrate a robust materiality assessment in line with global best practice (e.g., GRI 3: Material Topics 2021)."
+      ],
+      "key_rationale": [
+        "Transparency is needed regarding how entities determine there are no material climate-related risks or opportunities.",
+        "Current standards lack prescriptive methodology, which is insufficient for concluding no material risks and avoiding disclosures.",
+        "Stakeholders require assurance that the determination process is robust and aligned with global best practice."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Disclosure provides useful, decision-useful information to users.",
+        "Supports alignment with ISSB expectations."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly address agreement or disagreement with the proposed requirements.",
+        "The submission focuses on international alignment and comparability rather than the specific question."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "It is important to reflect material climate-related risks and opportunities.",
+        "It is equally important to disclose when there are no material climate-related risks and opportunities."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Inclusion of a well-defined materiality definition",
+        "Clarity on time horizons for materiality assessment",
+        "Further guidance to reduce uncertainty in materiality assessments"
+      ],
+      "key_rationale": [
+        "Clear materiality definitions and guidance are needed to avoid inconsistent application and support decision-making for investors.",
+        "Uncertainty and subjectivity in materiality assessments may lead to omitted or inaccurate disclosures."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should add guidance on applying the definition of material to climate-related disclosures to ensure consistent application.",
+        "AASB should clarify why such disclosure is required when a similar approach is not adopted for financial reporting.",
+        "AASB should seek clarification from Commonwealth Treasury regarding potential contradiction between draft ASRS standards and proposed section 296B of the Corporations Act."
+      ],
+      "key_rationale": [
+        "Disclosure allows users to determine if an entity has considered climate-related risks and opportunities and why they are not material.",
+        "Materiality judgments may differ between stakeholders and applying materiality to climate-related information may be difficult, requiring further guidance."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Notes potential confusion between AASB and Treasury requirements for Group 3 entities and recommends alignment."
+      ],
+      "key_rationale": [
+        "Supports the AASB’s proposed approach and references agreement with the reasoning in BC34-BC36.",
+        "Highlights a divergence between AASB and Treasury requirements for Group 3 entities, recommending legislative alignment to avoid confusion."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Flexibility and scalability should be applied to disclosure obligations, considering proportionality in reporting burden.",
+        "Further guidance on materiality should be provided by the AASB to assist entities in assessing climate-related risks and opportunities."
+      ],
+      "key_rationale": [
+        "Supports the requirement for entities to disclose when there are no material climate-related risks, aligning with Treasury's intention.",
+        "Emphasizes the need for proportionality and additional guidance to ensure entities understand and can apply materiality principles appropriately."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Very few entities can legitimately claim no material climate-related risks or opportunities.",
+        "Entities making such a claim should provide clear justification."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No response was provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Assessment of materiality should be left to the entity based on its specific circumstances and facts."
+      ],
+      "key_rationale": [
+        "Supports entity-led assessment of materiality rather than a presumption of materiality for most businesses.",
+        "Concurs with ASX that more justification is needed for the statement that climate-related risks are material for most entities."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission did not address the question.",
+        "No substantive response was provided regarding the proposed requirements."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Implementation should be delayed until government policy is finalised",
+        "Industry data and baselines need to be developed to ensure reportability and comparability"
+      ],
+      "key_rationale": [
+        "Supports disclosure and explanation when no material climate-related risks and opportunities exist",
+        "Concerns about timing and readiness due to incomplete government policy and lack of industry data/baselines"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Requiring disclosure of no material climate-related risks and opportunities is seen as superfluous and potentially confusing.",
+        "A similar requirement does not exist in financial reporting, and the definition of 'material' needs clarification as some risks may not be considered financially material for disclosure."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Need for clarity for superannuation funds",
+        "Guidance on expected information",
+        "Potential changes to the standard if guidance is insufficient"
+      ],
+      "key_rationale": [
+        "Supports disclosure of immateriality but requests further clarity and guidance for superannuation funds",
+        "Suggests that changes to the standard may be needed if guidance cannot provide sufficient clarity"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response to Aus6.2 Aus4.2 was provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ASFI supports the requirement for entities with no material climate risks and opportunities to disclose that fact and explain their reasoning.",
+        "Considers the proposal a useful addition to the ISSB baseline standard."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The AASB’s approach is not agreed with.",
+        "It is very useful for users to understand the reasons for determining that there are no material climate-related risks and opportunities identified."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports consistency with Treasury’s Exposure Draft requirements",
+        "Agrees with including disclosures on how the entity concluded it faces no material climate risks or opportunities"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Explicit disclosure of immaterial climate-related risks and opportunities is supported.",
+        "The process undertaken to reach the conclusion will be useful to general purpose financial report users."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should provide additional guidance on assessing enterprise value materiality of climate- and sustainability-related factors",
+        "Guidance should leverage international frameworks and provide sector-specific materiality factors to reduce subjectivity"
+      ],
+      "key_rationale": [
+        "Supports disclosure of immateriality determination and explanation",
+        "Highlights risk of subjectivity and lack of comparability without clear guidance",
+        "Recommends leveraging international frameworks for materiality assessment"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not contain an explicit agreement or disagreement with Aus6.2 and Aus4.2."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not mention Aus6.2 or Aus4.2.",
+        "No related disclosure requirements are discussed."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "mixed",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Some members believe users need access to this information to understand how materiality conclusions were reached.",
+        "Other members argue the information is superfluous and not required in financial reporting generally."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Alignment with Treasury’s position in previous consultation",
+        "Allows entities to conduct their own risk and impact assessments rather than responding to pre-defined risks",
+        "Reduces reporting burden and makes disclosures easier to navigate, encouraging greater transparency"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission did not address the question.",
+        "No substantive response was provided regarding the proposed requirements."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Scenario disclosures should have an upper limit or include a best-available (BAU) or upper-bound range.",
+        "Reporting on climate-change opportunities should be clearer and more defined."
+      ],
+      "key_rationale": [
+        "Disclosure when no material climate-related risks exist is useful to users.",
+        "Concerns about lack of upper limit on scenario disclosures and clarity in reporting climate-change opportunities."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports disclosure when no material climate-related risks and opportunities are identified",
+        "Agrees with requirement to explain how the conclusion was reached"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requirement for entities with non-material risk to explain exemption from reporting",
+        "Aligns with previous recommendation to Treasury’s Exposure Draft consultation"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit agreement or disagreement stated.",
+        "Submission does not provide a direct position on the specific paragraphs."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Entities with minimal exposure to climate-related risks and opportunities should disclose this fact.",
+        "Such disclosure would be valuable to users."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Suggests clarifications on scenario analysis, including higher warming scenarios",
+        "Recommends the possibility of a default set of scenarios for smaller entities",
+        "Emphasises the importance of materiality and reporting boundaries"
+      ],
+      "key_rationale": [
+        "Supports the principle of disclosing when there are no material climate-related risks",
+        "Seeks clarifications and additional guidance to ensure effective implementation, especially for smaller entities"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response was provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Belief that Australian equivalents of S1 and S2 should not be subject to Australian Government policy.",
+        "View that alignment of ASRS 1 and ASRS 2, along with ASIC's proposed powers, sufficiently addresses the disclosure issue."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Entities must undertake a detailed assessment before stating they have no material climate-related risks or opportunities.",
+        "Materiality assessment should be performed in accordance with sustainability standards, not solely through legislation.",
+        "Responsibility for defining and guiding materiality should rest with the AASB."
+      ],
+      "key_rationale": [
+        "Supports the AASB’s proposed requirements on materiality, emphasizing the need for detailed assessment.",
+        "Advocates for the AASB to retain responsibility for materiality guidance to ensure consistency and appropriate interpretation."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Transparency offers valuable insights into management’s risk assessment capabilities.",
+        "Such disclosures facilitate benchmarking across entities and industries, providing clarity on industry standards and expectations."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission did not address the question.",
+        "No substantive response was provided regarding agreement or disagreement with the proposed requirements."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Standards should require double materiality assessment (risks/opportunities to external stakeholders as well as financial impacts)"
+      ],
+      "key_rationale": [
+        "Disclosure of justifications for assessing climate-related risks and opportunities as not material is important for informed investment decisions.",
+        "Double materiality assessment is necessary to accurately reflect the potential future value of an entity."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Recommends clarification in the wording of ASRS 1 paragraph Aus6.2 and ASRS 2 paragraph Aus4.2 to better align with IFRS Sustainability Standards.",
+        "Assessment of exemption should consider total GHG emissions and exposure to climate-related risks, not just financial metrics."
+      ],
+      "key_rationale": [
+        "Disclosure of the fact and explanation for concluding no material climate-related risks is fundamental for transparency and comparability.",
+        "Clarification is needed regarding the application of materiality to risks and opportunities to ensure alignment with IFRS Sustainability Standards."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should provide more guidance on disclosure requirements when entities assess climate-related risks and opportunities as not material, especially for Group 1 or Group 2 entities."
+      ],
+      "key_rationale": [
+        "Supports the proposed requirements as outlined in the Exposure Draft.",
+        "Requests additional guidance to clarify disclosure expectations for entities with immaterial climate-related risks and opportunities."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports disclosure when no material climate-related risks and opportunities are identified.",
+        "Welcomes the balanced, pragmatic approach to forward-looking disclosures."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requirement to disclose when no material climate-related risks and opportunities are identified",
+        "Emphasizes the need to explain the reasoning behind such a conclusion"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "A minimum of two scenarios should be standardised, not more.",
+        "Entities should have flexibility to determine an upper-bound temperature target.",
+        "Guidance should be provided on models to be used.",
+        "Consideration of simplified scenario analysis/reporting for smaller entities."
+      ],
+      "key_rationale": [
+        "Requiring more than two scenarios would create significant compliance costs.",
+        "Lack of guidance on models could lead to inconsistent reporting and outcomes."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Concerns about auditor assurance over the disclosure of no material climate-related risks/opportunities.",
+        "Request for substantial revision or removal of the wording in paragraph BC34 to avoid misinterpretation regarding materiality and value chain considerations."
+      ],
+      "key_rationale": [
+        "Supports disclosure of how entities conclude there are no material climate-related risks/opportunities as useful for users.",
+        "Raises concerns about potential misinterpretation of BC34 and the practical challenges for auditors in assuring such statements."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposed requirements appropriately require entities to consider and determine material climate-related risks or opportunities that could affect their prospects.",
+        "Disclosure is required when an entity assesses that there are no material climate-related risks or opportunities, with an explanation of how this conclusion was reached, aligning with legislative requirements."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Additional guidance on materiality is needed to assist entities in determining material climate-related risks and opportunities.",
+        "Guidance should be expanded, potentially similar to AASB Practice Statement 2 for financial reporting.",
+        "Clarification is needed regarding disclosure requirements if an entity determines it has no material climate-related risks and opportunities.",
+        "Guidance on explaining methodologies and key assumptions used in assessments should be provided."
+      ],
+      "key_rationale": [
+        "Existing guidance on materiality may not be sufficient, especially for non-accounting professionals.",
+        "Lack of materiality guidance could lead to disagreements between preparers, auditors, and regulators.",
+        "Clearer disclosure requirements and guidance would improve consistency and understanding."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Strongly agrees with the proposal for disclosure when no material climate-related risks and opportunities are identified",
+        "Supports requirement to explain how the conclusion was reached"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should extend the approach in Q3 to simplify and/or exempt other complex climate disclosures for smaller large entities.",
+        "Additional guidance should be provided for smaller large entities in the development of ASRS 1 and 2.",
+        "The provisions allowing not-for-profits to use reasonable and supportable information without undue cost or effort should also apply to for-profit entities, especially smaller large entities."
+      ],
+      "key_rationale": [
+        "The proposal is supported as it aligns with Treasury’s approach and is important for SMEs, but implementation should not be disproportionately onerous for smaller large entities.",
+        "There is a need for simplification, exemptions, and additional guidance for smaller large entities, and for-profit entities should also benefit from provisions intended for not-for-profits regarding reasonable effort."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Provides useful information for investors",
+        "Facilitates greater transparency"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit comment on Aus6.2 and Aus4.2",
+        "Focus is on reporting burden and cost, not the specific disclosure requirement"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Consideration should be given to providing education material to help decision making regarding materiality"
+      ],
+      "key_rationale": [
+        "Supports amendments and the focus on disclosure only when material risks and opportunities arise",
+        "Recommends providing educational material to assist with materiality decisions"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Disclosures must be tailored to the local government context",
+        "Requirements should not impose undue cost or burden",
+        "Avoidance of exhaustive information search for entities"
+      ],
+      "key_rationale": [
+        "Supports transparency about materiality and usefulness of disclosure",
+        "Emphasizes cost-benefit considerations and practical implementation"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit comment on the specific paragraphs Aus6.2/Aus4.2.",
+        "Submission focuses on general concerns about cost, resourcing, and implementation phasing rather than the proposed requirements."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The purpose of the Standards is to increase transparency.",
+        "Improved transparency will enhance the reliability of reporting for user decision making."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit agreement or disagreement stated.",
+        "The submission references the topic but does not provide a direct position on Aus6.2 Aus4.2."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Declaring the absence of climate-related risks and opportunities maximises transparency.",
+        "Such disclosure minimises confusion for the intended audience."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Disclosure of no material climate-related risks and opportunities, along with explanation, is important for transparency and user information.",
+        "Such disclosures indicate climate preparedness and resilience, or highlight gaps in risk management."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit stance provided regarding Aus6.2 and Aus4.2",
+        "Submission discusses alignment with IFRS S1/S2 and cross-industry metrics but does not address the specific proposal"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Disclosure provides useful information to users of general purpose financial reports.",
+        "Allows users to assess the appropriateness of the entity's conclusion and compare with similar entities."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Concern about unnecessary regulatory burden if entities with no material climate-related risks are still required to produce a separate sustainability report covered by the Director’s declaration.",
+        "Cannot comment on ASRS 2 Aus4.2 as it is undefined and subject to future government policy."
+      ],
+      "key_rationale": [
+        "Supports reduced regulatory burden for entities with no material climate-related risks.",
+        "Expresses concern about potential unnecessary reporting requirements and exposure to challenge for decision-makers."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Suggests extending transition relief to cover sustainability topics beyond climate, not just climate alone"
+      ],
+      "key_rationale": [
+        "Supports disclosure of no material climate-related risks and opportunities as useful information",
+        "Recommends broadening the scope of transition relief to include other sustainability topics"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response provided in the submission.",
+        "The submission does not address agreement with Aus6.2/Aus4.2 or the materiality disclosure proposal."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Response states 'N/A to Origin', indicating no substantive comment on the proposal."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Omission will help avoid confusion",
+        "Ensures resource efficiency for entities by removing need for interim reporting"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "qualified_agree",
+      "strength": "weak",
+      "conditions": [
+        "Agreement is implied only if Aus6.2 and Aus4.2 are consistent with IFRS S1/S2 wording."
+      ],
+      "key_rationale": [
+        "Support for maintaining wording as close as possible to IFRS S1 and IFRS S2.",
+        "Implied agreement is conditional on consistency with international standards."
+      ],
+      "confidence": 0.8
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provision should be re-examined if AASB expands remit to non-climate sustainability disclosures.",
+        "Clarification and guidance needed for entities to determine materiality and required sustainability records."
+      ],
+      "key_rationale": [
+        "Disclosure is reasonable for climate-related financial risks and can be made with limited assurance.",
+        "Burden of assessing materiality should be reasonable for entities not impacted by material climate risks."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Suggests including language such as ‘in limited/rare situations’ to clarify that absence of material impacts is not the norm",
+        "Requests further guidance on how entities may arrive at the conclusion of no material climate-related risks and opportunities",
+        "Seeks clarification on whether entities with no material climate-related risks are excluded from all ASRS 2 disclosures"
+      ],
+      "key_rationale": [
+        "Supports the requirement as it encourages responsible judgement regarding materiality of climate-related risks",
+        "Additional guidance and clarification would help promote consistency and set appropriate expectations"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Disclosure departs from accepted practice in financial reporting and the concept of relevance.",
+        "Additional disclosure about non-material requirements could add clutter and detract from understandability."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the RMAC submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Guidance should be provided on minimum considerations or principles for rationale when entities claim no material climate risks.",
+        "Draft Standards should clarify the level to which ‘materiality’ is to be considered.",
+        "Standards should be flexible to allow for a double materiality approach."
+      ],
+      "key_rationale": [
+        "RIAA agrees with the proposed requirements but emphasizes the need for additional guidance to ensure adequate explanations when entities claim no material climate risks.",
+        "RIAA stresses the importance of flexibility in the standards to accommodate a double materiality approach and alignment with international definitions and practices."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Disclosure is required if an entity assesses climate-related risks and opportunities as not material, including an explanation of how that conclusion was reached."
+      ],
+      "key_rationale": [
+        "Supports disclosure of a 'not material' assessment as useful information.",
+        "Emphasizes the need for entities to explain how they determined there are no material climate-related risks and opportunities."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Entities must disclose how they assessed materiality in their explanation.",
+        "AASB should consider how preparers using paragraph 74 relief reflect this in their statements."
+      ],
+      "key_rationale": [
+        "Explicit statements and explanations about material climate-related risks and opportunities increase accountability.",
+        "Subjectivity in materiality assessment requires transparent disclosure of the assessment process."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Disclosure should be clear and not lost among other data"
+      ],
+      "key_rationale": [
+        "Entities should provide a reason when there are no material risks or opportunities to disclose.",
+        "There is a risk that minimal disclosures may be overlooked if not clearly presented."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports disclosure when there are no material climate-related risks and opportunities.",
+        "Supports explanation of how the conclusion was reached."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit agreement or disagreement stated in the submission.",
+        "No substantive response provided to the specific question."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response to the question provided.",
+        "Discussion is limited to related drafting choices and cross-referencing, not the proposal itself."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Treasury and AASB should align requirements and clarify that the exemption for reporting due to no material climate-related risks is limited to Group 3 entities.",
+        "A statement explaining the exercise of this exemption must include an explanation of how the conclusion was reached.",
+        "AASB should clarify expectations for the detail and evidence required in such statements."
+      ],
+      "key_rationale": [
+        "PRI supports explicit disclosure when climate change is assessed as not material, as this enhances transparency and investor decision-making.",
+        "There is ambiguity regarding the scope and detail of the exemption and related statements, necessitating alignment and clarification between Treasury and AASB."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Explicitly supports the requirement for entities to disclose when no material climate-related risks and opportunities are identified.",
+        "Restates the proposal without adding conditions or alternative suggestions."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the excerpt"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [
+        "If Aus6.2 remains, greater guidance is needed to ensure reasonable interpretation; a brief statement of the forms of assessment and who undertook them would be sufficient for investors."
+      ],
+      "key_rationale": [
+        "Aus6.2 would require disclosure of no material climate-related risks and opportunities, which goes beyond the international standard.",
+        "Greater guidance is needed to ensure reasonable interpretation."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports enhanced transparency by requiring entities to explain how they assessed climate risks.",
+        "Encourages consideration of climate-related risks and opportunities, addressing current gaps where entities may not have considered them."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Disclosure of no material risks or opportunities must be fully justified and based on well-informed judgement.",
+        "AASB should provide clear guidance for those less informed, including on the meaning of materiality and how to assess risks and opportunities."
+      ],
+      "key_rationale": [
+        "Agreement with the proposed requirements is contingent on ensuring that decisions about materiality are properly informed and justified.",
+        "Additional guidance is needed to help entities understand and apply the concept of materiality and to support robust disclosure."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The disclosure requirement enables ongoing assessment and explanation when climate-related risks and opportunities are not material.",
+        "It will be useful for superfunds in preparing Scope 3 financed emissions disclosures.",
+        "The requirement aligns with principles of material disclosure and will drive quality disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address agreement or disagreement with the specific paragraphs Aus6.2 and Aus4.2.",
+        "Discussion is limited to general approach to climate-related disclosures without clear reference to the proposed requirements."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response was provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No response was provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The WSAA submission did not address the question or proposal."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response provided",
+        "No substantive position or rationale stated"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Westpac did not explicitly state agreement or disagreement with the specific requirements.",
+        "The submission discusses related issues but does not address the Aus6.2/Aus4.2 requirement directly."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "ASRS 2 climate resilience requirements should align with IFRS S2",
+        "Entities should not be prescribed a specific number of scenarios or a fixed temperature goal",
+        "Entities should use their judgement to select the most relevant temperature goal for scenario analysis"
+      ],
+      "key_rationale": [
+        "Alignment with IFRS S2 is preferred as it does not specify exact scenarios or temperature goals",
+        "Entity-specific judgement allows for more relevant and meaningful disclosures"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Australian standards should specify acceptable methodologies for scenario analysis",
+        "Standards should recommend or endorse specific credible methodologies"
+      ],
+      "key_rationale": [
+        "Current scenario analysis methodologies are varied and based on different assumptions, making it difficult for entities to develop credible assessments.",
+        "Specifying or endorsing methodologies would help entities navigate resources and information, leading to more credible and consistent climate risk assessments."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Alignment is seen as important to avoid unnecessary divergence and complexity for multinational entities.",
+        "Some organizations emphasize the importance of aligning with international standards such as IFRS S2 and ISSB to ensure comparability.",
+        "Some respondents emphasize the need for consistency to facilitate comparability for multinational entities.",
+        "Aus6.2 goes beyond the requirements of the international standard (ISSB baseline).",
+        "Concerns are raised that divergence from international standards could create confusion or additional reporting burdens."
+      ],
+      "organizations": [
+        "Monash University_edsr1_monashuniversity",
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)",
+        "ACSI",
+        "Anthesis Australia Pty",
+        "MSCI ESG Research LLC_edsr1_msci",
+        "QBE Insurance Group",
+        "ASIC",
+        "Ampol",
+        "The Australian Industry Group (AI)_edsr1_aigroup",
+        "The Investor Group on Climate Change (IGCC)_edsr1_igcc"
+      ],
+      "representative_quote": "The submission does, however, discuss broader considerations about international alignment and stakeholder expectations, focusing on alignment with IFRS S2 and international comparability rather than providing a direct agree/disagree on Aus6.2 Aus4.2."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Concerns about the cost and resource implications of implementing the requirements.",
+        "Requiring more than two scenarios for disclosure could create significant compliance costs.",
+        "Submissions highlight the need to avoid undue burden, especially for smaller entities or those with limited resources.",
+        "Some respondents argued that the proposed disclosure requirements are superfluous and add unnecessary complexity.",
+        "Some flexibility is needed for entities in determining reporting parameters to avoid excessive burden."
+      ],
+      "organizations": [
+        "Business Council of Australia (BCA)",
+        "Kate McNicholl_edsr1_katemcnicholl",
+        "Anthesis Australia Pty",
+        "Property Council of Australia (PCA)",
+        "Australian Pork Limited (APL)_edsr1_apl",
+        "Thinkstep ANZ_edsr1_thinkstepanz",
+        "ABS",
+        "City of Newcastle",
+        "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+        "Ampol",
+        "Australian Retailers Association (ARA)_edsr1_ara",
+        "The Australian Industry Group (AI)_edsr1_aigroup",
+        "Governance Institute of Australia (Governance Institute)",
+        "AALC",
+        "Local Government NSW (LGNSW)_edsr1_lgnsw",
+        "Sustainability Compliance team USYD"
+      ],
+      "representative_quote": "As the standards stand currently, there is no prescriptive methodology for determining materiality, which may lead to increased complexity and reporting burden for entities."
+    },
+    "industry_metrics": {
+      "theme_name": "industry_metrics",
+      "present": true,
+      "sentiment": "neutral",
+      "key_arguments": [
+        "There is mention of cross-industry metrics and the importance of tailoring disclosures to sector context.",
+        "Respondents suggest that requirements should be flexible to accommodate different industry practices.",
+        "Some submissions discuss the need for industry-specific disclosure requirements.",
+        "Implementation should be delayed until industry data and baselines are developed.",
+        "Industry-specific considerations may affect the ability to comply with the requirements."
+      ],
+      "organizations": [
+        "MSCI ESG Research LLC_edsr1_msci",
+        "Australian Pork Limited (APL)_edsr1_apl",
+        "Monash University_edsr1_monashuniversity",
+        "Local Government Association of Queensland (LGAQ)_edsr1_lgaq"
+      ],
+      "representative_quote": "Agree in principle that an entity should disclose when no material climate-related risks and opportunities exist and explain how the conclusion was reached; however, the submission notes that implementation should be delayed until government policy is finalised and industry data/baselines are developed."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Disclosure of materiality assessments is seen as useful for users to understand the basis of entities' conclusions.",
+        "Respondents believe it is highly unlikely for entities to have no material climate risks, so explanation is important.",
+        "Broad support for requiring entities to disclose when no material climate-related risks or opportunities exist.",
+        "Transparent explanation of materiality assessment is seen as essential for accountability.",
+        "Some submissions request additional guidance or education materials to assist with materiality assessments."
+      ],
+      "organizations": [
+        "Grant Thornton Australia",
+        "Climateworks Centre",
+        "City of Ryde",
+        "Maritime Union of Australia (MUA)_edsr1_mua",
+        "Ampol",
+        "Environmental Defenders Office",
+        "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)",
+        "Business Council of Australia (BCA)",
+        "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+        "PwC",
+        "Responsible Investment Association Australasia (RIAA)",
+        "Scyne Advisory",
+        "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+        "Clean Energy Investor Group (CEIG)",
+        "ACCA",
+        "AALC",
+        "Minerals Council of Australia (MCA)_edsr1_mca",
+        "Financial Services Council (FSC)",
+        "Thinkstep ANZ_edsr1_thinkstepanz",
+        "City of Newcastle",
+        "UniSuper_edsr1_unisuper",
+        "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+        "National Australia Bank (NAB)_edsr1_nab",
+        "Monash University_edsr1_monashuniversity",
+        "Anthesis Australia Pty",
+        "ABS",
+        "Department of Accounting and Corporate Governance at Macquarie University",
+        "APRA",
+        "Environment Institute of Australia and New Zealand (EIANZ)",
+        "Australian Retailers Association (ARA)_edsr1_ara",
+        "KPMG_edsr1_kpmg"
+      ],
+      "representative_quote": "We agree that, where an entity assesses climate-related risks and opportunities as not material, it should be required to disclose that fact and provide an explanation. We consider this requirement relevant to a climate-related disclosure Standard because: it would help ensure entities have given proper consideration."
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Submissions highlight the need to tailor requirements to the not-for-profit and public sector context.",
+        "Concerns are raised about the appropriateness and feasibility of requirements for local government entities.",
+        "Respondents emphasize avoiding undue cost or burden for these sectors."
+      ],
+      "organizations": [
+        "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+        "Local Government NSW (LGNSW)_edsr1_lgnsw"
+      ],
+      "representative_quote": "The submission supports the overarching principle of transparency about materiality and the usefulness of disclosing when no material climate-related risks or opportunities exist, provided that such disclosures are tailored to the local government context and do not impose undue cost or burden."
+    }
+  },
+  "report": "# Question 3: Summary\n\n## Question\nDo you agree with the proposed requirements in [draft] ASRS 1 paragraph Aus6.2 and [draft] ASRS 2 paragraph Aus4.2?\n\n## Response Overview\n- Total Responses: 102\n- Classifications Completed: 102\n\n## Position Breakdown\n- **agree**: 30 (29.4%)\n- **disagree**: 5 (4.9%)\n- **mixed**: 1 (1.0%)\n- **no_response**: 32 (31.4%)\n- **qualified_agree**: 34 (33.3%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: concerned\n- **Organizations**: 10\n- **Key Arguments**:\n  - Alignment is seen as important to avoid unnecessary divergence and complexity for multinational entities.\n  - Some organizations emphasize the importance of aligning with international standards such as IFRS S2 and ISSB to ensure comparability.\n  - Some respondents emphasize the need for consistency to facilitate comparability for multinational entities.\n\n> The submission does, however, discuss broader considerations about international alignment and stakeholder expectations, focusing on alignment with IFRS S2 and international comparability rather than providing a direct agree/disagree on Aus6.2 Aus4.2.\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 16\n- **Key Arguments**:\n  - Concerns about the cost and resource implications of implementing the requirements.\n  - Requiring more than two scenarios for disclosure could create significant compliance costs.\n  - Submissions highlight the need to avoid undue burden, especially for smaller entities or those with limited resources.\n\n> As the standards stand currently, there is no prescriptive methodology for determining materiality, which may lead to increased complexity and reporting burden for entities.\n\n### industry_metrics\n- **Sentiment**: neutral\n- **Organizations**: 4\n- **Key Arguments**:\n  - There is mention of cross-industry metrics and the importance of tailoring disclosures to sector context.\n  - Respondents suggest that requirements should be flexible to accommodate different industry practices.\n  - Some submissions discuss the need for industry-specific disclosure requirements.\n\n> Agree in principle that an entity should disclose when no material climate-related risks and opportunities exist and explain how the conclusion was reached; however, the submission notes that implementation should be delayed until government policy is finalised and industry data/baselines are developed.\n\n### materiality\n- **Sentiment**: supportive\n- **Organizations**: 31\n- **Key Arguments**:\n  - Disclosure of materiality assessments is seen as useful for users to understand the basis of entities' conclusions.\n  - Respondents believe it is highly unlikely for entities to have no material climate risks, so explanation is important.\n  - Broad support for requiring entities to disclose when no material climate-related risks or opportunities exist.\n\n> We agree that, where an entity assesses climate-related risks and opportunities as not material, it should be required to disclose that fact and provide an explanation. We consider this requirement relevant to a climate-related disclosure Standard because: it would help ensure entities have given proper consideration.\n\n### not_for_profit\n- **Sentiment**: concerned\n- **Organizations**: 2\n- **Key Arguments**:\n  - Submissions highlight the need to tailor requirements to the not-for-profit and public sector context.\n  - Concerns are raised about the appropriateness and feasibility of requirements for local government entities.\n  - Respondents emphasize avoiding undue cost or burden for these sectors.\n\n> The submission supports the overarching principle of transparency about materiality and the usefulness of disclosing when no material climate-related risks or opportunities exist, provided that such disclosures are tailored to the local government context and do not impose undue cost or burden.\n\n"
+}

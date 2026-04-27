@@ -1,0 +1,1317 @@
+{
+  "question": {
+    "question_number": "9",
+    "question": "Do you agree with the proposal in [draft] ASRS 2 paragraph Aus3.1 to clarify the scope of the [draft] Standard?",
+    "expected_answer": "Agree or Disagree (with reasons).",
+    "other_context": "IFRS S2 applies to climate-related risks and opportunities within the context of climate change. Feedback to ED 321 highlighted that there was a significant degree of confusion on what was meant by 'climate' and the boundary of [draft] IFRS S2. Given that IFRS S2 makes no reference to climate-related financial disclosures beyond climate change or other climate-related emissions, the AASB decided to add paragraph Aus3.1 to [draft] ASRS 2 to clarify the scope of the Standard that [draft] ASRS 2: (a) is limited to climate-related risks and opportunities related to climate change; and (b) does not apply to other climate-related emissions (e.g. ozone depleting emissions) that are not greenhouse gas (GHG) emissions. That scope statement would also clarify that [draft] ASRS 2 does not replace existing legislation or pronouncements prescribing reporting requirements related to other sustainability-related topics (e.g. water and biodiversity)."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supported the proposal.",
+        "Believes clarifying the purpose/scope will be beneficial."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Clarifying the scope will assist with consistent reporting by an entity.",
+        "It would avoid confusion about reporting requirements under other legislation related to sustainability-related topics."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ACCA opposes narrowing ASRS 2 to only climate-change-related risks and excluding other climate-related emissions, viewing this deviation from IFRS S2 as unhelpful.",
+        "Narrowing the scope would undermine global comparability.",
+        "ACCA recommends retaining IFRS S2’s principle-based scope so entities can determine material disclosures, using non-authoritative guidance to support materiality judgments rather than constraining scope."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The scope clarification is viewed as an unnecessary departure from ISSB and may narrow the scope because 'climate-change' is undefined.",
+        "It adds complexity and potential assurance costs, and creates divergence from international practice.",
+        "Entities can interpret the climate-related focus without the proposed clarification."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "ACSI suggests placing the clarification in the Explanatory Statement rather than within ASRS 2 itself to avoid unnecessary changes to the Standard."
+      ],
+      "key_rationale": [
+        "ACSI supports clarifying that ASRS 2 is limited to climate-related risks and opportunities related to climate change and does not apply to other non-GHG emissions or broader sustainability topics.",
+        "Placing the clarification in the Explanatory Statement (rather than in ASRS 2) would avoid unnecessary changes to the Standard."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states: \"Not addressed in the submission,\" providing no view on the proposal.",
+        "No agreement, disagreement, or alternative position is expressed."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit statement agreeing or disagreeing with the proposal to clarify the scope in ASRS 2 paragraph Aus3.1.",
+        "The response explicitly notes that the letter does not comment on the scope clarification."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response text addressing the proposal.",
+        "No agreement, disagreement, or qualifications are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text contains no response to the question.",
+        "No support, opposition, or qualifications regarding the proposal are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response explicitly agrees that Paragraph Aus3.1 provides clarity of scope for ASRS 2.",
+        "It indicates the proposal is beneficial for defining the standard’s scope."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Clarifying that ASRS 2 is limited to climate-related risks and opportunities related to climate change helps entities understand the scope.",
+        "It does not apply to other non-GHG climate emissions or other sustainability topics, reducing confusion.",
+        "The clarification will minimise inconsistency across entities and improve interactions with other ESG requirements."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly address or agree/disagree with the proposal in ASRS 2 paragraph Aus3.1 to clarify the scope of the Standard.",
+        "The substantive comments relate to concerns about limiting ASRS 1 and ASRS 2 to climate-related risks and opportunities, including compatibility with ISSB standards and connectivity with financial reporting."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states there is no explicit position provided on the proposed Aus3.1 scope clarification.",
+        "ASIC indicates support for full adoption and close alignment with IFRS S2, but does not directly comment on Aus3.1."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ATCO supports the additional inclusion as it clarifies that the scope is limited to climate change-related risks and opportunities.",
+        "ATCO notes that greenhouse gases (GHG) are defined in Appendix A of ASRS 2, supporting the clarity of the proposed scope."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text contains no explicit agreement or disagreement with the proposal.",
+        "It states that no explicit answer was found in the provided submission text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposal clarifies that ASRS 2 is limited to climate change-related risks and opportunities and does not apply to non-GHG emissions or other sustainability topics, addressing confusion in feedback.",
+        "ACAG supports the clarification and suggests only a minor drafting improvement to delete the words “climate-related” when referring to other emissions that are not GHG emissions to avoid confusion."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Clarity should be aligned internationally."
+      ],
+      "key_rationale": [
+        "Clarifying that ASRS 2 is limited to climate-related risks and opportunities related to climate change (and not other non-GHG emissions) would be helpful.",
+        "Need for consistency and alignment between ISSB and AASB to achieve the greatest level of international alignment."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "AFIA agrees in principle that the scope should be limited to climate-related risks and opportunities related to climate change.",
+        "AFIA supports avoiding scope creep to prevent inclusion of other non-GHG emissions without due process."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "AFMA does not address or support the proposed scope clarification for ASRS 2.",
+        "AFMA indicates ASRS 2 should be limited to climate-related risks and opportunities related to climate change, excluding other non-GHG climate-related emissions."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that no position is stated.",
+        "The submission explicitly does not comment on clarifying ASRS 2’s scope to climate change-related risks and opportunities only, nor on excluding non-GHG climate-related emissions."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Clarifying the boundary that ASRS 2 covers climate-change-related risks and GHG emissions (and not other sustainability topics) reduces confusion.",
+        "Supports materiality-focused reporting and avoids overlap with other regimes, aligning with AIIA’s call for streamlined, interoperable standards."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not comment directly on ASRS 2 paragraph Aus3.1 or the proposal to clarify the scope of the Standard.",
+        "The response focuses on broader concerns about converting IFRS S1 into a climate-only standard and suggests ASRS 1 should operate as an umbrella standard for future sustainability topics."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that there is no explicit position stated.",
+        "No support, opposition, or conditions regarding the proposal are provided."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Calls for clearer, more consistent requirements and precise definition of boundaries.",
+        "Supports clarifying that ASRS 2 is limited to climate-related risks and opportunities related to climate change, not other non-GHG emissions or broader sustainability topics.",
+        "Believes clarification would improve understanding, reduce confusion, and prevent overreach into areas covered by other legislation or frameworks."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The ARA supports limiting reporting to climate to simplify the process for businesses.",
+        "Clarifying that ASRS 2 is limited to climate-related risks and opportunities related to climate change (and not other non-GHG climate-related emissions or broader sustainability topics) reduces confusion about scope.",
+        "This clarification supports simpler and more decision-useful reporting."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "ART explicitly states it does not provide an explicit view on the Aus3.1 scope clarification.",
+        "The submission does not address agreement or disagreement with the proposal, instead focusing on superannuation-specific issues and referring to ACSI for detailed responses."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Clarifying that ASRS 2 is limited to climate-related risks and opportunities (GHG emissions) supports keeping the reporting scope focused.",
+        "Limiting scope to climate-related matters helps keep reporting simple and manageable, reducing administrative burden for Group 3 entities.",
+        "ASI emphasizes the need for simplicity and avoiding administrative burden."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide a specific view on the Aus3.1 scope clarification.",
+        "The only stated position is a broader preference to align with ISSB and avoid unnecessary structural changes, without addressing the proposal directly."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission argues Aus3.1 is unnecessary because paragraph 3 already adequately sets the scope as climate-related.",
+        "It states that paragraph 3 already makes clear that other emissions (e.g., ozone-depleting) are outside the standard."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "BDO agrees because the proposed clarification is consistent with IFRS S2.",
+        "IFRS S2 defines climate-related risks and opportunities within the context of climate change and excludes other non-GHG emissions."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposal improves usability and provides clearer boundaries by clarifying that ASRS 2 is limited to climate-change-related risks and opportunities.",
+        "It avoids including other non-GHG climate-related emissions, while allowing other environmental topics to be addressed later through future topic-specific standards."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Bloomberg supports clarifying that ASRS 2 is limited to climate-related risks and opportunities related to climate change.",
+        "Bloomberg agrees that the standard should not apply to other non-GHG emissions or other sustainability topics."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly state agreement or disagreement with the ASRS 2 paragraph Aus3.1 scope clarification.",
+        "BCI’s comments focus on scope limitations in ASRS 1 (preferring broader IFRS S1 coverage beyond climate) rather than addressing ASRS 2."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no explicit agreement or disagreement with the proposal to clarify the scope of ASRS 2.",
+        "It does not comment on whether ASRS 2 should be limited to climate-related risks and opportunities related to climate change or how it relates to other sustainability topics."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "BCA agrees with limiting the scope of the Australian Standards to entities’ risks and opportunities in relation to climate change (distinct from other climate-related risks and opportunities).",
+        "This approach clarifies the boundary of the Standard."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports alignment with ISSB and a ‘climate first, not climate only’ approach.",
+        "Clarifying that ASRS 2 is limited to climate-related risks and opportunities related to climate change reduces confusion and improves consistency and comparability.",
+        "Helps focus reporting on material climate topics without replacing or overlapping other sustainability reporting requirements."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text states that no explicit agree/disagree position was provided.",
+        "It only notes that the document outlines scope clarification without indicating Central Coast Council’s stance."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No response was provided in the submission regarding the Aus3.1 scope clarification.",
+        "The submission discusses alignment with IFRS S2 but does not specifically address whether the proposed scope clarification should be agreed."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the proposal.",
+        "No agreement, disagreement, or qualifications are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit agreement or disagreement with the proposed scope clarification in ASRS 2 paragraph Aus3.1.",
+        "It only states that no explicit response was provided, indicating absence of a substantive position."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The update clarifies key scope elements (cross-industry metrics, GHG emissions, financed emissions, carbon credits, and climate-related scenario analysis).",
+        "It improves consistency by aligning back to baseline requirements with IFRS S2 and reducing prior confusion about what ASRS 2 covers.",
+        "It clarifies that ASRS 2 is limited to climate-related risks and opportunities related to climate change, excluding other non-GHG emissions and broader sustainability topics."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports clear, implementable standards and notes that future steps could expand to nature-related risks and transition plans.",
+        "Clarifying that ASRS 2 is limited to climate-related risks and opportunities related to climate change (excluding other non-GHG emissions) reduces confusion and aligns with IFRS S2.",
+        "Maintains flexibility for later expansion to other sustainability topics."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text contains no substantive response to the proposal to clarify the scope of ASRS 2.",
+        "It does not address whether the organisation agrees or disagrees with the proposed scope clarification; it only notes that no response was identified and that the submission does not address climate-related risks and opportunities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it was not answered and does not provide an explicit view on the Aus3.1 scope clarification.",
+        "It only notes a general encouragement to adopt IFRS S2 in Australia with necessary modifications, without addressing the specific scope clarification proposal."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states the issue was not addressed.",
+        "No support, opposition, or conditions regarding the proposal are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports alignment with IFRS S2 and the need for clarity on the scope of ASRS 2",
+        "Limiting ASRS 2 to climate-related risks and opportunities related to climate change (and excluding other climate-related emissions such as ozone-depleting emissions) avoids confusion and better matches IFRS S2",
+        "Any additional sustainability topics should be developed through a proper public policy process"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Other climate-related emissions (e.g., ozone-depleting emissions) would be addressed under ASRS 1 if material, so limiting ASRS 2 to climate change is appropriate.",
+        "Clarifying the scope of ASRS 2 to climate change aligns with how ASRS 1 would cover other relevant emissions."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Introducing ‘climate change’ (an undefined term) risks arbitrary boundaries and inconsistent application.",
+        "It alters the ISSB’s focus and may undermine entities’ ability to assert compliance with the ISSB Standards."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states it was not addressed, providing no view on the proposal.",
+        "No support, opposition, or alternative approach is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response addressing whether the organization agrees with the proposed scope clarification.",
+        "The provided summary indicates the letter does not address the scope clarification limiting ASRS 2 to climate change-related risks and opportunities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Clarification is needed due to significant confusion, and the example excluding ozone-depleting emissions is helpful.",
+        "The current definition of “climate-related” as merely “related to climate change” is not sufficiently clarifying; the scope should be supported by the IFRS S2 definitions of climate-related risks and opportunities."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "EY opposes narrowing the scope via Aus3.1, arguing that alignment with the ISSB’s broad perspective is important to provide a complete view of climate-related risks.",
+        "EY contends that maintaining global comparability and avoiding jurisdiction-specific boundaries and incremental burdens are key considerations.",
+        "EY believes boundary questions should be addressed through future ISSB guidance and emerging practice rather than limiting ASRS 2 now."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The FSC supports clearer boundaries and scope, particularly regarding scope 3 financed emissions and entity vs fund-level disclosures.",
+        "Clarifying that ASRS 2 is limited to climate change-related risks and GHG emissions (and excludes other sustainability topics) would reduce confusion and duplication.",
+        "This clarification aligns with the FSC’s broader calls for targeted guidance."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "They disagree with clarifying the scope as proposed.",
+        "They argue the scope should remain open due to many dependencies and interlinked issues."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports adding a scope paragraph clarifying that ‘sustainability’ in ASRS 2 refers to ‘climate’, improving clarity on the boundary of disclosures.",
+        "Maintains alignment and interoperability with international standards.",
+        "Enables agile future expansion (e.g., to nature reporting) without extensive, costly amendments to substantive requirements."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Aus3.1 does not clarify the meaning of 'climate-related risks and opportunities in relation to climate change' and instead uses confusing wording about 'climate-related emissions' being scoped out if not GHG emissions.",
+        "The ISSB intentionally avoided narrowly defining 'climate-related'; adding limiting language risks misalignment with IFRS S2/TCFD.",
+        "They recommend deleting Aus3.1 and relying on Appendix A definitions, with scope clarification addressed through guidance materials rather than the standard text."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No response was provided by the organization.",
+        "The submission does not address whether the scope clarification for ASRS 2 should include climate change-related risks and opportunities or exclude other climate-related emissions."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address the proposal.",
+        "It does not express any view on clarifying ASRS 2’s scope for climate-change-related risks and opportunities or on excluding other non-GHG climate-related emissions."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Clarifies that ASRS 2 is limited to climate-related risks and opportunities related to climate change, removing confusion about the Standard’s boundary.",
+        "Confirms that other sustainability topics remain governed by separate legislation or pronouncements."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Recommend further clarity by explicitly referencing greenhouse gas emissions in the scope wording (e.g., limited to risks and opportunities arising from GHG emissions) due to the lack of a definition of 'climate change' in the draft."
+      ],
+      "key_rationale": [
+        "Supports clarifying that the Standard is limited to climate-related risks and opportunities related to climate change.",
+        "Clarifies that the Standard does not apply to non-GHG climate-related emissions.",
+        "Further explicit reference to greenhouse gas emissions is needed because the draft lacks a definition of 'climate change'."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The organization indicates agreement with all other proposals and clarifications not otherwise mentioned.",
+        "It supports a clearer, user-friendly framework aligned with international investors’ expectations."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports clarifying that ASRS 2 is limited to climate-related risks and opportunities related to climate change and GHG emissions.",
+        "Ensures the standard does not extend to other climate-related emissions or replace other topic-specific reporting requirements.",
+        "Reduces confusion about the scope of the standard."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Clarifies that the scope is limited to climate change-related risks and opportunities.",
+        "Ensures the standard does not apply to other non-GHG climate-related emissions (e.g., ozone depleting emissions).",
+        "Provides clearer disclosure boundaries for users."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit statement agreeing or disagreeing with the proposal to clarify the scope of the Standard.",
+        "It does not address the proposed scope clarification for climate-related risks and opportunities, nor the exclusion of non-GHG emissions and other sustainability topics."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Detailed definitions should not unduly limit flexibility and global alignment."
+      ],
+      "key_rationale": [
+        "Clarifying the scope improves usability.",
+        "Detailed definitions may constrain flexibility and hinder global alignment."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states the proposal was not addressed.",
+        "No agreement, disagreement, or alternative view on the scope clarification is provided."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states no specific view and does not comment on the proposed scope clarification.",
+        "It only notes that the submission does not address scope clarification limited to climate change-related risks and opportunities."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Opposes limiting ASRS 2’s scope to climate-related risks and opportunities solely related to climate change.",
+        "Argues Australia should align with the ISSB’s broader sustainability structure so the standard remains durable for future topics such as nature-related risks and human capital/human rights."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Clarifying that ASRS 2 is limited to climate-related risks and opportunities related to climate change aligns with the scope of IFRS S2 and reduces confusion.",
+        "Supporting the Standards evolving over time to cover broader sustainability topics (e.g., nature, water, biodiversity) in line with international standards makes scope clarity now with planned expansion later appropriate."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that no position is stated and that it does not comment on clarifying ASRS 2’s scope.",
+        "No support, opposition, or alternative approach is provided regarding the proposed scope clarification."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Clarifying that ASRS 2 is limited to climate-related risks and opportunities related to climate change (and not other non-GHG climate-related emissions) is supported as a reasonable response to confusion about scope.",
+        "The clarification improves understandability of the Standard."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no direct comment on ASRS 2 paragraph Aus3.1 or the proposal to clarify scope.",
+        "While the submission broadly advocates aligning with IFRS S1/S2 and expanding beyond climate, it does not address the specific climate-only scope clarification in Aus3.1."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The Standard already clearly defines the boundary of climate-related risks and opportunities, making Aus3.1(a) unnecessary.",
+        "Aus3.1(b) is confusing because major GHG frameworks (GHG Protocol and Kyoto) include synthetic greenhouse gases, and it is unclear why ozone-depleting substances would be excluded given their inclusion in GHG reporting under the NGER Act."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports clarifying that ASRS 2 is limited to climate-related risks and opportunities related to climate change, not other non-GHG climate-related emissions.",
+        "Believes this will ensure a clear distinction between the proposed ASRS Standards."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly address ASRS 2 paragraph Aus3.1 or the proposal to clarify the scope of ASRS 2.",
+        "NBIM’s comments relate to ASRS 1 scope (climate-only limitation) and preferences regarding IFRS S1 transition relief, but this is not linked to ASRS 2 Aus3.1."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit discussion or commentary on clarifying the scope of ASRS 2.",
+        "It does not address the boundary of 'climate' within IFRS S2 or the proposed scope clarification."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide a direct response to whether NSW agrees with the proposal.",
+        "It only notes that where no response is provided, NSW’s views are consistent with those expressed by HoTARAC, without explicitly addressing the question."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The organization explicitly agrees with the proposal.",
+        "They state the clarification will provide greater clarity about the Standard’s scope."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response agrees that the proposal clarifies the scope of the Standard.",
+        "It states the clarification does not contradict international standards (IFRS S2)."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "PRI supports clarifying that ASRS 2 is limited to climate-related risks and opportunities related to climate change and GHG emissions.",
+        "PRI states this clarification should not replace other sustainability reporting.",
+        "PRI recommends complementing this by extending ASRS 1 to broader sustainability issues in line with IFRS S1."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "They prefer not to add Australian-specific scope clarifications and to retain the IFRS S2 wording as issued to avoid confusion.",
+        "They aim to preserve international consistency and maximise interoperability while reducing costs.",
+        "They oppose limiting or modifying IFRS text and advocate alignment with IFRS."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The paragraph clarifies the scope of the standard.",
+        "It confirms that only climate-related disclosures are required to be considered."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The first sentence of Aus3.1 is not sufficiently clear and could be misread to exclude flow-on impacts of climate change, which would misalign with IFRS S2.",
+        "While limiting initial scope to GHG-emissions-related climate risks and opportunities may be acceptable, the approach creates differences from IFRS S2 and overlooks that other gases also contribute to climate change.",
+        "PwC recommends using transitional relief rather than scope reduction, and suggests similar relief should be considered for ASRS 1 to avoid inconsistent application."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports clarifying that ASRS 2 is limited to climate change-related risks and opportunities and does not apply to other non-GHG emissions or broader sustainability topics.",
+        "Seeks to avoid confusion with existing requirements.",
+        "Suggests adding positive clarity on boundaries to enhance comparability across industries."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response explicitly agrees that clarifying ASRS 2 is limited to climate-related risks and opportunities related to climate change (GHG emissions) reduces ambiguity and prevents scope creep.",
+        "It aligns with RMAC’s broader call for sector-appropriate standards and acknowledges differences such as biogenic methane versus fossil emissions."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Clarification should be placed in guidance or explanatory material rather than in the standard itself to minimise departure from the global baseline."
+      ],
+      "key_rationale": [
+        "ASRS 2 should be limited to climate change-related risks and GHG emissions, with clarification better handled via guidance/explanatory material to maintain alignment with the global baseline and IFRS S2.",
+        "Avoid unnecessary amendments to the standards; broader sustainability topics should be addressed via IFRS S1.",
+        "Separating climate from other sustainability factors can be artificial and unhelpful."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly agree or disagree with the proposal to clarify the scope of ASRS 2.",
+        "It only notes a need for clarity on foundational concepts in the public sector and does not address the specific scope clarification limiting ASRS 2 to climate change-related risks and GHG emissions."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Limiting the scope to climate-related risks and opportunities only related to climate change and GHG emissions is inappropriate.",
+        "Ozone depletion and global warming are interconnected atmospheric phenomena that can influence climate patterns.",
+        "Excluding other climate-related emissions (e.g., ozone-depleting emissions) would impair comprehensive reporting of climate-related risks and opportunities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Request clarity on what non-GHG 'other climate-related emissions' are.",
+        "Request advance notice of the roadmap for future sustainability standards to enable scalable systems and processes."
+      ],
+      "key_rationale": [
+        "Limiting ASRS 2 to climate-related risks and opportunities related to climate change (GHG emissions) provides scope clarity in the first year.",
+        "Clarity is needed on the definition/scope of non-GHG 'other climate-related emissions' to ensure consistent application.",
+        "Advance notice of future sustainability standards would allow entities to design scalable systems and processes."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "While agreeing with scope clarity focused on climate-first, the government should also facilitate broader sustainability-related reporting and closer alignment with the ISSB’s wider sustainability coverage."
+      ],
+      "key_rationale": [
+        "Supports the government’s rationale for focusing on climate-first and values clarity on the scope of the Standard.",
+        "Encourages the Australian government to enable broader sustainability-related reporting beyond climate-first.",
+        "Seeks closer alignment with the ISSB’s wider sustainability coverage."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no answer to the question about agreeing with the proposal to clarify the scope of the Standard.",
+        "No reasons, arguments, or position statements are provided in the response text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that no position is stated.",
+        "It does not address the proposal to clarify that ASRS 2 is limited to climate-change-related risks and opportunities and excludes other non-GHG climate-related emissions."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "IGCC believes scope clarification should be handled through explanatory materials rather than being included within the standard.",
+        "Including the clarification in the standard could create additional confusion."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Clear definitions and guidance on scope would remove barriers to compliance.",
+        "The proposal is supported as it improves clarity regarding the standard’s scope."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the proposal in ASRS 2 paragraph Aus3.1.",
+        "No agreement, disagreement, or qualification is stated regarding clarifying the scope of the Standard."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "UPP argues the scope should not be limited to climate-related risks and opportunities only.",
+        "They recommend using transition relief (per IFRS S1) rather than narrowing scope, to allow later expansion to other sustainability topics without costly regulatory revisions.",
+        "Limiting scope would impair comparability with global frameworks (e.g., ESRS) and undermine investor decision-usefulness."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text states that no submitted text addressed the proposed scope clarification in ASRS 2 paragraph Aus3.1.",
+        "There is no indication of agreement, disagreement, or alternative proposal regarding the draft clarification."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question about agreeing with the proposal.",
+        "No substantive statements were provided to indicate support, opposition, or qualifications."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states the issue was not addressed.",
+        "No support, opposition, or alternative views are provided regarding the proposed clarification of scope."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly state whether it agrees or disagrees with the proposal in ASRS 2 paragraph Aus3.1.",
+        "It instead requests clarification on how ASRS aligns with NSW and Federal Climate Change Acts, which is related to scope/alignment but not a direct response to Aus3.1."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the proposal.",
+        "No agreement, disagreement, or qualifications are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states there is no response.",
+        "It does not address or comment on the proposed scope clarification in paragraph Aus3.1."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it was not addressed in the response.",
+        "While the document raises concerns about scope and definitions for MISs and 'Asset Owners', it does not comment on the specific climate-change-only scope clarification in Aus3.1."
+      ],
+      "confidence": 0.93
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Scope clarification should be aligned with international standards to maintain consistency (e.g., ISSB/IFRS-related requirements).",
+        "One investor group prefers handling scope clarification via explanatory materials rather than embedding it in the standard to avoid misalignment-driven confusion.",
+        "Some respondents argue the proposed scope clarification could conflict with or unnecessarily modify IFRS S2 wording, risking reduced international consistency and interoperability.",
+        "Reduces confusion about how ASRS 2 relates to other sustainability topics and standards.",
+        "Some support scope clarification but request that it be grounded in IFRS S2 definitions (e.g., using IFRS S2’s climate-related definitions) to ensure true international consistency."
+      ],
+      "organizations": [
+        "Australian Information Industry Association (AIIA)",
+        "KPMG_edsr1_kpmg",
+        "IGCC",
+        "T. Rowe Price",
+        "BDO Australia",
+        "CBA",
+        "ACCA",
+        "Australian Banking Association (ABA)",
+        "Deloitte",
+        "Impax Asset Management_edsr1_impax",
+        "Environment Institute of Australia and New Zealand (EIANZ)",
+        "EY",
+        "Panasonic Australia Pty Ltd",
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)",
+        "Customer Owned Banking Association (COBA)",
+        "Bloomberg",
+        "National Australia Bank (NAB)",
+        "BHP",
+        "Australian Finance Industry Association (AFIA)",
+        "Business Council of Australia (BCA)",
+        "Deakin University IR Centre",
+        "AALC"
+      ],
+      "representative_quote": "ACCA opposes narrowing ASRS 2 to only climate-change-related risks and excluding other climate-related emissions, noting this deviation from IFRS S2 is not helpful and would undermine global comparability. AALC similarly disagrees, arguing the proposed scope clarification is an unnecessary departure from ISSB, risks narrowing the scope because 'climate-change' is undefined, adds complexity and potential assurance costs, and creates divergence from international practice."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "A clear boundary reduces confusion and helps streamline reporting processes.",
+        "Transition relief (similar to IFRS S1) is preferred over narrowing scope to reduce compliance disruption.",
+        "Ambiguity in the scope (e.g., undefined terms) may lead to more work to determine applicability and evidence compliance.",
+        "Limiting scope avoids scope creep and unnecessary complexity for preparers.",
+        "Narrowing scope may create costly regulatory revision later when expanding to other sustainability topics."
+      ],
+      "organizations": [
+        "Australian Retailers Association (ARA)",
+        "Australian Information Industry Association (AIIA)",
+        "AALC",
+        "Australasian Council of Auditors-General (ACAG)",
+        "University Pension Plan (UPP)",
+        "Australian Finance Industry Association (AFIA)"
+      ],
+      "representative_quote": "AALC disagrees, stating the proposed scope clarification is an unnecessary departure from ISSB and risks narrowing the scope because 'climate-change' is undefined. It also adds complexity and potential assurance costs, and creates divergence from international practice, increasing the effort required for entities to interpret and comply with the scope."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "This implies a materiality-based approach to whether other climate-related matters fall within the overall reporting framework.",
+        "Supporters argue that emissions outside ASRS 2’s climate-change scope (e.g., ozone-depleting emissions) would be addressed under ASRS 1 if material.",
+        "Avoiding scope creep supports streamlined, interoperable reporting aligned to the standard’s focus.",
+        "A defined boundary helps ensure entities apply materiality within the intended climate/GHG scope.",
+        "Scope clarity supports materiality-focused reporting by preventing overlap with other sustainability topics."
+      ],
+      "organizations": [
+        "Australian Retailers Association (ARA)",
+        "Australian Information Industry Association (AIIA)",
+        "Deakin University IR Centre",
+        "Australasian Council of Auditors-General (ACAG)",
+        "Environment Institute of Australia and New Zealand (EIANZ)"
+      ],
+      "representative_quote": "AIIA agrees that providing a clear boundary that ASRS 2 covers climate-change-related risks and GHG emissions (and not other sustainability topics) reduces confusion, supports materiality-focused reporting, and avoids overlap with other regimes."
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "neutral",
+      "key_arguments": [
+        "The public sector/NFP context is raised as needing clarity on foundational concepts (e.g., reporting entity and value chain), though not specifically on the ASRS 2 scope limitation."
+      ],
+      "organizations": [
+        "Scyne Advisory"
+      ],
+      "representative_quote": "Scyne Advisory does not provide an explicit answer on the proposed scope clarification. However, it highlights the need for clarity on foundational concepts (e.g., reporting entity and value chain) in the public sector, while not commenting directly on whether the scope clarification limiting ASRS 2 to climate change-related risks and GHG emissions is appropriate."
+    }
+  },
+  "report": "# Question 9: Summary\n\n## Question\nDo you agree with the proposal in [draft] ASRS 2 paragraph Aus3.1 to clarify the scope of the [draft] Standard?\n\n## Response Overview\n- Total Responses: 108\n- Classifications Completed: 108\n\n## Position Breakdown\n- **agree**: 41 (38.0%)\n- **disagree**: 15 (13.9%)\n- **no_response**: 49 (45.4%)\n- **qualified_agree**: 3 (2.8%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: supportive\n- **Organizations**: 22\n- **Key Arguments**:\n  - Scope clarification should be aligned with international standards to maintain consistency (e.g., ISSB/IFRS-related requirements).\n  - One investor group prefers handling scope clarification via explanatory materials rather than embedding it in the standard to avoid misalignment-driven confusion.\n  - Some respondents argue the proposed scope clarification could conflict with or unnecessarily modify IFRS S2 wording, risking reduced international consistency and interoperability.\n\n> ACCA opposes narrowing ASRS 2 to only climate-change-related risks and excluding other climate-related emissions, noting this deviation from IFRS S2 is not helpful and would undermine global comparability. AALC similarly disagrees, arguing the proposed scope clarification is an unnecessary departure from ISSB, risks narrowing the scope because 'climate-change' is undefined, adds complexity and potential assurance costs, and creates divergence from international practice.\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 6\n- **Key Arguments**:\n  - A clear boundary reduces confusion and helps streamline reporting processes.\n  - Transition relief (similar to IFRS S1) is preferred over narrowing scope to reduce compliance disruption.\n  - Ambiguity in the scope (e.g., undefined terms) may lead to more work to determine applicability and evidence compliance.\n\n> AALC disagrees, stating the proposed scope clarification is an unnecessary departure from ISSB and risks narrowing the scope because 'climate-change' is undefined. It also adds complexity and potential assurance costs, and creates divergence from international practice, increasing the effort required for entities to interpret and comply with the scope.\n\n### materiality\n- **Sentiment**: supportive\n- **Organizations**: 5\n- **Key Arguments**:\n  - This implies a materiality-based approach to whether other climate-related matters fall within the overall reporting framework.\n  - Supporters argue that emissions outside ASRS 2’s climate-change scope (e.g., ozone-depleting emissions) would be addressed under ASRS 1 if material.\n  - Avoiding scope creep supports streamlined, interoperable reporting aligned to the standard’s focus.\n\n> AIIA agrees that providing a clear boundary that ASRS 2 covers climate-change-related risks and GHG emissions (and not other sustainability topics) reduces confusion, supports materiality-focused reporting, and avoids overlap with other regimes.\n\n### not_for_profit\n- **Sentiment**: neutral\n- **Organizations**: 1\n- **Key Arguments**:\n  - The public sector/NFP context is raised as needing clarity on foundational concepts (e.g., reporting entity and value chain), though not specifically on the ASRS 2 scope limitation.\n\n> Scyne Advisory does not provide an explicit answer on the proposed scope clarification. However, it highlights the need for clarity on foundational concepts (e.g., reporting entity and value chain) in the public sector, while not commenting directly on whether the scope clarification limiting ASRS 2 to climate change-related risks and GHG emissions is appropriate.\n\n"
+}

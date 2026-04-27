@@ -1,0 +1,1286 @@
+{
+  "question": {
+    "question_number": "25",
+    "question": "Is there additional guidance that you consider would be helpful in explaining the objective of a not-for-profit entity preparing climate-related financial disclosures? If so, please provide details of that guidance and explain why you think it would be helpful.",
+    "expected_answer": "Yes or No (with details).",
+    "other_context": "Seeking feedback on additional guidance for NFP entities."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Engaging consultants for in-depth (possibly yearly) analysis would require significant budget, impacting Council finances.",
+        "Those funds could be better used to complete or implement actions already identified in Council policies and strategies addressing climate-related risks.",
+        "Council lacks adequate internal resources to undertake exhaustive searches for information."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that no additional guidance is proposed.",
+        "It directs readers to the organization's response on question 23 instead of providing further guidance."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "ACCA recommends providing supplementary implementation guidance tailored to not-for-profit entities rather than changing the underlying standards.",
+        "ACCA calls for extensive application guidance and education materials, including leveraging non-mandatory ISSB guidance, to support implementation and improve understandability."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive comments or guidance regarding the objective of not-for-profit climate-related financial disclosures.",
+        "Because no position is expressed, the response cannot be classified as support, opposition, or conditional support."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that no explicit response was found proposing additional guidance specific to not-for-profit entities’ objectives.",
+        "There is no substantive discussion supporting, opposing, or suggesting alternative guidance; it effectively indicates absence of a position."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive response to the question.",
+        "It explicitly states that additional guidance is not addressed."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that the proposal is about requirements for not-for-profit entities.",
+        "AGL indicates it does not fall into the not-for-profit category, implying the guidance would not be applicable."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text contains no substantive response to the question.",
+        "It explicitly states that no response was provided in the supplied submission text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it is not applicable to Ampol and provides no substantive guidance or explanation.",
+        "No details are offered regarding additional guidance that would be helpful for not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the question was not addressed.",
+        "No guidance or reasons were provided regarding additional helpful guidance for explaining the objective of a not-for-profit preparing climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the question was not addressed.",
+        "No guidance, rationale, or views were provided regarding additional helpful guidance for not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that additional guidance is not addressed.",
+        "No alternative guidance, support, or opposition is provided regarding the objective of not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states 'Not Applicable (NA) – no response provided,' indicating no substantive engagement with the question.",
+        "No guidance, reasons, or rationale are provided regarding additional guidance for explaining the objective of not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response text addressing the question.",
+        "No guidance, rationale, or views were provided regarding additional guidance for not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "ACAG supports additional guidance, specifically highlighting whole-of-government considerations rather than only individual entities.",
+        "ACAG links the need for guidance to public sector accountability and consolidation issues.",
+        "ACAG suggests that research into user needs should inform any additional guidance to ensure relevance and effectiveness."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about additional guidance.",
+        "No details are provided regarding whether guidance would be helpful or why."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the question was not addressed.",
+        "No guidance or reasons were provided regarding additional helpful guidance for not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the question was not addressed.",
+        "No guidance or reasons were provided regarding additional helpful guidance for not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about additional guidance.",
+        "No details are provided regarding whether guidance would be helpful or why."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the issue was not addressed.",
+        "No guidance or reasons were provided regarding additional helpful guidance for not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Discrete paragraphs clarifying application to NFPs are insufficient.",
+        "More guidance is needed on materiality and on applying the 'reasonable and supportable information … without undue cost or effort' test.",
+        "Guidance should ideally be issued jointly by ASIC and the AASB."
+      ],
+      "key_rationale": [
+        "AICD argues that current/limited NFP-specific clarifications (e.g., discrete paragraphs) do not adequately explain the objective or application for NFPs.",
+        "It recommends simplified reporting standards for NFPs (and Group 3 entities) developed through detailed consultation, implying that clearer, tailored guidance would be more effective.",
+        "It calls for additional guidance on materiality and on applying the reasonable-and-supportable-without-undue-cost test, to improve consistent and practical implementation."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that additional guidance is not explicitly addressed.",
+        "No details are provided about what guidance would be helpful or why."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that additional guidance is not explicitly addressed.",
+        "No support, opposition, or alternative guidance is provided."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response explicitly states that the issue was not addressed and provides no suggestions for additional guidance.",
+        "No rationale is provided because no substantive commentary on the objective of not-for-profit climate-related financial disclosures is included."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about additional guidance.",
+        "There are no stated views, conditions, or reasons provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit guidance or recommendations regarding additional guidance for not-for-profit entities.",
+        "It explicitly states that it does not propose additional guidance, indicating a lack of substantive input on the question."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Calls for customised sector guidance and metrics for asset owners due to their unique role as both preparers and users of climate disclosures.",
+        "Highlights reliance on external entities for climate-related information and data, making tailored guidance more practical and effective.",
+        "Argues such guidance would improve consistency, comparability, and usefulness of disclosures for asset owners."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states 'No comment' and provides no substantive guidance or reasoning.",
+        "There is no indication of support, opposition, or qualification regarding additional guidance for not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The respondent states that no additional guidance is needed.",
+        "They explicitly consider the existing guidance to be adequate."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response was provided (N/A).",
+        "The text does not offer any guidance, rationale, or position regarding additional guidance for not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about additional guidance.",
+        "No details or reasoning are provided regarding helpful guidance for not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive response text to assess.",
+        "It explicitly states that no response was provided in the supplied submission."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the issue was not addressed.",
+        "No guidance or reasons were provided regarding additional helpful guidance for not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the issue was not addressed.",
+        "No guidance or reasons were provided regarding additional guidance for not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that no specific response was provided regarding additional guidance.",
+        "There is no discussion of whether additional guidance would be helpful, nor any details or reasons offered."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive content or guidance regarding the objective of a not-for-profit entity preparing climate-related financial disclosures.",
+        "The response explicitly states that no explicit response was provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Requests specific local government amendments to align climate-related disclosures with the unique nature and objectives of councils and their primary users.",
+        "Seeks practical, in-depth guidance from the Office of Local Government to support implementation.",
+        "Calls for clearer guidance on reporting climate-related opportunities (including relevant metrics) and a post–first-year feedback process to assess resourcing and improve efficiency."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive answer to whether additional guidance would be helpful.",
+        "It explicitly states that no explicit response was provided regarding additional guidance."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that no additional guidance is discussed and that none is specified.",
+        "There is no substantive response addressing whether further guidance would be helpful or why."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not propose additional guidance specific to explaining the objective for not-for-profit entities.",
+        "It instead recommends broader capability-building and training programs to help entities meet the standards."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text states that the issue was not addressed.",
+        "No guidance or reasons are provided regarding additional guidance for not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly does not propose or discuss any additional guidance for not-for-profit entities.",
+        "No views are provided on whether additional guidance would be helpful or why."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about additional guidance.",
+        "No details are provided regarding whether guidance would be helpful or why."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive content or guidance regarding the objective of not-for-profit climate-related financial disclosures.",
+        "It explicitly states that no comment was provided, indicating no position on the question."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the issue was not addressed.",
+        "No guidance or reasons are provided regarding additional help in explaining the objective of not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Supports additional guidance to explain the objective of not-for-profit climate-related financial disclosures.",
+        "Recommends guidance that summarizes and cross-references multiple international and local sources (e.g., ISSB, IFAC, ACCA, CAANZ, CPA Australia) to help users locate relevant material.",
+        "Would be particularly helpful for least-resourced entities such as NFPs and SMEs."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Recommends NFP-tailored guidance to clarify primary users and objectives for NFP climate-related reporting.",
+        "Suggests practical implementation support such as deferring effective dates for NFPs and adding NFP-specific appendices and illustrative guidance.",
+        "Advocates coordination with Treasury and monitoring IPSASB public-sector sustainability work to ensure guidance is appropriate and implementable."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the issue was not addressed and that no specific guidance for not-for-profit entities is proposed.",
+        "There is no support, opposition, or alternative guidance offered regarding additional guidance for not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states 'Not addressed,' providing no guidance or commentary on the question.",
+        "No support, opposition, or conditional views are expressed."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not specify any additional guidance or provide a substantive response to the question.",
+        "No support, opposition, or conditional views are expressed regarding the helpfulness of additional guidance for not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive answer to the question.",
+        "The organization explicitly noted that it did not provide feedback on this question."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Recommends the AASB undertake a specific not-for-profit (NFP) project to assess whether supplemental NFP-specific guidance is needed for high-quality disclosures on issues unique to NFPs.",
+        "Suggests clarifying the proportionality guidance (Aus6.1/Aus4.1) to avoid any implication that relief applies only to NFPs and to support consistent application."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that no additional guidance is addressed or considered necessary.",
+        "It indicates the response does not provide further guidance for explaining the objective of not-for-profit entities preparing climate-related financial disclosures."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Greater capacity-building/upskilling and guidance are needed for not-for-profits to capture qualitative information on climate-related risks and opportunities.",
+        "Disclosure requirements for not-for-profits should be reduced or made voluntary, due to the disproportionate burden relative to benefits."
+      ],
+      "key_rationale": [
+        "Not-for-profits require upskilling and guidance to effectively capture qualitative information on climate-related risks and opportunities.",
+        "The submission argues that the disclosure burden on not-for-profits is disproportionate to the benefits, supporting reduced or voluntary disclosure."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The response explicitly calls for guidance clarifying the NFP objective as a two-limb test, indicating support for additional guidance.",
+        "It argues that clarifying both economic impacts (e.g., cash flows, access to finance, cost of capital) and the entity’s ability to further its objectives would reduce ambiguity.",
+        "It links the proposed guidance to maintaining an economic lens consistent with IFRS S1/S2 while incorporating NFP-specific considerations."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states there is no comment and does not propose additional guidance.",
+        "No substantive views are provided on whether additional guidance would be helpful or why."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about additional guidance.",
+        "No details or reasons are provided regarding whether guidance would be helpful or why."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response text to the question.",
+        "No guidance, rationale, or views are provided regarding additional guidance for not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Recommends additional guidance to clarify the overarching purpose, public benefit, and objectives of climate risk disclosure for public sector entities.",
+        "Highlights the need for practical implementation guidance and setting specific objectives for different disclosure aspects to improve understanding.",
+        "Notes particular complexities for state-owned corporations with both financial and non-financial objectives."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that it does not propose additional guidance for not-for-profit entities.",
+        "No alternative guidance or rationale for why additional guidance would be unnecessary is provided beyond the direct statement."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "IPA requests additional guidance to clarify the meaning of 'ability to further its objectives' for not-for-profit entities.",
+        "IPA also seeks clearer definitions/illustrations of short-, medium- and long-term time horizons to improve understanding of climate-related financial disclosure objectives."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The organization states that no additional guidance is applicable.",
+        "It indicates it did not propose additional guidance for not-for-profit entities."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive content or guidance regarding the objective of not-for-profit climate-related financial disclosures.",
+        "It explicitly states that no explicit response was provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response explicitly states there is no additional guidance being proposed.",
+        "It provides no suggestions or reasons for why additional guidance would or would not be helpful beyond the absence of proposals."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Requirements must be appropriately tailored for the local government context and implementable in a cost-effective and meaningful manner.",
+        "Development should occur through genuine consultation with the local government sector.",
+        "Training, advice, templates and guidance should be provided to councils and Queensland businesses (including government suppliers) prior to implementation.",
+        "Further clarification and consultation are needed on the intended application of the proposed climate-related financial disclosure reforms to not-for-profit organisations, including the LGAQ itself."
+      ],
+      "key_rationale": [
+        "Proposed requirements need to fit the local government context and be practical, cost-effective, and meaningful.",
+        "Effective implementation requires support mechanisms (training, advice, templates, guidance) before changes take effect.",
+        "There is a need for clarification and consultation on how the reforms apply to not-for-profit organisations."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should provide technical assistance and guidance to support councils if requirements become mandatory",
+        "Implementation should be phased",
+        "The proposed timeline should be reconsidered as it is not adequate",
+        "AASB should carefully consider the cost and resourcing implications for local councils"
+      ],
+      "key_rationale": [
+        "Technical assistance and guidance would help councils comply with mandatory climate-related financial disclosure requirements",
+        "A phased implementation approach is supported, and the current proposed timeline is not adequate",
+        "Compliance should account for local councils’ costs and resourcing constraints"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response text addressing the question.",
+        "No guidance, rationale, or views are provided regarding additional guidance for not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the issue was not addressed.",
+        "No guidance or reasoning is provided regarding additional helpful guidance for not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the issue was not addressed.",
+        "No guidance or reasons are provided regarding additional helpful guidance for not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about additional guidance.",
+        "No details or reasoning are provided regarding helpful guidance for explaining the objective of not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "NAB states there is no explicit position and does not provide additional guidance beyond referencing its response to another question.",
+        "The response does not offer substantive details explaining the objective of a not-for-profit entity preparing climate-related financial disclosures."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that no explicit position was provided on additional guidance for explaining the objective of not-for-profit entities.",
+        "While it mentions a broader call for guidance on Scope 3 methodologies and carbon calculators, it does not address the specific question about NFP objectives."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the question was not addressed.",
+        "No guidance or reasoning is provided regarding additional helpful guidance for not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Requests additional guidance on materiality and the presentation of climate-related risks, opportunities, and their associated dollar value.",
+        "Prefers alignment with existing frameworks and tools (e.g., Climate Risk Ready NSW Guide, SDMP Guidelines, CDP).",
+        "Highlights practical resourcing needs, including funding for external resources, access to relevant databases, specialist advice, and geographically specific training."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide an explicit view on whether additional guidance would be helpful for explaining the objective of a not-for-profit entity preparing climate-related financial disclosures.",
+        "The only related point is a request for other guidance (urgent public sector guidance and value chain definition), which does not directly address the specific question about the objective for not-for-profit entities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states 'N/A to Origin,' indicating no substantive guidance or position was provided.",
+        "No arguments, support, or opposition regarding additional guidance for not-for-profit climate-related financial disclosures are included."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question requesting additional guidance.",
+        "No details or reasoning are provided regarding helpful guidance for explaining the objective of a not-for-profit entity preparing climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response text to the question.",
+        "No guidance, rationale, or position regarding additional guidance for not-for-profit climate-related financial disclosures is provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the issue was not addressed.",
+        "No guidance or reasons are provided regarding additional helpful guidance for explaining the objective of not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about additional guidance.",
+        "No details or reasoning are provided regarding whether guidance would be helpful or why."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that no additional guidance is needed, indicating no substantive guidance request or explanation beyond awareness of current issues.",
+        "It provides no rationale for why additional guidance would not be helpful, only that the organization is unaware of application issues."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response explicitly states that QBE provided no comment on additional guidance.",
+        "No alternative guidance, support, or opposition is offered regarding the objective of not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response explicitly states that the submission does not request or propose additional guidance.",
+        "No alternative guidance, support, or opposition to the proposal is provided."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No submission was provided in the RIAA document.",
+        "The response contains no substantive guidance or explanation regarding the objective of not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Calls for further development of implementation guidance to support meaningful, cost-effective reporting for public sector and not-for-profit entities.",
+        "Suggests specific areas where guidance is needed, including entity-level boundaries, primary users and materiality in a multi-stakeholder context, and worked examples for value chain boundary setting.",
+        "Emphasizes the need for alignment with existing jurisdictional guidance, clarity on precedence, and consideration of exemptions, tailoring, transition relief, timing, and capability-building needs."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The guidance should help not-for-profit entities disclose their impacts on climate change and climate mitigation.",
+        "Primary users of NFP reports are more concerned with the entity’s environmental and societal impacts than with how climate change affects the entity itself, so impact-focused guidance better meets user needs."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The response recommends specific wording that aligns the guidance with a not-for-profit’s objective under its governing law, constitution, and/or equivalent rules or instruments.",
+        "It implies the proposed framing would improve clarity and appropriateness of how the objective is described for climate-related financial disclosures."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response explicitly states that no additional guidance is proposed or considered necessary for not-for-profit entities.",
+        "It indicates the submission does not propose additional, entity-specific guidance related to the objective of preparing climate-related financial disclosures."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The provided submission text contains no explicit answer to the question about additional guidance.",
+        "The response indicates that no substantive response was found in the provided material."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the issue was not addressed.",
+        "No guidance or reasons were provided regarding additional help for explaining the objective of not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive response to the question.",
+        "The text explicitly states that no response was found in the provided submission."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the question was not addressed.",
+        "No guidance, rationale, or views on the usefulness of additional guidance were provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text explicitly states that the question was not addressed.",
+        "No guidance or reasons were provided regarding additional guidance for explaining the objective of not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Guidance should be sector-specific and industry-based for the water sector.",
+        "Should support alignment and consistency across jurisdictions.",
+        "Should leverage existing National Water Initiative indicators and international best practices (e.g., ISSB B39)."
+      ],
+      "key_rationale": [
+        "WSAA indicates additional guidance would be helpful, specifically through sector-specific metrics or guidelines for the water sector.",
+        "Such guidance would improve alignment and consistency across jurisdictions.",
+        "WSAA suggests building on existing National Water Initiative indicators and international best practices (including ISSB B39)."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Recommends practical guidance such as a clear, concise reporting template tailored to not-for-profits with limited funding and resources to improve data collation and compliance efficiency.",
+        "Supports mandating a single, science-based climate scenario aligned with the Paris Agreement to ensure consistency and comparability of scenario analysis across entities.",
+        "Advocates clarifying alignment and interplay between the ASRS and relevant legislative frameworks (NSW and Federal climate legislation) to improve coherence and effectiveness of sustainability reporting."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the question was not addressed.",
+        "No guidance or reasons were provided regarding additional helpful guidance for not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the question was not addressed.",
+        "No guidance or reasoning is provided regarding additional helpful guidance for explaining the objective of not-for-profit climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit answer or guidance regarding additional help for explaining the objective of not-for-profit climate-related financial disclosures.",
+        "Because no substantive content is provided, the organization’s stance cannot be determined."
+      ],
+      "confidence": 0.98
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Use of international guidance as a reference point to improve consistency and understanding of disclosure objectives.",
+        "Support for guidance that summarises and cross-references international sources (e.g., ISSB “getting started” materials) to explain the objective of NFP climate disclosures."
+      ],
+      "organizations": [
+        "Deakin University IR Centre",
+        "Curtin University and Macquarie University (edsr1_curtinunimacquaireuni)"
+      ],
+      "representative_quote": "Deakin University IR Centre supports additional guidance that “summarise[s] and cross‑reference[s] various sources of international guidance (including ISSB ‘getting started’ materials…)” to help explain the objective of a not‑for‑profit entity preparing climate‑related financial disclosures."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Implementation may require engaging consultants for in-depth analysis, potentially on a recurring basis.",
+        "Calls for implementation guidance that supports meaningful, cost-effective reporting for public sector and not-for-profit entities.",
+        "Seeks clarification to reduce complexity around what reporting level should be used (e.g., agency vs whole-of-government).",
+        "Any climate disclosure requirements should be tailored to the local government context to ensure they can be implemented effectively.",
+        "The associated budget could impact council finances and divert resources from other climate risk actions already identified in policies and strategies."
+      ],
+      "organizations": [
+        "Scyne Advisory",
+        "Local Government Association of Queensland (LGAQ)",
+        "City of Ryde_edsr1_cityofryde"
+      ],
+      "representative_quote": "Yes supported. The budget required to engaged consultants to undertake in depth analysis, possibly yearly, would impact Council finances. This budget could be better utilised in the completion or actions identified in Policies and Strategies addressing climate-related risks."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Request for more guidance on how to assess materiality for climate-related risks and opportunities.",
+        "Additional guidance should better clarify how materiality is assessed for not-for-profit (NFP) entities.",
+        "Discrete paragraphs clarifying NFP application are viewed as insufficient, implying a need for more detailed, practical materiality guidance.",
+        "Recommendation to clarify proportionality guidance (e.g., Aus6.1/Aus4.1) to avoid implying exemptions.",
+        "Need clearer expectations on how to present climate-related risks, opportunities, and their associated dollar values."
+      ],
+      "organizations": [
+        "EY",
+        "Australian Institute of Company Directors (AICD)",
+        "Northern Beaches Council"
+      ],
+      "representative_quote": "AICD argues that discrete paragraphs clarifying application to NFPs are insufficient and recommends simplified reporting standards for NFPs (and Group 3 entities) developed through detailed consultation. The submission also calls for more guidance on materiality and on applyi..."
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Suggestion to add NFP-specific appendices and illustrative guidance (analogous to AASB 15’s approach).",
+        "Request for a specific local government amendment to align climate disclosure requirements with the unique nature and objectives of councils.",
+        "Emphasis on tailoring disclosures to the primary users of council information (Office of Local Government).",
+        "User needs research should inform additional guidance to ensure it is fit for purpose for public sector/NFP contexts.",
+        "Recommendation for a dedicated NFP project to assess whether supplemental NFP-specific guidance is needed, limited to issues unique to NFPs."
+      ],
+      "organizations": [
+        "Central Coast Council",
+        "Deakin University IR Centre",
+        "Sustainability Compliance team USYD",
+        "Australian Institute of Company Directors (AICD)",
+        "ACCA_edsr1_acca",
+        "Institute of Public Accountants (IPA)",
+        "City of Newcastle",
+        "EY",
+        "SESIO Research Group (Swinburne)",
+        "HoTARAC",
+        "Local Government Association of Queensland (LGAQ)",
+        "Australasian Council of Auditors-General (ACAG)",
+        "Deloitte",
+        "Scyne Advisory"
+      ],
+      "representative_quote": "ACCA recommends using supplementary implementation guidance to meet the needs of not-for-profit entities rather than modifying the standards. They also call for extensive application guidance and education materials, leveraging ISSB non-mandatory guidance, to support implementation and improve ..."
+    }
+  },
+  "report": "# Question 25: Summary\n\n## Question\nIs there additional guidance that you consider would be helpful in explaining the objective of a not-for-profit entity preparing climate-related financial disclosures? If so, please provide details of that guidance and explain why you think it would be helpful.\n\n## Response Overview\n- Total Responses: 108\n- Classifications Completed: 108\n\n## Position Breakdown\n- **agree**: 17 (15.7%)\n- **disagree**: 7 (6.5%)\n- **no_response**: 79 (73.1%)\n- **qualified_agree**: 4 (3.7%)\n- **qualified_disagree**: 1 (0.9%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: supportive\n- **Organizations**: 2\n- **Key Arguments**:\n  - Use of international guidance as a reference point to improve consistency and understanding of disclosure objectives.\n  - Support for guidance that summarises and cross-references international sources (e.g., ISSB “getting started” materials) to explain the objective of NFP climate disclosures.\n\n> Deakin University IR Centre supports additional guidance that “summarise[s] and cross‑reference[s] various sources of international guidance (including ISSB ‘getting started’ materials…)” to help explain the objective of a not‑for‑profit entity preparing climate‑related financial disclosures.\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 3\n- **Key Arguments**:\n  - Implementation may require engaging consultants for in-depth analysis, potentially on a recurring basis.\n  - Calls for implementation guidance that supports meaningful, cost-effective reporting for public sector and not-for-profit entities.\n  - Seeks clarification to reduce complexity around what reporting level should be used (e.g., agency vs whole-of-government).\n\n> Yes supported. The budget required to engaged consultants to undertake in depth analysis, possibly yearly, would impact Council finances. This budget could be better utilised in the completion or actions identified in Policies and Strategies addressing climate-related risks.\n\n### materiality\n- **Sentiment**: concerned\n- **Organizations**: 3\n- **Key Arguments**:\n  - Request for more guidance on how to assess materiality for climate-related risks and opportunities.\n  - Additional guidance should better clarify how materiality is assessed for not-for-profit (NFP) entities.\n  - Discrete paragraphs clarifying NFP application are viewed as insufficient, implying a need for more detailed, practical materiality guidance.\n\n> AICD argues that discrete paragraphs clarifying application to NFPs are insufficient and recommends simplified reporting standards for NFPs (and Group 3 entities) developed through detailed consultation. The submission also calls for more guidance on materiality and on applyi...\n\n### not_for_profit\n- **Sentiment**: supportive\n- **Organizations**: 14\n- **Key Arguments**:\n  - Suggestion to add NFP-specific appendices and illustrative guidance (analogous to AASB 15’s approach).\n  - Request for a specific local government amendment to align climate disclosure requirements with the unique nature and objectives of councils.\n  - Emphasis on tailoring disclosures to the primary users of council information (Office of Local Government).\n\n> ACCA recommends using supplementary implementation guidance to meet the needs of not-for-profit entities rather than modifying the standards. They also call for extensive application guidance and education materials, leveraging ISSB non-mandatory guidance, to support implementation and improve ...\n\n"
+}

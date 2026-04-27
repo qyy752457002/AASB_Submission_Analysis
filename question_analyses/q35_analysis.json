@@ -1,0 +1,1691 @@
+{
+  "question": {
+    "question_number": "35",
+    "question": "Unless already provided in response to specific matters for comment above, what are the costs and benefits of the proposals, whether quantitative (financial or non-financial) or qualitative? In relation to quantitative financial costs, the AASB is particularly seeking to know the nature(s) and estimated amount(s) of any expected incremental costs of the proposals.",
+    "expected_answer": "General Matter for Comment.",
+    "other_context": "General comment on costs and benefits."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it is unable to accurately respond to the question at this time.",
+        "No costs, benefits, or qualitative/quantitative estimates are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Climate-related financial disclosures would provide a significant opportunity for consistent and coherent reporting of climate-related data for in-scope businesses.",
+        "If consolidated across the economy, the information could help inform broader environmental outcomes.",
+        "Standardised classifications are critical to achieve these objectives."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide transition reliefs",
+        "Adopt phased requirements, including for financed emissions and industry-based metrics",
+        "Align NGER methodologies with the GHG Protocol for Scope 3 reporting",
+        "Provide extensive guidance and education to mitigate skills/capacity and implementation/assurance costs"
+      ],
+      "key_rationale": [
+        "The proposals are expected to deliver qualitative benefits such as greater global consistency, comparability and reliability of climate-related disclosures, reduced investor uncertainty, improved risk assessment and better capital allocation (including lower cost of capital and broader investor base/liquidity).",
+        "ACCA identifies significant compliance and implementation challenges, including jurisdictional deviations from IFRS S2 that narrow scope/omit elements (e.g., financed emissions), potential duplication with NGER methodologies, and substantial skills and capacity gaps that will increase implementation and assurance costs (especially for smaller entities).",
+        "ACCA supports the proposals in principle but recommends mitigation measures (transition relief, phased implementation, alignment with GHG Protocol, and extensive guidance/education) to address the cost and capacity concerns."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "mixed",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Benefits include alignment with ISSB to improve global convergence, comparability and usefulness, plus reduced reporting burden through phasing/initial modifications and greater flexibility for industry classification and voluntary disclosures.",
+        "Costs/burdens are also significant, including added complexity from scope clarifications, increased effort and cost for assurance, restrictions from mandating NGER methodologies/GWP values and ANZSIC classification, onerous financed emissions disaggregation by scope, and operational complexity for climate-linked remuneration calculations.",
+        "No quantitative financial cost estimates are provided, but the response highlights multiple areas where implementation friction and unnecessary cost may arise."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "The design and implementation of the Exposure Draft must be carefully considered to support the stated benefits.",
+        "Any changes to reflect the Australian context should be additive to maximise comparability with other jurisdictions."
+      ],
+      "key_rationale": [
+        "ACSI argues that mandatory climate reporting provides substantial benefits.",
+        "ACSI emphasises that achieving these benefits depends on careful design and implementation of the Exposure Draft.",
+        "ACSI highlights the need to balance Australian-specific adjustments with international comparability."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Alignment with ISSB (IFRS S1 and S2) should be sufficiently close to deliver reduced compliance burden and enhanced investor comparability.",
+        "Materiality-based exemptions for smaller Group 3 entities should be maintained to reduce costs for entities without material climate-related risks and opportunities.",
+        "Relief should allow prior-period data for Scope 3 disclosures when current-period data is unavailable.",
+        "Potential costs/challenges from deviations from ISSB and reliance on NGERS for Scope 1 and 2 should be addressed/mitigated, given NGERS’ limited international emissions coverage and the broader set of entities under mandatory reporting."
+      ],
+      "key_rationale": [
+        "The submission identifies benefits such as reduced compliance burden and improved comparability for investors if the ASRS align closely with ISSB (IFRS S1 and S2), supporting more efficient capital allocation.",
+        "It supports cost-reducing relief measures, including a materiality-based exemption for smaller Group 3 entities and permission to use prior-period data for Scope 3 disclosures when current-period data is unavailable.",
+        "It flags potential costs/challenges from deviations from ISSB and reliance on NGERS for Scope 1 and 2 due to NGERS’ lack of coverage for international emissions and the broader scope of entities subject to mandatory reporting."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the costs and benefits of the proposals or provide any quantitative estimates of incremental costs.",
+        "It only notes that clarifying Table 2 would give medium-sized enterprises greater certainty about applying the draft legislation."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text contains only a dash ('-') and provides no substantive content addressing costs and benefits.",
+        "No qualitative or quantitative costs/benefits, incremental cost estimates, or rationale are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Introduce a materiality criterion allowing estimation of Scope 2 emissions when they are lower than 5% of total emissions to reduce compliance burden."
+      ],
+      "key_rationale": [
+        "Accurate measurement of Scope 2 emissions would significantly increase compliance costs, ultimately borne by consumers, with little benefit.",
+        "Mandatory internal carbon price disclosure could cause competitive harm due to commercial sensitivity, creating governance/operational impacts.",
+        "While supporting disclosure of both market-based and location-based Scope 2 and flexibility in Scope 3 categorisation, the response does not provide quantitative cost estimates and emphasizes the need to reduce compliance burden via a materiality threshold."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Ampol is unable to provide a precise figure because the Exposure Draft and legislation are yet to be finalised",
+        "Initial estimates indicate transition and ongoing compliance costs, implying support is contingent on clarity/finalisation and cost reasonableness"
+      ],
+      "key_rationale": [
+        "The proposals are expected to impose significant compliance costs, including additional data collection/review, investment in systems and processes, and additional resourcing",
+        "There will likely be additional assurance costs and advisory/consulting fees on transition and potentially ongoing",
+        "Ampol provides preliminary cost estimates (transition costs in the low-single digit millions and additional annual compliance costs), but cannot quantify precisely until the Exposure Draft and legislation are finalised"
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide clear, practical accompanying guidance (including on scenario analysis, materiality, and Scope 3 data definitions).",
+        "Include an index table to aid navigation/readability.",
+        "Recommend delayed onset of Scope 3 reporting and assurance.",
+        "Ongoing AASB review and updates to address complexity and implementation challenges."
+      ],
+      "key_rationale": [
+        "The proposals offer benefits such as better alignment with international standards, improved measurement and management of climate risks, and more efficient capital allocation.",
+        "They improve comparability and user understanding (e.g., cross-industry metrics familiar from TCFD/SASB and remuneration disclosures).",
+        "Key costs and challenges are primarily qualitative (reporting burden, interpretive complexity, data/estimation difficulties for Scope 3 and financed emissions), requiring mitigation through guidance, phased implementation, and usability supports."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Industry-based guidance should be considered to avoid reduced quality and comparability of disclosures.",
+        "Financed emissions and Scope 3 should be required (and prior-period Scope 3 data relief should not be used in a way that avoids disclosing significant changes) to preserve transition-risk insight.",
+        "Scope should not remain climate-only; it should be compatible with the ISSB framework to maintain connectivity with financial reporting and regulatory capital.",
+        "The proposals should allow entities to claim compliance with ISSB Standards and avoid additional regulatory burden from early replacement when scope broadens."
+      ],
+      "key_rationale": [
+        "Benefits of alignment with ISSB include reduced information asymmetry, improved consistency/comparability/reliability, enhanced transparency and market discipline, and better connectivity with financial reporting and regulatory capital.",
+        "APRA identifies key costs/risks if the proposals are not sufficiently aligned or if scope is limited (e.g., reduced disclosure quality/comparability, diminished transition-risk insight, weaker connectivity, inability to claim ISSB compliance, and added regulatory burden)."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Supports proportionality (use of reasonable and supportable information without undue cost or effort).",
+        "Supports a phased approach for Group 3 entities to enhance scalability and mitigate burden."
+      ],
+      "key_rationale": [
+        "Proposals would deliver high-quality, consistent, and comparable climate-related disclosures that improve efficient capital allocation and decision-making.",
+        "Close alignment with IFRS S2 would improve market efficiency and competitiveness and reduce regulatory burden by avoiding divergent jurisdictional requirements.",
+        "ASIC supports implementation mechanisms (proportionality and phased approach for Group 3) to mitigate cost and effort/burden."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "A cost/benefit analysis should be completed to assess the proposals’ costs and benefits.",
+        "Consideration should be given to full auditable data, data storage, robust reporting tools, and associated resourcing and process impacts."
+      ],
+      "key_rationale": [
+        "ATCO has not completed a cost/benefit analysis and therefore cannot substantively quantify or balance costs versus benefits.",
+        "ATCO highlights multiple expected incremental cost drivers (data/reporting infrastructure, scenario planning tools and approvals, additional personnel/consulting, increased auditing/assurance and approval processes, and increased stakeholder engagement).",
+        "ATCO indicates annual costs could be material based on the above considerations."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Maintain consistency with the NGER Scheme legislation to avoid undue regulatory burden for entities captured under the NGER Scheme and responsible emitters under the Safeguard Mechanism.",
+        "Ensure the standard includes a well-defined materiality definition and clarity on time horizons to avoid inconsistent application and impacts on investor decision-making.",
+        "Consider interdependencies across supply chain assets to avoid loss of value and stakeholder uncertainty when different entities use different scenario upper limits."
+      ],
+      "key_rationale": [
+        "Supports option three as a preferred presentation approach to future-proof the standards and reduce significant duplication.",
+        "Replacing content with Australian-specific references (e.g., aligning with the NGER Act 2007 and related regulations) would reduce undue cost/effort and regulatory burden while maintaining consistency.",
+        "Allows flexibility and reduces risk of inconsistent application (e.g., permitting use of immediately preceding reporting period data for Scope 3; noting that unclear materiality/time horizons and inconsistent scenario limits could create uncertainty and value loss)."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Benefits are contingent on the AASB addressing implementation challenges."
+      ],
+      "key_rationale": [
+        "The proposals would provide users with information about an entity’s climate risks and opportunities and how the entity is responding.",
+        "Implementation is expected to involve significant (though difficult to quantify) costs, including developing systems, processes and controls, building internal capacity, and engaging experts.",
+        "Additional costs may extend to suppliers, customers and the broader economy (e.g., Scope 3 disclosures), and audit effort is expected to increase due to volume, complexity and materiality of disclosures."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The response identifies multiple qualitative benefits, including reduced overheads in international trade finance, improved regulator capability to combat greenwashing, and clearer information for investor/stakeholder decisions.",
+        "It outlines implementation costs (systems, data collection, staffing, and data/proxy development) but does not provide quantitative estimates, implying costs are acknowledged without challenging the overall direction.",
+        "It highlights efficiency and consistency gains (reduced reconciliation effort, consolidated methodologies, reduced complexity and reporting costs) and reduced legal/extra-territoriality complexity."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Standards should be aligned and proportional to avoid disproportionate burdens, particularly for smaller and less resourced entities."
+      ],
+      "key_rationale": [
+        "AFIA expects significant upfront and ongoing compliance and assurance costs, including expanded data collection, external expert engagement, system modifications, and higher assurance costs as regimes mature.",
+        "AFIA supports climate-related disclosures because they build trust and confidence, improve comparability, support investor decision-making, and assist Australia’s transition to net-zero, but the approach should be proportional and aligned."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Implement cost-mitigating measures including substituted compliance for subsidiaries.",
+        "Defer Scope 3 initially.",
+        "Phase market-based Scope 2.",
+        "Phase limited assurance to two years after mandatory reporting.",
+        "Allow an extra three months to prepare and file climate disclosures."
+      ],
+      "key_rationale": [
+        "AFMA identifies qualitative costs (data infrastructure investment, resourcing for later in-scope SMEs, assurance capacity upscaling, and additional compliance burden—especially Scope 3 data acquisition and third-party dependence), and therefore supports mitigation measures.",
+        "AFMA expects benefits including improved standardisation and comparability, machine-readable data enhancing decision-usefulness, better insights from group-level reporting, and strengthened risk management and market integrity.",
+        "AFMA does not provide quantitative cost estimates, but emphasizes practical implementation steps to manage compliance burden."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "AFPA strongly disagrees with not requiring Scope 3 reporting in the first period.",
+        "It argues that jurisdictions with common Scope 3 reporting (e.g., Europe) take several years to refine from highly estimated calculations to more accurate, useful figures.",
+        "It contends that starting earlier enables businesses to engage with value chain partners sooner and take more meaningful action."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "A later commencement date is needed to improve the quality of reporting given the short lead time to prepare for a July 2024 reporting period.",
+        "Avoid mandating the NGER accounting methodology exclusively to prevent administrative burdens.",
+        "Limit requirements that are potentially superfluous or confusing (e.g., disclosure of non-materiality conclusions) and avoid overlapping standards that reduce comparability.",
+        "Scenario analysis requirements should be limited to companies that use that method rather than being required of all companies.",
+        "The safe harbour for scope 3 and scenario analysis should be longer than three years to be sufficient, and should better support transition planning/forward-looking statements beyond the current scope."
+      ],
+      "key_rationale": [
+        "Supports climate disclosures for transparency and progress, with interoperability and parent-level disclosures improving comparability and reducing compliance risk/burden.",
+        "Digital reporting and allowing multinational companies to use existing international methodologies can improve efficiency and consistency while reducing administrative burden.",
+        "Raises significant implementation costs and challenges, especially around short lead times, exclusive methodology mandates, overlapping standards, burdensome scenario analysis requirements, and insufficient safe harbour duration for scope 3."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "mixed",
+      "strength": "moderate",
+      "conditions": [
+        "Provide practical guidance for the “Reasonable and Supportable Test”, ideally jointly issued by ASIC and the AASB.",
+        "Ensure clarifications and proportionality measures reduce compliance burden (e.g., for NFPs and Group 3 entities).",
+        "Maintain international alignment and avoid unnecessary deviation from ISSB standards to protect Australia’s position in global capital markets."
+      ],
+      "key_rationale": [
+        "The proposals are seen as creating significant compliance and legal risks (e.g., unnecessary deviation from ISSB standards, increased complexity from replacing terms/removing paragraphs, added burden from a third climate scenario, and materiality confusion for Group 3).",
+        "Some benefits are supported through mitigations and design choices that improve proportionality and usability (e.g., clarifications to reduce burden, allowing industry-based metrics initially voluntary, permitting Scope 3 using prior-year data, and using the “Reasonable and Supportable Test” as a proportionality measure).",
+        "The response argues that simplified requirements for NFPs and Group 3 entities better balance costs with user benefits, while full climate disclosures for these groups may have limited user value and risk poor-quality generalized disclosures or non-compliance."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Extend/extend a moratorium to the feedlot sector until deficiencies (lack of expertise, guidance, fit-for-purpose emissions estimation methods, and flexibility for interim reporting) are appropriately rectified.",
+        "Avoid duplication with existing reporting requirements and do not create additional regulatory burden.",
+        "Provide interim arrangements and reporting timeframes with flexibility given limited knowledge and expertise.",
+        "Ensure emissions estimation methods for agricultural sources/land use are fit for purpose and account for the natural carbon cycle."
+      ],
+      "key_rationale": [
+        "CRFD reporting compliance burden is a major concern, especially given scope 3 emissions obligations, short timeframes, and lack of access to requisite expertise in the agricultural/feedlot sector.",
+        "Current NGER scheme legislation does not provide suitable methods for estimating emissions from agricultural sources or land use/land use change/forestry, requiring fit-for-purpose guidance.",
+        "The proposal risks duplication and increased regulatory burden; ALFA supports voluntary, industry-based disclosures linked to existing frameworks (e.g., Australian Beef Sustainability Framework) rather than mandatory detailed disclosure requirements."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Benefits depend on harmonisation with Treasury policy",
+        "Need clear and comparable scenario requirements",
+        "Need collaboration with industry to develop practicable, consistent data collection mechanisms"
+      ],
+      "key_rationale": [
+        "Identifies primarily qualitative incremental costs across the supply chain, including complex data collection/reporting, potential consultant engagement for scenario assessments, and duplication/inconsistent formats without clear standards",
+        "Highlights regulatory and financial burden on small businesses if NGER linkage requires sustainability reporting",
+        "Notes potential benefits (investor insight and demonstrating contribution to national climate targets) but indicates these are contingent on policy harmonisation and practicable, consistent requirements"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Key design changes are adopted to mitigate implementation and assurance costs, including timing, interoperability, group reporting relief, methodology flexibility, broader exemptions, clearer materiality, and extended safe harbour."
+      ],
+      "key_rationale": [
+        "The proposal is seen as beneficial in principle (alignment with ISSB, climate-only scope, comparability, and improved decision-usefulness via GHG intensity metrics).",
+        "However, significant qualitative costs are expected (heavy administrative burden, high assurance costs, potential duplication/conflicting obligations for multinationals, risk of disclosing commercially sensitive/security-related information, and uncertainty in Scope 3 data quality and scenario analysis).",
+        "Meaningful benefits are contingent on design features that reduce compliance burden (full interoperability, parent-level reporting with subsidiary exemptions, flexibility in GHG accounting methods, broader exemptions, and extended safe harbour)."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Any changes to the reporting standard and/or guidance should be provided well before reporting obligations commence.",
+        "The interaction of climate-related reporting with existing regulations (Your Future, Your Super performance test, APRA CPG 229, and ASIC RG 168) should be carefully considered to ensure consistency and efficiency and avoid duplication."
+      ],
+      "key_rationale": [
+        "ART does not provide quantitative cost estimates, but identifies benefits from clarity and sector-specific guidance for superannuation funds.",
+        "ART flags potential costs/inefficiencies arising from overlapping requirements and duplication, emphasizing the need for careful alignment with existing regulatory requirements."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Make Scope 3 voluntary until high-quality data is available to mitigate costs and risks."
+      ],
+      "key_rationale": [
+        "While supporting climate-related financial reporting in principle, ASI warns that for Group 3 SMEs the reporting requirements may be an administrative burden and cost prohibitive.",
+        "Significant compliance and assurance costs are expected due to difficulty obtaining accurate Scope 3, LCA, and EPD data, reliance on third-party estimates, and resulting assurance costs and legal risk.",
+        "Substantial industry and accounting-sector capacity-building costs are anticipated, with skills and resourcing transition described as taking years."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Effective disclosure of portfolio (Scope 3) emissions depends on the availability, standardisation, and quality of emissions data from investee companies.",
+        "Implementation may require customised sector guidance and metrics for asset owners."
+      ],
+      "key_rationale": [
+        "Standardised, internationally aligned requirements would improve transparency, credibility, and comparability of information, supporting better-informed investment decisions and stewardship.",
+        "Alignment with ISSB would promote consistency with global best practice and provide comparable and consistent information.",
+        "Key practical costs/challenges relate to reliance on external entities for climate-related data, particularly for Scope 3 emissions, and the need for tailored sector guidance and metrics."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not address the requested costs and benefits or provide any quantitative or qualitative assessment of incremental costs.",
+        "It only references prior answers and earlier submissions, without restating or elaborating on costs/benefits in this context."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The amendments reduce costs of preparation but significantly reduce the usefulness and comparability of disclosed information for users.",
+        "The proposals increase opportunities for Australian entities to 'greenwash'.",
+        "Reduced international comparability will make it more difficult for assurance practitioners to recruit staff."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "BHP expects that aligning Australia’s climate-related financial disclosure regime with international practice would reduce compliance costs versus meeting multiple fragmented regimes.",
+        "The proposal is expected to benefit information users (particularly global investors) by improving usefulness and reducing processing costs caused by poorly aligned disclosures.",
+        "BHP acknowledges initial implementation costs (systems, governance, assurance, scenario preparation and physical risk disclosures), but frames these as manageable and potentially outweighed by reduced compliance burden from alignment."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Permitting later reporting of Scope 3 emissions should be considered carefully because it would result in Scope 3 being reported later than Scope 1 and Scope 2."
+      ],
+      "key_rationale": [
+        "Qualitative benefits are identified, including improved accessibility, transparency, and comparability through consistent, machine-readable disclosures.",
+        "The proposals are expected to provide more complete information by disclosing both market- and location-based Scope 2 emissions.",
+        "Enhanced usefulness is expected via clearer scenario analysis parameters and improved interoperability through mapping across industry classification frameworks."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Full IFRS alignment would provide globally consistent, comparable, and reliable sustainability disclosures that support investment decision-making.",
+        "Limiting scope (e.g., only climate), omitting industry-specific disclosures, or not requiring the GHG Protocol would reduce comparability and increase the burden and cost on businesses.",
+        "A longer transition period covering all relevant sustainability topics is described as a future-proof approach that would reduce costs and disruption from ongoing regulatory changes."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Phased implementation of assurance requirements to manage the burden of new assurance expectations",
+        "Collaboration with ASIC to advance digital sustainable financial reporting"
+      ],
+      "key_rationale": [
+        "Qualitative benefits are emphasized, including clearer and more efficient reporting, practical applicability for preparers, and usefulness for investors",
+        "The proposals are seen as improving transparency and accountability (including substantiating claims about non-material climate risks) and enhancing global comparability and credibility through alignment with global frameworks",
+        "Alignment with sustainable finance objectives is highlighted, such as disclosure of financed emissions and linking executive compensation to climate metrics"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "A phased approach should be used.",
+        "AASB should develop and make available application guidance to support implementation.",
+        "Implementation should consider resourcing constraints for Group 2 and 3 entities."
+      ],
+      "key_rationale": [
+        "Supports mandatory reporting via a phased approach aligned to ISSB, but notes Group 2 and 3 entities may lack resources to meet ASRS-level disclosure requirements.",
+        "Highlights broader market-wide skills availability concerns in accounting and banking industries that may affect implementation capacity.",
+        "Points to significant cost increases identified in Treasury’s Policy Impact Analysis for the transition to climate-related financial reporting, without providing specific quantitative estimates."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text contains no answer to the question about costs and benefits.",
+        "The document only lists the question without providing any substantive content."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "The submission implies support is contingent on the ISSB carve-out enabling insurers to avoid making meaningless estimates and ensuring data can be gathered to support quantification of Scope 3 emissions."
+      ],
+      "key_rationale": [
+        "No viable way for Australian general insurers to gather data to quantify Scope 3 emissions, and without the carve-out insurers would make guesses/estimations that would be effectively meaningless.",
+        "Alignment benefits: ensuring ED SR1 achieves the Australian Government’s goal to align as far as possible with IFRS S2.",
+        "Promotes consistent and comparable reporting of climate-related financial information."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Need in-depth support and guidance from the Office of Local Government",
+        "Resourcing requirements are not yet known; should assess resourcing after first year and seek efficiencies",
+        "Consider community expectations created by such disclosures",
+        "Scope 3 is not well defined and may require specialist/consultant support"
+      ],
+      "key_rationale": [
+        "Identifies significant incremental burden on financial resources and administrative capacity due to limited budget and staffing constraints, including uncertainty about required expertise and reporting scope (especially Scope 3)",
+        "Supports the benefits of transparency and sharing climate risk to promote shared responsibility and improve best-practice risk and investment planning for extreme weather events"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Costs are not overly onerous due to viable standardisation proposed",
+        "Quantitative cost estimates are not provided and depend on entity size and complexity"
+      ],
+      "key_rationale": [
+        "Acknowledges incremental implementation costs for data gathering and processing, but expects they are manageable given standardisation",
+        "Qualitative benefits include improved risk management, greater investor confidence, and alignment with global standards",
+        "Long-term quantitative benefits are expected through more efficient capital allocation, reduced transition risk, and better climate risk mitigation"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response provides no cost-benefit analysis (quantitative or qualitative).",
+        "It only notes that industry-based disclosures and guidance were omitted as an interim measure and that a new project will assess their suitability for Australia."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "System is ready for phased implementation per the proposed timeline, implying costs are manageable relative to the benefits."
+      ],
+      "key_rationale": [
+        "Qualitative benefits are expected, including improved transparency and comparability for investors and regulators, reduced greenwashing, and enhanced governance and risk management.",
+        "Implementation costs are identified as manageable and largely relate to assurance capacity, developing transition plans and scenario analysis, financed-emissions measurement/reporting, digital reporting capability, and capability-building/training."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Increase the reporting threshold relating to the number of employees so it better reflects the commercial footprint and capacity to generate emissions."
+      ],
+      "key_rationale": [
+        "Supports risk-based and proportionate compliance measures that align public benefit with regulatory costs.",
+        "Supports enhanced climate compliance requirements for clubs with a more substantial commercial footprint.",
+        "Warns that using an employee-count threshold could capture many labour-intensive clubs relative to their footprint, creating disproportionate compliance burdens."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "No explicit conditions stated; however, the submission does not provide quantitative cost estimates and points to other bodies (Treasury, ASIC, APRA) for specific considerations."
+      ],
+      "key_rationale": [
+        "The proposals are expected to support Australia’s reputation as an attractive destination for international capital.",
+        "The proposals are expected to help draw the investment required for Australia’s transition to net zero.",
+        "The submission does not quantify incremental costs, instead indicating that specific cost considerations are addressed in separate submissions by Treasury, ASIC and APRA."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "mixed",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The response identifies multiple benefits, including reduced compliance burden for entities with minimal climate exposure, clearer and more standardised disclosures, streamlined processes through alignment of CO2-e conversion with NGER, improved decision-usefulness via both market- and location-based Scope 2 disclosures and climate-linked executive remuneration disclosures, and recognition of ACCUs as carbon credits.",
+        "It also identifies significant potential costs/burdens, including preparer burden from compiling a detailed index table, capacity ramp-up and incremental implementation/assurance costs for Scope 1–3 reporting, and risks to comparability and credibility if Scope 3 categories depart from GHG Protocol."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Later commencement (1 January 2025) is expected to improve preparedness and disclosure quality, potentially reducing implementation costs."
+      ],
+      "key_rationale": [
+        "Benefits include streamlined reporting and easier implementation through alignment with ISSB, with improved clarity, transparency, comparability, and efficiency from clearer scenario analysis and potential default scenarios.",
+        "Adoption would provide a prepared market and standardised methodologies (Climate Active for Scope 1–3 non-financed emissions and PCAF for financed emissions) already familiar to many members.",
+        "Main challenges/costs relate to increased demands to measure and report financed emissions, develop and disclose scenario analysis across multiple warming pathways, and manage data gaps affecting assurance (though no quantitative cost estimates were provided)."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "The proposals must more clearly define what it means to use all reasonable and supportable information available without undue cost or effort for Scope 3 disclosures and related requirements (e.g., identifying climate-related risks/opportunities and scenario analysis).",
+        "The guidance should clarify whether entities are expected to rely on specific sources (e.g., IPCC reports) and how to determine the relevant body of knowledge to avoid excessive effort/cost."
+      ],
+      "key_rationale": [
+        "The submission argues the proposals do not adequately explain the practical meaning of 'use all reasonable and supportable information available ... without undue cost or effort,' creating uncertainty about expected incremental costs.",
+        "It questions whether compliance would require extensive review of large external materials (e.g., hundreds of pages of IPCC reports), implying potentially significant and unclear cost burdens.",
+        "It raises concerns that comparability may be limited if the underlying body of knowledge (e.g., whether to use IPCC reports or other information) is not clearly defined."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "agree",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response frames the recommendations as directed to achieving benefits such as cost of capital, international competitiveness, and confidence in Australian capital markets.",
+        "It links the proposals to benefits for major international investors, implying expected positive outcomes rather than costs."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Prioritise global consistency and alignment (prefer use of GHG Protocol or permit it without an 'impracticable' hurdle).",
+        "Harmonise by the Clean Energy Regulator to minimise duplication.",
+        "Adopt a tiered/simplified regime for smaller, privately held entities to balance costs with policy objectives."
+      ],
+      "key_rationale": [
+        "Proposed changes to ISSB Standards and additional reporting requirements would impose added cost and effort, especially for large companies seeking international alignment.",
+        "Multiple frameworks and additional Scope 2/Scope 3 requirements would increase reporting burden and complexity (including impracticality of limiting Scope 3 to the immediately preceding period).",
+        "Deloitte recommends alignment/harmonisation and simplification to reduce duplication and better manage data collection challenges."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Quantitative dollar estimates of incremental costs are not provided; cost impacts should be considered/managed.",
+        "Assurance requirements should account for capacity constraints and market concentration (e.g., avoid exacerbating cost pressures).",
+        "Implementation burdens from system upgrades, dual Scope 2 reporting, and dual GWP expectations should be manageable, with clear guidance to reduce greenwashing and improve comparability."
+      ],
+      "key_rationale": [
+        "Mandatory assurance and expanded disclosure are expected to improve credibility, reduce information asymmetry, and enhance reporting quality (including reduced earnings management) and investor confidence.",
+        "Scope 2 market-based emissions and cross-industry climate-linked remuneration disclosures improve decision-usefulness and governance/transparency, while industry-specific guidance and clarified definitions reduce greenwashing and improve comparability.",
+        "Costs are acknowledged as primarily qualitative (compliance/assurance, system and methodology development, training, and reporting complexity), with no quantitative cost estimates provided; potential assurance capacity constraints could increase cost pressures."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "CRFD should be designed with a ‘report/collect once, multiple use’ approach.",
+        "CRFD and NGERS must ultimately be aligned, with measures to make reporting consistent across both as soon as possible.",
+        "Transition planning disclosure should be a mandatory requirement of CRFD.",
+        "Auditors should have a good baseline of knowledge in climate-related matters (without needing to be expert climate advisors)."
+      ],
+      "key_rationale": [
+        "Climate-related disclosure is viewed as an integral tool to help companies and other entities decarbonise their operations.",
+        "Design features are needed to reduce duplication and improve usability, including aligning CRFD with NGERS and adopting a report/collect once approach.",
+        "Mandatory transition planning disclosure is considered the most critical tool for managing transition risks, and auditor baseline knowledge is important for effective assurance."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [
+        "Voluntary disclosures should be expressly permitted.",
+        "Double materiality assessment should be provided for in the Standards.",
+        "Entities should be required to include an index table.",
+        "A blanket exemption for the first three years should not be provided.",
+        "Disclosing climate-related considerations in executive remuneration may increase reporting burden for little benefit (implying caution/qualification).",
+        "Unique serialisation of carbon credits should be required, noting major legislative change would be required."
+      ],
+      "key_rationale": [
+        "Option 3 provides greater specificity and relevance to the Australian context, and could enable additional standards for other environmental impacts (e.g., biodiversity).",
+        "Requiring structured and comparable disclosures (double materiality, index table, Scope 3 categorisation per GHG Protocol, both market- and location-based emissions, specified IFRS S2 disclosures) improves transparency, verification, aggregation/analysis, and decision-usefulness for investors and stakeholders.",
+        "Avoiding early blanket exemptions and requiring current Scope 3 data supports more accurate information and better decision-making, while carbon credit serialisation improves integrity, transparency, and accountability."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not address the question about costs and benefits of the proposals.",
+        "It states that feedback was not provided because the issues are technical and beyond the scope of the EDO’s work."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Adopt the ISSB Standards baseline without Australian-specific departures."
+      ],
+      "key_rationale": [
+        "The ASRS Standards are expected to produce climate-related financial information useful to users.",
+        "The proposals are based on the ISSB Standards baseline, which followed extensive consultation and is grounded in the well-established TCFD framework.",
+        "For the ASRS Standards to be in the best interests of the Australian economy, the AASB should adopt the ISSB baseline without Australian-specific departures."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Consolidated reporting should be permitted to reduce duplication and compliance costs, with reporting boundaries (including for platforms and investment managers) clarified.",
+        "A materiality-based approach should be used, with allowance for estimates and guidance that entities should not face undue cost or effort.",
+        "Assurance requirements should be phased, with initial board sign-off for entities other than those with material emissions."
+      ],
+      "key_rationale": [
+        "Qualitative costs are identified, including potential duplication across group entities, significant effort to obtain Scope 3 data, and near-term assurance burdens due to current capability constraints.",
+        "The proposal is expected to deliver qualitative benefits such as clearer reporting, reduced duplication/compliance costs (if consolidated reporting is allowed), improved relevance and reliability via materiality and estimates/undue cost guidance, and enhanced decision-usefulness through resilience assessments and transparency on carbon credits.",
+        "Greater consistency and comparability over time is anticipated through industry-specific guidance aligned with maturing IFRS S2 industry-based metrics for the Australian context."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Keep a detailed index; ensure the process is not too onerous."
+      ],
+      "key_rationale": [
+        "Benefits from integrating teams via committees and working groups to develop understanding of sustainability impacts, risks and opportunities.",
+        "The impact materiality approach, paired with identification of sustainability-related risks and opportunities, provides a holistic view of factors that could reasonably affect cash flow, access to finance, or cost of capital.",
+        "A bottom-up scientific impact and risk methodology supports a practical form of double materiality."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide clearer guidance on appropriate scenario sources",
+        "Address implementation challenges and reduce risk of misreporting for the land sector",
+        "Avoid inappropriate reference to NGER for the land sector and ensure removals are included in core disclosures",
+        "Provide clear treatment of certified GHG reduction units (ACCUs)"
+      ],
+      "key_rationale": [
+        "The response identifies benefits from supporting industry-specific approaches and using two scenarios including the most ambitious global temperature goal, but calls for clearer scenario-source guidance",
+        "It highlights significant costs/risks including implementation challenges, potential misreporting for the land sector due to reliance on contested GHG Protocol approaches, and increased compliance/assurance complexity",
+        "It notes specific disclosure and unit-treatment gaps (omission of removals from core disclosures and lack of clear ACCU treatment) that need to be resolved"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Limit scenario analysis to two scenarios.",
+        "Provide model guidance.",
+        "Allow flexibility to use NGER or GHG Protocol methodologies.",
+        "Remove NF3 from the ASRS 2 definition.",
+        "Adopt reduced or voluntary reporting for not-for-profits and smaller entities.",
+        "Avoid continued departures of ASRS from IFRS S1/S2 to reduce costly future updates."
+      ],
+      "key_rationale": [
+        "While alignment with IFRS S1/S2 would improve comparability and interoperability, the proposal is expected to impose significant compliance and implementation burdens (e.g., scenario analysis, upskilling, assurance and disaggregation duplication risks).",
+        "Costs are likely to be particularly high for not-for-profits and smaller entities, including likely costly and limited-value disclosures related to cash flows, access to finance, and cost of capital.",
+        "Operational and reporting mismatches (e.g., NGER vs financial reporting dates) and impractical/commercially sensitive remuneration disclosures may increase error risk and reduce usefulness of outputs."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Revert the basis of measurement of greenhouse gas emissions to the requirements of IFRS S2 (GHG Protocol Corporate Standards) for alignment with other jurisdictions.",
+        "Option 2 should allow [DRAFT] ASRS 1 to be more efficiently revised in future to encompass broader sustainability-related risks and opportunities."
+      ],
+      "key_rationale": [
+        "The proposals are expected to significantly increase Australian compliance costs due to redesigning industry-based disclosures, duplicative carbon emissions record-keeping, and the need for Australian-specific tools/software developed at preparers’ own cost.",
+        "Implementation and resourcing impacts are expected, including reduced availability of professionals and increased burden on preparers due to limited high-quality physical risk data for many Australian locations.",
+        "Greater international alignment is preferred by using IFRS S2/GRG Protocol Corporate Standards for greenhouse gas measurement, supporting relevance in international capital markets."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Market-based Scope 2 disclosure improves decision-usefulness by providing more accurate electricity-related emissions information for investors",
+        "Requiring Scope 3 categories per the GHG Protocol would enhance comparability of emissions reporting across entities",
+        "Earlier market-based Scope 2 disclosure supports policy and market outcomes by helping meet renewable targets, increasing/bringing forward demand for renewable electricity, and facilitating the transition to net zero"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "mixed",
+      "strength": "moderate",
+      "conditions": [
+        "Avoid ambiguity in boundary choice (operational vs financial) to prevent double counting or gaps in Scope 1 reporting, particularly for jointly owned facilities.",
+        "Recognise that using financial control may increase reporting burden where AASB and NGER Scope 1 and 2 boundaries differ."
+      ],
+      "key_rationale": [
+        "Operational control is expected to reduce reporting burden and improve data quality because operators are best placed to determine inventories.",
+        "Financial control better aligns with general purpose financial reporting and can improve communication of climate risk to investors, but may increase reporting burden if boundaries differ from NGER.",
+        "Product-specific emissions intensities (or disaggregated absolute emissions by product plus quantities) would streamline Scope 3 determination and reduce purchaser and auditing burden, while improving accuracy and relevance; however, short-term Scope 3 rigour may be lower with a 12-month reporting lag."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not provide any costs/benefits analysis; it only refers the reader to an earlier response (to question 33).",
+        "No incremental financial or non-financial costs or qualitative benefits are stated in the provided text."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response states: \"We have no further comments to add,\" providing no assessment of costs or benefits.",
+        "No quantitative or qualitative costs/benefits, incremental costs, or rationale are provided."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Combining relevant IFRS S1 content into an Australian equivalent of IFRS S2 would make reporting easier for issuers and reduce the chance of omissions.",
+        "The proposals improve decision-usefulness and transparency (e.g., explanations for entities without material climate risks, required Scope 2/Scope 3 methodologies, and disclosure of climate-linked executive remuneration), making the market more attractive to international investors.",
+        "While an index table would increase compliance costs, Impax considers it essential and not significantly onerous if climate risks are effectively managed."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Adopt proportional requirements for smaller large entities (Group 3) to avoid disproportionate compliance burden.",
+        "Provide significant guidance to improve scalability and reduce implementation costs.",
+        "Ensure certain detailed requirements (e.g., scenario analysis, Scope 3 measurement/reporting, detailed index tables) do not impose costs that outweigh benefits for some entities without relief and guidance."
+      ],
+      "key_rationale": [
+        "IPA acknowledges benefits such as alignment with Australian frameworks/legislation and reduced burden through use of NGER Scheme methodologies, plus relief/practical expedients and flexibility for recognised methodologies and voluntary disclosures.",
+        "IPA raises cost concerns that full compliance may be disproportionately onerous for smaller large entities due to limited resources, capacity, and expertise, and that some requirements may create costs exceeding benefits without relief and guidance.",
+        "IPA recommends proportional requirements and significant guidance to improve scalability and reduce implementation costs; no quantitative cost estimates are provided."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Mandatory climate-related financial disclosures will increase initial regulatory compliance costs for preparers.",
+        "These initial costs are outweighed by long-term benefits, including improved informed decision-making.",
+        "The benefits include mitigation of future climate impacts and reduced societal and economic damages from climate change."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposal imposes opportunity costs by diverting time and effort of productive individuals to less beneficial activities, increasing 'red/green tape'.",
+        "Mandatory reporting creates substantial burdens on SMEs, diverting capital, time, and resources away from productive use and potentially leading to consolidation and reduced competition.",
+        "The compliance costs and incentives disproportionately benefit larger corporate entities and professional services, while investors/customers would be better served by focusing resources on day-to-day business rather than additional reporting."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide flexibility for entities to choose between GHG Protocol and NGER methodologies to mitigate dual-reporting costs.",
+        "Provide flexibility in reporting location to reduce duplication and compliance costs and to facilitate connected information."
+      ],
+      "key_rationale": [
+        "Potential incremental costs include higher reporting and assurance costs due to dual measurement/reporting when using NGER instead of the internationally recognised GHG Protocol, especially for entities with overseas operations.",
+        "Implementation requires industry investment in people, processes and training to build capacity for reasonable assurance of climate disclosures by 1 July 2027.",
+        "Benefits include global alignment and comparability (via an ISSB baseline), improved user understanding through connected information, and enhanced access to global capital markets."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Costs should not be excessive for public sector entities managing many assets and providing diverse services.",
+        "Councils face resourcing constraints; proposals should account for funding and capacity limitations.",
+        "Councils should not be required to undertake exhaustive information searches; use available information without undue cost or effort.",
+        "Provide funding, capacity building, training, advice, templates and guidance to support implementation."
+      ],
+      "key_rationale": [
+        "LGAQ argues the cost burden would be high for councils due to resourcing constraints, diverse services, depreciation and ongoing operating deficits, and the need to match expenses with revenue.",
+        "LGAQ emphasises the critical need for funding and implementation support (capacity building, training, advice, templates and guidance) and that information gathering should not be overly burdensome.",
+        "LGAQ notes benefits in terms of transparency and accountability to support government emission reduction targets, though it does not provide quantitative cost estimates."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Balance costs with benefits",
+        "Provide technical assistance and guidance to support compliance if changes become mandatory",
+        "Consider that the proposed timeline is not adequate (implying need for a more workable implementation timeframe)"
+      ],
+      "key_rationale": [
+        "LGNSW supports in principle transparent and comprehensive climate risk reporting and alignment with TCFD, but highlights significant administrative and resourcing burdens on councils.",
+        "Financial constraints and limited capacity (especially for smaller councils) may make compliance costly, including high disclosure preparation costs and need for additional technical expertise.",
+        "The proposed timeline is not adequate, implying further implementation costs; LGNSW requests support (technical assistance/guidance) if mandatory changes proceed."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports the proposed index table and cross-industry metric disclosures as useful for users and not overly burdensome.",
+        "Endorses supply-chain approaches to assessing and disclosing risk as essential for informed investors.",
+        "Supports aligning with the IFRS S2 baseline, noting benefits outweigh potential unintended consequences, particularly for workforce-focused concerns about executive remuneration and potential greenwashing."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Allow sufficient lead time (a 1 July 2024 start is too soon) for education/upskilling and for entities to compile and assess data.",
+        "Avoid additional and potentially duplicative reporting obligations for companies already reporting under internationally recognised standards (e.g., enable comparable filing in other markets).",
+        "Use a tiered rollout of Scope 3 to manage complexity and implementation costs."
+      ],
+      "key_rationale": [
+        "The proposals are expected to deliver benefits such as enhanced comparability, better-informed investor decisions, innovation, faster/wider adoption, and conservation of company resources.",
+        "They should improve clarity, accuracy, and reliability of emissions data through principles-based, industry-segmented disclosures and mandated GHGP categories, with digital filing of assured reports supporting transparency and public trust.",
+        "Key costs/burdens are primarily implementation-related and qualitative: insufficient time for meaningful compliance, need for education/upskilling and data compilation, risk of duplicative obligations, and complexity—mitigated via tiered Scope 3 rollout."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Treasury/AASB should undertake an impact assessment to identify and manage incremental costs arising from international misalignment and overlapping regulatory requirements."
+      ],
+      "key_rationale": [
+        "Benefits include improved transparency and comparability via ISSB alignment, reduced duplication and better data quality through use of NGERS, and streamlined reporting under Option 3.",
+        "The proposals are seen as feasible and decision-useful, including relief for Scope 3 reporting via prior-period data and clearer carbon credit definitions to reduce uncertainty.",
+        "Key concerns relate to potentially significant resourcing and assurance burdens for Scope 3 data (including supplier engagement), added complexity from jurisdictional misalignment, and possible prescriptive-burden elements (e.g., mandated tables or remuneration-linked disclosure comparability)."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Limit initial assurance/audits of CRFDs to large private and ASX-listed companies, then gradually broaden the scope."
+      ],
+      "key_rationale": [
+        "Enhanced disclosure standards improve transparency around climate-related financial risks and their management, supporting market use of information to improve climate resilience of the financial system and broader economy.",
+        "Implementation costs exist (e.g., higher auditor fees, assurance costs and specialist skills shortages; significant investment by superannuation entities for financed emissions reporting), but some requirements (e.g., a detailed index to locate disclosures) would not be unduly onerous and would improve usability and comparability.",
+        "Opportunities to clarify and specify reporting requirements would enhance decision-usefulness (comparability, relevance, reliability) and transparency/accountability."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Qualitative benefits from standardized, internationally aligned and mandatory disclosures (IFRS S1/S2; Scope 1–3) that improve consistency, comparability and decision usefulness.",
+        "Enhanced investor understanding through more granular Scope 3 category disclosure and mandatory TCFD cross-industry and industry-specific metrics for assessing physical/transition risks and climate-related opportunities.",
+        "Improved comparability and analysis via alignment with the GHG Protocol and PCAF (including financed emissions), while noting coordination needs for regulatory alignment (e.g., NGER Scheme updates) without quantifying costs."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Benefits are expected to be realized particularly once reporting matures and becomes widespread."
+      ],
+      "key_rationale": [
+        "Mandatory sustainability reporting will impose significant incremental costs (internal/external resources, system changes for data collation and reporting, and increased assurance), likely growing over time due to expanding requirements and skills shortages.",
+        "Despite these costs, NAB expects worthwhile benefits from mandatory sustainability reporting, including improved accessibility to information for decision-making and better management of climate mitigation and resilience.",
+        "Improved access to good quality data to assist with calculating bottom-up financed emissions."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Supports relief measures (e.g., allowing use of prior-period Scope 3 data).",
+        "Recommends practical guidance and protections to minimise unintended costs to supply chains.",
+        "Recommends alignment to avoid duplication (e.g., consistent use of GWP values with NGER)."
+      ],
+      "key_rationale": [
+        "Provides quantified estimates of incremental costs (transitional and ongoing) and highlights that costs may be significant for entities, especially initial transition and annual compliance.",
+        "Notes benefits including standardisation of CRFI and provision of high-quality, verifiable, transparent and more comparable information to investors, supporting improved capital allocation.",
+        "Supports measures to reduce burden and avoid duplication, while seeking guidance/protections to prevent unintended impacts on supply chains."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Identifies costs as increased reporting burden arising from inconsistent implementation of the ISSB baseline across jurisdictions, which would reduce consistency of information for users.",
+        "Highlights benefits including alignment with the ISSB global baseline to improve comparability and decision-usefulness.",
+        "Supports the inclusion of industry-specific disclosures (via SASB references) and adherence to GHG Protocol Scope 3 categories and financed emissions requirements."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Identifies implementation-related costs (time and funding for external resources, access to databases, specialist advice, and training needs) but does not quantify them.",
+        "Notes a benefit from the proposal in enabling time to review prior financial statements to understand how groups report climate-related risks and opportunities."
+      ],
+      "confidence": 0.66
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Entities should not be expected to disclose cross-industry metrics where not practicable or where costs exceed benefits, supported by practical expedients and allowances for not-for-profit entities.",
+        "Consider a size threshold below which entities are not required to provide the proposed cross-industry metrics.",
+        "A longer phase-in period for reporting Scope 3 emissions for not-for-profit (including public sector) entities should be considered."
+      ],
+      "key_rationale": [
+        "Practical expedients and allowances (including for not-for-profit entities) should mitigate costs and ensure disclosures are only required where practicable and beneficial.",
+        "Using the GHG Protocol as a reference of last resort and aligning with existing NGER Act reporting reduces regulatory burden for entities already reporting.",
+        "Scope 3 disclosure requirements should be calibrated via a cost-benefit analysis, with a recommended longer phase-in period for not-for-profit entities."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Origin indicates there will be significant costs to set up processes to support the Standards, including additional headcount and management time.",
+        "The response highlights ongoing costs such as external advice (accounting and legal) and continued assurance and legal advice."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not provide a response to the general matter for comment.",
+        "No costs, benefits, or incremental cost estimates are provided in the response text."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that costs and benefits are not addressed.",
+        "No qualitative or quantitative cost/benefit information is provided in relation to the proposals."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Identifies qualitative costs from non-standardised wording and inefficiencies in joint audit/assurance engagements, including training and process adaptation for global firms.",
+        "Argues that the proposals’ benefits include improved interoperability and reduced costs through closer alignment with IFRS S1/S2 and reliance on ISSB/SASB industry categorisation, which capital markets value when disclosures are assured.",
+        "Suggests potential capital market impacts from idiosyncratic deviations (e.g., reduced analyst coverage, increased information asymmetry, adverse effects on listings and cost of capital)."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide flexibility (e.g., phased Scope 3, relief to use prior-period data).",
+        "Issue clear guidance to help manage costs while preserving benefits.",
+        "Address timing and preparedness concerns (adequate time for implementation).",
+        "Avoid or mitigate potentially onerous requirements (e.g., detailed index tables) and reduce complexity where possible."
+      ],
+      "key_rationale": [
+        "Qualitative benefits are substantial, including enhanced transparency and accountability, international alignment/interoperability with ISSB, improved comparability, and support for climate risk management and decarbonisation.",
+        "Costs and burdens are significant for many organisations, including change management, limited preparedness time, complex and resource-intensive Scope 3 data collection, scenario analysis development, legal/governance overhead, and assurance readiness challenges.",
+        "PCA recommends design features (flexibility and clear guidance) to manage implementation costs and feasibility while retaining the intended benefits."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "agree",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not provide specific incremental cost estimates, but indicates that costs vary by entity circumstances.",
+        "It supports the view that the proposals’ long-term benefits include an internationally aligned sustainability reporting ecosystem in Australia.",
+        "It states that such benefits would ultimately benefit Australian entities and capital market users."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The organization explicitly stated 'No comment' and provided no analysis of costs or benefits.",
+        "No quantitative or qualitative cost/benefit information was provided in response to the question."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Benefits must convincingly outweigh the costs.",
+        "Further work is needed to quantify expected compliance costs.",
+        "Pathways to minimise compliance costs should be identified.",
+        "A land sector-specific consultation is needed."
+      ],
+      "key_rationale": [
+        "The proposals would impose significant qualitative costs on producers, including accessing expertise for accurate on-farm emissions accounting and substantial compliance burdens for Scope 3 data capture and transfer across a fragmented supply chain.",
+        "Measuring GHG emissions and carbon sequestration on-farm is difficult and expensive due to immature and varied tools and highly variable production conditions, with potential additional assurance costs and challenges.",
+        "No quantitative cost estimates are provided; RMAC calls for further quantification and cost-minimisation pathways, implying concerns about the proposals’ cost-benefit balance."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "RIAA recommends close alignment with ISSB (with additive Australian context where needed) to minimise incremental costs and maximise benefits.",
+        "Provide pragmatic relief for Scope 3 timing when data are unreasonable or unsupportable to reduce immediate burden."
+      ],
+      "key_rationale": [
+        "The proposals are expected to deliver benefits such as improved consistency and comparability, more decision-useful information (including market-based Scope 2, executive remuneration linkages, and robust scenario analysis), and better capital allocation/competitiveness through globally aligned standards.",
+        "RIAA identifies key costs/risks as additional compliance and reconciliation burden from departures from global frameworks, potential duplication for multi-jurisdiction reporters, and the risk of asymmetrical or unusable information if industry practice becomes uneven—especially for financed emissions.",
+        "RIAA supports pragmatic measures (e.g., Scope 3 timing relief) and close ISSB alignment to reduce incremental costs while retaining the benefits."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Further cost-benefit analysis specific to the public sector and not-for-profit context",
+        "Provide implementation guidance, exemptions, tailoring, and transition relief (including incremental implementation) to improve the cost-benefit balance"
+      ],
+      "key_rationale": [
+        "Supports the creation of a foundation for transparency and accountability in sustainability reporting and alignment with community expectations, which can enhance resilience and decision-usefulness if tailored",
+        "Anticipates high incremental costs for public sector and not-for-profit entities, especially for whole-of-value-chain reporting, where costs may outweigh benefits and reduce funding for community-facing programs",
+        "Highlights significant implementation burdens including capability building, staff education, data collection and consolidation across diverse entities/assets, bridging jurisdictional guidance gaps, and assurance-related upskilling"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "The determination of requisite disclosures in the ASRSs should be informed by the capabilities and opportunities presented by established and emerging digital technologies, regardless of whether they are currently being utilised."
+      ],
+      "key_rationale": [
+        "Ignoring expanded use of digital and data technology (including current and proposed AI developments) would distort any assessment of the costs and benefits of the proposal.",
+        "Compliance and disclosure costs will be significantly affected by adopting digital technologies for collecting, aggregating, analysing and visualising climate-related information; initial investment is expected but long-run compliance costs may reduce.",
+        "Survey evidence suggests many Australian entities currently have limited or no use of key established and emerging digital technologies for sustainability reporting, indicating substantial potential to adopt them if disclosures are designed with these capabilities in mind."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text states 'Not provided' and does not address the question about costs and benefits.",
+        "No qualitative or quantitative costs/benefits, incremental costs, or related rationale are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "mixed",
+      "strength": "moderate",
+      "conditions": [
+        "Provide regulatory guidance or a safe harbour to mitigate legal liability and risks associated with complex Scope 3 reporting",
+        "Allow longer transition periods for smaller capitalization companies",
+        "Avoid forcing rapid changes from SASB/TCFD to ISSB that create undue burden"
+      ],
+      "key_rationale": [
+        "Benefits: sustainability (including climate) disclosures improve quantification of risks and opportunities and strengthen analysis of management’s risk management and strategy; timely Scope 1–2 reporting supports investment decision-making; better Scope 3 disclosure would close portfolio-level information gaps; alignment with ISSB improves comparability and usefulness across jurisdictions.",
+        "Costs/challenges: rapid mandatory shifts from SASB/TCFD to ISSB may impose undue burden; multinational firms face increased compliance burdens from overlapping jurisdictional requirements; Scope 3 reporting is complex and costly due to evolving estimation methods, data sourcing, system development, and legal liability concerns."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission excerpt contains no substantive content addressing costs and benefits.",
+        "The response indicates that no response was found and that Telstra's table of comments is not included."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Delay commencement by 12 months to reduce preparation burdens for covered businesses, supply chains and advisory services.",
+        "Extend light enforcement to address challenges and compliance risks in Scope 3 reporting and forward-looking disclosures (transition plans).",
+        "Include an explicit security exception to mitigate security risks from disclosure of sensitive facility/location information.",
+        "Address complexity and potential unusability of Aus6.2 to avoid excessive reporting effort for non-material outcomes."
+      ],
+      "key_rationale": [
+        "The proposals offer benefits including international consistency and interoperability (US/EU), cross-industry metrics for comparability, and flexibility through recognised GHG methodologies.",
+        "Key costs/risks include significant preparation burdens, difficulties and compliance risks in Scope 3 and transition plan disclosures, potential security risks from sensitive location/facility disclosure, and complexity that may make Aus6.2 impractical for non-material outcomes."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Support for cost-mitigating measures such as relief to use prior-year Scope 3 data",
+        "Optionality to use NGER methodologies and AR5 GWP values for NGER reporters",
+        "Provision of guidance to clarify expectations for industry-specific practices"
+      ],
+      "key_rationale": [
+        "Qualitative benefits include improved transparency, consistency, and comparability, leading to more decision-useful information for investors and beneficiaries",
+        "The proposals are expected to enhance risk management, portfolio oversight, and support capital allocation and financial stability, with international interoperability reducing duplication",
+        "Acknowledges implementation costs (measurement/reporting, scenario analysis, harmonising methodologies, and assurance under tight timelines) but indicates mitigations to reduce these costs"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "qualified_agree",
+      "strength": "weak",
+      "conditions": [
+        "Financial model is not provided/unknown; assessment is based on clients' views rather than quantified costs."
+      ],
+      "key_rationale": [
+        "Many clients are already undertaking the activity, suggesting it is feasible and accepted in practice.",
+        "Although the financial model is not known, clients generally consider it a necessary and worthwhile activity."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposals would not produce useful, decision-useful information for superannuation members while imposing significant cost and compliance burden.",
+        "Major cost drivers include complex scenario analysis across very large, dynamic portfolios, costly and difficult-to-implement assurance requirements, and extensive data/methodology challenges for financed emissions (especially Scope 3) relying on lagged third-party data.",
+        "Overall burden on members’ fees and preparers’ resources would be high relative to the incremental benefits of the disclosures as framed."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Align with ISSB to reduce cross-border burden",
+        "Ensure scope and measurement approaches do not create future cost/disruption if expanded later",
+        "Use GHG Protocol-based measurement (or reconciliation) to improve international comparability",
+        "Include industry-specific requirements and financed emissions disclosure to improve decision-usefulness"
+      ],
+      "key_rationale": [
+        "UPP welcomes moving quickly to implement sustainability reporting and enhanced climate-related disclosure, but flags downsides from divergence from ISSB and limiting ASRS 1 to climate",
+        "Relying only on NGER (without GHG Protocol) and lacking industry-specific/financed emissions requirements would reduce consistency, comparability, and usefulness for investors",
+        "UPP argues that aligning with ISSB, using GHG Protocol-based measurement (or reconciliation), and requiring industry-specific and financed emissions disclosure would improve investor decision-usefulness"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Costs are likely to be significant for small Australian entities, and the estimated amounts are difficult to quantify uniformly due to differences in operational scale and sector needs/capabilities."
+      ],
+      "key_rationale": [
+        "The response highlights likely significant initial quantitative financial costs for small entities (e.g., systems development/enhancement, staff training, external consultants/auditors).",
+        "It also notes ongoing costs for regular data collection, analysis, and report generation, which may be a significant operational expense affecting financial sustainability.",
+        "It supports the concern with academic literature suggesting small firms face disproportionate regulatory disclosure costs relative to their size."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Regulatory compliance burdens should be addressed, particularly for SMEs and not-for-profits.",
+        "Data privacy concerns and data quality/record-keeping issues should be managed to avoid undermining reporting.",
+        "Implementation should consider measures (e.g., AI automation, education and training) to reduce compliance costs."
+      ],
+      "key_rationale": [
+        "The response identifies significant incremental costs and risks, including disproportionate compliance burdens on SMEs and not-for-profits, resource/capability constraints, data privacy concerns, and risks of exclusion from supply chains if Scope 3/cross-industry disclosures cannot be provided.",
+        "It cites an estimated regulatory cost range for established entities of $700,000 to $1.5 million per entity.",
+        "While benefits are not quantified, the submission suggests that sustainability reporting is a responsibility and that AI automation plus education/training could materially reduce compliance costs and support emissions reduction goals."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "WSAA does not provide quantitative cost estimates but highlights potential costs/risks; implicit condition that guidance/metrics be fit-for-purpose to avoid inefficiencies, duplication, and excessive effort to develop entity-specific metrics.",
+        "Benefits depend on alignment/integration with existing sector frameworks (e.g., Bureau of Meteorology/National Water Initiative) and on providing sector-specific metrics/guidelines."
+      ],
+      "key_rationale": [
+        "Supports the proposals’ potential benefits: consistency and certainty in reporting requirements, improved comparability through sector-specific metrics, and better management of climate risks and transition to net zero.",
+        "Identifies key potential costs/risks if guidance/metrics are not provided: inefficiencies and inconsistencies, duplication of reporting across frameworks, and added effort to interpret/develop entity-specific metrics (including emerging areas like Scope 3 and flooded land).",
+        "Proposes mitigation via developing fit-for-purpose water sector metrics/guidelines and emphasises alignment with existing sector data frameworks to reduce duplication and strengthen integration."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Recognise resource limitations for local government and NFP entities",
+        "Use a clear and concise reporting template to support efficient compliance"
+      ],
+      "key_rationale": [
+        "Mandatory Scope 3 emissions reporting would provide a comprehensive understanding of upstream and downstream impacts, identify emission hotspots, and support prioritised emissions reduction strategies",
+        "A single, science-based climate scenario aligned with the Paris Agreement would create a robust and comparable baseline for all reporting entities",
+        "Clarifying legislative alignment and embedding climate targets into executive remuneration would improve coherence and long-term commitment"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Increase standardisation of scenarios (including specifying a 1.5°C-aligned scenario and one upper-temperature scenario) to improve comparability.",
+        "Align emissions reporting with NGER to provide a single external source of truth and reduce costs/complexity.",
+        "Include a pro-forma reporting template for financed emissions to streamline reporting and improve consistency and comparability."
+      ],
+      "key_rationale": [
+        "Westpac identifies significant implementation costs and complexity (e.g., calculating emissions, disaggregating financed emissions by facility/asset class, and ambiguity around funded vs undrawn commitments).",
+        "Data availability and quality issues exist for choice-based superannuation platforms (bureau-based financed emissions data is early-stage, patchy, inconsistent, and lagged).",
+        "Westpac suggests specific changes that could reduce costs and improve usefulness (scenario standardisation, aligning reporting with NGER, and providing a pro-forma template), though it does not provide quantitative cost estimates."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Reduce prescriptiveness of certain SASB metrics that would require significant resource investment to report and is inconsistent with IFRS S2’s approach.",
+        "Avoid additional regulatory burden from a detailed index table of climate-related disclosures that outweighs benefits.",
+        "Reconsider prescriptive scenario requirements (including mandating a 1.5°C scenario) to prevent unnecessary costs and effort, including auditor agreement.",
+        "Adjust climate-related remuneration disclosure requirements to avoid added complexity, fragmentation of existing reporting, and potential skewed outcomes from share-based payment accounting."
+      ],
+      "key_rationale": [
+        "Whitehaven argues that several proposed disclosure requirements are overly prescriptive and would impose significant incremental reporting and assurance costs that outweigh benefits.",
+        "It supports elements that improve alignment with ISSB IFRS S1 and S2, enhancing comparability and consistency for capital market participants across jurisdictions.",
+        "It highlights specific cost-reducing/benefit-enhancing design choices (e.g., aligning CO2e conversion with the NGER Scheme, allowing prior-period data for Scope 3, and using all 15 Scope 3 categories for methodological consistency)."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should provide support to reporting entities, including clarity and guidance on implementation and methodology.",
+        "AASB should flag pending changes or likely inclusions to future standards where possible."
+      ],
+      "key_rationale": [
+        "Compliance will require increased resources, including additional data access from investee companies and investment in internal systems and/or data providers.",
+        "There will be additional investment to produce aggregated information and reports to clients, including supporting clients’ financed emissions reporting.",
+        "Guidance and clarity from the AASB on implementation and methodology would help reporting entities manage these costs."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Reporting for the market (companies and funds) must be fit for purpose to achieve improved data quality and international comparability.",
+        "Clarify ambiguity regarding 'Asset Owners' and ensure the location/availability of MIS disclosures so information remains useful and comparable."
+      ],
+      "key_rationale": [
+        "Standardising sustainability-related financial disclosures should improve data quality and support internationally comparable reporting.",
+        "The benefits will be undermined if reporting is not fit for purpose and if ambiguity about 'Asset Owners' and the availability of MIS disclosures reduces usefulness and comparability.",
+        "Unclear disclosure requirements may hamper the market’s ability to develop the skills, resources, and capabilities needed for climate disclosures."
+      ],
+      "confidence": 0.78
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Lack of interoperability between government requirements and AASB standards may increase compliance effort and duplication.",
+        "Concerns are raised about confusion internationally arising from non-standardised wording, affecting analysts and assurance/audit processes.",
+        "Support for mandatory reporting aligned with ISSB/IFRS to achieve globally consistent, comparable, and reliable disclosures.",
+        "Alignment would support more efficient capital allocation and reduce investor uncertainty.",
+        "Others caution that inconsistent implementation of the ISSB baseline across jurisdictions would undermine consistency for users."
+      ],
+      "organizations": [
+        "Norges Bank Investment Management (NBIM)",
+        "Scyne Advisory",
+        "BHP_edsr1_bhp",
+        "ACCA",
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)",
+        "Green Power",
+        "The Adamantem Group",
+        "The Australian Industry Group (AI)",
+        "Zenith Investment Partners",
+        "Customer Owned Banking Association (COBA)",
+        "KPMG",
+        "MSCI ESG Research LLC",
+        "Deloitte",
+        "Bloomberg_edsr1_bloomberg",
+        "Whitehaven Coal",
+        "BCI_edsr1_bci",
+        "AALC",
+        "AIIA",
+        "AICD",
+        "BCSDA_edsr1_bcsda",
+        "ABA",
+        "Department of Accounting and Corporate Governance at Macquarie University",
+        "Greenbase Pty Ltd",
+        "University Pension Plan (UPP)",
+        "ACSI",
+        "CBA_edsr1_cba",
+        "EY",
+        "Thinkstep ANZ",
+        "ABS",
+        "Curtin University and Macquarie University",
+        "Impax Asset Management"
+      ],
+      "representative_quote": "AALC: “Benefits identified include: (i) close alignment with ISSB to enhance global convergence, comparability and usefulness for users; (ii) reduced reporting burden from initial AASB modifications and phasing of more challenging disclosures (e.g., market-based Scope 2 and use of prior-period data for Sco...”"
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Some submissions note the need for careful design and implementation to manage complexity and avoid unintended burdens.",
+        "Submissions frequently note that incremental costs are not quantified, but implementation requires development of systems, processes, and governance mechanisms.",
+        "Short lead times and complexity (e.g., scenario analysis, measurement, assurance) increase administrative and resourcing burdens.",
+        "Implementation complexity and effort are raised, including potential additional work from modifications to ISSB Standards.",
+        "The burden is linked to compliance complexity and the need to build/maintain climate-related reporting capabilities."
+      ],
+      "organizations": [
+        "Local Government Association of Queensland (LGAQ)",
+        "Norges Bank Investment Management (NBIM)",
+        "Origin",
+        "Scyne Advisory",
+        "BHP_edsr1_bhp",
+        "AFMA",
+        "Ampol",
+        "David Hardidge",
+        "ARA",
+        "Yarra Capital Management",
+        "ADCO Construction",
+        "The Investor Group on Climate Change (IGCC)",
+        "NSW Treasury",
+        "ICA",
+        "Zenith Investment Partners",
+        "Chubb Insurance Australia_edsr1_chubb",
+        "AFIA",
+        "Customer Owned Banking Association (COBA)",
+        "Deloitte",
+        "KPMG",
+        "ACAG",
+        "Bloomberg_edsr1_bloomberg",
+        "ALFA",
+        "Whitehaven Coal",
+        "Northern Beaches Council",
+        "City of Newcastle_edsr1_cityofnewcastle",
+        "Greenbase Pty Ltd",
+        "National Australia Bank (NAB)",
+        "University Pension Plan (UPP)",
+        "Energy Efficiency Council (EEC)",
+        "ACSI",
+        "CBA_edsr1_cba",
+        "Alinta Energy",
+        "Thinkstep ANZ",
+        "City of Ryde",
+        "UniSuper",
+        "Curtin University and Macquarie University",
+        "IPA"
+      ],
+      "representative_quote": "Ampol: “Implementation of the proposals will likely come at significant compliance cost to entities, including collecting, gathering, and reviewing significant data and information in addition to that already required for external reporting purposes; investment in systems and processes to meet new reporting...”"
+    },
+    "industry_metrics": {
+      "theme_name": "industry_metrics",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Concerns that without appropriate requirements, entities may rely on estimates rather than robust data (particularly for emissions-related metrics).",
+        "Practical expedients and allowance for leniency are seen as mitigating factors, but the underlying development challenge remains.",
+        "The proposed detailed index/table approach is viewed as potentially driving unnecessary specificity.",
+        "Industry-specific disclosure needs (especially around Scope 3) create additional data and reporting requirements across supply chains.",
+        "Cross-industry metrics may be difficult for some entities to develop because they rely on rigorous quantitative climate risk and opportunity assessments."
+      ],
+      "organizations": [
+        "ACAG",
+        "Bloomberg_edsr1_bloomberg",
+        "The Investor Group on Climate Change (IGCC)",
+        "APL",
+        "Scyne Advisory",
+        "NSW Treasury",
+        "The Australian Industry Group (AI)",
+        "AFMA",
+        "ALFA",
+        "AFPA",
+        "T. Rowe Price",
+        "BCI_edsr1_bci",
+        "Whitehaven Coal",
+        "Chubb Insurance Australia_edsr1_chubb"
+      ],
+      "representative_quote": "AFPA strongly disagrees with not requiring Scope 3 in the first period, arguing that jurisdictions where Scope 3 reporting is commonplace (e.g., Europe) can take several years to refine from highly estimated scope 3 emissions calculations to more accurate, useful figures. ALFA and APL similarly raise concerns that Scope 3 reporting requirements impose additional costs across the supply chain, require complex data collection mechanisms, and may necessitate engaging qualified consultants for climate scenario assessments."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "neutral",
+      "key_arguments": [
+        "Support for a materiality-based exemption for smaller entities to reduce costs while maintaining usefulness for users.",
+        "Materiality considerations are used to determine the scope of disclosures and reduce unnecessary reporting.",
+        "Materiality/minimal exposure concepts are used to justify reduced disclosure where climate-related exposure is minimal.",
+        "Uncertainty is raised around how to apply “reasonable and supportable information” without undue cost—affecting practical thresholds for what must be disclosed (especially for Scope 3)."
+      ],
+      "organizations": [
+        "The Adamantem Group",
+        "David Hardidge",
+        "Curtin University and Macquarie University"
+      ],
+      "representative_quote": "The Adamantem Group: “The submission endorses a materiality-based exemption for smaller Group 3 entities, which would lower cos...”"
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "NFP/public-sector impacts are implicitly considered through concerns about how prioritisation regimes (e.g., NGER) may affect subsidiaries and reporting obligations.",
+        "Public sector entities (including councils) face high implementation costs due to many assets, diverse services, and resourcing constraints.",
+        "Mandatory assurance is discussed as potentially improving credibility and quality, which may be relevant to entities required to provide assurance.",
+        "NFP/public sector funding and accounting characteristics (e.g., matching expenses with revenue and depreciation) complicate implementation.",
+        "NFP-relevant control concepts (operational vs financial control) are discussed as affecting reporting burden and data quality."
+      ],
+      "organizations": [
+        "Local Government Association of Queensland (LGAQ)",
+        "Greenbase Pty Ltd",
+        "Department of Accounting and Corporate Governance at Macquarie University",
+        "Deloitte"
+      ],
+      "representative_quote": "Deloitte flags cost and effort concerns that can affect entities operating within broader regulatory frameworks, noting that “NGER prioritisation may require Australian subsidiaries of multinationals to prepare d…” (implying additional compliance work). The Department of Accounting and Corporate Governance at Macquarie University highlights benefits from “Mandatory assurance and improved assurance practices” that increase credibility and reduce information asymmetry—considerations that would be relevant where NFP/public-sector entities face assurance requirements."
+    }
+  },
+  "report": "# Question 35: Summary\n\n## Question\nUnless already provided in response to specific matters for comment above, what are the costs and benefits of the proposals, whether quantitative (financial or non-financial) or qualitative? In relation to quantitative financial costs, the AASB is particularly seeking to know the nature(s) and estimated amount(s) of any expected incremental costs of the proposals.\n\n## Response Overview\n- Total Responses: 108\n- Classifications Completed: 108\n\n## Position Breakdown\n- **agree**: 18 (16.7%)\n- **disagree**: 4 (3.7%)\n- **mixed**: 5 (4.6%)\n- **no_response**: 16 (14.8%)\n- **qualified_agree**: 52 (48.1%)\n- **qualified_disagree**: 13 (12.0%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: concerned\n- **Organizations**: 31\n- **Key Arguments**:\n  - Lack of interoperability between government requirements and AASB standards may increase compliance effort and duplication.\n  - Concerns are raised about confusion internationally arising from non-standardised wording, affecting analysts and assurance/audit processes.\n  - Support for mandatory reporting aligned with ISSB/IFRS to achieve globally consistent, comparable, and reliable disclosures.\n\n> AALC: “Benefits identified include: (i) close alignment with ISSB to enhance global convergence, comparability and usefulness for users; (ii) reduced reporting burden from initial AASB modifications and phasing of more challenging disclosures (e.g., market-based Scope 2 and use of prior-period data for Sco...”\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 38\n- **Key Arguments**:\n  - Some submissions note the need for careful design and implementation to manage complexity and avoid unintended burdens.\n  - Submissions frequently note that incremental costs are not quantified, but implementation requires development of systems, processes, and governance mechanisms.\n  - Short lead times and complexity (e.g., scenario analysis, measurement, assurance) increase administrative and resourcing burdens.\n\n> Ampol: “Implementation of the proposals will likely come at significant compliance cost to entities, including collecting, gathering, and reviewing significant data and information in addition to that already required for external reporting purposes; investment in systems and processes to meet new reporting...”\n\n### industry_metrics\n- **Sentiment**: concerned\n- **Organizations**: 14\n- **Key Arguments**:\n  - Concerns that without appropriate requirements, entities may rely on estimates rather than robust data (particularly for emissions-related metrics).\n  - Practical expedients and allowance for leniency are seen as mitigating factors, but the underlying development challenge remains.\n  - The proposed detailed index/table approach is viewed as potentially driving unnecessary specificity.\n\n> AFPA strongly disagrees with not requiring Scope 3 in the first period, arguing that jurisdictions where Scope 3 reporting is commonplace (e.g., Europe) can take several years to refine from highly estimated scope 3 emissions calculations to more accurate, useful figures. ALFA and APL similarly raise concerns that Scope 3 reporting requirements impose additional costs across the supply chain, require complex data collection mechanisms, and may necessitate engaging qualified consultants for climate scenario assessments.\n\n### materiality\n- **Sentiment**: neutral\n- **Organizations**: 3\n- **Key Arguments**:\n  - Support for a materiality-based exemption for smaller entities to reduce costs while maintaining usefulness for users.\n  - Materiality considerations are used to determine the scope of disclosures and reduce unnecessary reporting.\n  - Materiality/minimal exposure concepts are used to justify reduced disclosure where climate-related exposure is minimal.\n\n> The Adamantem Group: “The submission endorses a materiality-based exemption for smaller Group 3 entities, which would lower cos...”\n\n### not_for_profit\n- **Sentiment**: concerned\n- **Organizations**: 4\n- **Key Arguments**:\n  - NFP/public-sector impacts are implicitly considered through concerns about how prioritisation regimes (e.g., NGER) may affect subsidiaries and reporting obligations.\n  - Public sector entities (including councils) face high implementation costs due to many assets, diverse services, and resourcing constraints.\n  - Mandatory assurance is discussed as potentially improving credibility and quality, which may be relevant to entities required to provide assurance.\n\n> Deloitte flags cost and effort concerns that can affect entities operating within broader regulatory frameworks, noting that “NGER prioritisation may require Australian subsidiaries of multinationals to prepare d…” (implying additional compliance work). The Department of Accounting and Corporate Governance at Macquarie University highlights benefits from “Mandatory assurance and improved assurance practices” that increase credibility and reduce information asymmetry—considerations that would be relevant where NFP/public-sector entities face assurance requirements.\n\n"
+}

@@ -1,0 +1,1363 @@
+{
+  "question": {
+    "question_number": "16",
+    "question": "Do you agree with the AASB's view that an Australian entity should be required to convert greenhouse gases using GWP values in line with the reporting requirements under NGER Scheme legislation?",
+    "expected_answer": "Agree or Disagree (with reasons).",
+    "other_context": "Paragraphs B21 and B22 of IFRS S2 require an entity to convert greenhouse gases into a CO2 equivalent value using global warming potential (GWP) values based on a 100-year time horizon from the latest Intergovernmental Panel on Climate Change (IPCC) assessment available at the reporting date (AR6). However, entities reporting under NGER Scheme legislation would be required to use the GWP values in the IPCC 5th assessment report (AR5). To avoid regulatory burden for certain Australian entities, the AASB added paragraphs AusB22.1 and AusB22.2 to [draft] ASRS 2 to require an entity to convert greenhouse gases using the GWP values in AR5, as identified in [draft] ASRS 101."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The market-based method improves accountability and transparency by reflecting procurement decisions, even on a fossil-fuel-heavy grid.",
+        "The City of Ryde is already procuring 100% renewable electricity for its operations (as of July 2022) and has addressed its Scope 2 emissions."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Aligning GWP values with NGER reporting ensures consistent public reporting by businesses.",
+        "It minimizes regulatory burden."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "ACCA's submission does not explicitly address the proposal regarding converting greenhouse gases using GWP values aligned with NGER Scheme reporting requirements.",
+        "No agreement, disagreement, or alternative approach is stated in the provided response text."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "They disagree with requiring conversion using GWP values aligned to NGER Scheme reporting requirements, preferring alignment with ISSB using the latest IPCC (AR6) GWP values.",
+        "Requiring AR5 would burden entities—particularly multinationals—by forcing use of multiple methodologies.",
+        "They argue this would reduce global competitiveness."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Many entities already disclose using the latest IPCC assessment, so requiring alignment with NGER Scheme GWP values is not necessary.",
+        "ACSI considers it more appropriate to retain the IFRS S2 requirement to use the latest IPCC assessment (AR6) and make an allowance for NGER-covered entities to use older AR5 values.",
+        "The appropriate solution is to update the NGER Scheme legislation and the AASB standard so both can accommodate future IPCC updates."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "They are concerned about deviations from the ISSB baseline and prioritise international alignment to improve comparability.",
+        "Requiring AR5/NGER-based GWP values would misalign with IFRS S2, which points to the latest IPCC assessment, and would not meet many entities’ needs.",
+        "They argue the NGER scheme has limitations (e.g., it does not encompass international emissions) that are relevant under mandatory climate reporting."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "AGL supports converting greenhouse gases using NGER-aligned GWP values.",
+        "AGL considers Scope 1 and 2 calculations should be based on NGER requirements."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports using AR5 GWP values consistent with NGERs and reporting obligations under the Paris Agreement.",
+        "Maintains consistency and minimizes administrative burden, even though IFRS S2 references AR6."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Using NGER-aligned GWP values and NGA Factors promotes consistency and usability for Australian entities.",
+        "Although it may add burden for non-NGER reporters aligned to global practice, the benefits to consistency in Australia outweigh this."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that no position is stated.",
+        "It does not address whether greenhouse gas conversion should use AR5 vs AR6 GWP values or whether it should align with NGER Scheme reporting requirements."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Aligning GWP values with the NGER Scheme (AR5) is described as pragmatic and proportionate, reducing duplicative systems and regulatory burden.",
+        "It is consistent with Government policy to incorporate Australian methodologies.",
+        "It does not preclude future migration to AR6 when feasible."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Aligning GWP conversion factors with NGER Scheme requirements is reasonable",
+        "Reduces administrative burden",
+        "Ensures consistency across reporting mechanisms"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Maintaining consistency with NGER Scheme legislation avoids regulatory burden."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Scope 3 disclosures should not be mandated at this time because they may rely on different GWP values under the GHG Protocol."
+      ],
+      "key_rationale": [
+        "Supports alignment with the NGER Scheme (AR5) to reduce regulatory burden.",
+        "Notes consistency with the Paris Agreement.",
+        "Observes that Scope 3 (prepared using the GHG Protocol) may use different GWP values, so mandating Scope 3 at this time is not appropriate."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Mandating NGER (AR5) GWP values would impair global comparability with IFRS S2 (AR6).",
+        "It could create duplication because NGER reporters may need to recalculate to align with global reporting standards.",
+        "ABA supports a more flexible approach, such as allowing internationally aligned factors for global groups or using jurisdiction-specific factors with clear disclosure (and/or encouraging use of the latest IPCC values)."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "AFIA recommends flexibility rather than requiring conversion using GWP values aligned strictly with NGER Scheme reporting requirements.",
+        "Entities not currently reporting under the NGER Scheme should be allowed to use either IPCC AR5 or AR6 GWP values until global consistency is achieved.",
+        "This approach would improve international interoperability and reduce reporting burden for entities reporting to international investors."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "AFMA did not directly address whether entities should convert greenhouse gases using GWP values aligned with NGER Scheme reporting requirements (AR5 vs AR6).",
+        "The submission focused on streamlining information sharing from NGER entities and expanding NGER requirements, which is suggestive of alignment with NGER but does not clearly state agreement with the specific AASB requirement on GWP conversion."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "NGER-aligned GWP values may be feasible for Scope 1 and 2, but not for parts of Scope 3",
+        "Specify preferred GWP values (ideally AR6) with provision to use AR5 where appropriate"
+      ],
+      "key_rationale": [
+        "Using NGER-aligned GWP values is problematic for parts of Scope 3 because those factors may be based on other IPCC Assessment Reports (e.g., AR6) and specific GHG volumes are not disclosed",
+        "AFPA suggests allowing preferred values (ideally AR6) and permitting AR5 where appropriate, noting that differences are typically not material"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "AIIA supports flexibility in GHG accounting methodologies and allowing multinational companies to use methodologies they already employ internationally.",
+        "Mandating NGER methodology exclusively would create administrative burdens, undermine consistency, and may reduce precision for cross-border operations."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states no explicit position on requiring conversion of greenhouse gases using GWP values aligned with NGER Scheme reporting requirements.",
+        "The response is limited to general cautions about deviations from ISSB requirements and support for clarifications to reduce compliance burden, without addressing the specific proposal."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states the issue was not addressed.",
+        "No agreement, disagreement, or alternative view is provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports aligning greenhouse gas conversion with NGER (AR5) requirements to reduce regulatory burden.",
+        "Promotes harmonisation with Australian policy settings and avoids confusion and duplication."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The ARA argues for flexibility in emission accounting methodologies to ensure interoperability across borders and avoid administrative burden.",
+        "It contends that requiring use of AR5 GWP values aligned with NGER would compel international companies to use NGER methodology, reducing consistency with global reporting frameworks (e.g., ISSB/IPCC AR6)."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "ART’s submission explicitly states the issue was not addressed.",
+        "No support, opposition, or alternative view regarding converting greenhouse gases using GWP values was provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states there is no explicit position on requiring AR5 GWP values aligned with the NGER scheme versus AR6 under IFRS S2.",
+        "No agreement, disagreement, or alternative approach is provided regarding the proposed conversion requirement."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit view on whether Australian entities should convert greenhouse gases using GWP values aligned with NGER Scheme reporting requirements.",
+        "There is no commentary on the use of specific GWP sources (e.g., AR5 vs AR6) or any alignment with NGER Scheme legislation."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "There is likely to be a lag in the NGER Scheme adopting the latest IPCC GWP values.",
+        "Entities may prefer using the latest science (AR6) rather than being required to use older AR5 values."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Australian entities should be permitted to convert greenhouse gases using GWP values in line with NGER Scheme legislation",
+        "Preferred position should be to comply with the requirements of IFRS S2"
+      ],
+      "key_rationale": [
+        "The respondent disagrees with requiring conversion using GWP values in line with NGER Scheme legislation",
+        "They prefer entities to comply with IFRS S2 requirements rather than mandate the NGER-aligned approach"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Agreement is conditional on the Board proceeding with applying NGER methodologies.",
+        "BDO recommends updating the NGER Regulations to refer to the latest IPCC assessment available at the reporting date."
+      ],
+      "key_rationale": [
+        "BDO supports consistency if the Board applies NGER methodologies.",
+        "Using NGER methodologies as-is would prevent compliance with IFRS S2 because IFRS S2 requires the latest IPCC assessment.",
+        "Updating the NGER Regulations to reference the latest IPCC assessment at the reporting date would address the compliance issue."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Aligning with NGER (AR5) can reduce regulatory burden, but future alignment may be needed if other jurisdictions use AR6 to avoid increased burden and reduced usability due to multiple inventories.",
+        "A mechanism for periodic review and potential future alignment with international practice is recommended."
+      ],
+      "key_rationale": [
+        "Alignment with NGER (AR5) can reduce regulatory burden in Australia.",
+        "If other jurisdictions use AR6, requiring AR5-based conversion could increase burden and reduce usability due to multiple inventories.",
+        "Periodic review and potential future alignment with international practice should be built in."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no explicit stance on whether an Australian entity should convert greenhouse gases using GWP values aligned with NGER Scheme reporting requirements.",
+        "The response indicates the absence of an answer regarding alignment to AR5 vs AR6 GWP values, implying no substantive engagement with the proposal."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Mandating NGER (AR5) GWP values would create a deviation from IFRS S2, which is based on the latest IPCC assessment.",
+        "It would undermine global comparability and increase fragmentation and additional burden for cross-jurisdictional preparers.",
+        "Supports alignment with the ISSB baseline and the GHG Protocol instead."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Supports a balanced approach that maintains global consistency while allowing nuanced Australian-specific adaptations for practicality.",
+        "Aligning GWP conversion with NGER requirements is seen as reducing regulatory burden for preparers."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "mixed",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that BCA members have mixed views on the AASB's proposal.",
+        "No clear support or opposition is expressed beyond noting differing member perspectives."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Clarification is needed to accommodate banks’ reliance on customers’ and data providers’ GWP assumptions (e.g., for financed emissions)."
+      ],
+      "key_rationale": [
+        "Supports alignment with NGER Scheme GWP values to improve consistency, reduce burden, and enhance comparability.",
+        "Notes practical limitations where banks depend on external GWP assumptions, particularly for financed emissions, and therefore seeks clarification."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide Central Coast Council’s position on whether greenhouse gases should be converted using GWP values aligned with NGER Scheme reporting requirements.",
+        "The response only reproduces the question and background without any substantive agreement, disagreement, or qualification."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address the issue and provides no view.",
+        "No position is given regarding whether GWP values should align with NGER Scheme reporting requirements or whether AR5 vs AR6 should be used."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response explicitly states it does not address the proposal and does not state a position on aligning GWP values with AR5 versus AR6.",
+        "While it notes use of the NGER calculator for Scope 1 and 2, it does not comment on the specific requirement to convert using GWP values in line with NGER reporting requirements."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports using IPCC AR5 GWP values in line with NGER requirements, aligning with national regulation",
+        "Reduces regulatory burden and complexity",
+        "Improves consistency and comparability within the Australian context"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it is not addressed and does not discuss GWP values (AR5 vs AR6).",
+        "It does not provide any view on aligning greenhouse gas conversion with NGER Scheme reporting requirements."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Relying solely on NGER methodologies is weak, particularly for methane.",
+        "Using out-of-date approaches would weaken credibility.",
+        "Prefers alignment with the latest IPCC science (AR6) and IFRS S2, and notes NGER methodologies are under review and may differ from IFRS S1/S2."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text does not address the issue of converting greenhouse gases using GWP values aligned with the NGER Scheme reporting requirements.",
+        "No explicit support, opposition, or conditional stance toward the AASB proposal is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Aligning GWP conversion with NGER (AR5) reduces duplicative reporting and regulatory burden for Australian entities.",
+        "It is a targeted, practical Australia-specific modification to make the standards fit for purpose domestically."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Endorses using AR5 GWP values consistent with NGER Scheme requirements as a reasonable, pragmatic alignment",
+        "Reduces reporting burden and streamlines compliance by ensuring consistency with existing legislative reporting requirements",
+        "Facilitates compliance for entities commencing mandatory reporting from July 2024"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "COBA recommends using the Climate Active methodology rather than NGERS for Scope 1, 2 and 3 (non-financed) emissions.",
+        "Climate Active is annually reviewed, includes Scope 3, and is already used by many COBA members.",
+        "NGERS focuses mainly on Scope 1 and 2, which COBA considers insufficient for their needs."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly agrees that entities should use GWP values in line with the NGER Scheme reporting requirements.",
+        "It states this approach would be consistent with S2."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Recommends using the latest IPCC assessment report values (consistent with IFRS S2) rather than mandating NGER (AR5) values.",
+        "Prioritises global consistency, flexibility, and scalability as scientific understanding evolves."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Balance alignment with local NGER Scheme requirements against evolving global standards and the latest science (AR6).",
+        "Consider future migration to updated GWP values for long-term alignment and international comparability."
+      ],
+      "key_rationale": [
+        "Aligning with the NGER Scheme (AR5) is practical and reduces regulatory burden while improving consistency for Australian entities.",
+        "Need to ensure alignment with evolving global standards and the latest science (AR6) to maintain international comparability and long-term relevance."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "EEC agrees that CRFD and NGERs must ultimately be aligned and supports using GWP values consistent with NGERS reporting requirements.",
+        "Using NGERS-aligned GWP values would reduce duplicative effort and promote consistency across regulatory regimes.",
+        "Supports a 'report/collect once, multiple use' approach to improve efficiency."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Supports conversion to GWP values, but recommends using the most recent IPCC values rather than specifically AR5.",
+        "Calls for inclusion of a standard radiative forcing factor for gases emitted at altitude."
+      ],
+      "key_rationale": [
+        "EIANZ disagrees with the requirement to use GWP values specifically in line with AR5, preferring the most recent IPCC values.",
+        "EIANZ recommends additional methodological refinement by including a standard radiative forcing factor for gases emitted at altitude."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "ASRS 1 and 2 should replicate IFRS S2’s approach to GWP values to drive global consistency and comparability",
+        "Except where a preparer is required to report under the NGER Scheme"
+      ],
+      "key_rationale": [
+        "Replicating IFRS S2’s approach to GWP values is needed for global consistency and comparability",
+        "Using NGER GWP values (outside NGER-required reporting) would reduce comparability"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [
+        "EY proposes permitting, but not requiring, AR5 for NGER reporters",
+        "Entities should be allowed the choice to remeasure using AR6 to align with IFRS S2"
+      ],
+      "key_rationale": [
+        "EY does not support a requirement to use AR5 GWP values and instead proposes an optional approach to avoid incremental compliance burden",
+        "Mandating AR5 could create inconsistency with the ISSB baseline and increase costs"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states there is no explicit position on requiring conversion of greenhouse gases using GWP values aligned with NGER Scheme reporting requirements.",
+        "The FSC does not comment on the choice of IPCC AR5 GWP values under the NGER Scheme versus AR6 in IFRS S2."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Advocates flexibility and opposes mandating a single methodology (NGER-specific GWP values), noting that entities already use internationally aligned frameworks such as the GHG Protocol and EU directives.",
+        "Highlights coverage and methodological limitations: NGERs do not cover all industries or Scope 3 methodologies, so a mandated approach could create misalignment.",
+        "Points to practical timing and compliance burdens, including timing mismatches between NGER reporting (31 October) and typical financial year-ends (30 June)."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Opposes requiring AR5/NGER GWP values due to international misalignment: IFRS S2 and ESRS use the latest IPCC assessment (AR6), reducing comparability for global investors.",
+        "Creates additional regulatory and operational burden for non-NGER entities and multinational groups, requiring dual emissions records (GHG Protocol and NGER).",
+        "Increases costs and implementation difficulty because many tools/training are built around the GHG Protocol; also notes resource constraints and upskilling needs in Australia."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Using AR5 GWP values aligns with current NGER and Paris Agreement reporting requirements.",
+        "Switching to AR6 would impose significant burdens, and updates to legislation and processes remain uncertain."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Minimize the lag to reflect contemporary science (e.g., AR6 vs AR5 timing).",
+        "Address the inconsistency for NF3 with NGER."
+      ],
+      "key_rationale": [
+        "Aligning with NGER (AR5 GWP values) reduces regulatory burden for Australian entities already reporting under that scheme.",
+        "Potential burden for international entities using AR6 should be mitigated by minimizing lag to reflect contemporary science.",
+        "The NF3 inconsistency with NGER would need to be addressed."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Aligning GWP conversion with NGER (AR5) reduces regulatory burden for Australian entities.",
+        "It supports consistency with existing local reporting frameworks, making the approach more user-friendly and practical."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Allow flexibility to use the latest IPCC (AR6) GWP values when they are more reliable/relevant.",
+        "Require consistent application year-to-year.",
+        "Require disclosure of the basis used and any changes."
+      ],
+      "key_rationale": [
+        "Supports using NGER (AR5) values to reduce reporting burden.",
+        "Seeks improved relevance/reliability by permitting use of newer IPCC (AR6) GWP values where appropriate.",
+        "Emphasises consistency and transparency through year-to-year application and disclosure of methodology changes."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Allow flexibility to use at least IPCC AR5 (or later) GWP values as new assessments are released, rather than being strictly limited to the NGER Scheme reporting requirements."
+      ],
+      "key_rationale": [
+        "Aligning with NGER would reduce regulatory burden for entities already reporting under the scheme.",
+        "Many members use IPCC AR6, so flexibility to use AR5 or later GWP values would improve international alignment and reduce duplication."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Seeks further guidance and clarity",
+        "Recommends flexibility in the use of jurisdictional emissions factors for entities with overseas operations"
+      ],
+      "key_rationale": [
+        "KPMG recommends flexibility rather than a requirement to use NGER (AR5) GWP values without flexibility",
+        "Global alignment of GWP values is expected to occur over time",
+        "Entities with overseas operations should be able to use appropriate jurisdictional emissions factors"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide an explicit position on whether entities should convert greenhouse gases using GWP values aligned with NGER Scheme reporting requirements.",
+        "LGNSW states it does not comment on GWP conversion choices (AR5 vs AR6) and instead focuses on capacity constraints, voluntary adoption, and phased implementation."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No support, opposition, or alternative view regarding converting greenhouse gases using GWP values is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Microsoft argues climate reporting should be prepared in line with ISSB standards to maximize interoperability and comparability.",
+        "Requiring AR5 GWP factors to align with NGER would diverge from IFRS S2’s AR6 basis, creating inconsistent measurement across jurisdictions.",
+        "This approach would increase burden and reduce comparability for global reporters."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports using NGERs data wherever possible to avoid duplication and ensure consistency and quality reporting",
+        "Aims to improve transparency and reduce regulatory burden for entities already participating in NGERs"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Promotes consistency across Australian climate laws",
+        "Improves information flows to regulators and investors",
+        "Provides clarity for businesses"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Requiring NGER to use AR5 GWP values would create inconsistency with IFRS S2 (which references AR6) and reduce comparability.",
+        "MSCI encourages alignment with international standards (IFRS S2 and the GHG Protocol) that reference the latest IPCC assessments.",
+        "MSCI suggests updating the NGER scheme to reflect GHG Protocol standards rather than diverging from global practice."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "NAB recommends flexibility to use jurisdiction-specific GWP conversion factors required in each reporting jurisdiction rather than a single mandated approach.",
+        "For offshore operations, entities should apply the jurisdiction’s required factors; if unavailable, use the most recent IPCC assessment.",
+        "A single mandated AR5 approach may hinder comparability across multinational reporting because adoption of IPCC assessments varies by jurisdiction."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Supports in principle requiring conversion using AR5 GWP values to align with NGER reporting requirements and avoid duplicative burden for NGER reporters",
+        "Notes AR6 would be scientifically preferable for key agricultural gases (e.g., CH4, N2O) and recommends longer-term amendments to NGER regulations to adopt the latest IPCC assessment at the reporting date"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the position is not stated.",
+        "No support, opposition, or alternative view regarding converting greenhouse gases using GWP values is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive comment on whether greenhouse gases should be converted using GWP values aligned with NGER Scheme reporting requirements.",
+        "No position is provided regarding AR5 vs AR6 GWP values or any agreement/disagreement with the AASB view."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response was provided in the NSW Treasury submission.",
+        "The submission only notes that if no response is provided, NSW’s views align with HoTARAC, without restating or endorsing the specific AASB proposal."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Aligning with NGER (using AR5 GWP values) promotes consistency across reporting requirements.",
+        "It reduces regulatory burden for Australian entities.",
+        "Encourages timely updates to NGER to reflect the latest science."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Panasonic Australia disagrees and argues ASRS should align with international standards/practices (e.g., IFRS and IPCC AR6) rather than NGER (AR5).",
+        "Using NGER-based GWP values would add additional burden on Australian entities, particularly those with foreign parents producing global sustainability reports."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "PRI recommends aligning with IFRS S2 by using the latest IPCC assessment (AR6) to reflect best available science.",
+        "Using AR6 would enhance global comparability.",
+        "If immediate alignment is not feasible, the Government should commit to a clear timeline to transition from AR5 to AR6."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Requiring AR5 GWP values under NGER instead of the latest IPCC AR6 values in IFRS S2 creates an Australian-specific divergence that undermines international comparability.",
+        "It increases complexity for global firms and would raise confusion and capital market costs.",
+        "The submission argues for keeping wording and requirements as close as possible to IFRS S2 to avoid these issues."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports aligning greenhouse gas conversion with NGER reporting requirements using AR5 GWP values.",
+        "Argues this alignment avoids regulatory burden for Australian entities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [
+        "Provide a policy choice to comply with IFRS S2 or the NGERs measurement rather than mandating NGERs GWP values."
+      ],
+      "key_rationale": [
+        "Mandating NGERs GWP values reduces international comparability.",
+        "Only a subset of entities reports under the NGER Scheme, so a mandate would not be broadly applicable."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Flexibility should be permitted to use other well-recognised frameworks (e.g., DEFRA) for entities with global operations.",
+        "Appropriate disclosure should be provided if the NGER Scheme moves to a different IPCC assessment or lags behind widely used frameworks."
+      ],
+      "key_rationale": [
+        "Supports using AR5 GWP values per the NGER Scheme to minimise reporting costs and regulatory burden.",
+        "Requests flexibility for global entities to use other established frameworks, with disclosure when alignment with IPCC assessments changes."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address whether the entity should be required to convert greenhouse gases using GWP values aligned with NGER Scheme reporting requirements.",
+        "No position is provided on the choice of GWP values (e.g., AR5 vs AR6) or on aligning conversion requirements with NGER Scheme legislation."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "RIAA prefers alignment with the latest IPCC GWP values (AR6).",
+        "The standard should allow international methods and accommodate entities not reporting under the NGER Scheme or reporting in other jurisdictions."
+      ],
+      "key_rationale": [
+        "RIAA disagrees with requiring conversion using NGER Scheme-aligned GWP values, preferring the latest IPCC AR6 GWP values.",
+        "The NGER approach has limitations, including exclusion of Scope 3, potential failure to capture overseas emissions, and prescribed control approaches that may not suit all entities."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states there is no explicit position on whether GWP values should follow AR5 (NGER) or AR6 IPCC reporting requirements.",
+        "It does not address the specific proposal to require conversion of greenhouse gases using GWP values aligned with NGER Scheme legislation."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Preparers should be permitted to use either AR5 or AR6 GWP values",
+        "Safeguards should be in place to prevent cherry-picking"
+      ],
+      "key_rationale": [
+        "Mandating AR5 (NGER) diverges from IFRS S2’s AR6",
+        "Allowing either AR5 or AR6 better balances domestic regulatory alignment with international comparability"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Conversion factors should be consistent across reporting by aligning with NGER requirements.",
+        "Both NGER and ASRS conversion rates should be updated over time to remain aligned with international best practice."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it is not explicitly addressed.",
+        "No agreement, disagreement, or alternative view is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission did not address the specific question about requiring conversion of greenhouse gases using GWP values aligned with NGER reporting requirements.",
+        "The response indicates no substantive content was provided for this issue."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit position on whether an Australian entity should be required to convert greenhouse gases using GWP values aligned with NGER Scheme reporting requirements.",
+        "The response explicitly states that no substantive position was provided for this question."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Default should follow ISSB and use the latest IPCC AR6 GWP values to preserve international alignment.",
+        "Allowances should be made for NGER reporters (and others where appropriate) to use AR5."
+      ],
+      "key_rationale": [
+        "Using AR6 as the default aligns with ISSB requirements and preserves international alignment.",
+        "Mandating AR5 for all entities could impose unnecessary burden on non-NGER entities that are already applying AR6."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "The adoption of NGER GWP values should be time-bound.",
+        "AR6 GWP values should be adopted within three years or earlier, aligned with updates to NGERS."
+      ],
+      "key_rationale": [
+        "Using existing NGER GWP values helps ease the reporting burden.",
+        "A time-bound transition to AR6 GWP values improves comparability."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question about whether to use GWP values aligned with NGER reporting requirements.",
+        "It explicitly states that the submission does not address the choice of GWP values (AR5 vs AR6)."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states there is no explicit position stated regarding the proposal.",
+        "No agreement, disagreement, or alternative approach is provided in the response text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the position is not stated.",
+        "No agreement, disagreement, or alternative view regarding converting greenhouse gases using GWP values is provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that no explicit position is provided.",
+        "There is no support, opposition, or alternative view expressed regarding the proposed requirement to convert greenhouse gases using GWP values under NGER Scheme reporting requirements."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports using GWP values aligned with the NGER Scheme (AR5) to avoid duplication and minimise regulatory burden.",
+        "Alignment improves consistency and comparability with data published by the Clean Energy Regulator (e.g., under the Safeguard Mechanism)."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit view on whether entities should be required to convert greenhouse gases using GWP values aligned with NGER Scheme reporting requirements.",
+        "The response notes that the choice of GWP values (AR5 vs AR6) is not addressed, indicating no substantive position."
+      ],
+      "confidence": 0.98
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Exclusive use of NGER methodology may reduce international interoperability for multinational entities already using different GWP factors.",
+        "Mandating AR5/NGER-specific GWP values may conflict with IFRS S2/ISSB expectations to use the latest IPCC assessment for global consistency.",
+        "Some propose permitting AR5 for NGER reporters or using the latest IPCC values (e.g., AR6) to maintain alignment with IFRS S2.",
+        "One respondent argues global alignment will occur over time and that overseas operations should be able to use jurisdictional emissions factors rather than being forced to use NGER (AR5) values.",
+        "Mandating NGER (AR5) GWP values could impair global comparability with IFRS/ISSB requirements (e.g., IFRS S2 using AR6 factors)."
+      ],
+      "organizations": [
+        "KPMG_edsr1_kpmg",
+        "The Adamantem Group",
+        "Australian Banking Association (ABA)",
+        "EY",
+        "Australian Finance Industry Association (AFIA)",
+        "BHP",
+        "BDO Australia",
+        "Environmental Defenders Office",
+        "Investor Group on Climate Change (IGCC)",
+        "Panasonic Australia Pty Ltd",
+        "Australian Forrest Products Association (AFPA)",
+        "ACSI",
+        "AALC",
+        "Australian Retailers Association (ARA)",
+        "Principles for Responsible Investment (PRI)",
+        "Insurance Council of Australia (ICA)_edsr1_ica",
+        "ABS",
+        "Department of Accounting and Corporate Governance at Macquarie University",
+        "HoTARAC_edsr1_hotarac",
+        "thinkstep ANZ",
+        "SESIO Research Group (Swinburne)",
+        "Deloitte",
+        "Institute of Public Accountants (IPA)_edsr1_ipa",
+        "Ampol",
+        "Environment Institute of Australia and New Zealand (EIANZ)",
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)",
+        "MSCI ESG Research LLC",
+        "British Columbia Investment Management Corporation (BCI)",
+        "University of Sydney (Sustainability Compliance team)",
+        "Australian Information Industry Association (AIIA)",
+        "Business Council for Sustainable Development Australia (BCSDA)"
+      ],
+      "representative_quote": "AALC disagrees with requiring AR5/NGER-based GWP values, preferring alignment with ISSB by using the latest IPCC (AR6) GWP values. They note that requiring AR5 would burden entities—especially multinationals—by forcing multiple methodologies and would reduce global competitiveness. Similarly, The Adamantem Group prioritises international alignment to reduce burden and enhance comparability, arguing that AR5/NGER-based GWP values would misalign with IFRS S2, which points to the latest IPCC assessment (AR6)."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "If other jurisdictions use different IPCC assessment cycles (e.g., AR6), preparers may face additional burden due to maintaining multiple inventories.",
+        "Some respondents support flexibility to use jurisdiction-specific conversion factors to avoid additional complexity for multi-jurisdictional reporting.",
+        "A “report/collect once, multiple use” approach is supported to avoid rework across regimes (e.g., CRFD and NGER).",
+        "Timely updates to NGER to reflect evolving science can prevent future rework and ongoing burden.",
+        "Requiring conversion using NGER-aligned values avoids significant process and system changes while legislative updates remain uncertain."
+      ],
+      "organizations": [
+        "City of Ryde",
+        "The Adamantem Group",
+        "Australian Banking Association (ABA)",
+        "EY",
+        "Origin",
+        "CBA",
+        "Australian Finance Industry Association (AFIA)",
+        "AGL",
+        "BHP",
+        "Business Council of Australia (BCA)",
+        "BDO Australia",
+        "BCSDA",
+        "Deakin University IR Centre",
+        "Curtin University and Macquarie University",
+        "Investor Group on Climate Change (IGCC)",
+        "Australasian Council of Auditors-General (ACAG)",
+        "National Farmers Federation (NFF)",
+        "Panasonic Australia Pty Ltd",
+        "Impax Asset Management_edsr1_impax",
+        "Australian Retailers Association (ARA)",
+        "Insurance Council of Australia (ICA)_edsr1_ica",
+        "National Australia Bank (NAB)",
+        "ABS",
+        "Department of Accounting and Corporate Governance at Macquarie University",
+        "HoTARAC_edsr1_hotarac",
+        "thinkstep ANZ",
+        "Herbert Smith Freehills (HSF)_edsr1_hsf",
+        "Ampol",
+        "MSCI ESG Research LLC",
+        "University of Sydney (Sustainability Compliance team)",
+        "Australian Information Industry Association (AIIA)",
+        "Energy Efficiency Council (EEC)"
+      ],
+      "representative_quote": "ABS agrees that aligning GWP values with NGER reporting ensures consistent public reporting by businesses and minimizes regulatory burden. AGL similarly supports converting using NGER-aligned GWP values and considers Scope 1 and 2 calculations should be based on NGER requirements. Ampol also supports using AR5 GWP values consistent with NGERs to maintain consistency and minimize administrative burden, even though IFRS S2 references AR6. By contrast, The Adamantem Group argues that requiring AR5/NGER-based values would misalign with IFRS S2 and create additional complexity for entities reporting under multiple frameworks."
+    },
+    "industry_metrics": {
+      "theme_name": "industry_metrics",
+      "present": true,
+      "sentiment": "neutral",
+      "key_arguments": [
+        "Scope 3 accounting can be problematic because factors may be based on different IPCC assessment reports (e.g., AR6) and specific GHG volumes may not be disclosed.",
+        "Requests for clarification indicate that industry-specific data flows (e.g., financed emissions) may not map cleanly to a single mandated conversion approach.",
+        "The choice of GWP assessment is framed as particularly relevant for sectors with significant emissions from specific gases.",
+        "Banks and other financial institutions may rely on customers’ or data providers’ GWP assumptions, affecting how NGER-aligned conversion can be applied in practice.",
+        "Industry-specific data availability and factor selection can make strict AR5-only requirements difficult to apply consistently across supply-chain emissions."
+      ],
+      "organizations": [
+        "Australian Pork Limited (APL)",
+        "CBA",
+        "National Farmers Federation (NFF)",
+        "Australian Forrest Products Association (AFPA)"
+      ],
+      "representative_quote": "AFPA partially disagrees: while NGER-aligned GWP values may be feasible for Scope 1 and 2, it is problematic for parts of Scope 3 where factors are based on other IPCC Assessment Reports (e.g., AR6) and specific GHG volumes are not disclosed. This creates difficulty in applying a single mandated set of GWP values across industry supply-chain calculations."
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "neutral",
+      "key_arguments": [
+        "No other NFP/public sector-specific material was provided in the excerpts, but the presence of a public sector respondent indicates at least some consideration of applicability.",
+        "A local government entity (City of Ryde) supports the approach, emphasizing transparency and accountability for emissions in its operational context."
+      ],
+      "organizations": [
+        "City of Ryde"
+      ],
+      "representative_quote": "The City of Ryde supports the requirement, noting that the market-based method makes the entity accountable and transparent for its emissions, including where it is connected to a heavily fossil fuel-based grid. The submission also notes that, as of July 2022, the City of Ryde has been procuring 100% renewable electricity for its operations, reinforcing the practical relevance of consistent conversion and reporting rules for public entities."
+    }
+  },
+  "report": "# Question 16: Summary\n\n## Question\nDo you agree with the AASB's view that an Australian entity should be required to convert greenhouse gases using GWP values in line with the reporting requirements under NGER Scheme legislation?\n\n## Response Overview\n- Total Responses: 107\n- Classifications Completed: 107\n\n## Position Breakdown\n- **agree**: 26 (24.3%)\n- **disagree**: 29 (27.1%)\n- **mixed**: 1 (0.9%)\n- **no_response**: 42 (39.3%)\n- **qualified_agree**: 8 (7.5%)\n- **qualified_disagree**: 1 (0.9%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: concerned\n- **Organizations**: 31\n- **Key Arguments**:\n  - Exclusive use of NGER methodology may reduce international interoperability for multinational entities already using different GWP factors.\n  - Mandating AR5/NGER-specific GWP values may conflict with IFRS S2/ISSB expectations to use the latest IPCC assessment for global consistency.\n  - Some propose permitting AR5 for NGER reporters or using the latest IPCC values (e.g., AR6) to maintain alignment with IFRS S2.\n\n> AALC disagrees with requiring AR5/NGER-based GWP values, preferring alignment with ISSB by using the latest IPCC (AR6) GWP values. They note that requiring AR5 would burden entities—especially multinationals—by forcing multiple methodologies and would reduce global competitiveness. Similarly, The Adamantem Group prioritises international alignment to reduce burden and enhance comparability, arguing that AR5/NGER-based GWP values would misalign with IFRS S2, which points to the latest IPCC assessment (AR6).\n\n### reporting_burden\n- **Sentiment**: supportive\n- **Organizations**: 32\n- **Key Arguments**:\n  - If other jurisdictions use different IPCC assessment cycles (e.g., AR6), preparers may face additional burden due to maintaining multiple inventories.\n  - Some respondents support flexibility to use jurisdiction-specific conversion factors to avoid additional complexity for multi-jurisdictional reporting.\n  - A “report/collect once, multiple use” approach is supported to avoid rework across regimes (e.g., CRFD and NGER).\n\n> ABS agrees that aligning GWP values with NGER reporting ensures consistent public reporting by businesses and minimizes regulatory burden. AGL similarly supports converting using NGER-aligned GWP values and considers Scope 1 and 2 calculations should be based on NGER requirements. Ampol also supports using AR5 GWP values consistent with NGERs to maintain consistency and minimize administrative burden, even though IFRS S2 references AR6. By contrast, The Adamantem Group argues that requiring AR5/NGER-based values would misalign with IFRS S2 and create additional complexity for entities reporting under multiple frameworks.\n\n### industry_metrics\n- **Sentiment**: neutral\n- **Organizations**: 4\n- **Key Arguments**:\n  - Scope 3 accounting can be problematic because factors may be based on different IPCC assessment reports (e.g., AR6) and specific GHG volumes may not be disclosed.\n  - Requests for clarification indicate that industry-specific data flows (e.g., financed emissions) may not map cleanly to a single mandated conversion approach.\n  - The choice of GWP assessment is framed as particularly relevant for sectors with significant emissions from specific gases.\n\n> AFPA partially disagrees: while NGER-aligned GWP values may be feasible for Scope 1 and 2, it is problematic for parts of Scope 3 where factors are based on other IPCC Assessment Reports (e.g., AR6) and specific GHG volumes are not disclosed. This creates difficulty in applying a single mandated set of GWP values across industry supply-chain calculations.\n\n### not_for_profit\n- **Sentiment**: neutral\n- **Organizations**: 1\n- **Key Arguments**:\n  - No other NFP/public sector-specific material was provided in the excerpts, but the presence of a public sector respondent indicates at least some consideration of applicability.\n  - A local government entity (City of Ryde) supports the approach, emphasizing transparency and accountability for emissions in its operational context.\n\n> The City of Ryde supports the requirement, noting that the market-based method makes the entity accountable and transparent for its emissions, including where it is connected to a heavily fossil fuel-based grid. The submission also notes that, as of July 2022, the City of Ryde has been procuring 100% renewable electricity for its operations, reinforcing the practical relevance of consistent conversion and reporting rules for public entities.\n\n"
+}

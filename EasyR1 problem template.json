@@ -1,0 +1,6 @@
+{
+    "question": "question_text...",
+    "organization": "org_name...",
+    "conditions": "conditions_text_or_NONE...",
+    "key_rationale": "key_rationale_text_or_NONE..."
+}

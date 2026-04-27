@@ -1,0 +1,1384 @@
+{
+  "question": {
+    "question_number": "21",
+    "question": "Do you agree with the AASB's proposal to require an entity to consider the applicability of those disclosures related to its financed emissions, as set out in [draft] ASRS 2 paragraphs AusB59.1, AusB61.1 and AusB63.1, instead of explicitly requiring an entity to disclose that information?",
+    "expected_answer": "Agree or Disagree (with reasons).",
+    "other_context": "IFRS S2 requires an entity that participates in asset management, commercial banking or financial activities associated with insurance to provide additional disclosures relating to its financed emissions (paragraphs B61-B63). Instead of requiring an entity to disclose the information, the AASB proposes to require an entity to consider the applicability of those disclosures related to its financed emissions. This is because IFRS S2 paragraphs B61-B63 are based on GHG Protocol Standards requirements, which require an entity to disaggregate its Scope 1 and Scope 2 GHG emissions. The AASB is of the view that entities that apply methodologies set out in NGER Scheme legislation to measure their Scope 1 and Scope 2 GHG emissions may not have the information necessary for those disaggregated disclosures."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it is not relevant for the organisation, without addressing whether superannuation entities would face challenges.",
+        "No substantive analysis or rationale is provided regarding compliance difficulties or costs for superannuation entities."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Allowing the entity to determine applicability could create uncertainty about when the entity will, or needs to, report financed emissions disclosures.",
+        "The proposal may reduce clarity and consistency in reporting requirements."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [
+        "ACCA suggests phasing in a financed emissions requirement as a form of relief rather than omitting it."
+      ],
+      "key_rationale": [
+        "Retaining the IFRS S2 requirement to disclose financed emissions is necessary to ensure global comparability.",
+        "Financed emissions disclosures reflect the key role of finance in decarbonisation and risk management.",
+        "Although there are challenges for entities using NGER methodologies, ACCA supports a phased-in approach rather than removing the requirement."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide clearer scope by explicitly excluding insurance-associated emissions (underwriting portfolios) to align with IFRS S2 and GHG Protocol guidance.",
+        "Provide clearer Basis for Conclusions on disaggregation requirements.",
+        "Consider phased adoption or removing Scope-level disaggregation while retaining asset class/industry disaggregation.",
+        "Avoid mandating ANZSIC for industry classification."
+      ],
+      "key_rationale": [
+        "Supports the optionality because it provides relief, especially for insurers.",
+        "Requests clearer and more consistent application guidance (scope exclusions and disaggregation requirements) to align with IFRS S2 and GHG Protocol and to improve implementation practicality."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "ASRS 2 should explicitly state that material financed emissions must be disclosed.",
+        "Clear guidance should be developed well before reporting begins to promote comparability across reporters (e.g., referencing PCAF’s Global GHG Accounting and Reporting Standard).",
+        "Additional guidance is needed for unlisted superannuation funds."
+      ],
+      "key_rationale": [
+        "ACSI interprets the change as providing flexibility in the level of disaggregation rather than removing the requirement to report financed emissions; material financed emissions should still be disclosed.",
+        "ACSI is broadly comfortable with the proposal but warns that allowing varied methodologies could reduce usefulness to investors, so strong guidance is needed to ensure comparability.",
+        "Guidance should also address implementation for unlisted superannuation funds."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit statement agreeing or disagreeing with the AASB proposal regarding financed emissions disclosures in AusB59.1, AusB61.1 and AusB63.1.",
+        "It explicitly notes that no response was found on this topic."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response was provided regarding the proposal to require consideration of financed emissions disclosures.",
+        "The submission instead addresses clarifying application scope and thresholds in Table 2 of the proposed roadmap, not the financed emissions disclosure requirements."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states the proposal applies to entities in asset management, commercial banking, or insurance-related financial activities.",
+        "AGL states it does not fall into those categories, implying the proposal is not applicable to it rather than addressing whether it agrees or disagrees."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it is not relevant to Ampol and provides no view on the proposal.",
+        "No agreement, disagreement, or alternative approach is expressed."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Anthesis opposes requiring entities only to consider applicability; it supports mandatory disclosure of financed emissions for asset managers, banks and insurers.",
+        "Financed emissions can be a dominant share of total Scope 1–3 emissions, and omitting them would undermine sustainability reporting and could enable major investors and banks to avoid disclosure, resulting in a misleading view of climate impact.",
+        "Although data and interpretation are challenging, Anthesis recommends developing guidance (e.g., referencing PCAF) rather than using an applicability-only approach."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Limiting disclosures to merely ‘considering applicability’ would reduce the quality of transition-risk disclosures, particularly because Scope 3 is the majority of total emissions for APRA-regulated entities.",
+        "It would create international comparability issues if disclosures are not based on the GHG Protocol.",
+        "The proposed relief could allow entities to avoid disclosing significant current-period changes by relying on prior-period Scope 3 data."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ASIC supports full adoption of IFRS S2 and encourages alignment, noting financed emissions disclosure as an area where alignment should be improved.",
+        "Requiring only consideration of applicability (rather than explicit disclosure) could reduce comparability for entities operating in or accessing global capital markets.",
+        "Divergent requirements may increase regulatory burden."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "ATCO considers the approach reasonable.",
+        "It provides further flexibility to disclosure requirements."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should obtain more insight into potential consequences before finalising the proposals.",
+        "A cost–benefit analysis should be undertaken, particularly for public sector entities, before mandating these proposals."
+      ],
+      "key_rationale": [
+        "Merit in requiring entities to consider the applicability of financed-emissions disclosures rather than explicitly mandating them.",
+        "NGER Act reporters may not have the disaggregated information required by the GHG Protocol, so a consideration-based approach is more practical."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The ABA prefers explicit financed emissions disclosures rather than only requiring entities to consider applicability, to align with international standards (IFRS S2).",
+        "The ABA requests additional guidance/clarity to manage disclosure complexity (e.g., limiting over-granular asset-class splits, consistent definition of project finance, and avoiding duplicative splits).",
+        "The ABA asks that the treatment of risk mitigants be reinstated to ensure comparability."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states it was not addressed in the AFIA submission.",
+        "No position is provided regarding the AASB proposal or the disclosure requirement."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "APRA should be consulted on the inter-relationship between the proposed financed emissions disclosures and assets held for liquidity/prudential requirements (e.g., APRA HQLA)."
+      ],
+      "key_rationale": [
+        "AFMA flags an unresolved issue: investments held to meet liquidity/prudential requirements with a GHG component may be captured under financed emissions for asset management, implying reporting of scope 1, 2 and 3 emissions of HQLA counterparties.",
+        "AFMA states the answer is not obvious and the consultation does not address this specific inter-relationship, suggesting the proposal may not work as intended without clarification."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Not requiring disclosure of financed emissions contradicts Aus31.1, which mandates reporting of Scope 1, 2 and 3 emissions; financed emissions are treated as a Scope 3 Category 15 source under the GHG Protocol and should be disclosed where applicable.",
+        "AFPA recommends referencing PCAF guidance for calculating financed emissions.",
+        "AFPA rejects the rationale that disaggregating Scope 1 and Scope 2 is a barrier, arguing these relate to separate activities and financed emissions would be disclosed under Scope 3 Category 15."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address the proposal regarding financed emissions disclosures.",
+        "While the AICD notes broader concerns about deviations from ISSB standards and supports clarifications to reduce compliance burden, it does not state a specific position on the financed emissions disclosure requirement."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states it is not explicitly addressed, providing no view on the proposal.",
+        "No support, opposition, or conditional stance is expressed regarding the disclosure requirement."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it is not explicitly addressed and that APL does not comment on financed emissions disclosures or the AASB proposal.",
+        "No agreement, disagreement, or alternative view is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not comment on the AASB proposal or on financed emissions disclosures for financial institutions.",
+        "Any related statements are indirect (support for flexibility/interoperability and caution against mandating specific NGER methodology), but they do not clearly address the specific proposal to require consideration of applicability rather than explicit disclosure."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "ART does not explicitly agree or disagree with the AASB proposal to require consideration of the disclosures rather than explicitly requiring disclosure.",
+        "The response focuses on requesting guidance on expected disclosures for financed (Scope 3) emissions and points to another submission for detailed comments, rather than taking a clear stance on the specific drafting approach."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response provides no explicit agreement or disagreement with the AASB’s proposal.",
+        "It states that the ASI submission does not address financed emissions disclosures or the proposed applicability approach."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly address whether AustralianSuper agrees or disagrees with the AASB proposal to require consideration of specific disclosures instead of explicitly requiring disclosure.",
+        "The comments focus on international alignment with ISSB Standards and on practical data availability/quality for financed emissions, rather than on the specific wording/requirement in the proposal."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ASFI opposes modifying the baseline standard for financed emissions disclosures, arguing financed emissions are central to the purpose and value of the mandatory disclosure framework and should not be diluted.",
+        "ASFI finds the approach in the exposure draft unclear and calls for clarification, and prefers retaining the ISSB baseline provisions for international alignment and comparability."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposal would not assist with clarity and comparability of financed emissions disclosures.",
+        "The proposal would not be aligned with IFRS S2."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Requests clarification of what 'applicability' means"
+      ],
+      "key_rationale": [
+        "Australia should not make changes that would prevent entities from claiming compliance with IFRS S2",
+        "While acknowledging the rationale for banking and insurance entities, BDO questions why similar leniency is provided for asset management disclosures in AusB61.1 (which do not require disaggregation by industry and asset class)"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "The approach may be inconsistent with the proposals for cross-industry metrics under IFRS S2 regarding disaggregated disclosures."
+      ],
+      "key_rationale": [
+        "Bloomberg understands the rationale for the proposal to require consideration of applicability rather than explicitly requiring disclosure.",
+        "Bloomberg notes potential inconsistency with the IFRS S2 cross-industry metrics proposals, particularly around disaggregated disclosures."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "BCI advocates for a requirement to disclose financed emissions information, not just to consider its applicability.",
+        "BCI argues that a mere consideration requirement would reduce the usefulness and comparability of climate-related transition risk disclosures.",
+        "BCI notes that consideration may not adequately address other related regulatory disclosure requirements (e.g., Basel Committee on Banking Supervision) and urges alignment with ISSB and the GHG Protocol for global comparability."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The submission argues for expanding financed emissions disclosures rather than limiting them to a consider-applicability basis.",
+        "It links financed emissions disclosure expansion to aligning with sustainable finance objectives and improving commitment to sustainability goals.",
+        "It emphasizes the critical need for consistent and comprehensive adoption of ISSB Standards to enhance comparability and investor usefulness."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should address practical considerations via guidance and/or phasing."
+      ],
+      "key_rationale": [
+        "Data availability challenges in separating customers’ Scope 1 and Scope 2 emissions (AusB63.1(a)).",
+        "Need for clarity on treatment of diversified businesses and definitional differences between ANZSIC and PCAF industry classifications, including exemptions to disaggregation (AusB63.1(a)(i)).",
+        "Uncertainty around financed emissions for undrawn loan commitments and the need for a standardized methodology (AusB63.1(b)(ii) and AusB63.1(c)(ii))."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No support, opposition, or alternative views are provided regarding the proposed disclosure requirements."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Urges the AASB to follow the ISSB and explicitly state that financed emissions disclosures for insurers do not include the associated emissions of underwriting portfolios."
+      ],
+      "key_rationale": [
+        "Current methodologies for insurers’ Scope 3/insurance-associated emissions are not sufficiently established, and insurers cannot viably obtain or calculate emissions data across diverse client bases.",
+        "Insurers cannot accurately attribute third-party emissions to underwriting activity; without an explicit carve-out, disclosures would rely on guesses and become effectively meaningless.",
+        "An explicit carve-out would help maintain comparability and alignment with IFRS S2 and avoid Australian insurers being required to report to different standards than global peers."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states it does not comment on financed emissions disclosures.",
+        "No view is provided on whether the entity should consider the applicability of the disclosures versus explicitly disclosing the information."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "CEIG broadly agrees, noting that not all entities may have the necessary information for detailed disaggregation.",
+        "The approach provides pragmatic flexibility while still enabling meaningful data as availability improves.",
+        "CEIG recommends revisiting the requirements as finance value chain data capture and availability advance."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly state whether it agrees or disagrees with the AASB proposal to require consideration of applicability rather than explicit disclosure.",
+        "The response only notes that 'financed emissions' are within scope for mandatory S2 aligned with IFRS S2, without addressing the specific disclosure-versus-applicability requirement in the referenced paragraphs."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [
+        "At a minimum, an ‘if not, why not’ approach should be applied rather than allowing entities to decide the applicability of those disclosures."
+      ],
+      "key_rationale": [
+        "Financed emissions are material to an entity’s exposure to climate risk.",
+        "Financed emissions are central to the objectives of the Sustainable Finance Strategy.",
+        "The approach should not allow entities to decide applicability; instead, an ‘if not, why not’ approach should be used."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text states that the issue was not addressed.",
+        "No agreement, disagreement, or alternative view is provided regarding the AASB proposal."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides general support for adopting IFRS S2 in Australia with limited modifications, but does not address the specific proposal about financed emissions disclosure applicability versus explicit disclosure.",
+        "No position is stated on the draft ASRS 2 paragraphs AusB59.1, AusB61.1 and AusB63.1."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the proposal.",
+        "No support, opposition, or qualifications are provided regarding the AASB disclosure requirement."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "COBA is concerned that the proposal would dilute IFRS S2 requirements for financial institutions to disclose financed emissions.",
+        "The proposal is viewed as a significant departure from IFRS S2 that could undermine the efficacy of the disclosure regime."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Scope 3 emissions should not be required.",
+        "Financed emissions disclosures are effectively Scope 3 for financial institutions, so they should not be required."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that no comment was provided on financed emissions disclosures.",
+        "There is no indication of agreement, disagreement, or any conditions regarding the AASB proposal."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposal would compromise interoperability and comparability with IFRS S2.",
+        "The intent and wording in the AusB paragraphs is unclear/inconsistent (e.g., “required to disclose if applicable” vs “shall consider disclosing”), and Deloitte recommends aligning with IFRS S2 to retain mandatory financed emissions disclosures where applicable.",
+        "Deloitte seeks clarification on the AASB’s interpretation of IFRS S2 B62–B63 (disaggregation requirements) and expectations for ‘facilitated emissions’ given current GHG Protocol treatment as optional."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address financed emissions.",
+        "It does not discuss or provide any view on the AASB proposal regarding AusB59.1, AusB61.1 and AusB63.1."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not state agreement or disagreement with the specific proposal regarding financed emissions disclosures.",
+        "It only notes a need for alignment between CRFD and NGERS for consistent emissions reporting, without addressing the AASB disclosure requirement."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "EIANZ argues entities should be explicitly required to disclose the information in IFRS S2 paragraphs B61–B63, rather than only considering applicability.",
+        "Mandatory disclosure would drive development of the disaggregated data that entities may currently lack.",
+        "The disaggregated information is relevant for investor and stakeholder decision-making, and any data difficulties can be addressed through transition arrangements rather than weakening the requirement."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The EDO opposes the proposal to require only consideration of applicability rather than explicit disclosure.",
+        "The EDO argues entities should be explicitly required to disclose the IFRS S2 information related to financed emissions."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "EY disagrees because the proposal departs from the ISSB baseline, introduces significant optionality, and reduces comparability between Australian and international entities.",
+        "EY believes limitations in NGER-reported information are insufficient justification to depart from IFRS S2.",
+        "EY suggests an alternative approach for counterparty classification (allow using either GICS or ANZSIC if GICS is impractical)."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Clarify the boundaries and responsibility for financed emissions to avoid multiple disclosures by different entities within a group (e.g., group head, RE/RSEL, and MIS/RSE).",
+        "Clarify that 'participates in asset management' applies to one reporting entity (with allowance for consolidated reporting).",
+        "Delineate obligations for external investment managers and fund-of-fund structures.",
+        "Confirm that choice-based platform providers engaged in asset administration (not asset management) are excluded."
+      ],
+      "key_rationale": [
+        "Supports a flexible, pragmatic approach due to data limitations and the risk of duplication.",
+        "Highlights inconsistency in the draft (some parts imply mandatory disclosure while B61.1 uses 'shall consider') and seeks clearer guidance to prevent repeated disclosures across related entities."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Making financed emissions disclosures optional would significantly reduce the number of entities disclosing and increase departure from international standards (IFRS S2).",
+        "Financed emissions are a key investor focus and likely material.",
+        "The proposal would misalign with emerging Basel Committee Pillar 3 climate risk disclosures, which contemplate GHG Protocol and sector disaggregation."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address financed emissions.",
+        "The response provides no view on the proposal to require consideration of financed emissions disclosures."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Many financial service entities, especially smaller ones, would struggle to accurately calculate and disclose financed emissions without 'best endeavours' protections.",
+        "Allowing flexibility to consider applicability enables disclosure when information is available and avoids undue burden.",
+        "Over time, investor and stakeholder expectations may effectively make these disclosures mandatory."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide clarity on how to determine the applicability of financed emissions disclosures, particularly for entities using NGER methodologies.",
+        "Financed emissions disclosures should apply to asset management activities (e.g., using PCAF) for State Treasury Corporations that are non-NGER reporters.",
+        "Financed emissions for loans made within the Total State Sector should not be required because Treasury Corporations act as quasi-agents without discretion; disclosures should apply only to loans to parties outside the Total State Sector."
+      ],
+      "key_rationale": [
+        "Supports the principle of requiring entities to consider applicability rather than mandating disclosures in all cases.",
+        "Requests clearer guidance on determining applicability, especially for entities reporting under NGER methodologies.",
+        "Argues for a tailored applicability boundary for Treasury Corporations: disclose for asset management but not for intra–Total State Sector lending due to lack of discretion."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states agreement with the AASB proposals generally, indicating support for the proposal in question.",
+        "No specific comments or analysis are provided regarding financed emissions disclosures, but the response indicates concurrence with proposals not otherwise addressed."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "IPA supports requiring entities to consider the applicability of financed emissions disclosures rather than mandating them.",
+        "The ED’s rationale is supported: IFRS S2 financed emissions disclosures rely on GHG Protocol disaggregation, which entities using NGER methodologies may not be able to provide."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [
+        "Supports an explicit requirement to disclose financed emissions where credible methodologies exist.",
+        "Supports a phased approach for other Scope 3 categories due to data and methodology gaps.",
+        "Recommends explicitly excluding underwritten emissions due to the absence of established, credible methodologies."
+      ],
+      "key_rationale": [
+        "ICA prefers an explicit disclosure requirement for financed emissions associated with asset-management and investment activities rather than a requirement to consider applicability.",
+        "ICA argues that credible methodologies exist for some disclosures, but data and methodology gaps warrant a phased approach for other Scope 3 categories.",
+        "ICA recommends excluding underwritten emissions because there are no established, credible methodologies."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No support, opposition, or qualifications regarding the AASB proposal are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "KPMG believes financed emissions should be required rather than only considering applicability of disclosures.",
+        "KPMG believes entities should comply with international standards.",
+        "KPMG prioritizes global alignment."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address the proposal.",
+        "No support, opposition, or alternative view is provided regarding the disclosure requirement."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Opposes limiting entities to only considering applicability; supports explicit mandatory disclosure of financed emissions.",
+        "Financed (Scope 3) emissions are financially most significant for financial institutions, so explicit disclosure improves relevance and comparability.",
+        "Existing engagement/reporting by large Australian financial entities indicates a clear requirement is needed; draft standards already permit reasonable and supportable information, so cost concerns don’t justify weakening the requirement."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Recommends explicit financed emissions disclosure aligned with IFRS S2 using the PCAF standard rather than relying on applicability considerations.",
+        "The proposed ASRS 2 approach could omit comparable information on material emissions categories for financial institutions.",
+        "Calls for alignment of Australia’s NGER Scheme with GHG Protocol/PCAF to enable consistent, decision-useful reporting disaggregated by Scopes 1, 2 and 3 and related intensity metrics."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "NAB supports the approach overall but does not support AusB63.1(a) because it would create unnecessary administrative burden and the benefits would not outweigh the costs."
+      ],
+      "key_rationale": [
+        "NAB supports requiring entities to consider the applicability of financed emissions disclosures rather than explicitly mandating the disclosures.",
+        "NAB does not support AusB63.1(a) because disaggregating financed emissions by Scope 1, Scope 2 and Scope 3, as well as by industry (ANZSIC) and asset class, would impose unnecessary administrative burden.",
+        "NAB considers that the benefits of the additional disaggregation would not outweigh the associated costs."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no explicit position on the AASB proposal regarding financed emissions disclosures.",
+        "It does not address the specific requirement to consider applicability of disclosures in [draft] ASRS 2 paragraphs AusB59.1, AusB61.1 and AusB63.1."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "NBIM urges alignment with IFRS S2 and opposes removing the explicit financed emissions disclosure requirement.",
+        "Removing the explicit requirement would reduce global comparability and hinder users of disclosures.",
+        "Financed emissions are important for understanding transition risks in financial institutions."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no explicit response to the proposal.",
+        "Financed emissions disclosures were not addressed in the submission."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide an explicit response to the proposal.",
+        "NSW only notes that where it provided no response, its views are consistent with those expressed by HoTARAC, without stating agreement or disagreement with the specific proposal."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text states 'N/A to Origin' and provides no substantive commentary on the proposal.",
+        "No agreement, disagreement, or alternative view is expressed regarding the AASB's disclosure requirements."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposed wording dilutes a material requirement for financial institutions and undermines comparability and decision-usefulness.",
+        "PRI recommends retaining the IFRS S2 requirement to disclose financed emissions and the disaggregation provisions.",
+        "If NGER Scheme limitations impede disaggregation, the Government should update NGER or issue additional guidance rather than relaxing the requirement."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "qualified_disagree",
+      "strength": "weak",
+      "conditions": [
+        "Maintain wording as closely as possible to IFRS S1 and IFRS S2 to avoid Australian-specific deviations."
+      ],
+      "key_rationale": [
+        "Selective adoption or changing wording of Australian equivalents from IFRS S1 and S2 could create costs for Australian companies and the capital market.",
+        "Changing the wording could cause confusion internationally and reduce comparability.",
+        "Support options that maintain wording as closely as possible to IFRS S1 and IFRS S2."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide guidance on options to provide the financed emissions disclosures where applicable.",
+        "Clarify whether entities may rely on GHG Protocol methodologies over NGER within the hierarchy for methodology selection."
+      ],
+      "key_rationale": [
+        "There are challenges in using NGER data to disaggregate Scope 1 and Scope 2 emissions for financed emissions under IFRS S2.",
+        "The proposal is supported in principle, but additional guidance and clarification are needed to enable entities to meet the disclosure requirements effectively."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The respondent argues the proposed change is not aligned with IFRS S2.",
+        "They contend that entities already required to report Scope 1 and 2 under NGERS would still need to report Scope 3 (including financed emissions), and would likely use GHG Protocol methodologies, so the IFRS S2 B61–B63 information should remain available.",
+        "They note a potential omission: IFRS S2 paragraph B62(c)(ii) appears to be omitted in AusB63.1."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring entities to consider applicability rather than mandating disclosures outright, enabling phased adoption aligned with current data maturity and methodologies.",
+        "Advocates flexibility in disaggregation of Scope 1 and Scope 2 for financed emissions due to data limitations and reliability concerns, especially for investee Scope 3.",
+        "Notes additional complexities for insured emissions and calls for any future requirements to follow thorough due process."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not comment on financed emissions disclosures or the AASB’s proposed approach.",
+        "The response focuses on general CRFD compliance burdens (particularly Scope 3/value-chain data limitations) rather than the specific disclosure requirement in the question."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [
+        "At a minimum, financial institutions should be required to disclose financed emissions.",
+        "Further guidance on applicability should be provided for specific sectors (including asset owners/superannuation)."
+      ],
+      "key_rationale": [
+        "RIAA opposes removing the explicit financed-emissions disclosure requirement under IFRS S2, arguing that financed emissions are the most material source of Scope 3 emissions for financial institutions.",
+        "Making disclosure only a matter of 'considering applicability' would likely lead to uneven practice and potentially unusable disclosures."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address the issue.",
+        "Scyne Advisory indicates it does not comment on financed emissions disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Financed emissions are a primary source of climate-related risk and opportunity for asset management, banking and insurance entities.",
+        "Detailed, disaggregated disclosures are essential for transparency, comparability, and informed stakeholder decision-making.",
+        "These entities typically have the resources to collect and report the required information, so explicit disclosure requirements should be retained rather than made discretionary."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Entities should make a judgement.",
+        "Asset management, commercial banking and insurance should be defined."
+      ],
+      "key_rationale": [
+        "Agree that entities should make a judgement regarding the applicability of the disclosures related to financed emissions.",
+        "The scope categories (asset management, commercial banking and insurance) should be defined."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Proposed ASRS 2 would not require financed emissions disclosure for asset management, commercial banking and/or insurance entities, unlike IFRS S2, and instead only requires entities to consider whether such disclosures are applicable.",
+        "This approach is viewed as reducing the usefulness and comparability of climate-related transition risk disclosures for financial institutions.",
+        "T. Rowe Price encourages closer alignment with ISSB/IFRS S2."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The provided text contains no explicit response to the question or the AASB proposal.",
+        "It states that no explicit response was found in the Telstra submission text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the issue was not addressed.",
+        "No agreement, disagreement, or alternative view is provided regarding the AASB proposal."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [
+        "Revise AusB59.1 to align with IFRS S2 B59 by requiring disclosure of financed emissions",
+        "Allow entities to consider the applicability of specific metrics in AusB61.1–AusB63.1",
+        "Explicitly reference superannuation entities within the financed emissions scope",
+        "Develop industry guidance (e.g., relation to PCAF, data challenges, firm vs fund/option-level reporting)"
+      ],
+      "key_rationale": [
+        "Financed emissions are likely to be the most material Scope 3 emissions for financial institutions, so disclosure should be required",
+        "The proposed 'consider applicability' wording creates confusion and weakens the requirement",
+        "IGCC recommends a clearer disclosure requirement for financed emissions while limiting 'applicability' to specific metrics"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The organization believes entities should be required to explicitly disclose all information that may be material to climate-related risks and opportunities.",
+        "Explicit disclosure is viewed as necessary to promote comparability of disclosures."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "UniSuper opposes including AusB59.1, AusB61.1 and AusB63.1 for superannuation entities and recommends removing any requirement to report or even consider those disaggregated, asset class-specific financed emissions disclosures.",
+        "The proposed outputs are not useful to superfund members (who invest in products rather than the whole fund or asset classes), and would likely add confusion and not improve comparability.",
+        "UniSuper instead recommends specifying a financed emissions methodology (e.g., PCAF) and requiring aggregation and disclosure at the Investment Option (product) level to provide member-useful information."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Only requiring entities to 'consider' financed emissions disclosure would reduce the usefulness and comparability of climate-related transition risk disclosures for financial institutions.",
+        "The submission argues that explicit financed emissions disclosure is more sufficient relative to other related disclosure requirements (e.g., Basel Committee) and aligns with IFRS S2."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Emphasises materiality so disclosures are relevant to stakeholders; financed emissions may be significant for some entities but not others.",
+        "Provides flexibility to focus on the most pertinent sustainability issues and avoids unnecessary reporting burden, improving relevance and insightfulness.",
+        "Cites academic evidence suggesting mandatory disclosures can be insignificant or adverse, supporting an applicability assessment rather than a universal mandate."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text explicitly states it was not addressed in the provided submission.",
+        "No agreement, disagreement, or alternative view is provided regarding the AASB proposal."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response addressing the proposal in AusB59.1, AusB61.1 and AusB63.1.",
+        "The WSAA letter does not discuss financed emissions disclosure requirements or whether the entity should consider the applicability of those disclosures."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports flexibility by requiring entities to consider applicability rather than mandating specific financed emissions disclosures and asset-class disaggregation.",
+        "Financed emissions calculations are complex and resource-intensive, and Westpac has not seen investor demand for the detailed level envisaged (e.g., by asset class).",
+        "Industry-sector disclosure is more decision-useful, while further breakdown by asset class adds cost without additional value to capital providers."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states the matter was not addressed.",
+        "No agreement, disagreement, or alternative view is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The respondent agrees that it makes sense to encourage entities to consider the applicability of financed emissions disclosures rather than explicitly requiring disclosure.",
+        "They base this on how the draft standards are currently written (ED1), implying the proposal aligns with the existing drafting approach."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No support, opposition, or qualifications regarding the AASB proposal are provided."
+      ],
+      "confidence": 0.98
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "AFPA argues that not requiring financed emissions disclosure conflicts with the broader Scope 1/2/3 disclosure logic embedded in Aus standards and GHG Protocol categorisation.",
+        "Requests clearer scope exclusions (e.g., insurance-associated/underwriting portfolios) to better align with IFRS S2 and GHG Protocol guidance.",
+        "Some support the proposal on the basis that it should still follow IFRS S2 logic where material financed emissions must be disclosed.",
+        "Optionality may create uncertainty about when entities will report financed emissions, undermining consistency with international expectations.",
+        "Some respondents caution that the approach could be inconsistent with IFRS S2 cross-industry metric proposals, particularly around disaggregated disclosures."
+      ],
+      "organizations": [
+        "ACSI",
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)",
+        "Australian Banking Association (ABA)",
+        "Principles for Responsible Investment (PRI)",
+        "University Pension Plan (UPP)",
+        "Deloitte",
+        "Customer Owned Banking Association (COBA)",
+        "Environment Institute of Australia and New Zealand (EIANZ)",
+        "ACCA",
+        "Australian Forrest Products Association (AFPA)",
+        "EY",
+        "Norges Bank Investment Management (NBIM)",
+        "KPMG_edsr1_kpmg",
+        "T. Rowe Price",
+        "CBA_edsr1_cba",
+        "Bloomberg_edsr1_bloomberg",
+        "Thinkstep ANZ",
+        "Environmental Defenders Office (EDO)",
+        "MSCI ESG Research LLC",
+        "AALC",
+        "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+        "BDO Australia_edsr1_bdo",
+        "The Investor Group on Climate Change (IGCC)",
+        "Australian Institute of Company Directors (AICD)",
+        "BCI_edsr1_bci",
+        "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)",
+        "ABS"
+      ],
+      "representative_quote": "ACCA recommends retaining the IFRS S2 requirement to disclose financed emissions to ensure global comparability and to reflect the key role of finance in decarbonisation and risk management. While acknowledging challenges for entities using NGER methodologies, ACCA suggests phasing in a fi... ABS disagrees, noting that allowing an entity to determine the applicability of disclosures related to its financed emissions could introduce uncertainty as to when an entity will, or needs to, report it. AALC supports optionality but requests clearer scope to explicitly exclude insurance-associated emissions (underwriting portfolios) to align with IFRS S2 and GHG Protocol guidance."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Some respondents frame the change as flexibility in disaggregation rather than relief from reporting where material.",
+        "ABA requests additional guidance/clarity to manage disclosure complexity if entities must determine applicability and provide related disclosures.",
+        "A consider-applicability approach may reduce usefulness/comparability, which is an indirect burden on users (not just preparers).",
+        "AICD indicates support for clarifications to reduce compliance burden (though not specifically limited to financed emissions).",
+        "Requiring entities to calculate and disclose financed emissions can be difficult, especially for smaller financial service entities."
+      ],
+      "organizations": [
+        "BDO Australia_edsr1_bdo",
+        "Australian Institute of Company Directors (AICD)",
+        "ACSI",
+        "BCI_edsr1_bci",
+        "Institute of Public Accountants (IPA)_edsr1_ipa",
+        "AALC",
+        "Australian Banking Association (ABA)",
+        "Herbert Smith Freehills (HSF)_edsr1_hsf",
+        "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+        "Australasian Council of Auditors-General (ACAG)",
+        "ABS",
+        "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+        "CBA_edsr1_cba",
+        "HoTARAC_edsr1_hotarac"
+      ],
+      "representative_quote": "The AALC supports the optionality because it provides relief, especially for insurers, but requests clearer scope: explicitly exclude insurance-associated emissions (underwriting portfolios) to align with IFRS S2 and GHG Protocol guidance. ACSI interprets the change as allowing flexibility in the level of disaggregation of financed emissions, not relief from reporting financed emissions; if financed emissions are material, they should still be disclosed. ABS disagrees, warning that allowing an entity to determine applicability could introduce uncertainty as to when an entity will, or needs to, report it."
+    },
+    "industry_metrics": {
+      "theme_name": "industry_metrics",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Respondents emphasize that for asset management, banking and insurance (and related financial institutions), financed emissions are a primary source of climate-related risk and opportunity.",
+        "Concerns that the consider-applicability approach could conflict with cross-industry metric requirements under IFRS S2, especially where disaggregation is expected.",
+        "At least one respondent highlights that the proposal’s approach may not capture industry-specific disclosure needs effectively (e.g., superannuation entities).",
+        "One respondent supports the general approach but objects to specific disaggregation requirements (e.g., by Scope and by industry/ANZSIC and asset class).",
+        "Some respondents reference differences in how financed emissions are treated across sectors (e.g., banking/insurance) and the need for consistent treatment."
+      ],
+      "organizations": [
+        "Bloomberg_edsr1_bloomberg",
+        "BDO Australia_edsr1_bdo",
+        "The Investor Group on Climate Change (IGCC)",
+        "Australian Financial Markets Association (AFMA)",
+        "BCI_edsr1_bci",
+        "National Australia Bank (NAB)",
+        "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)",
+        "University Pension Plan (UPP)",
+        "UniSuper",
+        "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+        "T. Rowe Price"
+      ],
+      "representative_quote": "AFMA raises a specific issue regarding financed emissions for assets held to meet prudential liquidity requirements (e.g., APRA HQLA), noting that this point was not considered in the consultation about investments held for meeting liquidity/prudential requirements."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "neutral",
+      "key_arguments": [
+        "Some respondents support the idea that entities should make a judgement about applicability of disclosures.",
+        "Other respondents argue that the “consider applicability” wording undermines materiality-driven disclosure by weakening the requirement to disclose potentially material information.",
+        "The change is interpreted as flexibility in disaggregation rather than elimination of disclosure obligations.",
+        "Materiality assessment is used to determine whether financed emissions disclosures are required.",
+        "Support for the proposal is conditional on material financed emissions still being disclosed."
+      ],
+      "organizations": [
+        "Sustainability Compliance team USYD",
+        "Thinkstep ANZ",
+        "The Investor Group on Climate Change (IGCC)",
+        "ACSI",
+        "T. Rowe Price"
+      ],
+      "representative_quote": "ACSI interprets the change as allowing flexibility in the level of disaggregation of financed emissions, not relief from reporting financed emissions. If financed emissions are material, they should still be disclosed. ACSI is broadly comfortable with the proposal provided ASRS..."
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "neutral",
+      "key_arguments": [
+        "The question of applicability is linked to how different reporting regimes (e.g., NGER) affect the ability to produce financed emissions disclosures.",
+        "ACAG’s support is linked to practical data availability constraints for certain reporters, including those that may not have disaggregated financed-emissions information.",
+        "Respondents recommend removing requirements to report or even consider reporting those disaggregated, asset class-specific disclosures for superannuation entities.",
+        "Superannuation entities (often not-for-profit/public interest in practice) argue against inclusion of disaggregated financed emissions disclosure requirements.",
+        "Respondents seek clarity on applicability determinations for entities using NGER methodologies, which may include State Treasury/other public-sector contexts."
+      ],
+      "organizations": [
+        "University Pension Plan (UPP)",
+        "UniSuper",
+        "Australasian Council of Auditors-General (ACAG)",
+        "HoTARAC_edsr1_hotarac"
+      ],
+      "representative_quote": "ACAG can see merit in requiring entities to consider the applicability of financed-emissions disclosures rather than mandating them, acknowledging that NGER Act reporters may not have the disaggregated information required by the GHG Protocol."
+    }
+  },
+  "report": "# Question 21: Summary\n\n## Question\nDo you agree with the AASB's proposal to require an entity to consider the applicability of those disclosures related to its financed emissions, as set out in [draft] ASRS 2 paragraphs AusB59.1, AusB61.1 and AusB63.1, instead of explicitly requiring an entity to disclose that information?\n\n## Response Overview\n- Total Responses: 108\n- Classifications Completed: 108\n\n## Position Breakdown\n- **agree**: 12 (11.1%)\n- **disagree**: 34 (31.5%)\n- **no_response**: 52 (48.1%)\n- **qualified_agree**: 8 (7.4%)\n- **qualified_disagree**: 2 (1.9%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: concerned\n- **Organizations**: 27\n- **Key Arguments**:\n  - AFPA argues that not requiring financed emissions disclosure conflicts with the broader Scope 1/2/3 disclosure logic embedded in Aus standards and GHG Protocol categorisation.\n  - Requests clearer scope exclusions (e.g., insurance-associated/underwriting portfolios) to better align with IFRS S2 and GHG Protocol guidance.\n  - Some support the proposal on the basis that it should still follow IFRS S2 logic where material financed emissions must be disclosed.\n\n> ACCA recommends retaining the IFRS S2 requirement to disclose financed emissions to ensure global comparability and to reflect the key role of finance in decarbonisation and risk management. While acknowledging challenges for entities using NGER methodologies, ACCA suggests phasing in a fi... ABS disagrees, noting that allowing an entity to determine the applicability of disclosures related to its financed emissions could introduce uncertainty as to when an entity will, or needs to, report it. AALC supports optionality but requests clearer scope to explicitly exclude insurance-associated emissions (underwriting portfolios) to align with IFRS S2 and GHG Protocol guidance.\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 14\n- **Key Arguments**:\n  - Some respondents frame the change as flexibility in disaggregation rather than relief from reporting where material.\n  - ABA requests additional guidance/clarity to manage disclosure complexity if entities must determine applicability and provide related disclosures.\n  - A consider-applicability approach may reduce usefulness/comparability, which is an indirect burden on users (not just preparers).\n\n> The AALC supports the optionality because it provides relief, especially for insurers, but requests clearer scope: explicitly exclude insurance-associated emissions (underwriting portfolios) to align with IFRS S2 and GHG Protocol guidance. ACSI interprets the change as allowing flexibility in the level of disaggregation of financed emissions, not relief from reporting financed emissions; if financed emissions are material, they should still be disclosed. ABS disagrees, warning that allowing an entity to determine applicability could introduce uncertainty as to when an entity will, or needs to, report it.\n\n### industry_metrics\n- **Sentiment**: concerned\n- **Organizations**: 11\n- **Key Arguments**:\n  - Respondents emphasize that for asset management, banking and insurance (and related financial institutions), financed emissions are a primary source of climate-related risk and opportunity.\n  - Concerns that the consider-applicability approach could conflict with cross-industry metric requirements under IFRS S2, especially where disaggregation is expected.\n  - At least one respondent highlights that the proposal’s approach may not capture industry-specific disclosure needs effectively (e.g., superannuation entities).\n\n> AFMA raises a specific issue regarding financed emissions for assets held to meet prudential liquidity requirements (e.g., APRA HQLA), noting that this point was not considered in the consultation about investments held for meeting liquidity/prudential requirements.\n\n### materiality\n- **Sentiment**: neutral\n- **Organizations**: 5\n- **Key Arguments**:\n  - Some respondents support the idea that entities should make a judgement about applicability of disclosures.\n  - Other respondents argue that the “consider applicability” wording undermines materiality-driven disclosure by weakening the requirement to disclose potentially material information.\n  - The change is interpreted as flexibility in disaggregation rather than elimination of disclosure obligations.\n\n> ACSI interprets the change as allowing flexibility in the level of disaggregation of financed emissions, not relief from reporting financed emissions. If financed emissions are material, they should still be disclosed. ACSI is broadly comfortable with the proposal provided ASRS...\n\n### not_for_profit\n- **Sentiment**: neutral\n- **Organizations**: 4\n- **Key Arguments**:\n  - The question of applicability is linked to how different reporting regimes (e.g., NGER) affect the ability to produce financed emissions disclosures.\n  - ACAG’s support is linked to practical data availability constraints for certain reporters, including those that may not have disaggregated financed-emissions information.\n  - Respondents recommend removing requirements to report or even consider reporting those disaggregated, asset class-specific disclosures for superannuation entities.\n\n> ACAG can see merit in requiring entities to consider the applicability of financed-emissions disclosures rather than mandating them, acknowledging that NGER Act reporters may not have the disaggregated information required by the GHG Protocol.\n\n"
+}

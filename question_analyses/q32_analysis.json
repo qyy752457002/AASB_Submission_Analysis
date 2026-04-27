@@ -1,0 +1,1632 @@
+{
+  "question": {
+    "question_number": "32",
+    "question": "Do the proposals create any auditing or assurance challenges and, if so, please explain those challenges?",
+    "expected_answer": "General Matter for Comment.",
+    "other_context": "General comment on auditing/assurance challenges."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Cannot respond accurately until a full analysis of the impact of introducing the proposals has been undertaken.",
+        "Disclosures containing any financial information/impact would require significant data and supporting information for external auditors."
+      ],
+      "key_rationale": [
+        "External auditors would require a significant amount of data and supporting information if disclosures include any financial information/impact.",
+        "Voluntary disclosures are currently discouraged by the AO from being reported in the financial statements, creating a challenge for the proposals.",
+        "Applying judgement is difficult to satisfy for auditors and often requires additional external analysis, increasing costs and creating labour-intensive discussions during a tight audit process."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states 'Not applicable to the ABS' rather than addressing whether the proposals create auditing or assurance challenges.",
+        "No substantive explanation of auditing/assurance challenges is provided."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide extensive application guidance and education to support assurance over sustainability disclosures.",
+        "Use ISSB non-mandatory guidance and phased implementation/transition reliefs to mitigate assurance challenges.",
+        "Avoid or carefully manage jurisdictional modifications that could create dual measurement approaches and reduce comparability."
+      ],
+      "key_rationale": [
+        "There is a material skills and capacity gap across the corporate reporting ecosystem, which will create assurance challenges and increase compliance costs, especially for smaller entities.",
+        "Jurisdictional modifications (e.g., differing emphasis on NGER methodologies versus IFRS S2 Scope 3 requirements under the GHG Protocol) could lead to dual measurement approaches, complicating assurance and comparability.",
+        "Mitigation is possible through extensive guidance/education and phased implementation using ISSB non-mandatory guidance and transition reliefs."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Need for guidance to operationalize cross-industry remuneration disclosure requirements, given complexity in attributing remuneration to climate-linked factors.",
+        "Need for clarity on how to support assurance where entities dispute whether disclosures are merely climate-related versus specifically related to climate-change.",
+        "Need for clarity on NGER methodology requirements to avoid multiple calculation methodologies within global groups and associated assurance complications.",
+        "Need clarity for phasing and prior-period data relief for Scope 3 to ensure assurance can be performed reliably."
+      ],
+      "key_rationale": [
+        "The differentiated scope versus ISSB (e.g., clarifying 'climate-change') could increase effort and cost for assurance, especially where comparability and classification of disclosures are disputed.",
+        "Operational complexity in cross-industry remuneration disclosures (attributing percentages to climate-linked factors and dealing with long-term KMP remuneration) creates assurance implications and indicates a need for guidance.",
+        "Mandating NGER methodologies and providing Scope 3 phasing/prior-period relief may increase calculation/burden and complicate assurance unless methodologies and requirements are clearly defined."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "The timetable for phasing in auditing and assurance requirements, and sequencing uplift from limited to reasonable assurance, should be carefully considered to support development of assurance expertise and reporting capability.",
+        "Legislation restricting assurance requirements to limited assurance of scope 1 and 2 emissions until 1 July 2030 is considered appropriate."
+      ],
+      "key_rationale": [
+        "Careful consideration of the timetable and sequencing is needed to build auditing/assurance expertise and reporting capability.",
+        "Legislative restriction to limited assurance for scope 1 and 2 emissions until 1 July 2030 is viewed as appropriate.",
+        "The approach supports development of an Australian Sustainability Assurance Standard based on the yet-to-be-finalised ISSA 5000 General Requirements for Sustainability Assurance Engagements."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "The Standards should provide clear and detailed guidance on determining material climate-related risks and opportunities, including whether independent third-party validation is required.",
+        "Entities should clearly specify which elements of Scope 3 GHG emissions data pertain to each reporting period to support assurance over period attribution and consistency."
+      ],
+      "key_rationale": [
+        "The submission identifies assurance challenges, particularly around materiality determinations and the potential need for independent third-party validation.",
+        "It supports relief for using prior-period Scope 3 data when current-period data is unavailable, but emphasizes the need for clear period-specific disclosure to enable assurance and consistency."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that auditing or assurance challenges were not addressed.",
+        "ADCO does not provide any commentary or analysis on auditing/assurance implications."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Need more detail on the pending assurance regime (assurance levels and timeframes) for ASRS standards",
+        "Assurance capacity of auditors must be sufficient to perform procedures on ASRS qualitative disclosures"
+      ],
+      "key_rationale": [
+        "Uncertainty about assurance levels and timeframes creates implementation and planning challenges for ASRS requirements",
+        "Resource constraints may limit auditors’ ability to perform assurance procedures on ASRS qualitative disclosures",
+        "Access to auditors is likely to become more difficult as the regime expands to groups Two and Three"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Assurance challenges should be addressed through clearer guidance for cross-industry metrics to reduce inconsistent interpretations.",
+        "Materiality relief or practical approaches should be considered to manage the cost and feasibility of accurate Scope 2 measurement.",
+        "Scope 3 categorisation flexibility should not undermine standardisation to the point that assurance becomes impracticable.",
+        "Governance and assurance approaches should account for the commercial sensitivity of internal carbon price disclosures."
+      ],
+      "key_rationale": [
+        "The submission indicates assurance challenges arising from subjectivity and lack of clear guidance in certain cross-industry metrics, which could lead to inconsistent interpretations and misleading comparisons.",
+        "It highlights measurement and cost burdens for accurate Scope 2 quantification, potentially complicating assurance if no materiality relief is provided.",
+        "It notes that deviations/flexibility in Scope 3 categorisation and the commercial sensitivity of internal carbon price disclosures could reduce standardisation and increase assurance/governance complexity."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "The assumption that forward-looking statements and information can be audited must be tested before they are made mandatory for relevant Australian entities."
+      ],
+      "key_rationale": [
+        "Audit and assurance of forward-looking disclosures has historically not been possible; only limited forms such as agreed-upon procedures or negative assurance have been acceptable.",
+        "Therefore, making forward-looking disclosures mandatory would create auditing/assurance challenges that need to be addressed and validated before implementation."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Accompany the proposals with guidance to assist assurance of sustainability reports.",
+        "Provide clearer references to established standards (e.g., GHG Protocol) to create an audit benchmark.",
+        "Include guidance on what constitutes reasonable and supportable data for Scope 3 emissions.",
+        "Enhance guidance on scenario analysis and the distinction between sustainability materiality and financial materiality.",
+        "Support entities claiming no material climate risks with requirements to demonstrate a robust materiality assessment.",
+        "Address readability and assurance usability by improving disclosure structure (e.g., using an index table)."
+      ],
+      "key_rationale": [
+        "The proposals create assurance challenges due to the lack of a prescriptive methodology for determining material climate-related risks and opportunities, and the need for robust materiality assessments when entities claim no material climate risks.",
+        "Auditors require clear standards to audit against; without references to established frameworks (e.g., GHG Protocol), audit requirements become more complex.",
+        "Assurance is further challenged by gaps in guidance on reasonable and supportable Scope 3 emissions data and by limited understanding of scenario analysis and sustainability materiality versus financial materiality, with additional concerns about cross-referenced disclosures reducing readability."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Maintain requirements to consider SASB/IFRS S2 industry-based guidance to support disclosure quality and entity-specific metrics.",
+        "Do not make financed emissions and Scope 3 GHG categories optional or allow reliance on previous-period Scope 3 data in a way that reduces reliability and comparability.",
+        "Avoid limiting scope to climate-only if it impairs connectivity with financial reporting and regulatory capital."
+      ],
+      "key_rationale": [
+        "Removing or weakening industry-based guidance (SASB/IFRS S2) would reduce disclosure quality and undermine entity-specific metrics, complicating assurance over relevance and completeness.",
+        "Making financed emissions and Scope 3 categories optional and allowing prior-period Scope 3 data would reduce transition-risk disclosure quality and comparability, creating reliability and consistency challenges for assurance engagements.",
+        "Limiting scope to climate-only could impair connectivity with financial reporting and regulatory capital, making coherent, connected disclosures harder to assure."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that the submission does not identify or discuss auditing or assurance challenges, rather than addressing whether the proposals create such challenges.",
+        "ASIC’s comments are described as focusing on international alignment, regulatory consistency, scalability, and phased implementation, not on auditing/assurance impacts."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Defer the commencement date for Group 1 entities until 1 January 2025 (or otherwise provide at least 12 months from proclamation and finalisation of AASB standards).",
+        "Allow a lag of up to 18 months in emissions reporting to enable alignment with the NGER Scheme reporting timeline."
+      ],
+      "key_rationale": [
+        "AASB standards need to be finalised and entities require time to build internal capability and capacity to meet disclosure requirements.",
+        "Deferring commencement for Group 1 (at least until 1 January 2025) would give covered entities time to prepare and adjust to final AASB standards.",
+        "An 18-month reporting lag is needed to allow entities to align emissions data submitted under the NGER Scheme with the new reporting timeline."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address whether the proposals create auditing or assurance challenges.",
+        "It only states that no explicit comment was identified in the provided text, offering no substantive position on the question."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Need clear direction and certainty in the reporting standards to identify the full set of assurance challenges.",
+        "Mandates in enabling legislation may require amendment to enable audits of sustainability reports.",
+        "Provide guidance on transitioning from limited to reasonable assurance.",
+        "Update AASB Practice Statement 2 Making Materiality Judgements with explicit S1/S2 examples."
+      ],
+      "key_rationale": [
+        "Without clear direction and certainty in reporting standards, it is difficult to determine the complete set of assurance challenges.",
+        "Multiple assurance difficulties arise across audit scope and evidence, including value chain/scoping, Scope 3 emissions methods and reliance on estimates, scenario analysis, and determining what information is audited versus unaudited.",
+        "Operational and auditability challenges include skills/supply shortages, significant management judgement and forward-looking information, early-stage systems/controls limiting reliance, and materiality/qualitative disclosure judgement and potential disagreements."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Assurance should be limited rather than reasonable for many disclosures to avoid undue cost.",
+        "Reasonable assurance should depend on factors outside reporting entities’ control, especially for forward-looking statements and Scope 3 emissions.",
+        "Reasonable assurance may not be appropriate for all disclosures."
+      ],
+      "key_rationale": [
+        "Obtaining assurance over climate-related disclosures is complex because global sustainability assurance standards are still under development by the IAASB.",
+        "Significant methodological challenges exist in determining appropriate sustainability matters, establishing rational purpose and evidence, and designing procedures to obtain sufficient appropriate evidence.",
+        "There are doubts about the relevance and reliability of evidence, including issues around sampling, analytical procedures, materiality, documentation, and understanding the entity’s environment, controls, and regulatory context."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Adopt a phased approach to assurance given the nascent state of climate assurance",
+        "Account for estimation uncertainty and variability in assumptions when assuring scenario models and Scope 3 emissions",
+        "Plan for capacity constraints and potential strain on the supply of independent assurers and auditors",
+        "Recognise that costs may increase, particularly as requirements move toward reasonable assurance"
+      ],
+      "key_rationale": [
+        "Assurance challenges are significant for scenario models and Scope 3 emissions due to estimation uncertainty and variable assumptions",
+        "Capacity constraints and increased demand for independent assurers/auditors may strain supply",
+        "Costs are expected to rise as assurance requirements move toward reasonable assurance, with potential underestimation due to the novelty of climate information"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Upscale assurance providers to service reporting entities at the required scale.",
+        "Provide additional transition time so companies can be 'assurance ready' (limited assurance on Scope 1 and 2 two years after mandatory reporting rather than immediately).",
+        "Adopt a pragmatic, staged approach considering interaction with Corporations Act audit requirements."
+      ],
+      "key_rationale": [
+        "Assurance challenges exist due to underdeveloped resourcing and assurance capacity relative to SR1 requirements, including the need to upscale assurance providers.",
+        "Data inaccuracies and reliance on third-party data (especially for Scope 3) create assurance difficulties.",
+        "A phased approach to assurance is supported, with additional transition time to enable companies to become assurance ready, and alignment with existing audit requirements under the Corporations Act."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Entities should be allowed to use an auditor other than the financial statement auditor for sustainability reporting.",
+        "Clear assurance standards are needed, along with adequate time to work with auditors to meet them.",
+        "Assurance standards should be reevaluated regularly to align with widely accepted global standards.",
+        "Limited assurance should be permitted until global consensus exists for higher-level assurance, particularly for carbon accounting.",
+        "Reporting should account for practical timing and data challenges (e.g., Scope 3 third-party data and differing fiscal year ends)."
+      ],
+      "key_rationale": [
+        "Auditing sustainability reports poses skills/bandwidth challenges for financial statement auditors, so alternative auditors may be necessary.",
+        "Current assurance requirements are difficult due to dynamic and evolving carbon accounting, significant assumptions/qualifications (especially Scope 3), and the need for global consensus before moving to higher assurance levels.",
+        "Practical constraints make full audited sustainability reporting by the financial statement deadline difficult or impossible, particularly where parent company data and third-party supply chain data follow different fiscal periods."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide practical guidance on what steps organisations need to satisfy the “Reasonable and Supportable Test”.",
+        "Guidance should be issued jointly by ASIC and the AASB."
+      ],
+      "key_rationale": [
+        "Climate-related disclosures are inherently uncertain, and reasonable assurance is not required over all disclosures until 1 July 2030, meaning entities/boards cannot provide unqualified statements of compliance without creating liability risk.",
+        "Unqualified compliance statements would expose directors and entities to significant liability risk, much of which would fall outside the proposed Limited Immunity.",
+        "Current market maturity and capability constraints (e.g., low rates of comprehensive TCFD reporting) indicate practical challenges in meeting assurance expectations."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Interim reporting should be approached with flexibility that acknowledges a significant lack of knowledge and available expertise in the feedlot sector and broader agricultural industry.",
+        "Authorities should provide a clear plan to foster capability and resources; it is unacceptable to require compliance without resources and knowledge."
+      ],
+      "key_rationale": [
+        "There is limited guidance and expertise on climate-related disclosures in the agricultural industry, creating difficulty meeting climate-related financial reporting requirements.",
+        "The compliance burden of CRFD reporting is a major concern, particularly due to scope 3 emissions obligations, short timeframes, and lack of access to requisite expertise.",
+        "Existing NGER Scheme legislation does not provide methods for estimating emissions from agricultural sources or land use/land use change/forestry, increasing estimation and assurance challenges."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Definitive requirements and clear parameters for scenarios are needed to ensure reports are comparable like for like.",
+        "Necessary science and associated data collection mechanisms for estimating and measuring climate-related financial disclosures must be sufficiently developed and commercially available.",
+        "Scope 3 supply-chain data requirements must be clearly defined (what data is required, level of detail, and format) to reduce time-consuming, duplicative, inconsistent, and non-standard reporting."
+      ],
+      "key_rationale": [
+        "The proposals create significant measurement, comparability, and verifiability challenges that would hinder auditability and assurance over completeness, accuracy, and comparability.",
+        "Producers would face substantial resource burdens (complex reporting/data collection and likely need for qualified consultants for scenario assessments).",
+        "Key inputs needed for quantitative scenario analysis and Scope 3 data are not yet sufficiently developed or clearly specified, increasing the risk of inconsistent and non-standard disclosures."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Implementation timeline should not be so short that it creates capability and bandwidth constraints for the audit and assurance industry",
+        "Assurance costs should be manageable and not materially exacerbated by resource pressures and the need to manage dual datasets"
+      ],
+      "key_rationale": [
+        "Short implementation timeline may create capability issues due to insufficient personnel and bandwidth in Australia’s audit and assurance industry",
+        "Significant assurance costs are expected, worsened by resource pressures and potential need to manage dual datasets",
+        "These challenges could impair effective and timely assurance over climate disclosures"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not specifically address auditing or assurance challenges.",
+        "No position is provided on whether the proposals create auditing/assurance challenges."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Assurance and auditing approaches must account for the inaccuracy-prone nature of Scope 3 third-party data and estimates.",
+        "Legal liability protections (e.g., the draft’s temporary suspension) should remain in place to mitigate legal risk.",
+        "Capacity constraints in the steel industry and accounting sector (skills/resourcing) must be addressed, potentially through phased implementation or support to build assurance capability."
+      ],
+      "key_rationale": [
+        "Scope 3 emissions data often depends on third-party information and estimates that are prone to inaccuracy, making audited certification difficult and creating potential legal risk.",
+        "There are broader resourcing and skills constraints: the industry and assurance/accounting sector need a much larger base of climate-disclosure expertise, which will take years, limiting near-term availability of qualified auditors.",
+        "Practical difficulties arise for assurance over complex climate-related data (including scenario analysis), potentially affecting feasibility."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address auditing or assurance challenges.",
+        "It only notes reliance on the availability, standardisation, and quality of underlying Scope 3 emissions data from portfolio companies, without discussing assurance/audit implications."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The proposals reduce international comparability, making assurance more difficult and less attractive for practitioners to recruit and staff assurance services.",
+        "The response argues that alignment with IFRS/International Auditing Standards supports a global audit workforce; moving away from that alignment would make assurance services less useful.",
+        "It suggests that adoption of ISSB globally would otherwise enable a global workforce, but the proposed approach would diminish the value of assurance compared with maintaining alignment."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Assurance and ethics standards (including international sustainability assurance and ethics standards) must be finalised and aligned in time for the proposed 1 July 2024 commencement date."
+      ],
+      "key_rationale": [
+        "Australian sustainability assurance standards are unlikely to be ready by 1 July 2024 because the IAASB is not expected to finalise the International Standard on Sustainability Assurance Engagements before that date, risking misalignment with international standards.",
+        "Ethics requirements for sustainability assurance are also unlikely to be ready by 1 July 2024, as IESBA only published an exposure draft on 29 January 2024 with comments due by 10 May 2024.",
+        "The short lead time to 1 July 2024 would require rapid upskilling of clients and audit teams on standards and ethics that are not yet finalised, making it difficult to ensure adequate knowledge and experience."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Further guidance is required on the nature of record-keeping for sustainability statements to facilitate appropriate assurance requirements while minimising administrative burden.",
+        "Assurance standards from the AUASB and the ASRS should be finalised sufficiently in advance of commencement so entities can implement systems/processes and begin required record-keeping from the start of the first reporting period.",
+        "Amend the commencement date for Group 1 entities so the first sustainability report is required for annual reporting periods starting on or after 1 January 2025."
+      ],
+      "key_rationale": [
+        "Record-keeping for sustainability information (to support assurance) is a new and unfamiliar area and may be subjective and context-specific, creating challenges for data/information integrity and assurance across diverse climate statements and notes.",
+        "Timely finalisation of assurance standards is necessary to allow reporting entities to put systems and processes in place and commence record-keeping from the start of the first reporting period."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "GHG measurement should follow the GHG Protocol.",
+        "Independent validation should be performed through an internal review process or via an external third-party.",
+        "Scope 3 should be allowed to be reported later (up to one reporting year) to improve accuracy and reliability, despite being later than Scope 1 and Scope 2."
+      ],
+      "key_rationale": [
+        "Scope 3 emissions face timeliness and data reliability challenges because entities may not have all required information in time for accurate reporting for the reporting year.",
+        "Allowing Scope 3 to be reported later (up to one reporting year) would improve accuracy and reliability, addressing the core assurance challenge.",
+        "To mitigate measurement and reporting assurance risks, GHG measurement should follow the GHG Protocol and be independently validated through internal review or external third-party verification."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that no specific comments were provided on auditing or assurance challenges.",
+        "There is no indication of support, opposition, or any substantive assessment of the proposals."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Assurance requirements should be implemented in a phased manner rather than immediately requiring comprehensive assurance.",
+        "Reporting flexibility should be maintained to allow voluntary additional disclosures while assurance practices mature."
+      ],
+      "key_rationale": [
+        "Immediate comprehensive assurance poses credibility and implementation challenges; a phased approach can build credibility over time.",
+        "Broadening assurance requirements would improve the credibility of climate-related financial disclosures.",
+        "Collaboration with ASIC is needed to advance digital sustainable financial reporting."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Appropriate signposting of assurance expectations is needed.",
+        "Sufficient time is required for auditors and reporting entities to develop and appropriately control and govern the climate-reporting environment.",
+        "Sufficient time is required for the production of disclosures.",
+        "Collaboration between AASB, AUASB, auditing firms and, where appropriate, audited organisations is needed.",
+        "Standard-setters, auditors and audited organisations should be transparent about challenges and learnings when transitioning from no assurance to limited assurance and then to reasonable assurance."
+      ],
+      "key_rationale": [
+        "A consistent standard for climate-related reporting would support consistent understanding of methods and approaches for both limited and reasonable assurance over time.",
+        "Transitioning assurance levels creates practical auditing and governance challenges that require time, development, and clear expectations.",
+        "Collaboration and transparency across standard-setters, auditors and reporting entities are necessary to manage the learning curve and pathway to reasonable assurance (including the 1 July 2030 timeframe)."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no answer to the question about auditing or assurance challenges.",
+        "The document only lists the question without providing any substantive content."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Without an ISSB carve-out, insurers would be forced to make guesses/estimations or provide qualified/generalised disclosures that become effectively meaningless."
+      ],
+      "key_rationale": [
+        "There is no viable way for Australian general insurers to gather client-base data sufficient to quantify Scope 3 emissions.",
+        "In the absence of an ISSB carve-out, disclosures would rely on unverifiable estimates or overly general/qualified information, undermining their usefulness and creating assurance challenges."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Auditing and assurance challenges must be resolved, particularly for less quantifiable and more subjective climate risks."
+      ],
+      "key_rationale": [
+        "The response highlights concerns about how auditing and assurance challenges would be addressed.",
+        "It emphasizes that climate risks that are less quantifiable and more subjective create particular assurance difficulties."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Revisit expectations as data capture and availability improve",
+        "Support a phased-in approach to market-based Scope 2 emissions measurement",
+        "Provide relief to use prior-period Scope 3 data and allow flexible categorisation"
+      ],
+      "key_rationale": [
+        "CEIG does not directly address auditing/assurance challenges but highlights practical measurement and data-readiness issues that would affect assurance readiness",
+        "Complexities in calculating market-based Scope 2 emissions and difficulties obtaining timely and accurate Scope 3 data warrant pragmatic, phased, and flexible approaches",
+        "Superannuation entities face challenges gathering consistent climate-related data across diverse investments"
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text does not address auditing or assurance challenges at all.",
+        "It explicitly states that no discussion of auditing or assurance challenges is provided."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Assurance requirements should be designated to a broader group of suitably accredited professionals, addressing limited numbers of appropriately qualified auditors.",
+        "AUASB standards should define 'professional competence' for sustainability and financial sustainability reporting, including required theoretical knowledge and practical application."
+      ],
+      "key_rationale": [
+        "Third-party assurance is welcomed, but there is a likely challenge due to limited availability of appropriately qualified auditors.",
+        "To address this, the assurance requirements should be broadened to more suitably accredited professionals and competence should be clearly defined in AUASB standards.",
+        "Quality control and management requirements should be specified through AUASB standards, with guidance informed by frameworks such as the EU’s CSRD and ISO 32210."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not specifically address auditing or assurance challenges.",
+        "No support, opposition, or assessment of the proposals’ auditing/assurance implications is provided."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not address whether the proposals create auditing or assurance challenges beyond stating that it does not discuss them.",
+        "No position is taken on the proposals themselves, nor are any auditing/assurance challenges identified or evaluated."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide first-year relief for Scope 3 (and allow use of prior-period data where necessary) to mitigate readiness and assurance capacity challenges."
+      ],
+      "key_rationale": [
+        "There are significant readiness and assurance capacity challenges given Treasury’s phased assurance timeline versus very low historical assurance coverage (only 2.59% of ASX300 firms reporting assurance over Scope 1–3 in 2008–2019).",
+        "Many Australian entities are not adequately prepared to report Scope 1, 2 and 3 emissions ahead of the mandatory start date, implying a need for a ramp-up for both preparers and assurance providers.",
+        "First-year relief for Scope 3 (including use of prior-period data where necessary) is supported as a practical mitigation measure."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Assurance standard should explicitly acknowledge data gaps.",
+        "Provide advice on a consistent approach to data and data gaps.",
+        "Clarify scenario analysis and financed emissions, as these will present assurance challenges in early periods."
+      ],
+      "key_rationale": [
+        "Members expect data gaps and want the assurance standard to explicitly acknowledge them.",
+        "They request guidance on a consistent approach to handling data and data gaps.",
+        "They note that scenario analysis and financed emissions will create assurance challenges, particularly in early periods."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide clear relief or guidance to address timing and evidence sufficiency challenges for Scope 3 emissions within statutory financial reporting deadlines.",
+        "Clarify what is meant by using all reasonable and supportable information without undue cost or effort for Scope 3 and related requirements to improve auditability and comparability.",
+        "Ensure Scope 3 disclosures (if mandated) are based on information available within the reporting entity to reduce reliance on externally sourced, potentially non-verifiable data.",
+        "Provide guidance to avoid unrealistic scenario assumptions and to clarify how to incorporate changes in government targets and policies to reduce subjectivity."
+      ],
+      "key_rationale": [
+        "Scope 3 emissions are described as extremely challenging to prepare within financial reporting deadlines, creating timing and evidence sufficiency issues for auditors without relief.",
+        "The proposals lack adequate explanation of key concepts (e.g., what constitutes 'reasonable and supportable information' without undue cost), undermining auditability and comparability.",
+        "Value-chain data requirements and scenario analysis guidance would increase subjectivity and make assurance of externally sourced, potentially non-verifiable data difficult."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "FRC, AASB, AUASB and ASIC should provide guidance on interpreting 'reasonable and supportable information', including what constitutes an 'exhaustive search', 'undue cost and effort', and the benefits for primary users."
+      ],
+      "key_rationale": [
+        "The proposals create practical auditing/assurance challenges due to the need for significant professional judgement by preparers and assurance practitioners, and by ASIC in interpreting key terms.",
+        "Beyond these judgement-related issues, the organisation does not see additional auditing or assurance challenges arising from the proposals themselves.",
+        "Assurance challenges are more related to where disclosures are located within general purpose financial reporting; the response argues disclosures would be best placed in the strategic business context of an integrated report prepared under the Integrated Reporting Framework."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Adopt a phased approach to assurance in collaboration with the AUASB, proportionate to data maturity and industry capabilities.",
+        "Raise awareness among regulators, preparers, and assurance standard-setters/providers about transition challenges to mitigate negative market/investor perceptions."
+      ],
+      "key_rationale": [
+        "Transitioning to a new reporting and assurance regime will likely increase modified assurance reports early on, which could negatively impact markets and investor perceptions unless stakeholders manage the transition effectively.",
+        "Data limitations (especially for Scope 3 and financed emissions) and methodological inconsistencies (e.g., NGER vs GHG Protocol boundaries) will create assurance challenges, including in superannuation where metrics are still developing."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Mandatory carbon assurance should be supported, but suitable standards for climate disclosures must be developed by AUASB.",
+        "Assurance should not be restricted solely to the financial auditor; specialist ESG assurance providers should be permitted with clear competence criteria (including climate expertise).",
+        "Regulatory oversight and guidance should be enhanced to address consistency, completeness, and comparability risks."
+      ],
+      "key_rationale": [
+        "The submission identifies multiple assurance challenges, including the need for climate-specific assurance standards (carbon information asymmetry cannot be resolved by financial auditing alone).",
+        "Restricting assurance to financial auditors creates capacity/expertise constraints and risks a homogenised approach dominated by large firms, reducing depth and quality for climate-specific matters.",
+        "Technical and disclosure-related complexities (subjectivity in horizons/expectations, industry variability, dual Scope 2 methods, and AR5 vs AR6 conversion/reconciliation) increase verification difficulty and greenwashing/comparability risks."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Auditors should have an appropriate baseline of climate-related knowledge (not necessarily become climate experts).",
+        "The AASB should ensure CRFD auditors are appropriately skilled to assess the unique risks posed by climate change."
+      ],
+      "key_rationale": [
+        "Auditing climate-related financial disclosures requires differentiated skills because climate risks originate in other disciplines (science, engineering, economics).",
+        "Without sufficient knowledge, auditors may not be able to provide adequate assurance that companies have fully assessed climate risks and that mitigation measures are practical, proportionate, and implementable.",
+        "Capability building is needed, and the EEC can assist given its experience in building professional capability among energy and carbon advisors."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Reporting and assurance should be informed by appropriate knowledge of climate change risk, mitigation, and adaptation.",
+        "Successful implementation requires suitably qualified, experienced, and ethical practitioners, identifiable via appropriate certification schemes.",
+        "Entities should include an index table to assist verification processes (quick first-pass assessment).",
+        "Requirements to disclose climate-related considerations in executive remuneration are unlikely to be reliable and may increase reporting burden for little benefit.",
+        "Scope 3 emissions reporting should require current data rather than allowing preceding financial period data."
+      ],
+      "key_rationale": [
+        "Assurance and verification depend on practitioner capability and ethical standards, supported by appropriate certification schemes.",
+        "An index table would improve verification by enabling a quick first-pass check that required information is present.",
+        "Allowing preceding financial period data for Scope 3 would undermine data accuracy; requiring current data supports more accurate reporting and better data collection systems."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not address the question about auditing or assurance challenges; it only states that feedback was not provided for multiple questions due to technical issues.",
+        "No substantive position is expressed regarding whether the proposals create auditing or assurance challenges."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Auditing and assurance challenges for climate-related financial disclosures should be addressed by Treasury and the Auditing and Assurance Standards Board when setting assurance requirements.",
+        "The AASB should not amend the ASRS Standards to address specific auditing and assurance concerns."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Adopt a phased approach to assurance, initially focusing on companies with material emissions.",
+        "In the first phase, other reporting entities should have board sign-off of reports and disclose their approach to assurance rather than be subject to mandatory external assurance.",
+        "Phase assurance requirements by industry based on relative climate risk.",
+        "Provide flexibility in auditing requirements to accommodate capability building."
+      ],
+      "key_rationale": [
+        "Building industry expertise and audit/assurance capability for climate disclosures will take time.",
+        "A phased, risk-based approach (e.g., starting with material emissions and higher climate-risk industries) can address assurance challenges while maintaining appropriate oversight.",
+        "Flexibility in auditing requirements is needed to accommodate capability building and avoid premature mandatory external assurance for all entities."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the auditing or assurance challenges are not addressed.",
+        "No substantive explanation or assessment is provided regarding auditing/assurance implications."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The response indicates potential assurance challenges due to expert disagreement and misalignment with the GHG Protocol’s Land Sector and Removals Guidance, which could undermine consistency and verifiability.",
+        "It highlights omissions and unclear specifications (e.g., removals in core disclosures and boundaries/methods for verifying land-sector emissions, removals, and unit transactions), making auditing more difficult."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Ensure the proposed equity-share disaggregation approach in ASRS 2 is aligned with NGER’s operational control approach to avoid conflating Scope 1/2 with Scope 3 and duplicating datasets (e.g., joint ventures reported twice).",
+        "Address out-of-sync reporting dates (NGER due 31 October vs financial reporting at 30 June) to reduce risks of errors/misstatements and enable workable assurance timelines.",
+        "Provide clear, consistent definitions of materiality and minimum methodological standards to support consistent, auditable processes.",
+        "Issue guidance for scenario analysis models to improve comparability and enable assurance.",
+        "Clarify remuneration linkage disclosure requirements so they are practically measurable and assurable.",
+        "Consider capacity and skills gaps for smaller and not-for-profit entities to ensure timely and reliable assurance."
+      ],
+      "key_rationale": [
+        "The proposals create assurance challenges due to methodological misalignment (equity-share disaggregation vs operational control), risking dataset duplication and confusion over Scope classification.",
+        "Timing and definitional gaps (out-of-sync reporting dates, unclear materiality and methodology standards, lack of scenario model guidance) increase the risk of errors, reduce comparability, and complicate assurance planning and execution.",
+        "Some disclosure areas (remuneration linkage) lack clarity and measurability, and capacity constraints for smaller entities further hinder assurance."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not directly address whether the proposals create auditing or assurance challenges.",
+        "It refers the reader to prior answers without providing substantive content relevant to the specific question."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Maintain uniformity, comparability and certainty in Scope 3 reporting rather than allowing greater flexibility in categorisation."
+      ],
+      "key_rationale": [
+        "Greater flexibility for entities to categorise Scope 3 emissions would undermine uniformity, comparability and certainty, creating assurance challenges.",
+        "Allowing different categorisation approaches would significantly impede users’ ability to understand and compare disclosed emissions data.",
+        "The market-based Scope 2 method is viewed as easily understood and already widely used, suggesting fewer assurance/comparability issues there."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Product-specific emissions intensities should be required (or, alternatively, disaggregated absolute emissions by product together with quantities) to reduce complexity and improve accuracy for purchasers and auditing."
+      ],
+      "key_rationale": [
+        "Assurance challenges arise from boundary choices and data quality, including less rigour and delayed reporting for Scope 3 inventories.",
+        "The absence of product-specific emissions intensities forces purchasers to use less accurate spend factors, increasing audit complexity and reducing accuracy.",
+        "Requiring product intensities (or disaggregated absolute emissions by product with quantities) would improve accuracy and reduce complexity for both reporting and auditing."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The proposals are expected to provide comfort to directors required to declare compliance with the Standards, particularly during the initial phase-in when reasonable assurance may not be available.",
+        "They are also expected to support the company and board in understanding compliance and to assist external assurance teams through sign-posting/cross-checking."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "An Australian equivalent (or other mandatory guidance) should be in place at the same time as the release of the final ASRS.",
+        "A staged approach from limited to reasonable assurance is appropriate.",
+        "Sufficient assurance provider capability and consistent judgement application must be ensured.",
+        "Materiality guidance is needed to reduce disagreement between preparers, auditors and regulators."
+      ],
+      "key_rationale": [
+        "The proposals create significant short-to-medium term auditing and assurance challenges due to new and evolving standards, limited market capability, and scarcity of expertise (including public sector audit offices).",
+        "There is currently no established public-sector framework for auditing sustainability information, including faithful representation, relevance, and establishing auditable trails.",
+        "Specific requirements (e.g., determining material climate risks/opportunities, conducting an ‘exhaustive search’, defining ‘reasonable and supportable information’, and applying materiality to not-for-profits) increase the risk of inconsistent judgements and reliance on non-accounting experts."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not address the auditing or assurance challenges question.",
+        "It provides no specific comments or analysis regarding assurance implications."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Significant guidance is needed in complex areas to ensure feasibility and consistency of assured disclosures.",
+        "Alignment with Australian frameworks and legislation should be pursued to reduce burden for preparers and assurers."
+      ],
+      "key_rationale": [
+        "The proposals are not explicitly addressed as a standalone assurance question, but IPA notes capacity, resource, and expertise limitations for Group 3 entities that could affect feasibility and consistency of assured disclosures.",
+        "Complex disclosure areas (e.g., climate resilience scenario analysis and Scope 3 measurement) require significant guidance, which is likely to be important for assurance outcomes.",
+        "IPA supports aligning with Australian frameworks and legislation to reduce burden for both preparers and assurers."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Independent external assurance is important.",
+        "Reasonable assurance across climate-related content is not practical until applicable accounting/reporting best practices are clearly defined.",
+        "Support limited assurance initially.",
+        "Any progression to reasonable assurance should align with development of relevant auditing standards and uplift in auditing capabilities in Australia."
+      ],
+      "key_rationale": [
+        "Significant assurance challenges arise from the volume of inputs, estimation uncertainty, and variability in assumptions for scenario modelling and Scope 3 emissions.",
+        "Reasonable assurance is not practical until accounting/reporting best practices are clearly defined.",
+        "ICA supports a phased approach: limited assurance initially, progressing only when auditing standards and auditing capabilities improve."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Uniformity is needed for disclosures to be meaningful, but climate disclosures will likely remain more open-ended than financial statements.",
+        "Requiring sign-off on climate-related predictions would cause overly cautious or inaccurate reporting."
+      ],
+      "key_rationale": [
+        "Climate-related risks are inherently forward-looking and involve complex systems, making impacts difficult to assess consistently.",
+        "Because climate disclosures are more open-ended than monetary financial statements, uniformity and assurance/sign-off requirements may not be appropriate.",
+        "Mandating sign-off on predictions would likely lead to excessive caution and potentially distorted disclosures."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Treasury should provide guidance on whether the AUASB will consult on professional audit and assurance requirements, including the mandate to achieve this.",
+        "Guidance is needed to ensure industry has certainty to invest in people, processes and training to meet the intention of reasonable assurance for all climate disclosures from 1 July 2027.",
+        "Discussions should occur in appropriate forums regarding assurance of highly subjective elements (e.g., climate resilience, scenario analysis, and other forward-looking information)."
+      ],
+      "key_rationale": [
+        "The phased assurance pathway (limited assurance of Scope 1 and 2 from 1 July 2024) is noted, but there is concern about delays in adopting the full assurance roadmap.",
+        "Industry requires strong guidance and certainty to build capability and meet the intention for reasonable assurance of all climate disclosures by 1 July 2027.",
+        "Highly subjective elements of the Standards will create assurance challenges and require targeted guidance and forum discussions."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Assurance/auditing challenges should be considered if requirements are mandated for local governments.",
+        "Provide training, guidance, capacity building and funding to address resourcing constraints."
+      ],
+      "key_rationale": [
+        "The response notes varying stages of climate risk management, target-setting and reporting across councils, which could create assurance challenges.",
+        "Significant resourcing constraints and the need for training, guidance, capacity building and funding imply that mandated requirements may be difficult to assure consistently."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Additional resourcing and technical expertise would be required for councils to comply effectively.",
+        "For many councils, the requisite expertise and resourcing may not be available, which could undermine assurance in practice."
+      ],
+      "key_rationale": [
+        "The submission does not explicitly address auditing or assurance, but it implies compliance may be difficult without sufficient resourcing and technical expertise.",
+        "Where councils lack the necessary expertise and resources, obtaining assurance in practice may be challenging."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should not rely on the April 2029 AASB/AUASB joint bulletin as the basis for assessing materiality without addressing workforce risk and non-conformance with internationally accepted human and labour rights obligations."
+      ],
+      "key_rationale": [
+        "The referenced joint bulletin provides helpful guidance on climate-related and emerging risks but does not address workforce risk or human/labour rights non-conformance, leaving a key gap.",
+        "Internationally accepted human and labour rights obligations and the UN Guiding Principles on Business and Human Rights are the benchmarks for assessing human rights impacts, and reporting entities applying the AASB Standard are obliged to comply with them."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Supports external assurance provided by registered audit firms with experience in climate and ESG reporting.",
+        "Emphasizes public trust through digitally filed audited reports that are made available to the public.",
+        "Notes alignment with established approaches in other markets (e.g., the EU’s CSRD)."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Support relief permitting use of prior-period data when current-period data is unavailable",
+        "Use of NGERS data to improve consistency and reduce duplication",
+        "Need clear, consistent definitions of carbon credits (including ACCUs and SMCs) to reduce ambiguity"
+      ],
+      "key_rationale": [
+        "Scope 3 emissions are difficult to calculate and assure, and suppliers often lack resources to provide data of required quality within short timeframes",
+        "Allowing prior-period data when current-period data is unavailable would ease assurance efforts",
+        "Leveraging NGERS data and providing clear definitions of carbon credits would improve consistency and reduce ambiguity that complicates assurance"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Restrict initial audits of CRFDs to large private and ASX-listed companies.",
+        "Gradually broaden the scope to medium-sized entities as capabilities build.",
+        "Encourage auditors to report concerns related to valuation of long-term assets and climate-related impacts as part of KAM.",
+        "Avoid pushing reporting entities too hard and too early to prevent limited assurance due to high costs and skills shortages."
+      ],
+      "key_rationale": [
+        "Climate-related risks increase audit effort and costs, requiring specialist skills to assure impacts on financial statements and asset values.",
+        "There is a shortage of appropriate skills and high cost of audit, which may lead to limited assurance if reporting/audit requirements are imposed too broadly or too early.",
+        "Litigation and valuation uncertainty (e.g., climate-related litigation growth) heighten the complexity of assurance, supporting a phased approach focused on entities with resources and processes."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that MSCI does not directly comment on auditing or assurance challenges.",
+        "It instead discusses the need for standardized, internationally aligned disclosures and related reporting requirements, noting these would generally support assurance but without identifying specific assurance challenges."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Assurance requirements should be phased in over time to manage initial challenges.",
+        "During the phase-in period, users must be able to distinguish between disclosures subject to differing levels of assurance."
+      ],
+      "key_rationale": [
+        "Initial assurance challenges will arise from limited availability of skills and expertise and the consequential cost to preparers given constrained audit firm resources.",
+        "Global sustainability assurance standards are not expected until late 2024, and reasonable assurance over many climate disclosure aspects will depend on external developments and inherent uncertainties (e.g., forward-looking statements and Scope 3 emissions).",
+        "Mixed assurance requirements across mandatory ASRS disclosures and voluntary framework disclosures may create difficulties for users in understanding differing assurance levels during the transition."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide practical guidance, consistent methodologies, and alignment to support assurance.",
+        "Permit limited relief such as using prior-period Scope 3 data when current-period data is unavailable."
+      ],
+      "key_rationale": [
+        "Assurance challenges arise from data complexity and consistency, including high assurance/compliance costs and significant costs for data collection, scenario analysis, and Scope 3 modelling.",
+        "Potential duplication and inconsistency in emissions calculations (e.g., AR6 GWP values for GHG conversions versus AR5 used in NGER) would complicate assurance over emissions figures.",
+        "Reliance on secondary data for Scope 3 and lack of formal Government guidance/benchmarked carbon calculators undermines auditability without undue cost or effort."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not specifically address auditing or assurance challenges.",
+        "No support, opposition, or conditional stance toward the proposal is provided."
+      ],
+      "confidence": 0.92
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide more guidance around materiality and the presentation of risks, opportunities and associated dollar values.",
+        "Address reliance on external data and specialist advice, which may have assurance implications."
+      ],
+      "key_rationale": [
+        "The submission does not directly comment on auditing or assurance challenges, but identifies potential assurance implications related to materiality, risk/opportunity presentation, and dollar value disclosure.",
+        "It highlights the need for guidance on how to handle reliance on external data and specialist advice, which could affect assurance and verification."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "agree",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "NSW indicates its views are consistent with those expressed by HoTARAC.",
+        "No specific auditing or assurance challenges are identified or discussed in the response."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Audit firms must be able to meet increased demand for suitably qualified auditors for ASRS standards.",
+        "Assurance levels may need to be sufficient (potentially higher than limited assurance) to support directors’ declarations, especially regarding forward-looking statements."
+      ],
+      "key_rationale": [
+        "There is uncertainty whether audit firms can supply enough suitably qualified auditors to meet the increased assurance demand under ASRS standards.",
+        "Current limited assurance in the first year may be insufficient for Boards to make directors’ declarations, particularly for forward-looking statements.",
+        "Assurance challenges are expected to intensify as requirements move from limited to reasonable assurance."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not provide a response to the matter for comment.",
+        "No auditing or assurance challenges are identified or discussed in the response text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that auditing or assurance challenges are not specifically addressed.",
+        "No substantive analysis, support, or opposition regarding the auditing/assurance implications is provided."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "If the Australian proposals diverge from widely adopted IFRS S1/S2 and ISSB/SASB frameworks, auditing/assurance efficiency and interoperability will be adversely affected."
+      ],
+      "key_rationale": [
+        "Non-standardised wording relative to IFRS S1/S2 would make joint audit/assurance engagements less efficient, especially for cross and dual-listed companies.",
+        "Global firms would need to adapt training resources and assurance methodologies for Australian personnel and engagement contexts, increasing complexity and cost.",
+        "Divergence from ISSB/SASB frameworks could hinder interoperability and the efficient application of established assurance methodologies."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Clarify what sustainability records entities should retain and ensure the burden of assessing potential materiality is reasonable (limited assurance context).",
+        "Provide relief to use prior-period data for Scope 3 when current data is unavailable, with phasing timelines consistent with ASRS.",
+        "Clarify that GHG Protocol methodologies can be used where NGER methods are not practical, and provide guidance on options for financed emissions disclosures.",
+        "Align forward-looking, market-sensitive disclosure requirements with ASX Listing Rules to avoid inappropriate disclosures and manage legal risks.",
+        "Allow flexibility in scenario analysis for upper-temperature scenarios.",
+        "Provide broader guidance and capacity building to support assurance over new disclosures, including for stapled structures."
+      ],
+      "key_rationale": [
+        "The proposals create multiple assurance challenges due to materiality determination, limited data availability, and lack of commonly accepted methodologies (notably for Scope 3 and certain emissions categories).",
+        "Legislative and practical barriers (e.g., tenancy laws limiting access to tenant energy data) and gaps in existing reporting frameworks (e.g., NGER method limitations) complicate assurance.",
+        "Forward-looking and judgement-heavy disclosures (scenario analysis, market-sensitive information) increase legal and assurance complexity, requiring alignment with existing market rules and flexibility."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Assurance challenges should be addressed, particularly for component reporting differences between draft ASRS and IFRS SDS (including NGERS methodology vs GHG Protocol).",
+        "Feasibility of obtaining supplier-specific emissions factors for Market-based Scope 2 emissions—especially in overseas locations—should be considered."
+      ],
+      "key_rationale": [
+        "Assurance may be challenging for Australian groups with overseas components due to differences between draft ASRS and IFRS SDS requirements, including methodology changes (NGERS vs GHG Protocol).",
+        "Market-based Scope 2 emissions could be difficult to assure where supplier-specific emissions factors are not available, particularly in overseas locations."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The organization provided no substantive answer, stating only 'No comment' to Questions 28–35.",
+        "No auditing or assurance challenges were identified or discussed in the response."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Auditors should have sustainability and livestock production expertise to conduct climate disclosure assurance engagements."
+      ],
+      "key_rationale": [
+        "Financial auditors without sustainability or livestock production expertise would not be able to reliably assure climate disclosures.",
+        "Assurance would be difficult due to significant data gaps, measurement uncertainty, immature and varied tools, and the technical difficulty of estimating on-farm and Scope 3 emissions."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Temporary relief for current-period Scope 3 data may be appropriate when data are unreasonable or unsupportable, but investors ultimately need reliable, comparable, auditable Scope 3 information.",
+        "Clear guidance and alignment with established frameworks (e.g., ISSB/SASB/GHG Protocol) are needed to support assurance readiness.",
+        "Disclosure requirements should avoid approaches that obscure information (e.g., judgment-only location without an index table) to enable effective assurance."
+      ],
+      "key_rationale": [
+        "Assurance challenges arise from data quality, consistency, and comparability issues—especially for Scope 3 emissions where sequencing and data reliability can be problematic.",
+        "Optional or divergent disclosure approaches (e.g., making financed emissions optional; deviating from global frameworks and methodologies) would create uneven industry practice and reconciliation difficulties for auditors across jurisdictions.",
+        "Insufficient familiarity with accounting frameworks and less structured disclosure presentation would hinder assurance scoping and evidence gathering."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Public sector reporting should account for auditability by addressing data maturity/completeness across entities.",
+        "There should be alignment or clarity on assumptions and metrics used to determine climate-related financial information.",
+        "Public sector auditors require significant upskilling to assess whether climate risks are appropriately reflected.",
+        "Governance, risk management, and metrics consolidation across agencies/whole-of-government should be supported to manage compounded assurance challenges."
+      ],
+      "key_rationale": [
+        "Auditors will face practical audit challenges due to varying maturity and completeness of climate data across multiple entities.",
+        "Differences in assumptions and metrics used to determine climate-related financial information will complicate assurance.",
+        "Significant upskilling is needed for auditors, and challenges increase when consolidating governance, risk management, and metrics across agencies or whole-of-government."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Auditability depends on the stipulated requirements and the clarity of ASR Ss.",
+        "Specific and well-defined disclosure criteria are needed to enable effective auditing.",
+        "Entities should disclose their assessment of materiality for climate-related risks and opportunities.",
+        "A useful framework and detailed disclosures (e.g., IFRS S2 B61-63) should be provided to improve consistency and auditability."
+      ],
+      "key_rationale": [
+        "Incorporating climate risk disclosures into annual audits creates assurance challenges, especially where requirements require judgment and lack specificity.",
+        "Variation in how companies present governance, strategy, risk management, and metrics/targets can make information harder to audit consistently.",
+        "Subjectivity around materiality and the need for detailed, consistent disclosures (including financed emissions exposure) affect auditability."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide more guidance on how to assess and substantiate 'undue cost or effort' and how auditors should evaluate it.",
+        "Recognize that significant upfront resources, new processes, and system development will be required to meet auditing and assurance needs for sustainability information."
+      ],
+      "key_rationale": [
+        "Incorporating a new class of information into audited financial reports creates challenges in obtaining accurate and timely data, requiring substantial upfront investment and new processes/systems.",
+        "The 'undue cost or effort' relief introduces difficulty in substantiating eligibility and in enabling auditors to assess compliance consistently.",
+        "Scenario modelling of risks and opportunities relies heavily on judgement, making it difficult to audit and provide assurance that the analysis is complete."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Regulatory safe harbor or guidance on acceptable Scope 3 estimation methodologies is needed to address audit/assurance challenges.",
+        "Alignment with ISSB requirements (e.g., GHG Protocol categories for Scope 3 and financed emissions for financial institutions) is important for comparability and assurance consistency."
+      ],
+      "key_rationale": [
+        "Scope 3 estimation methodologies and systems are still nascent, and reliance on third-party data/vendored estimates reduces confidence and complicates assurance.",
+        "Misalignment with ISSB requirements would impair comparability, undermining assurance consistency.",
+        "Timing lags between financial reporting and emissions reporting create practical challenges for assurance and analysis."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission excerpt contains no substantive answer to the question about auditing or assurance challenges.",
+        "The response indicates that no response was found and that the provided text lacks Telstra's table of comments."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Implementation should avoid excessive complexity and ensure usability of Aus 6.2 to support preparation and assurance of disclosures.",
+        "Enforcement timing (extended light enforcement period) should be considered to address practical assurance/compliance challenges for Scope 3 and forward-looking disclosures."
+      ],
+      "key_rationale": [
+        "The response does not directly discuss auditing/assurance, but it implies assurance challenges for Scope 3 emissions and forward-looking disclosures (including transition plans), supported by the call for an extended light enforcement period and coverage of these items.",
+        "It raises concern that Aus 6.2 could be excessively complex and unusable, creating practical challenges in preparing and supporting statements about the absence of material risks or opportunities."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide relief allowing entities to use prior year data for Scope 3 (including financed emissions) when same-year measurement and assurance within financial reporting deadlines is not feasible.",
+        "Handle methodological variability through clear optionality and disclosure to support assurance and comparability.",
+        "Issue guidance that requires entities to explain scenario analysis limitations so users can assess usefulness.",
+        "Provide industry-specific guidance to address practical assurance hurdles for financed emissions (data quality, disaggregation choices, and evolving methodologies)."
+      ],
+      "key_rationale": [
+        "Assurance challenges are significant for Scope 3 and financed emissions due to data availability and timing constraints, making same-year measurement and assurance within reporting deadlines often infeasible.",
+        "Methodological variability (e.g., different standards and emissions factors, and different Scope 2 approaches) can complicate assurance and comparability unless managed via optionality and disclosure.",
+        "Scenario analysis and financed emissions face additional assurance hurdles from inputs, assumptions, limitations, and evolving methodologies (e.g., PCAF), requiring clearer guidance and disclosures."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Need education for reporters.",
+        "When formulating auditing and assurance mechanisms, input from technical experts familiar with the standards’ concepts and content is required."
+      ],
+      "key_rationale": [
+        "Auditing and assurance of additional finance-related information that increases qualitative and quantitative data will be a significant challenge.",
+        "Standards are produced globally, which creates challenges for audit/assurance implementation and consistency.",
+        "Effective implementation requires education for reporters and technical expert input when designing assurance mechanisms."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "If assurance requirements are retained, restrict them to limited assurance for quantitative climate-related financial metrics only.",
+        "Clarify which industry metrics are within scope.",
+        "Ensure voluntary disclosures beyond the defined scope are not subject to assurance.",
+        "Do not include overarching mandatory assurance at this time."
+      ],
+      "key_rationale": [
+        "Mandatory assurance creates significant auditing/assurance challenges, including cost, time burden, and difficulty when agreed criteria are not yet available.",
+        "UniSuper’s experience indicates limited assurance for selected metrics can improve processes, but broad assurance is not feasible under current conditions.",
+        "The ISSB emphasis is on developing a framework capable of assurance rather than mandating assurance before it is established."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that the submission does not provide specific comments on auditing or assurance challenges.",
+        "No position is expressed regarding whether the proposals create auditing or assurance challenges."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Assurance challenges should be addressed, particularly around data quality and record-keeping by SMEs.",
+        "Remuneration-linked data requirements may need to be workable given that many SMEs lack formal remuneration arrangements.",
+        "Evidence gathering should account for data privacy constraints among SMEs."
+      ],
+      "key_rationale": [
+        "SMEs often have poor record-keeping, which can lead to low data quality and accumulated errors that may render aggregate metrics meaningless.",
+        "Outcome-focused, ex-post static metrics may not reflect strategic priorities or the process of adopting practical measures, complicating the interpretation of results.",
+        "In many SMEs, executives do not have formal remuneration, making it difficult or impossible to obtain required remuneration-linked data; data privacy concerns further hinder evidence collection."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Assurance challenges may arise if there is no published industry-based guidance/metrics (e.g., IFRS S2 industry guidance or SASB references), leading to inconsistent interpretations and disclosures.",
+        "Assurance may be difficult in emerging emissions accounting areas (e.g., Scope 3 not covered by NGER and potential flooded land emissions) until methodologies mature and data availability improves."
+      ],
+      "key_rationale": [
+        "Lack of published industry-based guidance/metrics could result in inconsistent interpretations and disclosures across utilities, complicating assurance.",
+        "Evolving emissions accounting areas (Scope 3 and potential flooded land emissions) may involve limited data and developing methodologies, making assurance more challenging until practices mature."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no specific comment on auditing or assurance challenges.",
+        "There is no stated support, opposition, or conditional view regarding the proposals’ auditing/assurance implications."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Ensure clarity and consistency in climate scenario selection and interpretation to reduce confusion.",
+        "Address estimation uncertainty arising from climate statistics and use of older factors.",
+        "Manage complexity and duplication from aligning emissions calculations across multiple reporting dates.",
+        "Improve definitions (e.g., funded vs undrawn commitments) to support consistent comparability for assurance.",
+        "Strengthen data quality, coverage, and timeliness for financed emissions—especially for choice-based superannuation platforms—before relying on assurance."
+      ],
+      "key_rationale": [
+        "Climate scenario selection and interpretation are ambiguous, with multiple 1.5°C-aligned scenarios creating confusion.",
+        "Emissions and financed emissions calculations involve significant estimation, complex methodologies, and alignment across reporting dates, increasing assurance risk.",
+        "Inconsistent or ambiguous definitions and patchy, lagged data (e.g., bureau-based financed emissions for superannuation platforms) impair data quality and comparability needed for assurance."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Entities should be able to make their own judgement on temperature goals, consistent with IFRS S2’s approach.",
+        "Disclose why chosen scenarios are relevant to provide transparency to investors."
+      ],
+      "key_rationale": [
+        "The requirement to use one scenario consistent with the 1.5°C goal is partly justified on cost and effort in agreeing the temperature goal with auditors, implying potential auditing/assurance friction.",
+        "Whitehaven argues that entities should retain judgement over temperature goals (IFRS S2 approach) and instead focus on disclosure of scenario relevance.",
+        "Scope 3 emissions reporting is complex due to value-chain data availability; allowing prior-period data can mitigate practical reporting challenges."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Forward-looking climate scenario analysis is highly technical and relies on uneven resources and opaque information, so clearer guidance on acceptable methodologies would help entities implement reporting more credibly.",
+        "The AASB’s role in supporting best practice and building internal capabilities (including for smaller entities) would reduce confusion and barriers created by technical regulatory changes.",
+        "Standardising approaches such as how scope 3 emissions are categorised and disclosed would improve comparability and aggregation for investors."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the auditing or assurance challenges question.",
+        "It provides no substantive analysis, support, opposition, or conditions related to the proposals."
+      ],
+      "confidence": 0.97
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Concerns about how the proposals will fit with broader assurance frameworks and the practicality of implementing a full assurance roadmap.",
+        "Concerns that assurance requirements may not be workable without alignment to internationally accepted approaches (e.g., ISSB-related carve-outs).",
+        "Risk that entities would be forced to estimate or qualify disclosures if international carve-outs/approaches are not provided.",
+        "Proposed differentiated scope relative to ISSB could create additional effort and cost in assurance engagements.",
+        "Assurance challenges are heightened in the short-to-medium term due to the IAASB’s recent release of proposed sustainability assurance requirements (e.g., ISSA 5000), implying evolving expectations and guidance."
+      ],
+      "organizations": [
+        "AICD",
+        "ACAG",
+        "ABA",
+        "HoTARAC",
+        "Scyne Advisory",
+        "ACSI",
+        "Thinkstep ANZ",
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)",
+        "Accountants and Actuaries Liaison Committee (AALC)",
+        "UniSuper",
+        "KPMG",
+        "Chubb Insurance Australia (Chubb)_edsr1_chubb"
+      ],
+      "representative_quote": "The AALC notes that the proposed differentiated scope relative to ISSB (e.g., clarifying ‘climate-change’) could add a layer of effort and cost to assurance engagements, particularly where entities dispute whether disclosures comparable to global peers are merely climate-related versus specifically ..."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Requiring a scenario consistent with the most ambitious global temperature goal (1.5°C) may lead to unnecessary costs and effort for some entities, particularly in determining and agreeing the goal with auditors.",
+        "Increased assurance reporting (e.g., modified auditor reporting/emphasis of matters) may occur as systems and skills evolve, creating additional burden and potential negative impacts.",
+        "Implementation timelines create capability and capacity issues for the audit and assurance industry, increasing costs.",
+        "Assurance resourcing is underdeveloped relative to expected SR1 requirements, requiring upscaling of assurance providers.",
+        "Assurance readiness and capacity constraints (limited vs reasonable assurance timelines) create practical implementation challenges in early years."
+      ],
+      "organizations": [
+        "Local Government Association of Queensland (LGAQ)",
+        "APL",
+        "Origin",
+        "BHP_edsr1_bhp",
+        "Scyne Advisory",
+        "ACCA",
+        "AFMA",
+        "Deakin University IR Centre",
+        "David Hardidge",
+        "ARA",
+        "SESIO Research Group (Swinburne)",
+        "Deloitte",
+        "Insurance Council of Australia (ICA)",
+        "ACAG",
+        "Bloomberg_edsr1_bloomberg",
+        "Yarra Capital Management (YCM)",
+        "Sustainability Compliance team USYD",
+        "National Farmers Federation (NFF)",
+        "Whitehaven Coal",
+        "AICD",
+        "BCSDA_edsr1_bcsda",
+        "AGL",
+        "Department of Accounting and Corporate Governance at Macquarie University",
+        "National Australia Bank (NAB)",
+        "ACSI",
+        "Thinkstep ANZ",
+        "Institute of Public Accountants (IPA)",
+        "City of Ryde",
+        "UniSuper",
+        "Curtin University and Macquarie University"
+      ],
+      "representative_quote": "External auditors will require a significant amount of data and supporting information should disclosures contain any financial information/impact. Therefore: Voluntary Disclosures are curren... ACCA points to a material skills and capacity gap across the corporate reporting ecosystem in Australia—covering reporting entities, consultants, assurance providers and regulators—which will create assurance challenges and increase compliance costs, particularly for smaller entities."
+    },
+    "industry_metrics": {
+      "theme_name": "industry_metrics",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Limited guidance and expertise in certain sectors increases difficulty in producing verifiable metrics.",
+        "Scope 3 and scenario-model inputs vary by industry and rely on third-party data, undermining assuranceability.",
+        "Cross-industry metrics may be subject to subjectivity and lack of clear guidance, leading to inconsistent interpretations.",
+        "Inconsistent interpretations can undermine comparability and increase assurance complexity.",
+        "Industry-specific measurement and disclosure requirements (e.g., agricultural emissions and scenario assessments) create unique assurance challenges."
+      ],
+      "organizations": [
+        "APL",
+        "Alinta Energy",
+        "ALFA",
+        "AFPA",
+        "AFIA"
+      ],
+      "representative_quote": "Not explicitly addressed. However, the submission implies assurance challenges due to: - Subjectivity and lack of clear guidance in certain cross-industry metrics (IFRS S2 29(b)–29(d)), leading to inconsistent interpretations and potentially misleading comparisons. - Measurement challenges and cost ..."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Uncertainty around how to quantify and present associated dollar values may affect assurance approaches.",
+        "Ambiguity in materiality assessment can create assurance challenges and inconsistent judgments.",
+        "Materiality determinations for climate-related risks and opportunities may be difficult without clear, detailed guidance.",
+        "More guidance is needed on how to apply materiality to the presentation of risks and opportunities."
+      ],
+      "organizations": [
+        "The Adamantem Group",
+        "Northern Beaches Council"
+      ],
+      "representative_quote": "While not discussing auditing in detail, the submission flags potential assurance-related challenges around materiality determinations: the Standards should provide “clear and detailed guidance on determining ‘material climate-related risks and opportunities’, including whether any such determinatio..."
+    }
+  },
+  "report": "# Question 32: Summary\n\n## Question\nDo the proposals create any auditing or assurance challenges and, if so, please explain those challenges?\n\n## Response Overview\n- Total Responses: 108\n- Classifications Completed: 108\n\n## Position Breakdown\n- **agree**: 6 (5.6%)\n- **disagree**: 2 (1.9%)\n- **no_response**: 28 (25.9%)\n- **qualified_agree**: 58 (53.7%)\n- **qualified_disagree**: 14 (13.0%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: concerned\n- **Organizations**: 12\n- **Key Arguments**:\n  - Concerns about how the proposals will fit with broader assurance frameworks and the practicality of implementing a full assurance roadmap.\n  - Concerns that assurance requirements may not be workable without alignment to internationally accepted approaches (e.g., ISSB-related carve-outs).\n  - Risk that entities would be forced to estimate or qualify disclosures if international carve-outs/approaches are not provided.\n\n> The AALC notes that the proposed differentiated scope relative to ISSB (e.g., clarifying ‘climate-change’) could add a layer of effort and cost to assurance engagements, particularly where entities dispute whether disclosures comparable to global peers are merely climate-related versus specifically ...\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 30\n- **Key Arguments**:\n  - Requiring a scenario consistent with the most ambitious global temperature goal (1.5°C) may lead to unnecessary costs and effort for some entities, particularly in determining and agreeing the goal with auditors.\n  - Increased assurance reporting (e.g., modified auditor reporting/emphasis of matters) may occur as systems and skills evolve, creating additional burden and potential negative impacts.\n  - Implementation timelines create capability and capacity issues for the audit and assurance industry, increasing costs.\n\n> External auditors will require a significant amount of data and supporting information should disclosures contain any financial information/impact. Therefore: Voluntary Disclosures are curren... ACCA points to a material skills and capacity gap across the corporate reporting ecosystem in Australia—covering reporting entities, consultants, assurance providers and regulators—which will create assurance challenges and increase compliance costs, particularly for smaller entities.\n\n### industry_metrics\n- **Sentiment**: concerned\n- **Organizations**: 5\n- **Key Arguments**:\n  - Limited guidance and expertise in certain sectors increases difficulty in producing verifiable metrics.\n  - Scope 3 and scenario-model inputs vary by industry and rely on third-party data, undermining assuranceability.\n  - Cross-industry metrics may be subject to subjectivity and lack of clear guidance, leading to inconsistent interpretations.\n\n> Not explicitly addressed. However, the submission implies assurance challenges due to: - Subjectivity and lack of clear guidance in certain cross-industry metrics (IFRS S2 29(b)–29(d)), leading to inconsistent interpretations and potentially misleading comparisons. - Measurement challenges and cost ...\n\n### materiality\n- **Sentiment**: concerned\n- **Organizations**: 2\n- **Key Arguments**:\n  - Uncertainty around how to quantify and present associated dollar values may affect assurance approaches.\n  - Ambiguity in materiality assessment can create assurance challenges and inconsistent judgments.\n  - Materiality determinations for climate-related risks and opportunities may be difficult without clear, detailed guidance.\n\n> While not discussing auditing in detail, the submission flags potential assurance-related challenges around materiality determinations: the Standards should provide “clear and detailed guidance on determining ‘material climate-related risks and opportunities’, including whether any such determinatio...\n\n"
+}

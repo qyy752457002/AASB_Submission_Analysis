@@ -1,0 +1,1274 @@
+{
+  "question": {
+    "question_number": "15",
+    "question": "Do you agree with the AASB's proposal to incorporate in [draft] ASRS 2 the definition of greenhouse gases from IFRS S2 without any modification?",
+    "expected_answer": "Agree or Disagree (with reasons).",
+    "other_context": "IFRS S2 defines greenhouse gases as the seven greenhouse gases listed in the Kyoto Protocol. However, the AASB noted that one of those gases, nitrogen trifluoride (NF3), is not listed in the National Greenhouse and Energy Reporting Act 2007 and related regulations (NGER Scheme legislation) as a class of greenhouse gas. Despite that difference, the AASB decided to incorporate in [draft] ASRS 2 the definition of greenhouse gases from IFRS S2 without any modification. This is because Australia does not have a significant presence in the manufacturing of items containing NF3. Therefore, it is expected that not many Australian entities would have material NF3 emissions to report."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not support using GWP values strictly in line with NGER reporting requirements.",
+        "It argues that the newer AR6 100-year GWPs should be adopted as they reflect the latest scientific understanding and best practice.",
+        "It notes AR6 introduces an additional methane GWP to distinguish between methane from fossil fuel versus non-fossil sources."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ABS supports adopting the IFRS definition without modification.",
+        "Adopting the IFRS definition promotes international consistency."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it is not explicitly addressed in ACCA's submission.",
+        "No agreement, disagreement, or alternative view is provided regarding incorporating the IFRS S2 greenhouse gas definition without modification."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "They support incorporating the IFRS S2 definition without modification.",
+        "This approach is expected to improve comparability across reporting."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Using the IFRS S2 definition supports international comparability.",
+        "The response highlights the need to update the NGER Scheme legislation to reflect the greenhouse gases listed in the Kyoto Protocol."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Advocates adopting the IFRS S2/Kyoto Protocol definition without modification to prioritize alignment with IFRS S2.",
+        "Supports using internationally accepted definitions for consistency."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "AGL believes Scope 1 and 2 greenhouse gas calculations should be based on NGER requirements.",
+        "AGL argues that because NF3 is not listed under the NGER scheme, it should only be included through amendments to NGER.",
+        "AGL seeks consistency in the approach used for Scope 1 and 2 emissions calculations."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Ampol supports aligning the definition with IFRS S2 as it is appropriate for international alignment.",
+        "Australia has limited NF3 emissions, so the administrative impact of adopting the IFRS S2 definition is minimal."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The respondent agrees with adopting the IFRS S2 definition without modification.",
+        "They expect NF3 emissions to be immaterial in Australia, reducing practical impact concerns.",
+        "Using the IFRS S2 definition supports international alignment, which they view as an important objective of ASRS."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that no position is stated and does not address the greenhouse gas definition.",
+        "It explicitly notes the response does not address the definition (including NF3), so there is no support or opposition to the proposal."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Including the IFRS S2 definition promotes international alignment and comparability.",
+        "Including NF3 is unlikely to impose a material burden in Australia.",
+        "Retaining the IFRS definition avoids unnecessary jurisdictional divergence."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [
+        "Definition of greenhouse gases should align with Clean Energy Regulator and NGER Scheme definitions used in national reporting, rather than adopting IFRS S2 without modification."
+      ],
+      "key_rationale": [
+        "ATCO believes the greenhouse gases definition should align with national reporting definitions (Clean Energy Regulator and NGER Scheme).",
+        "ATCO opposes adopting IFRS S2’s definition without modification."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Australia has limited presence in manufacturing items containing NF3, so few entities would have material NF3 emissions to report.",
+        "Using the IFRS S2 definition without modification is appropriate."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ACAG supports adopting the IFRS S2 definition without modification.",
+        "Notes Australia’s limited exposure to NF3 emissions, implying the definition is unlikely to create adverse impacts.",
+        "Aligns with the AASB’s rationale for incorporating the IFRS S2 definition."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The ABA explicitly supports incorporating the IFRS S2 definition of greenhouse gases without modification."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states there is no clear position on adopting the IFRS S2 greenhouse gas definition without modification.",
+        "AFMA did not comment on the greenhouse gas definition (including NF3) or the proposed approach."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address the proposal to incorporate the IFRS S2 definition of greenhouse gases into [draft] ASRS 2.",
+        "No agreement, disagreement, or alternative approach is stated."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Incorporating IFRS S2’s definition without modification promotes international comparability.",
+        "Avoids Australian-specific deviations, aligning with AICD’s overarching support for alignment with ISSB standards."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that no position is stated regarding incorporating the IFRS S2 greenhouse gas definition without modification.",
+        "While APL generally advocates harmonisation with Australian legislation and Treasury policy to minimise burden, it does not specifically address the greenhouse gas definition in the proposed ASRS 2 amendment."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit position on adopting IFRS S2’s greenhouse gas definition without modification.",
+        "No comments are provided regarding the inclusion of greenhouse gases (including NF3) or any rationale for agreement or disagreement."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states there is no explicit position on adopting the IFRS S2 definition of greenhouse gases.",
+        "No agreement, disagreement, or alternative approach is provided."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not directly address the specific proposal to incorporate the IFRS S2 definition of greenhouse gases without modification.",
+        "While it supports general alignment with ISSB/IFRS standards, this is not an explicit endorsement of the particular drafting approach."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ASFI supports adopting the IFRS S2 definition of greenhouse gases (Kyoto Protocol gases).",
+        "This approach is intended to support international alignment."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports incorporating the IFRS S2 definition without modification to maintain alignment with IFRS S2/ISSB standards.",
+        "Seeks to enable compliance with ISSB standards."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Keeping the unmodified IFRS S2 definition (including NF3) supports completeness, consistency, and comparability across jurisdictions.",
+        "Australian entities may have operations elsewhere where NF3 could be material, making the unmodified IFRS definition appropriate."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The organization explicitly agrees with the AASB proposal.",
+        "The response states support for incorporating the IFRS S2 definition of greenhouse gases into [draft] ASRS 2 without modification."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Advocates full alignment with IFRS S2 to maintain global consistency and comparability.",
+        "Using the IFRS S2 definition without modification avoids local carve-outs that would reduce comparability and increase reporting burden."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Prioritizes uniform adoption and alignment on definitions and guidance with ISSB Standards to support global consistency and comparability.",
+        "Adopting IFRS S2’s greenhouse gas definition without modification aligns with that objective."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "mixed",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "BCA members have mixed views on incorporating the IFRS S2 definition of greenhouse gases into ASRS 2 without modification.",
+        "The response does not clearly indicate support or opposition beyond noting differing member perspectives."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "CBA supports incorporating the IFRS S2 definition of greenhouse gases (including NF3) without modification.",
+        "CBA notes that NF3 reporting may be limited in practice due to differing jurisdictional approaches and data constraints, and suggests acknowledging this limitation."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide Central Coast Council’s position on the proposal.",
+        "The response only reproduces the question and background without any agreement, disagreement, or qualification."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states it was not addressed and provides no comment on the proposed definition of greenhouse gases.",
+        "There is no indication of support, opposition, or any conditions related to incorporating the IFRS S2 definition without modification."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it was not addressed and that the organization does not express a view on adopting the IFRS S2 greenhouse gas definition.",
+        "No support, opposition, or alternative approach is provided regarding incorporating the definition without modification."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Adopting IFRS S2’s greenhouse gas definition without modification supports international consistency, global comparability, and transparency.",
+        "It helps future-proof reporting, including for gases like NF3 even though NF3 is not listed in the NGER Scheme."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it was not addressed and does not explicitly support or oppose adopting IFRS S2’s definition without modification.",
+        "It only notes that there is no discussion about adopting the definition (e.g., treatment of NF3), rather than providing a clear position on the proposal."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports international alignment and the framework in the Exposure Draft.",
+        "Using the IFRS S2 definition improves comparability with global practice.",
+        "Any divergence from domestic lists (e.g., NF3) is unlikely to be material in Australia while maintaining alignment with international standards."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text does not address the proposal to incorporate the IFRS S2 greenhouse gas definition without modification.",
+        "No position supporting or opposing the proposal is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports adopting IFRS S2 with minimal modifications to maintain international alignment and comparability.",
+        "Using the IFRS S2 definition (including NF3) avoids unnecessary divergence; NF3 emissions are expected to be immaterial in Australia."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The submission finds the rationale understandable and supports incorporating the IFRS S2 definition without modification.",
+        "It notes that NF3 is generally not significant in Australia’s manufacturing sector, so few entities would have material NF3 emissions despite NF3 not being listed under NGER legislation.",
+        "It cautions stakeholders to remain vigilant as circumstances may evolve."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states: \"Not addressed in the submission,\" providing no view on the proposal.",
+        "No agreement, disagreement, or alternative approach is expressed."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports incorporating the IFRS S2 definition without modification.",
+        "Aims to maximise international alignment with ISSB standards."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports incorporating the IFRS S2 definition without modification.",
+        "No Australian need for changes to the definition.",
+        "Emphasizes the importance of global consistency in the definition of greenhouse gases."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it was not addressed and provides no explicit position.",
+        "No support, opposition, or alternative approach is offered regarding incorporating the IFRS S2 definition into draft ASRS 2."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that no position is stated.",
+        "The submission explicitly does not comment on the definition of greenhouse gases (including NF3)."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Adopting the IFRS S2 definition without modification improves completeness and ensures consistency with international standards.",
+        "Omitting NF3 could create information gaps if its use expands."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Alignment with IFRS S2 is essential for globally consistent and comparable greenhouse gas disclosures.",
+        "Incorporating the IFRS S2 definition provides helpful clarity for preparers."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "EY supports adopting the IFRS S2 definition without modification.",
+        "Maintains alignment with the ISSB baseline."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states there is no explicit position on incorporating the IFRS S2 greenhouse gas definition into [draft] ASRS 2.",
+        "The FSC indicates it does not comment on the greenhouse gas definition (including NF3) in [draft] ASRS 2."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The IFRS S2 definition includes nitrogen trifluoride (NF₃), which is not listed under Australia’s NGER Scheme, so incorporating it without modification would reduce usefulness in the Australian context.",
+        "Including NF₃ would create an unnecessary difference between ASRS and NGER, undermining alignment."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "NF3 is not included in the NGER Scheme legislation, so incorporating the IFRS S2 definition without modification could create inconsistency and additional reporting burdens for entities emitting NF3.",
+        "There is no NGER methodology for NF3, which may result in inconsistent estimation until the NGER framework is updated."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "If NF3 emissions are insignificant, inclusion imposes no additional burden.",
+        "NGER Act may be amended to include NF3 for alignment."
+      ],
+      "key_rationale": [
+        "The seven GHGs in the Kyoto Protocol reflect international best practice, supporting use of the IFRS S2 definition without modification.",
+        "NF3 has very high global warming potential and its use is increasing, including in manufacturing relevant to Australia’s renewable ambitions.",
+        "Including NF3 aligns with potential NGER Act amendments and would not add burden if NF3 emissions are insignificant."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports incorporating the IFRS S2 definition without modification and agrees with the AASB’s proposals/clarifications in ED SR1.",
+        "Promotes international alignment.",
+        "Pragmatic approach because NF3 is not expected to be material for most Australian entities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports alignment with IFRS S2 by incorporating the definition without modification.",
+        "Notes an expectation that NF3 emissions are not material for most Australian entities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "NF3 is immaterial in the Australian context, so the IFRS S2 definition can be adopted without modification.",
+        "Adopting the IFRS S2 definition without modification supports alignment and interoperability."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "KPMG agrees with adopting the IFRS S2 greenhouse gas definition without modification.",
+        "KPMG’s comments are focused on GWP conversion guidance, but they do not object to the definition alignment with ISSB/IFRS S2."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states the issue was not addressed.",
+        "No support, opposition, or qualifications regarding the proposed definition were provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not state whether LGNSW agrees or disagrees with incorporating the IFRS S2 greenhouse gas definition without modification.",
+        "LGNSW focuses on general implementation challenges and the need for support and guidance for councils rather than addressing the specific definition proposal."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the issue was not addressed.",
+        "Microsoft indicates it does not express a view on adopting the IFRS S2 greenhouse gas definition without modification."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Supports standards that align as closely as possible with the ISSB to ensure international alignment and interoperability for dual-listed and multinational entities."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports incorporating the IFRS S2 definition without modification.",
+        "Promotes consistency across Australian climate-related laws.",
+        "Improves the flow of useful information and provides clarity about obligations."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports alignment with IFRS S1/S2 and international frameworks to ensure consistency and comparability of disclosures.",
+        "Using the IFRS S2 definition without modification promotes global harmonization and reduces fragmentation across jurisdictions."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Retaining the IFRS S2 definition supports international alignment.",
+        "It reduces reporting complexity for entities subject to multiple frameworks.",
+        "NGER Act reporting will continue to follow existing, well-understood Australian requirements."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states there is no explicit position on adopting the IFRS S2 definition of greenhouse gases without modification.",
+        "No agreement, disagreement, or alternative approach is provided in relation to the proposal."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that it does not provide a position: 'Not stated in the submission.'",
+        "No agreement, disagreement, or rationale is provided regarding incorporating the IFRS S2 definition of greenhouse gases without modification."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question about incorporating the IFRS S2 definition of greenhouse gases into [draft] ASRS 2.",
+        "It explicitly states that the submission does not comment on the definition of greenhouse gases or the inclusion/exclusion of NF3."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response was provided to the question.",
+        "The submission only notes that if no response is provided, NSW’s views align with HoTARAC, without restating HoTARAC’s position or addressing the proposal directly."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Recommends aligning with the NGER Scheme by removing NF3 rather than adopting the IFRS S2 definition unchanged.",
+        "Argues NF3 has minimal relevance in Australia, so including it would create unnecessary reporting burden.",
+        "Highlights a potential discrepancy with NGER requirements if NF3 is included."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports incorporating the IFRS S2 definition of greenhouse gases without modification.",
+        "Aligning ASRS with international standards/practices reduces additional burden on Australian entities with foreign parents issuing global sustainability reports."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Using the IFRS S2 (Kyoto Protocol) definition promotes consistency of emissions reporting across jurisdictions.",
+        "NF3 is unlikely to be material for most Australian entities.",
+        "PRI also recommends updating the NGER Scheme to reflect the Kyoto list for domestic alignment."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Adopting IFRS S2’s greenhouse gas definition without modification preserves international alignment and comparability.",
+        "Avoids unnecessary jurisdictional divergence and related costs, particularly given Australia’s limited exposure to NF3."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Recommend noting NF3 explicitly so it is not inadvertently overlooked given NGER methodologies."
+      ],
+      "key_rationale": [
+        "Agreement in principle and supports alignment with the ISSB definition.",
+        "Suggests an additional practical consideration to ensure NF3 is not overlooked under NGER methodologies."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports global alignment with IFRS S2",
+        "No modification to the IFRS S2 definition is acceptable"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "QBE supports using the IFRS S2 definition to maintain international alignment.",
+        "NF3 is unlikely to be material for most Australian entities, so the definition is not expected to create undue burden.",
+        "Entities need only disclose gases relevant to their business."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not comment on the proposed incorporation of the IFRS S2 greenhouse gas definition into draft ASRS 2.",
+        "It does not address definitional alignment (including NF3) or compare IFRS S2 versus the NGER Scheme; discussion is limited to methane characteristics rather than the definition itself."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "RIAA supports adopting the IFRS S2 definition of greenhouse gases (the seven Kyoto gases) without modification.",
+        "Maintaining international alignment is important.",
+        "Any technical clarifications can be handled through guidance rather than changing the standard."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states there is no explicit position on incorporating the IFRS S2 greenhouse gas definition into draft ASRS 2.",
+        "It does not address the greenhouse gas definition (including NF3) or discuss any modifications or alternatives."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Incorporating the IFRS S2/Kyoto Protocol greenhouse gas list (including NF3) enhances international comparability and benchmarking.",
+        "Including NF3, even if not currently material for most Australian entities, helps avoid future loopholes and maintains alignment with global practice."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The definition should be comprehensive and consistent with international standards, including nitrogen trifluoride, to ensure comparability.",
+        "USYD recommends future updates to NGER definitions to align with IFRS S2, with a buffer period allowing entities to report under NGER until definitions are harmonised."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it is not explicitly addressed, providing no view on whether the organization agrees with the proposal.",
+        "No supporting, opposing, or conditional statements are provided."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission did not address the specific question about incorporating the IFRS S2 definition of greenhouse gases without modification.",
+        "Only general comments were provided, with no substantive position on the proposal."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit position on whether to incorporate the IFRS S2 definition of greenhouse gases into draft ASRS 2 without modification.",
+        "No agreement, disagreement, or alternative approach is stated in the provided response text."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Using the IFRS S2 (Kyoto Protocol) definition promotes international alignment and is suitable for entities with global operations.",
+        "Any differences with NGER can be clarified in guidance rather than changing the definition, and NF3 is immaterial for most Australian entities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "International alignment is important across reporting.",
+        "Even though NF3 is not prevalent in Australia, it should still be considered to remain consistent with international frameworks."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "There is no stated agreement, disagreement, or qualification regarding incorporating the IFRS S2 definition of greenhouse gases without modification."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the issue was not addressed.",
+        "No agreement, disagreement, or alternative view is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the proposed incorporation of the IFRS S2 definition of greenhouse gases.",
+        "It explicitly states there is no response regarding the definition of greenhouse gases (including NF3)."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit position on whether to incorporate the IFRS S2 definition of greenhouse gases into draft ASRS 2.",
+        "The response states only that there is no explicit position stated, providing no support, opposition, or alternative view."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that no explicit position was provided.",
+        "There is no indication of agreement, disagreement, or any conditions regarding the AASB proposal."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit agreement or disagreement with the proposal.",
+        "The response states that the definition of greenhouse gases and NF3 are not discussed."
+      ],
+      "confidence": 0.98
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Including gases such as NF3 supports alignment and avoids future gaps/loopholes versus national-only definitions.",
+        "Incorporating the IFRS S2 definition without modification maximises alignment with ISSB/IFRS baseline requirements.",
+        "Preserving the IFRS S2 (Kyoto Protocol) definition maintains international harmonization of emissions reporting.",
+        "Some respondents note that alignment is particularly important given the cross-border nature of climate reporting frameworks.",
+        "Global consistency and comparability of greenhouse gas (GHG) disclosures are improved when the same definition is used."
+      ],
+      "organizations": [
+        "BCI",
+        "The Adamantem Group",
+        "ABA",
+        "KPMG_edsr1_kpmg",
+        "University of Sydney (USYD)",
+        "BHP",
+        "Sustainability Compliance team USYD",
+        "BDO Australia",
+        "Deloitte (edsr1_deloitte)",
+        "Bloomberg",
+        "Investor Group on Climate Change (IGCC)",
+        "Panasonic Australia Pty Ltd",
+        "Impax Asset Management_edsr1_impax",
+        "Thinkstep ANZ",
+        "Deakin University IR Centre (edsr1_deakinircentre)",
+        "ACSI",
+        "AALC",
+        "Principles for Responsible Investment (PRI)",
+        "AICD",
+        "Environment Institute of Australia and New Zealand (EIANZ) (edsr1_eianz)",
+        "Insurance Council of Australia (ICA)_edsr1_ica",
+        "National Australia Bank (NAB)",
+        "HoTARAC_edsr1_hotarac",
+        "ACAG",
+        "Curtin University and Macquarie University (edsr1_curtinunimacquaireuni)",
+        "Institute of Public Accountants (IPA)_edsr1_ipa",
+        "SESIO Research Group (Swinburne)",
+        "Ampol",
+        "Environmental Defenders Office (edsr1_environmentaldefendersoffice)",
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)",
+        "MSCI ESG Research LLC",
+        "ABS",
+        "BCSDA"
+      ],
+      "representative_quote": "ABS supports adopting the IFRS definition to ensure international consistency where possible. AALC agrees, supporting incorporation without modification to help achieve comparability. ACSI also agrees, noting that using the IFRS S2 definition supports international comparability and highlights the need to update the NGER Scheme legislation to reflect the greenhouse gases listed in the Kyoto Protocol."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Including NF3 where it is minimally relevant could create unnecessary reporting effort and burden.",
+        "Some respondents warn that local modifications/carve-outs could increase reporting burden.",
+        "Removing or altering components (e.g., NF3) could create discrepancies with existing domestic reporting requirements, increasing complexity.",
+        "Mixed views indicate potential practical challenges, though not always explicitly tied to the definition itself.",
+        "Conversely, retaining the IFRS S2 definition can reduce complexity for entities already using global sustainability reporting definitions."
+      ],
+      "organizations": [
+        "BCI",
+        "BCA",
+        "Herbert Smith Freehills (HSF)_edsr1_hsf",
+        "Origin",
+        "CBA",
+        "Panasonic Australia Pty Ltd",
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)",
+        "National Australia Bank (NAB)",
+        "Principles for Responsible Investment (PRI)"
+      ],
+      "representative_quote": "BCI notes that using the IFRS S2 definition without modification avoids local carve‑outs that would reduce comparability and increase reporting burden."
+    },
+    "industry_metrics": {
+      "theme_name": "industry_metrics",
+      "present": true,
+      "sentiment": "neutral",
+      "key_arguments": [
+        "Materiality of specific greenhouse gases (e.g., NF3) may vary by industry and local regulatory context.",
+        "Some stakeholders note that NF3 is generally not significant in Australia’s manufacturing sector, implying limited practical impact for many entities."
+      ],
+      "organizations": [
+        "Curtin University and Macquarie University (edsr1_curtinunimacquaireuni)"
+      ],
+      "representative_quote": "The submission finds the rationale understandable despite NF3 not being listed under NGER legislation, noting NF3 is generally not significant in Australia’s manufacturing sector, so few entities would have material NF3 emissions."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Limited exposure to NF3 in Australia supports keeping the IFRS definition to avoid jurisdictional divergence.",
+        "NF3 is expected to be immaterial for most Australian entities, but should still be included to maintain definitional completeness.",
+        "Materiality is used to justify no modification because the additional gas is unlikely to affect most reporters’ disclosures.",
+        "NF3 is unlikely to be material for most Australian entities, so retaining the IFRS S2 definition should not materially affect reporting outcomes.",
+        "Materiality considerations are relevant to whether certain gases (e.g., NF3) will be significant for entities."
+      ],
+      "organizations": [
+        "BDO Australia",
+        "KPMG_edsr1_kpmg",
+        "HoTARAC_edsr1_hotarac",
+        "Sustainability Compliance team USYD",
+        "Curtin University and Macquarie University (edsr1_curtinunimacquaireuni)",
+        "Institute of Public Accountants (IPA)_edsr1_ipa",
+        "CBA",
+        "Origin",
+        "SESIO Research Group (Swinburne)",
+        "Environment Institute of Australia and New Zealand (EIANZ) (edsr1_eianz)",
+        "Investor Group on Climate Change (IGCC)",
+        "Insurance Council of Australia (ICA)_edsr1_ica",
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)",
+        "Impax Asset Management_edsr1_impax",
+        "Thinkstep ANZ",
+        "BHP",
+        "Principles for Responsible Investment (PRI)"
+      ],
+      "representative_quote": "BHP argues that Australian entities may have operations elsewhere where NF3 could be material, so using the unmodified IFRS definition is appropriate."
+    }
+  },
+  "report": "# Question 15: Summary\n\n## Question\nDo you agree with the AASB's proposal to incorporate in [draft] ASRS 2 the definition of greenhouse gases from IFRS S2 without any modification?\n\n## Response Overview\n- Total Responses: 107\n- Classifications Completed: 107\n\n## Position Breakdown\n- **agree**: 48 (44.9%)\n- **disagree**: 6 (5.6%)\n- **mixed**: 1 (0.9%)\n- **no_response**: 52 (48.6%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: supportive\n- **Organizations**: 33\n- **Key Arguments**:\n  - Including gases such as NF3 supports alignment and avoids future gaps/loopholes versus national-only definitions.\n  - Incorporating the IFRS S2 definition without modification maximises alignment with ISSB/IFRS baseline requirements.\n  - Preserving the IFRS S2 (Kyoto Protocol) definition maintains international harmonization of emissions reporting.\n\n> ABS supports adopting the IFRS definition to ensure international consistency where possible. AALC agrees, supporting incorporation without modification to help achieve comparability. ACSI also agrees, noting that using the IFRS S2 definition supports international comparability and highlights the need to update the NGER Scheme legislation to reflect the greenhouse gases listed in the Kyoto Protocol.\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 9\n- **Key Arguments**:\n  - Including NF3 where it is minimally relevant could create unnecessary reporting effort and burden.\n  - Some respondents warn that local modifications/carve-outs could increase reporting burden.\n  - Removing or altering components (e.g., NF3) could create discrepancies with existing domestic reporting requirements, increasing complexity.\n\n> BCI notes that using the IFRS S2 definition without modification avoids local carve‑outs that would reduce comparability and increase reporting burden.\n\n### industry_metrics\n- **Sentiment**: neutral\n- **Organizations**: 1\n- **Key Arguments**:\n  - Materiality of specific greenhouse gases (e.g., NF3) may vary by industry and local regulatory context.\n  - Some stakeholders note that NF3 is generally not significant in Australia’s manufacturing sector, implying limited practical impact for many entities.\n\n> The submission finds the rationale understandable despite NF3 not being listed under NGER legislation, noting NF3 is generally not significant in Australia’s manufacturing sector, so few entities would have material NF3 emissions.\n\n### materiality\n- **Sentiment**: supportive\n- **Organizations**: 17\n- **Key Arguments**:\n  - Limited exposure to NF3 in Australia supports keeping the IFRS definition to avoid jurisdictional divergence.\n  - NF3 is expected to be immaterial for most Australian entities, but should still be included to maintain definitional completeness.\n  - Materiality is used to justify no modification because the additional gas is unlikely to affect most reporters’ disclosures.\n\n> BHP argues that Australian entities may have operations elsewhere where NF3 could be material, so using the unmodified IFRS definition is appropriate.\n\n"
+}

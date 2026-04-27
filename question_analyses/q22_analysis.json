@@ -1,0 +1,1345 @@
+{
+  "question": {
+    "question_number": "22",
+    "question": "In your opinion, are there circumstances specific to superannuation entities that would cause challenges for superannuation entities to comply with the proposed requirements in [draft] ASRS 1 and [draft] ASRS 2? If so, please provide details of those circumstances and why they would lead to superannuation entities being unable to comply with the proposed requirements or else able to comply only with undue cost or effort.",
+    "expected_answer": "Yes or No (with details).",
+    "other_context": "The AASB has heard from some stakeholders that superannuation entities may have challenges complying with climate-related financial disclosure requirements set out in IFRS S1 and IFRS S2."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The definition of a carbon credit in ASRS 1 and ASRS 2 should align with the internationally recognised definition of a carbon credit.",
+        "The definition should reference Australia’s carbon credit scheme that is recognised in Climate Active Certification."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that ABS has no comment, providing no view on the proposed requirements or potential compliance challenges.",
+        "No circumstances, reasons, or rationale are provided regarding superannuation entities’ ability to comply."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the question was not addressed and that no superannuation-specific circumstances were provided.",
+        "The response focuses on other topics (e.g., global alignment, methodology consistency, Scope 3 categorisation) rather than compliance challenges for superannuation entities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The AALC does not support blanket exemptions for superannuation entities absent a compelling rationale.",
+        "Superannuation entities are a significant part of the economy and should not be treated differently from other entities with substantial investment activities without strong justification."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Adopt a superannuation-specific definition of primary users (e.g., beneficiaries under AASB 1056) with flow-on effects to purpose of reporting and materiality assessments.",
+        "Develop explicit guidance for super funds (e.g., drawing on TCFD asset owner supplemental guidance) to clarify cost-effective and coherent application of the proposed requirements."
+      ],
+      "key_rationale": [
+        "The ISSB standards were designed for capital issuers, creating challenges for unlisted superannuation funds—particularly around identifying primary users and aligning reporting purpose/materiality.",
+        "Several provisions assume a reporter operating in limited sectors, whereas super funds are universal owners with diversified portfolios, affecting applicability of value chain concepts, cross-industry metrics, and scenario analysis.",
+        "Scenario analysis for asset owners differs in purpose, methodology, limitations, and outcomes from corporate issuers, requiring super-fund-specific guidance to comply without undue cost."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response addressing whether superannuation entities face challenges complying with the proposed requirements.",
+        "No circumstances, reasons, or cost/effort impacts specific to superannuation entities are provided."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive response to the question.",
+        "It states that no response was provided and that superannuation entity-specific circumstances are not addressed."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that the proposal relates to superannuation entities and that AGL is not one, without addressing whether superannuation entities would face compliance challenges.",
+        "No substantive analysis is provided regarding circumstances specific to superannuation entities or the cost/effort implications."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text contains no substantive response to the question.",
+        "It explicitly states that no response was provided in the supplied submission text."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it is not relevant to Ampol and provides no substantive comments on superannuation entities’ ability to comply.",
+        "No details are provided regarding circumstances, compliance challenges, or cost/effort impacts."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Anthesis does not identify any superannuation-specific circumstances that would prevent compliance or create undue cost/effort.",
+        "It argues superannuation entities should comply fully due to their vital role in financing the transition and their fiduciary duties.",
+        "It notes that some large superannuation entities are already well prepared and have taken necessary steps."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states there are no superannuation-specific circumstances that would create challenges for compliance with the proposed requirements.",
+        "APRA’s comments are cross-sectoral and emphasize alignment with ISSB (including SASB industry guidance).",
+        "APRA highlights the need for mandatory Scope 3/financed-emissions disclosures based on the GHG Protocol and to avoid deviations that reduce comparability."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response states there are no circumstances specific to superannuation entities that would create compliance challenges.",
+        "It indicates the submission does not identify any related compliance difficulties or undue cost/effort concerns."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "ATCO states the question is not applicable and provides no details about any circumstances or compliance challenges.",
+        "No substantive assessment of the proposed ASRS 1 and ASRS 2 requirements is provided."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive response to the question.",
+        "No circumstances, challenges, or compliance-cost considerations specific to superannuation entities are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "ACAG is not best placed to provide detailed comments and expects superannuation entities to provide more specific input."
+      ],
+      "key_rationale": [
+        "The diversity of superannuation investment types across asset classes would complicate Scope 3 disclosures, creating compliance challenges similar to those faced by asset managers.",
+        "ACAG questions the rationale for exploring special exemptions for superannuation entities but not for asset managers."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The ABA opposes excluding large active superannuation entities from ASRS, arguing the cited compliance challenges are not superannuation-specific but generic across the financial sector (including banks and insurers).",
+        "The ABA contends that existing standards and methodologies (e.g., PCAF) provide options for measuring financed Scope 3 emissions, reducing the basis for claiming superannuation entities cannot comply.",
+        "The ABA suggests the issue may be more relevant to smaller funds lacking direct relationships with investees, and recommends the AASB consider options for those funds rather than excluding large active entities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states the issue was not addressed.",
+        "No circumstances, challenges, or compliance cost/effort considerations for superannuation entities were provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states the issue was not addressed.",
+        "No circumstances, challenges, or compliance-cost considerations for superannuation entities are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about challenges for superannuation entities complying with the proposed requirements.",
+        "No circumstances, reasons, or cost/effort considerations are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states the issue was not addressed.",
+        "No circumstances, challenges, or compliance impacts for superannuation entities are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states the issue was not addressed.",
+        "It focuses on other topics (governance issues, Group 3 entities, and not-for-profit entities) and provides no discussion of superannuation-specific compliance challenges."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the issue is not explicitly addressed.",
+        "No circumstances, challenges, or compliance cost/effort concerns specific to superannuation entities are provided."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about challenges for superannuation entities.",
+        "It does not discuss any circumstances specific to superannuation entities or compliance impacts (including undue cost or effort)."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it is not addressed and does not discuss circumstances specific to superannuation entities.",
+        "No position is provided regarding whether compliance would be challenging or why."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide guidance well before reporting obligations commence.",
+        "Clarify the definition of 'primary users' to align with superannuation funds’ users (members and beneficiaries per AASB 1056), potentially via an additional superannuation-specific 'user' definition.",
+        "Provide sufficient disclosure clarity (e.g., cross-industry metrics and scenario analysis) to ensure compliance; if not, adjust requirements to focus reporting on investments rather than operations consistent with materiality.",
+        "Ensure interaction with existing superannuation and disclosure regulations (Your Future, Your Super performance test; APRA CPG 229; ASIC RG 168) to avoid duplication and ensure consistency."
+      ],
+      "key_rationale": [
+        "The proposed requirements’ user definition does not align with superannuation funds’ stakeholder framework (members/beneficiaries), creating compliance challenges.",
+        "Superannuation funds’ most material emissions are largely Scope 3 financed emissions across investee entities, making the scope and nature of emissions difficult to disclose under the proposed approach.",
+        "Unclear expectations for specific disclosures (including cross-industry metrics and scenario analysis) and the need to coordinate timing and regulatory interactions could force compliance only at undue cost/effort or require changes to focus on investment-related reporting."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit discussion of whether superannuation entities would face challenges complying with the proposed ASRS 1 and ASRS 2 requirements.",
+        "It states that there is no response and that the submission does not discuss superannuation entities."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Requests customised sector guidance and metrics for asset owners to address data availability, standardisation and quality challenges."
+      ],
+      "key_rationale": [
+        "Scope 3 (portfolio financed emissions) disclosure is aggregated from underlying portfolio company disclosures, so reporting quality and usefulness depend on external companies’ emissions data being available, standardised and of sufficient quality.",
+        "Superannuation entities are heavily reliant on external entities for climate-related information and data, creating challenges (including potential undue cost or effort) when data is incomplete, inconsistent or unavailable."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "qualified_agree",
+      "strength": "weak",
+      "conditions": [
+        "Guidance should be developed to support superannuation entities to apply the requirements of [draft] ASRS 1 and [draft] ASRS 2."
+      ],
+      "key_rationale": [
+        "ASFI indicates that guidance is needed to support superannuation entities in applying the proposed requirements.",
+        "The submission does not detail specific circumstances that would create compliance challenges."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The respondent states they are not in a position to comment on whether challenges exist, providing no substantive assessment of compliance difficulties.",
+        "No support, opposition, or alternative view regarding the proposed requirements is expressed."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Many investees are not required to, and do not, prepare Scope 1 and Scope 2 emissions data, which would make superannuation-entity Scope 3 disclosures incomplete and non-comparable.",
+        "To comply despite missing investee data, superannuation entities would need to rely on alternative estimation methods that are costly and onerous, leading to undue cost or effort."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No circumstances, challenges, or compliance cost/effort considerations for superannuation entities are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text contains no substantive response to the question.",
+        "It explicitly states that no response was provided in the supplied submission text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states the issue was not addressed.",
+        "No circumstances, challenges, or compliance cost/effort considerations for superannuation entities are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states the issue was not addressed.",
+        "No circumstances, challenges, or compliance-cost concerns specific to superannuation entities are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that no specific response was provided regarding superannuation entities.",
+        "There are no details, challenges, or compliance concerns articulated in the response."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it is unlikely to impact Local Government and provides no information relevant to superannuation entities or compliance challenges.",
+        "No position is expressed regarding the proposed requirements in [draft] ASRS 1 and [draft] ASRS 2 for superannuation entities."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive response to the question.",
+        "No circumstances, challenges, or compliance concerns were provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states the issue was not addressed and provides no comments specific to superannuation entities.",
+        "No circumstances, challenges, or compliance cost/effort impacts are discussed."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "The framework should be revisited as measurement and data collection improve."
+      ],
+      "key_rationale": [
+        "Diversified portfolios across sectors and geographies would make consistent, detailed climate-related data gathering complex.",
+        "Superannuation entities would need to balance long-term strategies with evolving climate risks and opportunities, requiring significant resources and expertise to assess and report impacts accurately."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not specify any circumstances or challenges specific to superannuation entities affecting compliance with the proposed requirements.",
+        "It only notes that the feedback snapshot included 'Super/Pension Fund' but provides no substantive details or reasoning."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states there are no superannuation-specific circumstances that would create compliance challenges for the proposed requirements.",
+        "It notes that no superannuation-specific compliance details are provided, implying no identified barriers."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text explicitly states the issue was not addressed.",
+        "No circumstances, challenges, or compliance cost/effort impacts for superannuation entities are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not discuss any superannuation-specific compliance challenges to the proposed requirements.",
+        "No position is provided regarding whether compliance would be difficult or costly for superannuation entities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive answer to the question.",
+        "It explicitly states that no explicit response was provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that it does not address circumstances specific to superannuation entities.",
+        "It does not provide an opinion on whether superannuation entities would face challenges complying with the proposed requirements."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the issue was not addressed.",
+        "No circumstances, challenges, or compliance-cost concerns specific to superannuation entities are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that no comment was provided on whether there are superannuation-specific circumstances affecting compliance.",
+        "There is no substantive analysis, support, opposition, or alternative proposal presented."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Phased assurance for the sector",
+        "Close collaboration between the AASB, AUASB and the superannuation industry to ensure requirements are capable of being assured once processes and data mature"
+      ],
+      "key_rationale": [
+        "Scope 3 emissions and other fund-level data needed for reporting are still at an early stage of development and are rarely available among major global pension schemes",
+        "Data limitations will constrain assurance providers’ ability to deliver the proposed assurance levels in the near term"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that compliance challenges specific to superannuation entities are not addressed.",
+        "It only notes the dominance of Big Four auditors across large entities including superfunds, without discussing whether or why superannuation entities would face difficulty complying with the proposed requirements."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states 'Not addressed,' providing no substantive discussion of challenges for superannuation entities to comply.",
+        "No position is expressed regarding the proposed requirements in [draft] ASRS 1 and [draft] ASRS 2."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "EIANZ does not identify superannuation-specific circumstances that would prevent compliance; challenges are not unique to superannuation entities.",
+        "While superannuation entities may face particular difficulties for Category 15 (financed emissions), these challenges are shared by other investment-heavy entities (e.g., banks, insurers, private equity, councils, universities).",
+        "EIANZ argues reporting should not be avoided and that policymakers/regulators should work with industry to overcome challenges."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive response to the question.",
+        "The EDO explicitly noted that they did not provide feedback on this question."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Treasury should address the practical complexities by calibrating the reporting mandate rather than introducing industry-specific exceptions or reliefs in ASRS."
+      ],
+      "key_rationale": [
+        "EY acknowledges practical complexities specific to superannuation funds and asset managers, particularly around identifying the value chain and measuring Scope 3 emissions.",
+        "EY recommends addressing these concerns through calibration of the mandate rather than adding ASRS exceptions/relief that would deviate from the ISSB baseline."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Clear allocation and allowance for consolidated reporting is needed to avoid duplication and undue cost.",
+        "Clarity is needed on who reports Scope 3 for MIS/RSEs where external investment managers and fund-of-funds structures exist.",
+        "Requirements should account for data gaps and avoid mandating exhaustive data collection that would create undue cost.",
+        "Choice-based platform providers that undertake asset administration (not asset management) should not be included in the scope of reporting requirements.",
+        "Phased assurance and forward-looking disclosure capability-building should be accommodated to manage early-year cost pressures."
+      ],
+      "key_rationale": [
+        "Superannuation-specific reporting boundaries and responsibility across RE/RSEL and MIS/RSE levels could cause duplication and undue cost without clearer allocation for consolidated reporting.",
+        "Complex structures and significant Scope 3 data gaps (including timing mismatches and investees outside mandatory regimes) would require extensive estimation and could make compliance unduly costly.",
+        "Practical implementation challenges exist for certain participants (e.g., platform providers as administrators) and for forward-looking disclosures and phased assurance, especially in early years."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question.",
+        "No circumstances, challenges, or compliance concerns were provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states the issue was not addressed.",
+        "No circumstances, challenges, or compliance-cost concerns specific to superannuation entities were provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states the issue was not addressed.",
+        "No circumstances, challenges, or compliance-cost considerations specific to superannuation entities are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states 'No comment' and does not address whether superannuation entities would face compliance challenges.",
+        "No details, reasoning, or assessment of the proposed requirements are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about challenges for superannuation entities complying with the proposed ASRS requirements.",
+        "No details, reasons, or qualifications are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Recommend separate superannuation-specific standards or, alternatively, specific guidance."
+      ],
+      "key_rationale": [
+        "Proposed prospect disclosures would require measuring climate impacts across a very large, diversified, and growing investment universe, creating significant compliance challenges.",
+        "Cash flow and value chain disclosures are impractical/ambiguous for superannuation entities (e.g., millions of members and employer sponsors; ambiguous 'value chain' for investment vehicles), leading to disclosures that would be limited to investment returns or require undue cost.",
+        "Financed Scope 3 estimation and metrics/targets data collection across vast portfolios would require extensive modelling and data gathering, with costs potentially borne by members."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Need clarity on AusB59.1(a) regarding the scope of financed emissions disclosures",
+        "Explicitly refer to superannuation funds within the definition of 'asset managers' to ensure consistent application"
+      ],
+      "key_rationale": [
+        "Significant data aggregation and measurement challenges exist for superannuation funds in measuring Scope 1, 2 and 3 financed emissions",
+        "Unclear scope in AusB59.1(a) may affect whether superannuation entities can comply consistently with financed emissions disclosure requirements"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response states there are no discussed circumstances specific to superannuation entities, without assessing compliance challenges or the proposed requirements.",
+        "It does not provide any substantive analysis of whether superannuation entities would face difficulties complying with draft ASRS 1 and ASRS 2."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about challenges for superannuation entities complying with the proposed requirements.",
+        "No details, reasons, or qualifications are provided regarding compliance feasibility or undue cost/effort."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states 'No – Not applicable' but provides no substantive analysis of superannuation-specific compliance challenges.",
+        "ICA explicitly notes it did not provide comment on superannuation entities, indicating no engagement with the question's substance."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive answer to the question.",
+        "No circumstances, challenges, or compliance concerns for superannuation entities are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "KPMG states superannuation entities should comply with the proposed requirements.",
+        "KPMG argues compliance is needed to ensure consistency and global comparability.",
+        "KPMG identifies no specific circumstances that would prevent compliance or make it unduly costly."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question.",
+        "No circumstances, concerns, or rationale regarding compliance challenges are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states the issue was not addressed.",
+        "No views, challenges, or compliance concerns regarding the proposed ASRS 1 and ASRS 2 requirements are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question.",
+        "No views, concerns, or arguments are provided regarding compliance challenges for superannuation entities."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the issue was not addressed.",
+        "No circumstances, challenges, or compliance impacts for superannuation entities are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the issue was not addressed.",
+        "No circumstances, challenges, or compliance cost/effort considerations for superannuation entities were provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No superannuation-specific circumstances would prevent compliance; any challenges (e.g., incomplete investee emissions data, lack of standardised methodologies for complex/unlisted assets, variability in current practice) can be addressed through best available information and transparent modelling.",
+        "The draft standards already allow use of reasonable and supportable information without undue cost or effort, so reduced obligations are not warranted.",
+        "Many large super funds already use TCFD-aligned frameworks and face regulatory/member pressure to disclose, indicating feasibility of compliance."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Additional guidance will be helpful for asset owners such as superannuation funds.",
+        "Guidance and alignment are needed to address methodology and data gaps (e.g., financed emissions calculation/disclosure aligned to PCAF, and clearer differentiation of scenario analysis expectations for financial vs non-financial firms)."
+      ],
+      "key_rationale": [
+        "Superannuation entities were not originally captured in the scope of reporting entities for the ISSB Standards, creating uncertainty and potential compliance challenges.",
+        "Key areas such as financed emissions calculation/disclosure (aligned to PCAF) and scenario analysis expectations require clearer guidance to avoid undue cost or effort due to methodology and data gaps."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "NAB states it has no specific comments on the question, providing no assessment of compliance challenges for superannuation entities.",
+        "No reasons, conditions, or rationale are provided beyond the absence of comments."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide an explicit view on whether superannuation entities would face challenges complying with the proposed requirements.",
+        "It only notes that RSEs may be captured under the regime, without discussing any superannuation-specific compliance difficulties or cost/effort impacts."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states the issue was not addressed.",
+        "No circumstances, challenges, or compliance-cost considerations for superannuation entities are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No circumstances, challenges, or compliance concerns for superannuation entities are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no explicit response to the question about challenges for superannuation entities complying with the proposed requirements.",
+        "NSW only notes that where it provided no response, its views are consistent with those expressed by HoTARAC, without detailing any circumstances or compliance challenges."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states only 'N/A to Origin' and does not address the question about challenges for superannuation entities to comply with the proposed requirements.",
+        "No circumstances, reasoning, or cost/effort impacts are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question about challenges for superannuation entities complying with the proposed requirements.",
+        "No circumstances, reasoning, or cost/effort considerations are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Additional guidance is needed on defining the “user” of reporting for superannuation entities",
+        "Additional guidance is needed on how to understand and calculate financed emissions for superannuation entities",
+        "Additional clarity is needed on capturing Scope 3 emissions for superannuation entities"
+      ],
+      "key_rationale": [
+        "The ISSB Standards were not originally designed with pension funds in mind, which may create compliance challenges for superannuation entities",
+        "Without further guidance and clarity, superannuation entities may struggle to comply—particularly around defining reporting users, calculating financed emissions, and capturing Scope 3 emissions"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states the issue was not addressed.",
+        "No circumstances, challenges, or compliance impacts for superannuation entities are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response states there are no superannuation-specific circumstances that would create challenges complying with the proposed requirements.",
+        "It explicitly notes the submission does not address superannuation entities or identify any superannuation-specific challenges."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "PwC states there are no specific circumstances identified that would challenge compliance, providing no substantive analysis of the proposed requirements.",
+        "The only additional point is that superannuation entities have a different stakeholder base, implying disclosure considerations, but it does not directly address compliance challenges or cost/effort impacts."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Broad relief to superannuation entities should not be provided because it would create a large gap in the regime."
+      ],
+      "key_rationale": [
+        "Some superannuation entities may face challenges with 'investor-directed' activities where members make investment decisions, complicating compliance.",
+        "Many investment classes are common to both insurers and superannuation funds, so challenges may not be universal across the sector.",
+        "Providing broad relief to superannuation entities would create an unacceptable gap in the regulatory regime given the sector’s size."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address superannuation entities or the proposed compliance challenges.",
+        "The response focuses on challenges specific to land-sector and red meat supply chains rather than superannuation entities."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Revise the definition of 'users' to include superannuation fund members/beneficiaries (e.g., incorporate the AASB 1056 notion of beneficiaries).",
+        "Provide timely guidance drawing on industry experience."
+      ],
+      "key_rationale": [
+        "Superannuation entities were not the focus of the ISSB Standards and there is no ISSB guidance for asset owners, creating challenges for compliance.",
+        "Without revising the definition of 'users' to include beneficiaries, disclosures may not meet the needs of key users.",
+        "Timely, superannuation-informed guidance is critical to enable compliance."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address circumstances specific to superannuation entities and does not discuss superannuation entities.",
+        "The response provides no assessment of compliance challenges or cost/effort impacts for superannuation entities."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states 'Not applicable' without addressing whether there are superannuation-specific circumstances affecting compliance.",
+        "No details are provided about potential challenges, costs, or effort related to the proposed requirements in [draft] ASRS 1 and [draft] ASRS 2."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that it does not discuss superannuation-specific circumstances affecting compliance, providing no substantive analysis of challenges.",
+        "It offers general observations (timing, Scope 3 challenges, alignment) but does not address whether superannuation entities would face undue cost or inability to comply with the proposed requirements."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The provided Telstra submission text contains no explicit answer to the question about challenges for superannuation entities complying with the proposed ASRS 1 and ASRS 2 requirements.",
+        "The response explicitly notes that no substantive response was found in the provided text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states the issue was not addressed.",
+        "No circumstances, challenges, or compliance impacts for superannuation entities are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Modify the definition of 'users' for superannuation reporting to align with AASB 1056 (beneficiaries and those acting on their behalf).",
+        "Explicitly include 'superannuation' alongside banking, asset management and insurance in financed emissions requirements.",
+        "Develop additional guidance with industry on methodologies/case studies (e.g., PCAF), disclosure of investment approach and stewardship, scenario analysis for diversified portfolios, and materiality/proportionality considerations."
+      ],
+      "key_rationale": [
+        "The ISSB baseline underpinning the proposed ASRS standards is designed for profit-oriented entities and does not adequately reflect the activities and users of superannuation entities (notably the 'primary users' definition not capturing beneficiaries).",
+        "Without targeted modifications and industry guidance, superannuation entities would face challenges complying with requirements—particularly around financed emissions scope, stewardship/investment approach disclosures, and scenario analysis for diversified portfolios."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "ASRS 1 and ASRS 2 should not be applied 'as-is' to RSEs; requirements may need tailoring to superannuation entities to avoid undue cost and effort and limited member benefit.",
+        "Some areas (e.g., financed emissions, scenario analysis, assurance) may require different approaches (e.g., more qualitative narratives; limited assurance over quantitative metrics)."
+      ],
+      "key_rationale": [
+        "Misalignment of users and purpose: IFRS S1/S2 are designed for profit-oriented issuers, whereas superannuation entities are asset owners with members as primary users, creating cascading issues in objectives, materiality, and disclosures.",
+        "Operational and decision-usefulness problems: many proposed disclosures (e.g., business activities/capex/asset operations, cross-industry metrics, remuneration) are not relevant or decision-useful for diversified RSE portfolios; scenario analysis is costly and hard for members to use.",
+        "Practical data and assurance constraints: financed emissions depend on investee/third-party data with significant lags and coverage gaps; lack of prescribed methodology reduces comparability; broad assurance would be costly and difficult given evolving criteria."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response states there are no circumstances specific to superannuation entities that would create compliance challenges.",
+        "It indicates the submission does not address such circumstances, implying no identified barriers to compliance."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text states the issue was not addressed.",
+        "No circumstances, challenges, or compliance cost/effort considerations for superannuation entities are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive discussion of superannuation entities or any compliance challenges specific to them.",
+        "It explicitly states that no explicit response was provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states the issue was not addressed.",
+        "No circumstances, challenges, or compliance cost/effort considerations are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "alternative_proposal",
+      "strength": "moderate",
+      "conditions": [
+        "Reporting should follow impact—trustee-directed funds making active investment decisions should be in scope, whereas choice-based platforms should not."
+      ],
+      "key_rationale": [
+        "Choice-based superannuation/investment platform structures lack relationships with underlying investees, making it difficult to source high-quality financed emissions data; bureau-based data is nascent, patchy and lagged.",
+        "There is a risk of double counting because emissions will already be reported by the investment manager or asset owner.",
+        "Roles are primarily administrative with no operational/financial control over underlying assets, so the cost/effort to compile financed emissions data is not justified by decision-usefulness to investors."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states the issue was not addressed.",
+        "No circumstances, challenges, or compliance cost/effort concerns specific to superannuation entities are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question.",
+        "No circumstances, challenges, or compliance concerns are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about challenges for superannuation entities complying with the proposed requirements.",
+        "No details, reasoning, or views are provided regarding feasibility, cost, or effort constraints."
+      ],
+      "confidence": 0.98
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Reference should be made to Australia’s carbon credit scheme that is recognised in Climate Active Certification to maintain consistency with established frameworks.",
+        "ISSB/IFRS S1 and S2 were designed for profit-oriented entities and primary users, which does not map well to superannuation entities’ beneficiary-focused purpose.",
+        "Proposed definitions should align with internationally recognised definitions of carbon credits.",
+        "ISSB Standards were not originally designed with pension funds/superannuation entities in mind, creating potential compliance gaps.",
+        "Some submissions note ISSB standards were designed for capital issuers, creating interpretation/application challenges for unlisted superannuation funds."
+      ],
+      "organizations": [
+        "MSCI ESG Research LLC",
+        "ACSI",
+        "IGCC",
+        "Principles for Responsible Investment (PRI)",
+        "UniSuper",
+        "City of Ryde",
+        "ACCA"
+      ],
+      "representative_quote": "City of Ryde supported the proposal and stated that the definition of a carbon credit within ASRS 1 and ASRS 2 should include the internationally recognised definition of a carbon credit, and reference Australia’s carbon credit scheme recognised in Climate Active Certification. ACCA’s comments also focused on global alignment and methodology consistency (including Scope 3 categorisation and financed emissions). ACSI noted that while ISSB standards aim for capital issuers, this design creates challenges for unlisted superannuation funds, affecting how requirements can be applied."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Scope 3/financed emissions modelling and estimation across the economy is complex and costly, creating compliance challenges.",
+        "Seek clarity on the scope of financed emissions disclosures to avoid impracticable measurement requirements.",
+        "Calibration of the reporting mandate is recommended to avoid undue cost and effort given current data limitations.",
+        "Implementation complexity arises from applying issuer-focused ISSB requirements to unlisted superannuation funds.",
+        "Initial implementation challenges are expected due to limited availability and maturity of required emissions and fund-level data."
+      ],
+      "organizations": [
+        "Green Power_edsr1_greenpower",
+        "ACSI",
+        "Herbert Smith Freehills (HSF)",
+        "EY",
+        "HoTARAC",
+        "Australian Banking Association (ABA)",
+        "Australasian Council of Auditors-General (ACAG)",
+        "Deloitte",
+        "KPMG",
+        "Greenbase Pty Ltd_edsr1_greenabase",
+        "ACCA"
+      ],
+      "representative_quote": "ACSI supported including superannuation funds in the mandatory regime but said the ISSB standards were designed for issuers of capital, creating challenges for unlisted superannuation funds. It highlighted that users of reporting are unclear (primary users defined as investors with re...), implying that meeting the proposed requirements may require additional effort to determine appropriate reporting focus and data. ACCA also raised general implementation challenges, including methodology consistency and Scope 3 categorisation/financed emissions, which can increase reporting complexity."
+    },
+    "industry_metrics": {
+      "theme_name": "industry_metrics",
+      "present": true,
+      "sentiment": "neutral",
+      "key_arguments": [
+        "Superannuation-specific guidance is needed to operationalise industry-relevant metrics within the proposed ASRS requirements.",
+        "Financed emissions calculation and disclosure may be challenging for superannuation entities.",
+        "Financed emissions and Scope 3 categorisation were discussed as key methodological areas affecting what metrics are disclosed.",
+        "Concerns were raised about industry-based metrics and how they apply to superannuation entities."
+      ],
+      "organizations": [
+        "MSCI ESG Research LLC",
+        "ACCA"
+      ],
+      "representative_quote": "ACCA’s submission was not addressed to superannuation-specific circumstances, but it focused on global alignment and methodology consistency, including Scope 3 categorisation, financed emissions, and industry-based metrics. This indicates that the proposed requirements may require careful consideration of which metrics are appropriate and how they should be calculated for superannuation entities’ investment activities."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Because superannuation entities’ primary users are members/beneficiaries rather than profit-oriented investors, the materiality assessment may not fit the proposed requirements.",
+        "Materiality and disclosure outcomes are driven by the standards’ assumptions about primary users and issuer objectives, which are misaligned for superannuation entities."
+      ],
+      "organizations": [
+        "UniSuper",
+        "IGCC"
+      ],
+      "representative_quote": "UniSuper argues that the IFRS S1/S2 framework is built for profit-oriented issuers, whereas superannuation entities are asset owners with members as the primary users. This creates a cascading misalignment in objectives, materiality and disclosures, making it difficult to apply the proposed requirements appropriately."
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "neutral",
+      "key_arguments": [
+        "AALC opposed blanket exemptions, arguing superannuation entities should not be treated differently from other entities with substantial investment activities.",
+        "Some submissions referenced not-for-profit provisions as part of broader considerations, though not necessarily superannuation-specific circumstances."
+      ],
+      "organizations": [
+        "ACCA",
+        "AALC"
+      ],
+      "representative_quote": "ACCA’s comments included not-for-profit provisions among broader considerations, alongside global alignment and methodology consistency. Separately, the AALC did not support blanket exemptions for superannuation entities absent a compelling rationale, arguing that superannuation entities are a significant part of the economy and should not be treated differently from other entities with substantial investment activities."
+    }
+  },
+  "report": "# Question 22: Summary\n\n## Question\nIn your opinion, are there circumstances specific to superannuation entities that would cause challenges for superannuation entities to comply with the proposed requirements in [draft] ASRS 1 and [draft] ASRS 2? If so, please provide details of those circumstances and why they would lead to superannuation entities being unable to comply with the proposed requirements or else able to comply only with undue cost or effort.\n\n## Response Overview\n- Total Responses: 108\n- Classifications Completed: 108\n\n## Position Breakdown\n- **agree**: 8 (7.4%)\n- **alternative_proposal**: 1 (0.9%)\n- **disagree**: 4 (3.7%)\n- **no_response**: 77 (71.3%)\n- **qualified_agree**: 9 (8.3%)\n- **qualified_disagree**: 9 (8.3%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: concerned\n- **Organizations**: 7\n- **Key Arguments**:\n  - Reference should be made to Australia’s carbon credit scheme that is recognised in Climate Active Certification to maintain consistency with established frameworks.\n  - ISSB/IFRS S1 and S2 were designed for profit-oriented entities and primary users, which does not map well to superannuation entities’ beneficiary-focused purpose.\n  - Proposed definitions should align with internationally recognised definitions of carbon credits.\n\n> City of Ryde supported the proposal and stated that the definition of a carbon credit within ASRS 1 and ASRS 2 should include the internationally recognised definition of a carbon credit, and reference Australia’s carbon credit scheme recognised in Climate Active Certification. ACCA’s comments also focused on global alignment and methodology consistency (including Scope 3 categorisation and financed emissions). ACSI noted that while ISSB standards aim for capital issuers, this design creates challenges for unlisted superannuation funds, affecting how requirements can be applied.\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 11\n- **Key Arguments**:\n  - Scope 3/financed emissions modelling and estimation across the economy is complex and costly, creating compliance challenges.\n  - Seek clarity on the scope of financed emissions disclosures to avoid impracticable measurement requirements.\n  - Calibration of the reporting mandate is recommended to avoid undue cost and effort given current data limitations.\n\n> ACSI supported including superannuation funds in the mandatory regime but said the ISSB standards were designed for issuers of capital, creating challenges for unlisted superannuation funds. It highlighted that users of reporting are unclear (primary users defined as investors with re...), implying that meeting the proposed requirements may require additional effort to determine appropriate reporting focus and data. ACCA also raised general implementation challenges, including methodology consistency and Scope 3 categorisation/financed emissions, which can increase reporting complexity.\n\n### industry_metrics\n- **Sentiment**: neutral\n- **Organizations**: 2\n- **Key Arguments**:\n  - Superannuation-specific guidance is needed to operationalise industry-relevant metrics within the proposed ASRS requirements.\n  - Financed emissions calculation and disclosure may be challenging for superannuation entities.\n  - Financed emissions and Scope 3 categorisation were discussed as key methodological areas affecting what metrics are disclosed.\n\n> ACCA’s submission was not addressed to superannuation-specific circumstances, but it focused on global alignment and methodology consistency, including Scope 3 categorisation, financed emissions, and industry-based metrics. This indicates that the proposed requirements may require careful consideration of which metrics are appropriate and how they should be calculated for superannuation entities’ investment activities.\n\n### materiality\n- **Sentiment**: concerned\n- **Organizations**: 2\n- **Key Arguments**:\n  - Because superannuation entities’ primary users are members/beneficiaries rather than profit-oriented investors, the materiality assessment may not fit the proposed requirements.\n  - Materiality and disclosure outcomes are driven by the standards’ assumptions about primary users and issuer objectives, which are misaligned for superannuation entities.\n\n> UniSuper argues that the IFRS S1/S2 framework is built for profit-oriented issuers, whereas superannuation entities are asset owners with members as the primary users. This creates a cascading misalignment in objectives, materiality and disclosures, making it difficult to apply the proposed requirements appropriately.\n\n### not_for_profit\n- **Sentiment**: neutral\n- **Organizations**: 2\n- **Key Arguments**:\n  - AALC opposed blanket exemptions, arguing superannuation entities should not be treated differently from other entities with substantial investment activities.\n  - Some submissions referenced not-for-profit provisions as part of broader considerations, though not necessarily superannuation-specific circumstances.\n\n> ACCA’s comments included not-for-profit provisions among broader considerations, alongside global alignment and methodology consistency. Separately, the AALC did not support blanket exemptions for superannuation entities absent a compelling rationale, arguing that superannuation entities are a significant part of the economy and should not be treated differently from other entities with substantial investment activities.\n\n"
+}

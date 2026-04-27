@@ -1,0 +1,1217 @@
+{
+  "question": {
+    "question_number": "26",
+    "question": "Do you agree with the proposal in [draft] ASRS 1 paragraph Aus6.1 and [draft] ASRS 2 paragraph Aus4.1?",
+    "expected_answer": "Agree or Disagree (with reasons).",
+    "other_context": "[Draft] ASRS 1 paragraph Aus6.1 and [draft] ASRS 2 paragraph Aus4.1 propose that a not-for-profit entity would not need to undertake an exhaustive search for information to identify climate-related risks and opportunities that could reasonably be expected to affect the entity's prospects, but would be required to use all reasonable and supportable information available to the entity at the reporting date without undue cost or effort in preparing material climate-related financial information required by [draft] ASRS 1 and [draft] ASRS 2."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The information is already available for the City of Ryde (CoR) and is covered in various policies and strategies.",
+        "Relevant matters are captured within Council’s risk register, indicating existing mechanisms to address the concerns."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ABS agrees with the proposal.",
+        "Appropriate reporting aligned with cost–benefit and climate risk is important.",
+        "ABS is mindful of provider burden on smaller not-for-profits."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it was not addressed directly and ACCA does not express a view on the specific proposals.",
+        "ACCA instead focuses on limiting not-for-profit-specific modifications and providing guidance, rather than supporting or opposing the 'no exhaustive search' and 'reasonable and supportable information without undue cost or effort' proposals."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text indicates no explicit position was provided on the proposal regarding not-for-profit entities and the requirement for an exhaustive information search.",
+        "No agreement, disagreement, or conditional support is expressed in the provided response."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive response to the proposed clarification.",
+        "It explicitly states that the submission does not comment on the proposal."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposal is framed as a requirement for not-for-profit entities.",
+        "AGL states it does not fall into the not-for-profit category."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states it does not address the proposal.",
+        "No agreement, disagreement, or alternative view is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ASIC supports the proportionality mechanism in [Draft] ASRS 2 requiring use of all reasonable and supportable information available at the reporting date without undue cost or effort.",
+        "ASIC considers this important for scalability to entities of various sizes, consistent with the Government’s phased approach (e.g., Group 3 entities).",
+        "ASIC references specific draft paragraphs supporting its view ([Draft] ASRS 2 paragraphs 11 and 30 and [Draft] ASRS 1 Appendix B paragraphs B8 and B9)."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response text or substantive comments.",
+        "No agreement, disagreement, or qualifications regarding the proposal are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "ACAG recommends the AASB gain more insight into the potential consequences before mandating this approach."
+      ],
+      "key_rationale": [
+        "Concerns about potential inconsistency between similar entities and uncertainty about what constitutes 'all reasonable and supportable information available without undue cost or effort'.",
+        "Risk that preparers could use the provision to avoid necessary disclosures, creating challenges for both preparers and auditors."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to whether the proposal in ASRS 1 paragraph Aus6.1 and ASRS 2 paragraph Aus4.1 is agreed with.",
+        "No support, opposition, or qualifications are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it was not addressed in the AFIA submission.",
+        "No agreement, disagreement, or alternative position is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports limiting reporting burden to material information consistent with IFRS S1 and criticises additional Draft ASRS 1 requirements to disclose when there are no material climate-related risks and opportunities as superfluous.",
+        "Argues scenario analysis should be required only for entities that use the method, due to significant cost/burden and limited benefit if imposed on all entities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "AICD argues the proposed NFP provisions do not add relief because the IFRS S1/S2 baseline already incorporates the 'reasonable and supportable information' concept and indicates an entity need not perform an exhaustive search.",
+        "AICD states it is unclear what additional relief Aus6.1 and Aus4.1 would provide to NFPs."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it is not explicitly addressed.",
+        "No agreement, disagreement, or conditional support is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response explicitly states it was not addressed and does not comment on the proposal.",
+        "No agreement, disagreement, or alternative view is provided regarding the not-for-profit entity search and information requirements."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about agreeing with the proposal in ASRS 1 paragraph Aus6.1 and ASRS 2 paragraph Aus4.1.",
+        "No support, opposition, or alternative position is provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no explicit agreement or disagreement with the proposal in ASRS 1 paragraph Aus6.1 and ASRS 2 paragraph Aus4.1.",
+        "It does not comment on the proposal regarding not undertaking an exhaustive search and using reasonable and supportable information without undue cost or effort."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address whether it agrees or disagrees with the proposal in ASRS 1 paragraph Aus6.1 and ASRS 2 paragraph Aus4.1.",
+        "The response text states that the position is not answered in the submission."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the proposal in ASRS 1 paragraph Aus6.1 and ASRS 2 paragraph Aus4.1.",
+        "No agreement, disagreement, or qualifications are stated."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states it does not address the proposal.",
+        "No agreement, disagreement, or alternative position is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "BCA agrees that a not-for-profit entity should not be required to conduct an exhaustive search for information.",
+        "BCA supports using reasonable and supportable information that is available without undue cost or effort to identify climate-related risks and opportunities."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no specific response addressing ASRS 1 paragraph Aus6.1 and ASRS 2 paragraph Aus4.1.",
+        "It explicitly states that no response was provided on the not-for-profit exhaustive search relief provisions."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Need to ensure the resources required to meet reporting requirements are manageable",
+        "Consider and manage potential community expectations arising from disclosures"
+      ],
+      "key_rationale": [
+        "Supports the clarification that NFP entities need not undertake an exhaustive search and can use reasonable, supportable information without undue cost or effort",
+        "Raises uncertainty about the resourcing burden to comply with reporting requirements",
+        "Notes potential community expectations that may be triggered by such disclosures"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide an explicit response to ASRS 1 paragraph Aus6.1 and ASRS 2 paragraph Aus4.1.",
+        "CEIG only expresses general support for pragmatic reporting expectations, without addressing the specific proposal."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not state whether it agrees or disagrees with the proposed clarification.",
+        "It notes that the update does not address the proposal, indicating no substantive position on the question."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states there is no explicit position.",
+        "It does not address or evaluate the proposal regarding not-for-profit entities’ search obligations and use of reasonable, supportable information."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text states it is not addressed in the provided submission.",
+        "No agreement, disagreement, or alternative position is expressed regarding the proposal."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not comment on the proposed clarification regarding not-for-profit entities’ information search requirements.",
+        "No agreement, disagreement, or alternative position is provided in the response text."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the proposal.",
+        "No agreement, disagreement, or qualifications are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The relief should be available to all reporting entities, not only not-for-profit entities.",
+        "Restricting the relief to a subset of entities is inappropriate given the intended basis for the relief (using reasonable and supportable information without undue cost or effort)."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that no comment was provided in relation to not-for-profit entities.",
+        "There is no explicit agreement or disagreement with the proposal in ASRS 1 paragraph Aus6.1 and ASRS 2 paragraph Aus4.1."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports the proportionality concept and relief for NFP entities from undertaking an exhaustive search.",
+        "Endorses using all reasonable and supportable information available without undue cost or effort when preparing disclosures.",
+        "Highlights the need for materiality guidance to be set within the standards to ensure consistent application."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states the proposal was not addressed.",
+        "No discussion or position is provided regarding the requirement for not-for-profit entities to use reasonable, supportable information without exhaustive search."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question.",
+        "The EDO explicitly noted that they did not provide feedback on this question."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Rephrase the guidance to make clear that proportional relief is available to all entities (not only NFP entities).",
+        "Ensure the wording avoids unintended consequences."
+      ],
+      "key_rationale": [
+        "EY agrees the guidance is a helpful clarification for NFP entities.",
+        "EY recommends rephrasing to clarify that proportional relief applies to all entities, using reasonable and supportable information without undue cost or effort and without an exhaustive search."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports the principle that an entity should not conduct an exhaustive search and should use all reasonable and supportable information available at the reporting date without undue cost or effort.",
+        "Highlights the value of this balanced approach for Scope 3, where data and reporting periods across the value chain differ.",
+        "Requests further guidance on when cost/effort is considered undue and when estimates are appropriate."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Supports the proposal that not-for-profit entities should not be required to conduct an exhaustive search for information.",
+        "Supports using reasonable and supportable information available at the reporting date without undue cost or effort.",
+        "Suggests an alternative improvement: excluding not-for-profits from reporting altogether and encouraging voluntary reporting with capacity building."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Grant Thornton questions the necessity of adding NFP-specific Aus paragraphs because IFRS S1 already includes proportionality and undue cost or effort concepts (e.g., B6–B10).",
+        "They consider the added Aus paragraphs duplicative and unnecessary."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states 'No comment' and does not address the proposed clarification.",
+        "It explicitly notes that the submission does not address the issue of using reasonable and supportable information without undue cost or effort."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to whether the organization agrees with the proposal.",
+        "No supporting, opposing, or conditional statements are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response text addressing the proposal.",
+        "No agreement, disagreement, or qualifications are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide application guidance to clarify what is meant by 'exhaustive search' to avoid divergent interpretations",
+        "Address practical concerns such as cost imposts, judgement/assurance challenges, and provide jurisdictional reporting guidelines for consistency"
+      ],
+      "key_rationale": [
+        "HoTARAC broadly agrees that NFP entities should not be required to undertake an exhaustive search and should use reasonable, supportable information without undue cost or effort",
+        "They recommend clearer guidance on 'exhaustive search' to prevent inconsistent interpretations",
+        "They highlight remaining practical implementation concerns including significant costs (e.g., scenario analysis, Scope 3 reporting), high judgement/assurance challenges, and the need for jurisdictional reporting guidance"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The submission indicates support for flexibility and reduced regulatory burden, including omitting interim requirements.",
+        "It allows flexibility in scenario analysis and expresses overall agreement with the other proposals."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports not requiring an exhaustive search and allowing use of all reasonable and supportable information available without undue cost or effort.",
+        "Recommends extending the same relief to for-profit entities, particularly smaller large/Group 3 entities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states 'No comment – Not applicable' and indicates ICA did not provide a view.",
+        "It explicitly notes that ICA did not provide a position on the not-for-profit specific proposals."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the proposal.",
+        "There is no stated agreement, disagreement, or qualification regarding ASRS 1 paragraph Aus6.1 and ASRS 2 paragraph Aus4.1."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "KPMG provides general support for alignment for not-for-profit entities.",
+        "KPMG raises no objections to the proposed clarification."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports the proposal that councils should not be required to undertake an exhaustive search for information to identify climate-related risks and opportunities under any mandatory disclosure regime.",
+        "Emphasises that using information available at the reporting date without undue cost or effort is critical to avoid adverse impacts on the local government sector."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states the proposal was not addressed.",
+        "No agreement, disagreement, or alternative position is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it is not addressed in the submission.",
+        "No agreement, disagreement, or alternative position is provided regarding the proposal."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states it does not address the proposal.",
+        "No agreement, disagreement, or alternative position is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the proposal in ASRS 1 paragraph Aus6.1 and ASRS 2 paragraph Aus4.1.",
+        "No agreement, disagreement, or alternative position is stated."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "NAB does not explicitly state agreement or disagreement with the proposal.",
+        "The response indicates NAB refers to its response to another question (Question 23) rather than addressing ASRS 1 paragraph Aus6.1 and ASRS 2 paragraph Aus4.1 directly."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Government/AASB should develop credible, detailed guidance on acceptable Scope 3 estimation methods (including carbon calculators) to operationalise the principle."
+      ],
+      "key_rationale": [
+        "Supports reducing regulatory burden and using all reasonable and supportable information available at the reporting date without undue cost or effort.",
+        "Notes that practical application is unclear and therefore requires detailed, credible guidance to make the principle workable."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response explicitly states it was not addressed in the NBIM submission.",
+        "No agreement, disagreement, or alternative position is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit agreement or disagreement with the proposal is stated.",
+        "The submission instead highlights needs for time, budget, external resources, and training, suggesting concern about undue cost or effort rather than a direct position on the proposal."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports allowing not-for-profit entities to use reasonable and supportable information available at the reporting date without undue cost or effort, and without an exhaustive search.",
+        "Notes that the practical expedients/allowances in Aus6.1 and Aus4.1 appropriately limit expectations, such as not requiring cross-industry metrics where not practicable or where costs exceed benefits."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text contains no substantive position on the proposal (it states only 'N/A to Origin.').",
+        "No agreement, disagreement, or conditional support is expressed regarding ASRS 1 paragraph Aus6.1 and ASRS 2 paragraph Aus4.1."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Minimising deviations from IFRS wording is necessary to maintain comparability and reduce costs."
+      ],
+      "key_rationale": [
+        "The response does not explicitly address the proposal, but indicates a general preference for keeping wording aligned with IFRS.",
+        "This approach is justified on the grounds of maintaining comparability across jurisdictions and reducing implementation costs."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Similar requirements already exist in [draft] ASRS 1 paragraphs B6(a) and B10 (use all reasonable and supportable information without undue cost or effort; no exhaustive search needed).",
+        "The proposed new paragraphs do not add value or create a meaningful distinction for not-for-profit entities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address ASRS 1 paragraph Aus6.1 or ASRS 2 paragraph Aus4.1, but broadly supports measures that reduce compliance burden.",
+        "It expresses concern about undue cost and data limitations, and highlights that some parts of the land sector cannot capture and transfer necessary data."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text states that no submission was provided in the RIAA document.",
+        "There is no substantive agreement, disagreement, or commentary on the proposal in ASRS 1 paragraph Aus6.1 and ASRS 2 paragraph Aus4.1."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address or state a view on the specific ASRS 1 paragraph Aus6.1 and ASRS 2 paragraph Aus4.1 proposal.",
+        "While Scyne Advisory discusses cost-benefit and capability constraints for public sector entities, it does not connect these points to agreement or disagreement with the proposed paragraphs."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Undue cost or effort should be assessed by reference to the materiality of the likely risks and opportunities to be disclosed.",
+        "Greater materiality of risks and opportunities justifies a greater level of reasonable cost and effort to obtain necessary disclosure information."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states 'No comment' and does not address the proposed 'no exhaustive search' clarification for not-for-profit entities.",
+        "There is no indication of agreement, disagreement, or any alternative view regarding ASRS 1 paragraph Aus6.1 and ASRS 2 paragraph Aus4.1."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The provided Telstra submission text contains no explicit response to the proposal in ASRS 1 paragraph Aus6.1 and ASRS 2 paragraph Aus4.1.",
+        "No agreement, disagreement, or qualified position is stated in the supplied excerpt."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states the issue was not addressed.",
+        "No agreement, disagreement, or alternative position is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text contains no substantive response to the question.",
+        "It explicitly states that no response was found in the provided submission text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it was not addressed.",
+        "No agreement, disagreement, or alternative position is provided regarding ASRS 1 paragraph Aus6.1 and ASRS 2 paragraph Aus4.1."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text states it is not addressed in the provided submission.",
+        "No agreement, disagreement, or alternative position is expressed regarding the proposal."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide an explicit agreement or disagreement with the proposal.",
+        "It states that the submission does not address the proposal about using all reasonable and supportable information without undue cost or effort and not undertaking an exhaustive search."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission highlights resource limitations for local government and not-for-profit entities and supports practical tools (e.g., a tailored reporting template) to enable efficient compliance.",
+        "It aligns with using reasonable and supportable information at the reporting date without undue cost or effort, rather than requiring an exhaustive search."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to whether Zenith agrees with the proposal in ASRS 1 paragraph Aus6.1 and ASRS 2 paragraph Aus4.1.",
+        "There are no stated arguments, conditions, or rationale provided."
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Emphasises minimising deviations from IFRS wording to maintain comparability.",
+        "Seeks to reduce implementation and interpretation costs by aligning language with IFRS."
+      ],
+      "organizations": [
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)"
+      ],
+      "representative_quote": "General stance emphasises minimising deviations from IFRS wording to maintain comparability and reduce costs."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Emphasis on flexibility to reduce complexity (e.g., flexibility in scenario analysis and omission of interim requirements).",
+        "Views the clarification as helpful for reducing unnecessary effort (e.g., avoiding an exhaustive search) when preparing material disclosures.",
+        "Additional disclosure expectations (e.g., disclosing when there are no material climate-related risks and opportunities) are criticised as unnecessary and increasing burden.",
+        "Limiting disclosures to only material information consistent with IFRS S1 is viewed as necessary to avoid superfluous requirements.",
+        "Supports proportionality relief by allowing entities to use reasonable and supportable information without undue cost or effort."
+      ],
+      "organizations": [
+        "National Farmers Federation (NFF)",
+        "David Hardidge",
+        "Institute of Public Accountants (IPA)",
+        "ABS_edsr1_abs",
+        "ACAG",
+        "EY",
+        "HoTARAC",
+        "Local Government Association of Queensland (LGAQ)",
+        "AICD",
+        "Impax Asset Management",
+        "Deloitte",
+        "Northern Beaches Council",
+        "NSW Treasury",
+        "AIIA"
+      ],
+      "representative_quote": "ABS agrees with the proposal, noting that appropriate reporting in line with cost–benefit and climate risk is important. ABS is mindful of provider burden to smaller not-for-profits."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Uncertainty about how ‘reasonable and supportable information’ interacts with materiality assessments for NFP entities.",
+        "Greater materiality of risks and opportunities should justify greater cost and effort as 'reasonably required'.",
+        "Links the relief to the preparation of material disclosures.",
+        "Guidance should link the assessment of 'undue cost or effort' to the materiality of the likely risks and opportunities that would be disclosed.",
+        "Materiality should drive disclosure scope, with emphasis on consistency with IFRS S1."
+      ],
+      "organizations": [
+        "Sustainability Compliance team USYD",
+        "David Hardidge",
+        "ACAG",
+        "EY",
+        "AICD",
+        "Deloitte",
+        "AIIA"
+      ],
+      "representative_quote": "AIIA agrees with the proposal, arguing it should limit reporting to only material information consistent with IFRS S1 and that additional Draft ASRS 1 requirements to disclose when there are no material climate-related risks and opportunities are superfluous. ACAG disagrees, warning that determining what counts as “all reasonable and supportable information” may be difficult for preparers and auditors, potentially undermining consistent application of materiality-driven requirements. AICD also questions the added value of the NFP provisions, stating that IFRS S1/S2 already incorporates the reasonable and supportable information concept and that an entity need not undertake an exhaustive search."
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Support for relief for not-for-profit entities from an exhaustive search requirement for climate-related risks and opportunities.",
+        "General support for the proposed clarification for not-for-profit entities (no objections raised).",
+        "Some support the relief specifically for NFP entities as a proportionality measure.",
+        "Recommends rephrasing to clarify that the proportional relief is not restricted to NFP/public sector entities.",
+        "Notes the value of practical expedients and allowances in Aus6.1 of ASRS 1 and Aus4 in ASRS 2."
+      ],
+      "organizations": [
+        "ACCA_edsr1_acca",
+        "David Hardidge",
+        "ABS_edsr1_abs",
+        "Deloitte",
+        "AGL_edsr1_agl",
+        "City of Newcastle",
+        "EY",
+        "Institute of Public Accountants (IPA)",
+        "HoTARAC",
+        "BDO Australia",
+        "Local Government Association of Queensland (LGAQ)",
+        "AICD",
+        "Business Council of Australia (BCA)",
+        "ACAG",
+        "KPMG",
+        "NSW Treasury",
+        "City of Ryde_edsr1_cityofryde"
+      ],
+      "representative_quote": "ABS agrees with the proposal and stresses cost–benefit and climate risk, while being mindful of provider burden to smaller not-for-profits. In contrast, AGL notes the proposal refers to not-for-profit entities and that it does not fall into this category. City of Ryde indicates the information is already available for the entity and covered in existing policies and captured within its risk register."
+    }
+  },
+  "report": "# Question 26: Summary\n\n## Question\nDo you agree with the proposal in [draft] ASRS 1 paragraph Aus6.1 and [draft] ASRS 2 paragraph Aus4.1?\n\n## Response Overview\n- Total Responses: 108\n- Classifications Completed: 108\n\n## Position Breakdown\n- **agree**: 17 (15.7%)\n- **disagree**: 6 (5.6%)\n- **no_response**: 79 (73.1%)\n- **qualified_agree**: 6 (5.6%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: supportive\n- **Organizations**: 1\n- **Key Arguments**:\n  - Emphasises minimising deviations from IFRS wording to maintain comparability.\n  - Seeks to reduce implementation and interpretation costs by aligning language with IFRS.\n\n> General stance emphasises minimising deviations from IFRS wording to maintain comparability and reduce costs.\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 14\n- **Key Arguments**:\n  - Emphasis on flexibility to reduce complexity (e.g., flexibility in scenario analysis and omission of interim requirements).\n  - Views the clarification as helpful for reducing unnecessary effort (e.g., avoiding an exhaustive search) when preparing material disclosures.\n  - Additional disclosure expectations (e.g., disclosing when there are no material climate-related risks and opportunities) are criticised as unnecessary and increasing burden.\n\n> ABS agrees with the proposal, noting that appropriate reporting in line with cost–benefit and climate risk is important. ABS is mindful of provider burden to smaller not-for-profits.\n\n### materiality\n- **Sentiment**: supportive\n- **Organizations**: 7\n- **Key Arguments**:\n  - Uncertainty about how ‘reasonable and supportable information’ interacts with materiality assessments for NFP entities.\n  - Greater materiality of risks and opportunities should justify greater cost and effort as 'reasonably required'.\n  - Links the relief to the preparation of material disclosures.\n\n> AIIA agrees with the proposal, arguing it should limit reporting to only material information consistent with IFRS S1 and that additional Draft ASRS 1 requirements to disclose when there are no material climate-related risks and opportunities are superfluous. ACAG disagrees, warning that determining what counts as “all reasonable and supportable information” may be difficult for preparers and auditors, potentially undermining consistent application of materiality-driven requirements. AICD also questions the added value of the NFP provisions, stating that IFRS S1/S2 already incorporates the reasonable and supportable information concept and that an entity need not undertake an exhaustive search.\n\n### not_for_profit\n- **Sentiment**: supportive\n- **Organizations**: 17\n- **Key Arguments**:\n  - Support for relief for not-for-profit entities from an exhaustive search requirement for climate-related risks and opportunities.\n  - General support for the proposed clarification for not-for-profit entities (no objections raised).\n  - Some support the relief specifically for NFP entities as a proportionality measure.\n\n> ABS agrees with the proposal and stresses cost–benefit and climate risk, while being mindful of provider burden to smaller not-for-profits. In contrast, AGL notes the proposal refers to not-for-profit entities and that it does not fall into this category. City of Ryde indicates the information is already available for the entity and covered in existing policies and captured within its risk register.\n\n"
+}

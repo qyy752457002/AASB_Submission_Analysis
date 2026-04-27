@@ -1,0 +1,1347 @@
+{
+  "question": {
+    "question_number": "4",
+    "question": "Do you agree with the AASB's views noted in paragraphs BC39-BC41 [regarding removing SASB Standards references]? Please provide reasons to support your view.",
+    "expected_answer": "Agree or Disagree (with reasons).",
+    "other_context": "The AASB is proposing to remove from IFRS S1 and IFRS S2 the requirement for an entity to consider the applicability of SASB Standards and references to Industry-based Guidance on Implementing IFRS S2 issued by the ISSB developed based on SASB Standards. This is mainly because: (a) the ISSB's public consultation period was too short for Australian stakeholders to appropriately consider the proposals in Appendix B to [draft] IFRS S2 and for the AASB to appropriately apply its own due process; (b) not all of the proposals in Appendix B to [draft] IFRS S2 are related to climate-related risks and opportunities; and (c) the SASB Standards are US-centric and not representative of the Australian or global market."
+  },
+  "classifications": [
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "SASB standards are US-centric and use a classification system not aligned with Australian context.",
+        "Use of ANZSIC, which is widely adopted in Australia for various administrative and research purposes, is more appropriate for industry-based reporting."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Support for initial non-mandatory approach to industry-based metrics",
+        "Expectation that SASB Standards may become suitable after internationalisation and revision",
+        "Preference for deferral rather than outright rejection of SASB Standards",
+        "Support for global convergence and not developing an Australian-specific version"
+      ],
+      "key_rationale": [
+        "Reducing the initial reporting burden is appropriate in early stages",
+        "SASB Standards are not currently fit for purpose but may be suitable after internationalisation and revision"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Retaining SASB references supports international comparability of Australia’s adoption of ISSB standards",
+        "IFRS S1 requires consideration of SASB standards, even if not mandatory"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the submission text."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response provided in submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Australian entities should be able to make voluntary disclosures against other standards (including SASB) to meet stakeholder expectations.",
+        "The AASB should not preclude the use of voluntary reporting frameworks."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Ampol agrees with the decision not to incorporate SASB Standards references, citing their US-centric nature.",
+        "Ampol emphasizes the need for adequate consideration and consultation before introducing broader sustainability-related disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Notes that entities may choose to continue referring to the SASB Standards"
+      ],
+      "key_rationale": [
+        "Australian entities more commonly use the ANZSIC system to classify industries",
+        "Supports removal of SASB Standards requirement but highlights continued voluntary use"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "SASB industry-based guidance and related disclosures are integral to applying ISSB standards.",
+        "Removing SASB references could reduce the quality, comparability, and relevance of disclosures for Australian entities."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly address the proposal regarding SASB Standards references.",
+        "Focus is placed on alignment with IFRS S2 and international considerations rather than the specific issue in question."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [
+        "SASB reporting should remain voluntary if entities choose"
+      ],
+      "key_rationale": [
+        "International standards should align to the Australian context",
+        "It is appropriate for the AASB to intervene on behalf of Australian entities"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "SASB standards have not gone through due process in Australia and differ from the Australian industrial classification system (ANZSIC).",
+        "Industry metrics should be relevant to the Australian and/or global market rather than US-centric standards.",
+        "SASB standards lack coverage of not-for-profit and public sector industries."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "mixed",
+      "strength": "moderate",
+      "conditions": [
+        "Recognition that SASB standards are US-centric and not all metrics are relevant to Australia",
+        "Noting that SASB is updating standards for international applicability but still lacks Australian review"
+      ],
+      "key_rationale": [
+        "Many investors and global corporations use SASB standards, and including them would encourage alignment and comparability",
+        "SASB standards are US-centric, not all metrics are relevant, and they lack an Australian review, but companies may continue to report against them voluntarily"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No response provided in the available text."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Industry-specific metrics are extremely important to stakeholders.",
+        "Sector-specific guidance allows for greater comparability between entities than standard metrics."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response was provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ISSB's public consultation period was too short for Australian stakeholders and the AASB to appropriately consider and apply due process.",
+        "Not all proposals in Appendix B to [draft] IFRS S2 are related to climate-related risks and opportunities.",
+        "SASB Standards are US-centric and not representative of the Australian or global market."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission did not address the question.",
+        "No substantive response was provided regarding the AASB's views."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "Not explicitly stated in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ISSB proposals were not given sufficient consideration and due process timing was inadequate",
+        "SASB Standards are US-centric and not representative of Australian or global markets"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not provide an explicit agree or disagree stance.",
+        "It focuses on the need for further consideration and discussion with AASB before forming a position."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No response provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response to the question regarding removing SASB Standards references was provided."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ASFI prefers the AASB to retain the approach in the ISSB standards, supporting international alignment.",
+        "ASFI interprets IFRS S1 as not requiring mandatory application of SASB Standards, allowing flexibility for entities to use other standards."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposals increase the risk of greenwashing by removing industry-specific guidance provided by the SASB Standards.",
+        "The AASB's approach fails to provide a comprehensive framework for reporting sustainability risks beyond climate risk, limiting the usefulness and comparability of disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "SASB standards have removed US-centric references and now have more global application.",
+        "Omitting SASB standards would require some Australian entities to prepare two sets of disclosures to comply with both Australian and International Sustainability Reporting Standards.",
+        "Australian entities should be given the option to apply either ANZSIC or SASB standards and Industry-based Guidance to IFRS S2."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should monitor developments in other jurisdictions on adoption of industry-based guidance and align if a majority choose to adopt"
+      ],
+      "key_rationale": [
+        "Supports not including references until guidance is internationalised and AASB due process is completed",
+        "Emphasises the importance of consistency with other IFRS S2 implementing jurisdictions if widespread adoption occurs"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Entities should be encouraged (not required) to consider international frameworks such as GRI or SASB for interoperability with other regimes."
+      ],
+      "key_rationale": [
+        "SASB Standards may not be representative of the Australian or global market, supporting removal of the requirement.",
+        "Encouragement (rather than requirement) to consider international frameworks supports interoperability with other jurisdictional regimes."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Belief that inclusion of industry-specific disclosures is a strength of IFRS standards",
+        "Recommendation that AASB reconsider the decision to omit these disclosures"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response references the need for Australian-specific adaptations and careful consideration of industry-based disclosures and SASB standards.",
+        "It does not explicitly state agreement or disagreement with the proposal to remove SASB references."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "BCA supports including the requirement to consider SASB Standards for industry-based guidance in Australian Standards (ASRS 1 and ASRS 2)."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports continued internationalisation of the SASB Standards",
+        "Supports flexibility for voluntary disclosure of SASB-relevant information and use of ANZSIC classification for industry-based disclosures"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Not addressed in submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Need for flexible, tailored guidance",
+        "Careful consideration of due process",
+        "Consideration of not-for-profit/local government needs"
+      ],
+      "key_rationale": [
+        "Concerns about the burden and relevance of SASB Standards to local government context",
+        "Emphasis on the importance of due process and suitability for not-for-profit/local government entities"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response states neutrality and does not provide a substantive view on the proposal."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ISSB consultation period was too short",
+        "Not all SASB proposals relate to climate-related risks and opportunities",
+        "SASB Standards are US-centric and not representative of Australian or global markets"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit answer found in submission.",
+        "Submission does not provide a direct Agree/Disagree statement on SASB references."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not state agreement or disagreement regarding removing SASB Standards references.",
+        "The submission focuses on encouraging adoption of an internationally-aligned framework without addressing SASB references."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address paragraphs BC39-BC41.",
+        "No explicit agreement or disagreement is stated regarding SASB references."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "COBA did not address the question regarding SASB Standards references.",
+        "The submission focused on other topics such as scenarios, materiality, data gaps, emissions methodology, and cross-referencing frameworks."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response was provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Australia should align with ISSB standards to the maximum extent possible.",
+        "SASB Standards are only required to be considered, not applied, and provide helpful guidance.",
+        "Other jurisdictions have enabled international alignment despite similar challenges."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Modifications should not compromise interoperability or global alignment with ISSB Standards.",
+        "Removal of authoritative appendices is not justified as essential to the Australian context and creates unnecessary departures from ISSB Standards."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No discussion of SASB references or Appendix B in the submission text."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the question.",
+        "No substantive response provided regarding the removal of SASB Standards references."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Acknowledges SASB Standards are not ideal for Australia but sees them as the best available in absence of local guidance",
+        "Emphasizes that the requirement is only to 'consider' applicability, allowing flexibility"
+      ],
+      "key_rationale": [
+        "SASB Standards and US-centric guidance are currently the best available due to lack of local alternatives",
+        "The requirement to 'consider' applicability provides sufficient discretion for reporting entities"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Maintaining reference to SASB Standards provides clear direction and consistency for Australian companies, aligning with international reporting and investor expectations.",
+        "The claim that SASB Standards are US-centric is not supported by their widespread global adoption, including use by thousands of companies in many jurisdictions."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Commentary should be added to clearly identify available guidance and explain its optional use under ASRS Standards.",
+        "Industry-Based Guidance should be included in ASRS Standards once updated, internationalised, and subjected to due process.",
+        "IFRS S2.32 requirement for industry-based metrics should be retained in ASRS 2, with an option for entities to elect not to disclose such metrics, possibly for a transitional period."
+      ],
+      "key_rationale": [
+        "The proposal does not create a practical difference since non-applicable guidance need not be complied with.",
+        "Support is conditional on clear communication about available guidance and future inclusion of updated industry-based guidance.",
+        "Emphasis on the importance of industry-based metrics for users and recommendation to retain related disclosure requirements."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "SASB Standards are US-centric and not representative of the Australian or global market",
+        "The consultation period was too short for appropriate consideration",
+        "Supports reliance on the Corporate Value Chain Accounting and Reporting Standard"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Preference for Memorandum of Understanding (MOI) with GRI and EFRAG; consideration of ANZSIC, ISO, and other GRI standards"
+      ],
+      "key_rationale": [
+        "Supports not enforcing SASB Standards",
+        "Suggests alignment or cooperation with other frameworks such as GRI, EFRAG, ANZSIC, ISO"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports industry-specific approach",
+        "Emphasizes relevance to the Australian context"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Not explicitly stated in submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "Support for removing mandatory SASB references is contingent on retaining IFRS S1.57 in full (with minor amendments) and amending rather than deleting IFRS S1.58 to allow referencing multiple sources (including SASB, CDSB, other standard setters, and peer entities).",
+        "Concerns about limiting guidance to ANZSIC-classified peer disclosures and the risk of divergence from international standards must be addressed."
+      ],
+      "key_rationale": [
+        "Limiting guidance to ANZSIC-classified peer disclosures is too restrictive, increases compliance burden, and risks divergence from international standards, reducing comparability.",
+        "The proposed approach departs excessively from IFRS S1, removing useful sources of guidance and principles, and should be amended to retain a broader hierarchy of reference sources similar to international practice."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Support is for removal in the short-term/initial implementation phase.",
+        "Future inclusion of SASB Standards may be considered if there is a global majority implementing ISSB requirements verbatim."
+      ],
+      "key_rationale": [
+        "Flexibility is needed during initial implementation to allow entities to adjust, as SASB Standards can significantly increase reporting burden.",
+        "SASB Standards are US-centric and not representative of the Australian or global market.",
+        "Initial focus should be on developing robust Australian reporting frameworks and baselines."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Future internationalisation of SASB standards may require the AASB to reconsider its approach.",
+        "Entities making voluntary SASB-aligned disclosures may need to change if ISSB releases internationally aligned metrics."
+      ],
+      "key_rationale": [
+        "Supports the removal but notes potential future implications if SASB standards become internationalised.",
+        "Highlights possible need for entities to change disclosures if international standards evolve."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [
+        "Allow flexibility for entities to consider other relevant frameworks on a voluntary basis (e.g., GRI)"
+      ],
+      "key_rationale": [
+        "Supports removal of SASB Standards references",
+        "Supports removal of references to Industry-based Guidance on Implementing IFRS S2 issued by ISSB based on SASB Standards"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The ISSB’s public consultation period was too short for Australian stakeholders to sufficiently consider the proposals and for the AASB to appropriately apply its own due process.",
+        "Not all proposals in Appendix B to [draft] IFRS S2 are related to climate-related risks and opportunities, and the SASB Standards are US-focused and not representative of the Australian or global market."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Support is contingent on the ISSB comprehensively internationalising the content and the AASB completing its own due process."
+      ],
+      "key_rationale": [
+        "Explicit requirements to apply industry-specific metrics from SASB Standards should be omitted until internationalisation and due process are complete.",
+        "Current SASB Standards are not yet fully appropriate for the Australian context."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not address BC39-BC41.",
+        "Focus is on disclosure burden and SME impact, not the SASB Standards references."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Need to monitor international developments and incorporate ISSB developments in the long term",
+        "AASB should consider whether to mandate ANZSIC codes or allow optionality with GICs",
+        "ASRSs should permit voluntary disclosures based on other relevant frameworks"
+      ],
+      "key_rationale": [
+        "SASB standards are not appropriate for the Australian context and are resource-intensive to implement",
+        "Supporting global consistency and comparability by considering international developments and allowing use of well-established industry metrics"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "Does not explicitly state agreement or disagreement with removing SASB references.",
+        "Emphasizes need for further engagement and consideration of local government impact rather than addressing the proposal directly."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response on SASB references provided",
+        "Submission focuses on cost/resourcing and phased implementation, not SASB or Appendix B"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Belief that a short public consultation period is not a sufficiently robust justification for removing the requirement to consider SASB Standards and related guidance.",
+        "Concern that there is no clear indication of what will be contained in the foreshadowed AASB ‘due process’, making removal premature."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit agreement or disagreement stated.",
+        "Discussion focuses on interoperability and reference removal without addressing BC39-BC41 directly."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [
+        "AASB should not require consideration of SASB standards without a separate consultation to establish multi-sector consensus on the apparent benefits"
+      ],
+      "key_rationale": [
+        "Supports removing the requirement to consider SASB Standards",
+        "Emphasizes the need for a separate consultation to establish consensus before requiring SASB consideration"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response discusses the general merits of climate risk disclosure standards and their alignment with international developments.",
+        "It does not directly address the specific question regarding the removal of SASB Standards references."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit stance on SASB removal is present in the MSCI submission",
+        "Submission focuses on alignment with IFRS S1/S2 and TCFD metrics, not on SASB removal"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The ISSB's public consultation period was too short for Australian stakeholders to consider the proposals.",
+        "Not all proposals in Appendix B to [draft] IFRS S2 are related to climate-related risks and opportunities.",
+        "The SASB Standards are US-centric and not representative of the Australian or global market."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit position or rationale stated in the provided excerpt."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Investors value industry-specific disclosures and removal of SASB references would hinder comparability.",
+        "Maintaining necessary emissions disclosures (e.g., Scope 3 per GHG Protocol) and financed emissions disclosures is important for comparability."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response provided in the submission.",
+        "The submission does not comment on SASB references or Appendix B considerations."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should identify/develop sector-specific metrics sooner rather than later"
+      ],
+      "key_rationale": [
+        "Acknowledges AASB's points regarding SASB Standards",
+        "Emphasizes the benefit of sector-specific metrics for reporters and users"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Clarifies the scope",
+        "Does not contradict international standards (IFRS S2)"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address the question regarding removal of SASB Standards references.",
+        "General comments focus on alignment with IFRS S1/S2 wording and cross-referencing frameworks, not on SASB references."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Australian Standard should clarify that considering SASB Standards is optional for entities.",
+        "Optional use of SASB Standards should be supported while Australian-specific guidance is being developed."
+      ],
+      "key_rationale": [
+        "Removal of the requirement is supported to promote interoperability with international jurisdictions.",
+        "SASB Standards may still be a useful tool for entities, especially those already complying with ISSB standards, until Australian-specific guidance is available."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Making industry-based metrics optional would not align with IFRS SDS.",
+        "SASB standards are only required to be considered, not mandated, allowing flexibility for entities.",
+        "Recent revisions to SASB standards and international collaboration enhance their applicability."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "There must be robust due process, including industry-based consultation, on industry-specific metrics for Australian entities.",
+        "Industry-based disclosures should align with the ANZSIC classification system rather than SASB Standards."
+      ],
+      "key_rationale": [
+        "Insufficient scrutiny and due process for SASB Standards to be considered suitable for international application.",
+        "SASB Standards are US-centric and may not be compatible with IFRS or relevant for the Australian context."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in RMAC submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [
+        "Language should follow ISSB Standards for international alignment with necessary additions for the Australian context.",
+        "Preparers should have flexibility to decide whether SASB Standards apply to them.",
+        "ASRS should not restrict industry classification to ANZSIC."
+      ],
+      "key_rationale": [
+        "Removing SASB references would reduce international alignment and comparability, which is important for investment decision-making.",
+        "SASB Standards are increasingly used in Australia and have been amended for international applicability; retaining references provides flexibility and reduces regulatory burden.",
+        "Restricting classification to ANZSIC risks confusion and inconsistency with global standards, potentially increasing regulatory cost and burden."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not contain explicit discussion or a stated view on the removal of SASB Standards references.",
+        "There is no direct quote or opinion provided within the submitted text addressing this specific matter."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Support removal of explicit SASB references, provided entities are not discouraged from using other frameworks for voluntary disclosures"
+      ],
+      "key_rationale": [
+        "Agreement with removing explicit SASB references to avoid implying their superiority",
+        "Advocacy for allowing voluntary use of SASB or other frameworks without discouragement"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Industries should be classified according to ANZSIC.",
+        "For global calculations, ISIC classification is recommended.",
+        "Reporting entities should align with IFRS S2 as a long-term goal where feasible."
+      ],
+      "key_rationale": [
+        "ANZSIC classification aligns with input-output analysis used in scope-3 assessment.",
+        "ISIC is commonly used for global, multi-regional input-output analysis.",
+        "IFRS S2 is considered a more rigorous global standard for reporting."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ISSB's public consultation period was too short for Australian stakeholders and the AASB to appropriately consider and apply due process.",
+        "Not all proposals in Appendix B to [draft] IFRS S2 are related to climate-related risks and opportunities.",
+        "SASB Standards are US-centric and not representative of the Australian or global market."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly address the question regarding the removal of SASB Standards references.",
+        "No clear position or rationale is provided in the excerpt."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provisions to consider industry-specific metrics should be included in the AASB Standards",
+        "Industry classification should align with ANZSIC to avoid requiring use of other systems"
+      ],
+      "key_rationale": [
+        "Industry-based metrics are important for disclosing comparable, material industry-specific risks in addition to sector-neutral metrics.",
+        "Entities should use well-established metrics relevant to their industry as classified by ANZSIC, ensuring alignment with local standards and avoiding unnecessary complexity."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ISSB's public consultation period was too short for Australian stakeholders and AASB due process",
+        "Not all proposals in Appendix B to [draft] IFRS S2 are related to climate-related risks and opportunities",
+        "SASB Standards are US-centric and not representative of the Australian or global market"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Removing industry-based metrics detracts from the policy intention of full adoption of the ISSB’s IFRS S2 baseline.",
+        "Excluding these metrics creates an unnecessary barrier to producing quality and comparable disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Many sector specific SASB standards are still under development",
+        "SASB standards are US-centric",
+        "SASB standards will be consolidated into IFRS Standards over time"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Global Industry Classification Standard (GICS) should be adopted rather than ANZSIC.",
+        "Interim sustainability and climate-related reporting should not be required.",
+        "Support for voluntary disclosures outside of ASRS Standards."
+      ],
+      "key_rationale": [
+        "GICS is a global standard used by most listed companies and will support comparability and comprehensibility.",
+        "Interim reporting would create unnecessary burden and costs.",
+        "Voluntary disclosures enable meaningful and useful information for investment decisions."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Referencing SASB Standards and providing SASB-based examples would promote consistency and comparability across industries and jurisdictions.",
+        "ASRS S1 and S2 currently do not require SASB references, implying that including them would add value."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No response was provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No response provided in submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Removal of SASB references should be complemented by robust, industry-specific metric development led by the sector"
+      ],
+      "key_rationale": [
+        "Concern that the absence of industry-based guidance or SASB references may lead to inefficiencies and inconsistencies across the sector",
+        "Supports sector-led development of metrics to ensure consistency and alignment with the Australian context"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response provided",
+        "No substantive arguments or rationale stated"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Westpac did not provide explicit agreement or disagreement with removing SASB Standards references.",
+        "The response focused on other topics and did not address the proposal in question."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Inclusion of climate-related industry metrics should be subject to a comprehensive public consultation process with adequate time for engagement.",
+        "AASB, in consultation with Australian stakeholders, needs to consider if amended SASB Standards are fit for purpose in Australia."
+      ],
+      "key_rationale": [
+        "The need for a thorough public consultation process to ensure appropriate engagement with Australian stakeholders.",
+        "Concerns that some SASB metrics are too prescriptive and resource-intensive, and may not align with IFRS S2 requirements."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not address the question about removing SASB Standards references.",
+        "The response focuses on methodology guidance for scope 3 financed emissions, unrelated to the SASB Standards issue."
+      ],
+      "confidence": 0.98
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Removing SASB references may create a distinction between ISSB Standards and ASRS Standards, potentially undermining international alignment.",
+        "Ensuring alignment with international standards such as ISSB and IFRS is important for consistency and comparability.",
+        "SASB and US-centric guidance are currently the best available for Australian entities in the absence of local guidance.",
+        "Suggestions to allow optional consideration of SASB Standards to maintain international comparability.",
+        "Some submissions support retaining SASB references to maintain international alignment."
+      ],
+      "organizations": [
+        "Environment Institute of Australia and New Zealand (EIANZ)",
+        "Environmental Defenders Office",
+        "PwC",
+        "Australian Retirement Trust (ART)",
+        "SESIO Research Group (Swinburne)",
+        "Business Council for Sustainable Development Australia (BCSDA)",
+        "ASIC_edsr1_asic",
+        "Microsoft_edsr1_microsoft",
+        "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+        "UniSuper_edsr1_unisuper",
+        "Gen Sustainability",
+        "Property Council of Australia (PCA)",
+        "Responsible Investment Association Australasia (RIAA)",
+        "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+        "ACSI_edsr1_acsi",
+        "APRA_edsr1_apra",
+        "EY",
+        "MSCI ESG Research LLC_edsr1_msci",
+        "University Pension Plan (UPP)_edsr1_upp",
+        "Business Council of Australia (BCA)",
+        "Climateworks Centre",
+        "National Australia Bank (NAB)_edsr1_nab",
+        "Maritime Union of Australia (MUA)_edsr1_mua",
+        "Australian Retailers Association (ARA)",
+        "KPMG_edsr1_kpmg",
+        "Australian Sustainable Finance Institute (ASFI)",
+        "Thinkstep ANZ_edsr1_thinkstepanz",
+        "CBA",
+        "Council of Financial Regulators (CFR) Climate Working Group"
+      ],
+      "representative_quote": "ACSI recommends retaining these references in the Exposure Draft to support international comparability of Australia’s adoption of ISSB standards."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Concerns about the burden and complexity of reporting requirements, particularly for local government and not-for-profit entities.",
+        "Due process and relevance to local context are important considerations.",
+        "Need for cost-effective and phased implementation.",
+        "Flexibility in IFRS S2 allows entities to consider applicability, reducing unnecessary reporting burden.",
+        "Need to ensure efficiency and avoid unnecessary complexity for preparers."
+      ],
+      "organizations": [
+        "Financial Services Council (FSC)",
+        "Clean Energy Investor Group (CEIG)",
+        "Australian Retirement Trust (ART)",
+        "AGL_edsr1_agl",
+        "Australian Retailers Association (ARA)",
+        "Kate McNicholl_edsr1_katemcnicholl",
+        "KPMG_edsr1_kpmg",
+        "Local Government NSW (LGNSW)_edsr1_lgnsw",
+        "Property Council of Australia (PCA)",
+        "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+        "Ampol_edsr1_ampol",
+        "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+        "Grant Thornton Australia",
+        "City of Newcastle",
+        "QBE Insurance Group",
+        "Investor Group on Climate Change (IGCC)_edsr1_igcc",
+        "PwC"
+      ],
+      "representative_quote": "We support industry-based metrics initially not being mandatory and note the AASB proposals reduce the burden that entities would otherwise face, which we consider appropriate in the early stages of application."
+    },
+    "industry_metrics": {
+      "theme_name": "industry_metrics",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Industry-specific metrics should be tailored to local context.",
+        "Sector-led development of metrics is supported to ensure consistency and alignment with Australian context.",
+        "Some respondents argue that industry-based guidance (such as SASB) is integral to high-quality disclosures.",
+        "Sector-specific guidance can enhance the usefulness of climate-related reporting.",
+        "Removing references to SASB Standards may reduce the relevance of disclosures for some industries."
+      ],
+      "organizations": [
+        "Financial Services Council (FSC)",
+        "Clean Energy Investor Group (CEIG)",
+        "Anthesis Australia Pty_edsr1_anthesis",
+        "Environment Institute of Australia and New Zealand (EIANZ)",
+        "PwC",
+        "SESIO Research Group (Swinburne)",
+        "QBE Insurance Group",
+        "Business Council for Sustainable Development Australia (BCSDA)",
+        "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+        "Sustainability Compliance team USYD",
+        "APRA_edsr1_apra",
+        "ABS_edsr1_abs",
+        "Minerals Council of Australia (MCA)_edsr1_mca",
+        "Australian Forrest Products Association (AFPA)",
+        "Maritime Union of Australia (MUA)_edsr1_mua",
+        "GHG Offset Services (GHG OS)",
+        "KPMG_edsr1_kpmg",
+        "Australian Sustainable Finance Institute (ASFI)",
+        "Thinkstep ANZ_edsr1_thinkstepanz",
+        "CBA"
+      ],
+      "representative_quote": "APRA emphasises that SASB industry-based guidance and related industry-specific disclosures are integral to applying ISSB standards. The AASB’s proposal to remove SASB references could reduce the quality of disclosures."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "neutral",
+      "key_arguments": [
+        "Some submissions discuss the need for disclosures to be material and decision-useful.",
+        "Clarification that IFRS S1 requires entities to consider, but not necessarily apply, SASB Standards based on materiality.",
+        "Materiality assessment remains central to determining relevant disclosures.",
+        "Emphasis on clear, comprehensive, and comparable information for end-users."
+      ],
+      "organizations": [
+        "Monash University_edsr1_monashuniversity",
+        "National Australia Bank (NAB)_edsr1_nab",
+        "Australian Sustainable Finance Institute (ASFI)"
+      ],
+      "representative_quote": "ASFI’s interpretation of IFRS S1 is that it does not require reporting entities to apply SASB Standards, but merely to ‘refer to and consider the applicability of’ those standards, subject to materiality."
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Submissions highlight the need for tailored guidance for not-for-profit and public sector entities.",
+        "Due process should consider the specific needs of these sectors.",
+        "Concerns about relevance and reporting burden for local government and NFPs.",
+        "Emphasis on cost-effectiveness and genuine consultation for these sectors.",
+        "Need to tailor requirements to the local government and not-for-profit context."
+      ],
+      "organizations": [
+        "Local Government NSW (LGNSW)_edsr1_lgnsw",
+        "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+        "City of Newcastle"
+      ],
+      "representative_quote": "The submission raises concerns about burden, due process, and relevance to local government context, suggesting a need for flexible, tailored guidance and careful consideration of due process and not-for-profit/local government needs."
+    }
+  },
+  "report": "# Question 4: Summary\n\n## Question\nDo you agree with the AASB's views noted in paragraphs BC39-BC41 [regarding removing SASB Standards references]? Please provide reasons to support your view.\n\n## Response Overview\n- Total Responses: 102\n- Classifications Completed: 102\n\n## Position Breakdown\n- **agree**: 19 (18.6%)\n- **disagree**: 17 (16.7%)\n- **mixed**: 1 (1.0%)\n- **no_response**: 43 (42.2%)\n- **qualified_agree**: 21 (20.6%)\n- **qualified_disagree**: 1 (1.0%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: concerned\n- **Organizations**: 29\n- **Key Arguments**:\n  - Removing SASB references may create a distinction between ISSB Standards and ASRS Standards, potentially undermining international alignment.\n  - Ensuring alignment with international standards such as ISSB and IFRS is important for consistency and comparability.\n  - SASB and US-centric guidance are currently the best available for Australian entities in the absence of local guidance.\n\n> ACSI recommends retaining these references in the Exposure Draft to support international comparability of Australia’s adoption of ISSB standards.\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 17\n- **Key Arguments**:\n  - Concerns about the burden and complexity of reporting requirements, particularly for local government and not-for-profit entities.\n  - Due process and relevance to local context are important considerations.\n  - Need for cost-effective and phased implementation.\n\n> We support industry-based metrics initially not being mandatory and note the AASB proposals reduce the burden that entities would otherwise face, which we consider appropriate in the early stages of application.\n\n### industry_metrics\n- **Sentiment**: concerned\n- **Organizations**: 20\n- **Key Arguments**:\n  - Industry-specific metrics should be tailored to local context.\n  - Sector-led development of metrics is supported to ensure consistency and alignment with Australian context.\n  - Some respondents argue that industry-based guidance (such as SASB) is integral to high-quality disclosures.\n\n> APRA emphasises that SASB industry-based guidance and related industry-specific disclosures are integral to applying ISSB standards. The AASB’s proposal to remove SASB references could reduce the quality of disclosures.\n\n### materiality\n- **Sentiment**: neutral\n- **Organizations**: 3\n- **Key Arguments**:\n  - Some submissions discuss the need for disclosures to be material and decision-useful.\n  - Clarification that IFRS S1 requires entities to consider, but not necessarily apply, SASB Standards based on materiality.\n  - Materiality assessment remains central to determining relevant disclosures.\n\n> ASFI’s interpretation of IFRS S1 is that it does not require reporting entities to apply SASB Standards, but merely to ‘refer to and consider the applicability of’ those standards, subject to materiality.\n\n### not_for_profit\n- **Sentiment**: concerned\n- **Organizations**: 3\n- **Key Arguments**:\n  - Submissions highlight the need for tailored guidance for not-for-profit and public sector entities.\n  - Due process should consider the specific needs of these sectors.\n  - Concerns about relevance and reporting burden for local government and NFPs.\n\n> The submission raises concerns about burden, due process, and relevance to local government context, suggesting a need for flexible, tailored guidance and careful consideration of due process and not-for-profit/local government needs.\n\n"
+}

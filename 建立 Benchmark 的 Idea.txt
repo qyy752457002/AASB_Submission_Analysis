@@ -1,0 +1,1 @@
+我想在这个目录 @Data_AASB_Climate_Submissions 下面 写一个 Evaluation.ipynb. 用户给定 模型 路径 (ex. @Data_AASB_Climate_Submissions/models/Qwen3-4B，或者多个不同的模型 )，可以对 每个模型在 @Data_AASB_Climate_Submissions/test_set 上面 做 Performance Evaluation，测量 Accuracy，Pass@1, Pass@K, Avg@K (这儿的 K 可以用户手动设置)。然后 可以生成 对应的图的。 

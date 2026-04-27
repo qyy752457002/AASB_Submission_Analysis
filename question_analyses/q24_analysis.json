@@ -1,0 +1,1199 @@
+{
+  "question": {
+    "question_number": "24",
+    "question": "Do you agree with paragraph Aus3.1(b) of [draft] ASRS 1 and paragraph 2.2(b) of [draft] ASRS 2 that the objective of a not-for-profit entity would be to disclose information about climate-related risks and opportunities that could reasonably be expected to affect the entity's cash flows, access to finance or cost of capital, and its ability to further its objectives, over the short, medium or long term?",
+    "expected_answer": "Agree or Disagree (with reasons).",
+    "other_context": "The AASB is proposing to specify the objective of [draft] ASRS 1 and [draft] ASRS 2 in respect to a not-for-profit entity."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Requests additional guidance in the form of a template tailored to local government reporting needs.",
+        "Believes such guidance would improve consistency and benchmarking across entities."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Reporting should be appropriate and in line with the size, cost-benefit, and climate risk of individual entities."
+      ],
+      "key_rationale": [
+        "ABS agrees with and supports the objective of not-for-profit entities disclosing climate-related risks and opportunities as described.",
+        "ABS supports proportional reporting that considers the size, cost-benefit, and climate risk of individual entities."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not address the specific question about agreeing with the proposed objectives for not-for-profit entities.",
+        "It focuses instead on concerns that the proposed amendments are confusing and suggests limiting changes and using supplementary implementation guidance."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text states that no explicit response was found regarding the proposed objective for not-for-profit entities.",
+        "There is no indication of agreement, disagreement, or any alternative framing of the objective."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No response was provided in the submission.",
+        "The submission does not discuss the objectives of not-for-profit entities or whether they should disclose climate-related risks and opportunities as described."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposal is framed as a requirement for not-for-profit entities, and AGL states it does not fall into that category."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it is not applicable to Ampol and provides no substantive commentary on the proposed objective.",
+        "No agreement, disagreement, or conditional support is expressed regarding the disclosure objective in ASRS 1 and ASRS 2."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the issue is not addressed.",
+        "No agreement, disagreement, or alternative view is provided regarding the proposed objective."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not provide an explicit view on the proposed objective for not-for-profit entities.",
+        "No agreement, disagreement, or alternative framing is offered regarding the proposed disclosure objective."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "ATCO explicitly stated 'Not Applicable (NA)' and did not provide a position on the objective of not-for-profit entity disclosures.",
+        "No agreement, disagreement, or alternative view was offered in the response text."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question.",
+        "No agreement, disagreement, or qualifications are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Further research into user needs (particularly for public sector users) to confirm the effectiveness and relevance of the proposed objective."
+      ],
+      "key_rationale": [
+        "The proposals appear reasonable and ACAG agrees with them, but notes caveats regarding applicability.",
+        "For many public sector entities funded through appropriations, cash flows and financing may be less relevant at the agency level."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not directly agree or disagree with the proposed objective for not-for-profit entities.",
+        "It provides only a general comment about how financial institutions rely on customer disclosures and suggests a possible alternative approach (a focused set of key metrics) if full standards do not apply."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states it does not address the question.",
+        "No position is provided regarding agreement or disagreement with the proposed objective."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No agreement, disagreement, or qualification regarding the proposed objective is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address the question.",
+        "No agreement, disagreement, or alternative view is provided regarding the proposed objective for not-for-profit entities."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly state agreement or disagreement with the specific objective wording in Aus3.1(b) of ASRS 1 or 2.2(b) of ASRS 2.",
+        "AICD’s comment is focused on opposing inclusion of not-for-profit entities in the regime and on compliance burden, rather than addressing the proposed objective itself."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address whether ALFA agrees with the proposed objective for not-for-profit entities.",
+        "No supporting, opposing, or qualified views are provided in the response text."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address or comment on the proposed objective for not-for-profit entities in ASRS 1/2.",
+        "No agreement, disagreement, or alternative framing is provided regarding the disclosure objective described in the question."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not comment on the proposed objective for not-for-profit entities.",
+        "No agreement, disagreement, or alternative view is provided regarding the proposed objective in ASRS 1 and ASRS 2."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no explicit response to the question regarding not-for-profit objectives under ASRS 1 and ASRS 2.",
+        "It does not address or support/oppose the proposed objective of disclosing climate-related risks and opportunities affecting cash flows, access to finance/cost of capital, and ability to further objectives."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address whether it agrees with the proposed objective in Aus3.1(b) of ASRS 1 and 2.2(b) of ASRS 2.",
+        "No substantive statements are provided regarding the disclosure objective or its scope (cash flows, access to finance/cost of capital, or ability to further objectives over short/medium/long term)."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address the question.",
+        "No position is provided regarding whether the objective should be to disclose climate-related risks and opportunities affecting cash flows, access to finance/cost of capital, and the ability to further objectives."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "BCA explicitly agrees that the objective should be to disclose climate-related risks and opportunities expected to affect cash flows, access to finance, and cost of capital.",
+        "BCA agrees the disclosure objective should cover the entity’s ability to further its objectives across short, medium, and long term horizons."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive response regarding the proposed objective for not-for-profit entities.",
+        "It explicitly states that no specific response was provided on the proposed objective."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly agree or disagree with the proposed objective wording for not-for-profit entities.",
+        "It raises concerns about including climate-related disclosures in financial statements and questions relevance to primary users, but does not directly address the specific question about the objective statement."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response addressing the proposed objective for not-for-profit entities.",
+        "There is no stated agreement, disagreement, or alternative position regarding disclosure of climate-related risks and opportunities."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not specify whether it agrees or disagrees with the proposed objective wording for not-for-profit entities.",
+        "The update provided does not discuss objectives or the specific wording for not-for-profit entities."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states there is no explicit position and does not comment on the proposed objective wording for not-for-profit entities.",
+        "No agreement, disagreement, or alternative wording is provided regarding the objective in ASRS 1 Aus3.1(b) and ASRS 2 paragraph 2.2(b)."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text states the issue is not addressed.",
+        "No agreement, disagreement, or alternative view is provided regarding the proposed objective."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not comment on the proposed objective for not-for-profit entities.",
+        "No agreement, disagreement, or qualified position is provided regarding the proposed disclosure objective."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No agreement, disagreement, or qualification regarding the proposed objective is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "More research is needed on the relevance and usefulness of climate-related disclosures for not-for-profit and public sector entities.",
+        "Public sector entities provide essential services that inherently increase emissions; reducing or limiting services to achieve lower reported emissions would be contrary to the public benefit."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "qualified_agree",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not provide a direct comment on not-for-profit entities, but notes generally that there is no reason why ASRS 1 and ASRS 2 would not be appropriate for not-for-profit entities.",
+        "This implies support for the applicability of the proposed objective to not-for-profit entities, albeit without explicit endorsement of the specific wording in Aus3.1(b) and 2.2(b)."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Defer NFP-specific modifications until there is foundational knowledge and implementation experience.",
+        "Wait for progress on public-sector-specific projects (e.g., IPSASB)."
+      ],
+      "key_rationale": [
+        "Deloitte is concerned about introducing not-for-profit (NFP) sector requirements in the short term.",
+        "The ISSB’s investor-focused baseline and differing primary users in the NFP sector warrant deferring NFP-specific changes until there is sufficient understanding and implementation experience.",
+        "Public-sector-specific work (e.g., IPSASB) should progress before adopting NFP-specific modifications."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address objectives or requirements specific to not-for-profit entities.",
+        "No agreement, disagreement, or conditional support for the proposed objective is provided."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Not-for-profit entities require money to operate, and climate-related risks and opportunities can affect access to finance, cost of operations, and the ability to further objectives over short, medium, and long terms.",
+        "For local governments, stakeholders are directly affected, so relevant climate-related information is needed."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response was provided to the question.",
+        "The submission explicitly noted that the Environmental Defenders Office did not provide feedback on this question."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "EY supports extending ASRS to not-for-profit entities and the proposed objective for disclosure.",
+        "EY agrees that NFPs should consider climate-related risks and opportunities affecting cash flows, access to finance, cost of capital, and the ability to further objectives.",
+        "The approach is consistent with prior NFP clarifications in Australian Accounting Standards."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not state an explicit position on the NFP-specific objective in the question.",
+        "The FSC’s comments are directed to for-profit fund managers and superannuation funds rather than not-for-profit entities."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission argues the expectation for not-for-profit entities to disclose how climate-related risks and opportunities affect cash flows, access to finance/cost of capital, and ability to further objectives would be costly and problematic.",
+        "It contends that access to finance and cost of capital are more appropriately assessed by financial institutions through credit risk assessment, rather than by not-for-profits.",
+        "It notes that not-for-profit entities may lack the skills to provide such information across short, medium and long-term horizons."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Amend the drafting to make explicit a two-limb test for NFP entities: material climate-related information should affect both (a) cash flows, access to finance or cost of capital, and (b) the entity’s ability to further its objectives."
+      ],
+      "key_rationale": [
+        "The wording could be interpreted without a clear economic context for NFPs.",
+        "Grant Thornton recommends clarifying that material climate-related information for NFP entities should meet a two-limb test affecting both financial impacts and the ability to further objectives."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address the proposed objective for not-for-profit entities.",
+        "No agreement, disagreement, or alternative view is provided regarding the proposed objective."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No agreement, disagreement, or qualification regarding the proposed objective is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Further clarification is needed for the phrase 'ability to further its objectives' in a public sector context (including entities funded via appropriations).",
+        "The order of the objective elements should be reversed to emphasise NFP/public sector objectives first.",
+        "Further engagement is needed on the purpose and intended outcomes of public sector climate reporting."
+      ],
+      "key_rationale": [
+        "HoTARAC agrees the objective is helpful but seeks clarification of how 'ability to further its objectives' applies to public sector entities.",
+        "They suggest adjusting the structure/order to prioritise NFP objectives, reflecting the broader role of the public sector.",
+        "They call for additional engagement to clarify the purpose and intended outcomes of public sector climate reporting."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response explicitly states agreement with the proposed NFP objective.",
+        "It indicates no objection to the proposed objective and notes general agreement with proposals not specifically discussed."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Clarification and additional guidance are needed on the term 'ability to further its objectives'.",
+        "Clarification is needed on what constitutes the short, medium and long term."
+      ],
+      "key_rationale": [
+        "IPA supports specifying the objective as proposed.",
+        "IPA requests clarification and additional guidance to ensure key terms and time horizons are understood consistently."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The organization stated 'No comment – Not applicable' and did not provide a view on the specific questions for not-for-profit entities.",
+        "There is no indication of agreement, disagreement, or qualification regarding the proposed objective."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "KPMG agrees with the proposed objective for not-for-profit entities to disclose climate-related risks and opportunities.",
+        "KPMG supports aligning Australian Accounting Standards for not-for-profit entities."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states the issue was not addressed.",
+        "No position is provided regarding the objective of a not-for-profit entity to disclose climate-related risks and opportunities."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the issue is not addressed.",
+        "No agreement, disagreement, or alternative view is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the question or the specific paragraphs referenced.",
+        "No agreement, disagreement, or alternative view is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No agreement, disagreement, or qualification regarding the proposed objective is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "NAB does not explicitly agree or disagree with the proposed objective wording in Aus3.1(b) of ASRS 1 and 2.2(b) of ASRS 2.",
+        "The response instead provides a general statement for Questions 23–28 focused on comparability and reporting under metrics/standards (including Scope 1, 2 and 3 emissions) for NFP entities."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no explicit position on the proposed objective for not-for-profit entities.",
+        "It states that it does not comment on the proposed objective, indicating no substantive agreement or disagreement."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the issue was not addressed.",
+        "No agreement, disagreement, or alternative view is provided regarding the proposed objective for not-for-profit entities."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "There is no stated agreement, disagreement, or qualification regarding the proposed objective."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the proposed objective for not-for-profit entities.",
+        "NSW indicates that where it provided no response, its views are consistent with those expressed by HoTARAC, but does not directly agree or disagree with the specific paragraphs."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question.",
+        "There is no stated agreement, disagreement, or qualification regarding the proposed objective."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Maintain wording as closely as possible to IFRS S1 and IFRS S2 (avoid Australian-specific wording changes)."
+      ],
+      "key_rationale": [
+        "The response indicates support for options that keep wording aligned with IFRS S1/S2 to avoid confusion internationally.",
+        "It implies preference for the proposed objective framing, but does not explicitly address the specific paragraph content."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "PwC explicitly agrees with the additional guidance for not-for-profit entities.",
+        "The response indicates support for the objective of disclosing climate-related risks and opportunities affecting cash flows, access to finance/cost of capital, and ability to further objectives over different time horizons."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Careful consideration may be needed for size thresholds and types of not-for-profit activities due to capacity constraints."
+      ],
+      "key_rationale": [
+        "Supports applying the objective to the not-for-profit sector given its significance and the interest of donors and grant providers in climate-related matters.",
+        "No specific comments on the wording of the objective."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not comment on the proposed objective for not-for-profit entities.",
+        "No agreement, disagreement, or alternative view is provided regarding the objective in Aus3.1(b) of ASRS 1 and 2.2(b) of ASRS 2."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No submission or substantive response was provided in the RIAA document.",
+        "Therefore, there is no stated agreement, disagreement, or qualification regarding the proposed objective."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address the proposed objective wording for not-for-profit entities.",
+        "No agreement, disagreement, or alternative position is provided regarding the objective in Aus3.1(b) of ASRS 1 and 2.2(b) of ASRS 2."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The objective appropriately reflects the importance of environmental sustainability to not-for-profit entities’ ability to further their objectives.",
+        "It goes beyond traditional financial performance and access to finance."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The organization explicitly agrees with the proposed objectives for a not-for-profit entity.",
+        "No conditions, limitations, or alternative framing are provided."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address the proposed objective wording for not-for-profit entities.",
+        "No agreement, disagreement, or alternative wording is provided regarding the objective in ASRS 1 and ASRS 2."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The provided Telstra submission text contains no explicit response to the question.",
+        "No support, opposition, or qualification regarding the proposed objective disclosure requirement is stated."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the issue is not addressed.",
+        "No agreement, disagreement, or alternative view is provided regarding the proposed objective."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text provided does not address whether the objective of a not-for-profit entity should be to disclose climate-related risks and opportunities as described in the specified paragraphs.",
+        "No agreement, disagreement, or alternative view is stated in the provided response."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the proposed objective for not-for-profit entities in Aus3.1(b) or 2.2(b).",
+        "It does not address whether the organization agrees or disagrees with the stated objective."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states: \"Not addressed in this submission,\" providing no view on the proposed objective.",
+        "No agreement, disagreement, or alternative approach is expressed."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states the issue is not addressed.",
+        "No agreement, disagreement, or alternative view is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the issue was not addressed.",
+        "No agreement, disagreement, or alternative view is provided regarding the proposed objective for not-for-profit entities."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question.",
+        "No agreement, disagreement, or qualifications are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "There is no stated agreement, disagreement, or qualification regarding the proposed objective for not-for-profit entities."
+      ],
+      "confidence": 0.98
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "NFP-specific modifications should be deferred until there is clearer fit with the underlying baseline.",
+        "ISSB’s investor-focused baseline may not map cleanly to NFP sector needs and primary users.",
+        "Support maintaining wording as closely as possible to IFRS S1 and IFRS S2 to avoid divergence from international standards.",
+        "Changing Australian-specific wording could create confusion for preparers and users internationally.",
+        "Preference for options that preserve consistency with IFRS terminology and structure."
+      ],
+      "organizations": [
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)",
+        "Deloitte"
+      ],
+      "representative_quote": "Deloitte disagrees (at this time) and recommends deferring NFP-specific modifications until the ISSB’s investor-focused baseline and differing primary users in the NFP sector are better reconciled, noting concerns about introducing NFP sector requirements in the short term."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Concerns that the proposed not-for-profit amendments are confusing and reduce understandability, implying added complexity for preparers.",
+        "Opposition to including NFP entities in the regime due to compliance burden.",
+        "Support is conditional on the reporting being appropriate to the size, cost-benefit, and climate risk of individual entities.",
+        "Clarifications to the objective (including references to ability to further objectives) do not materially reduce compliance burden."
+      ],
+      "organizations": [
+        "ABS_edsr1_abs",
+        "Australian Institute of Company Directors (AICD)",
+        "ACCA_edsr1_acca"
+      ],
+      "representative_quote": "ACCA states that the proposed not-for-profit amendments are confusing and reduce understandability, and recommends limiting modifications for specific sectors and addressing their needs through supplementary implementation guidance rather than changes to the standards’ object. ABS agrees and supports the appropriate reporting of not-for-profit entities, in line with the size, cost-benefit, and climate risk of the individual entities."
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Some respondents argue the not-for-profit amendments are confusing and suggest using supplementary implementation guidance rather than changing the standards’ object.",
+        "Most respondents agree with the proposed objective for not-for-profit entities to disclose climate-related risks and opportunities that could reasonably affect cash flows, access to finance/cost of capital, and the ability to further objectives.",
+        "Public sector funding mechanisms (e.g., appropriations) raise questions about how to frame the objective and the relationship between climate impacts and the entity’s ability to further objectives.",
+        "NAB references inclusion of Scope 1, 2 and 3 emissions in the context of comparability for NFP reporting.",
+        "Public sector service delivery can inherently increase emissions, creating tension between reporting objectives and service provision."
+      ],
+      "organizations": [
+        "ACCA_edsr1_acca",
+        "Institute of Public Accountants (IPA)",
+        "HoTARAC",
+        "Australasian Council of Auditors-General (ACAG)",
+        "Deloitte",
+        "Environment Institute of Australia and New Zealand (EIANZ)",
+        "City of Ryde_edsr1_cityofryde",
+        "David Hardidge",
+        "National Australia Bank (NAB)",
+        "EY",
+        "Business Council of Australia (BCA)_edsr1_bca",
+        "SESIO Research Group (Swinburne)",
+        "Impax Asset Management",
+        "KPMG",
+        "Green Power",
+        "BDO Australia_edsr1_bdo",
+        "Sustainability Compliance team USYD",
+        "ABS_edsr1_abs",
+        "AGL_edsr1_agl"
+      ],
+      "representative_quote": "ABS agrees and supports the appropriate reporting of not-for-profit entities, in line with the size, cost-benefit, and climate risk of the individual entities. The City of Ryde suggests that a template detailing the layout and information required to be reported specifically by Local Government would be beneficial and set consistency in benchmarking. ACCA notes the proposed not-for-profit amendments are confusing and reduce understandability, recommending limiting modifications for specific sectors and using supplementary implementation guidance. AGL states it does not fall into the not-for-profit category."
+    }
+  },
+  "report": "# Question 24: Summary\n\n## Question\nDo you agree with paragraph Aus3.1(b) of [draft] ASRS 1 and paragraph 2.2(b) of [draft] ASRS 2 that the objective of a not-for-profit entity would be to disclose information about climate-related risks and opportunities that could reasonably be expected to affect the entity's cash flows, access to finance or cost of capital, and its ability to further its objectives, over the short, medium or long term?\n\n## Response Overview\n- Total Responses: 108\n- Classifications Completed: 108\n\n## Position Breakdown\n- **agree**: 13 (12.0%)\n- **disagree**: 4 (3.7%)\n- **no_response**: 85 (78.7%)\n- **qualified_agree**: 5 (4.6%)\n- **qualified_disagree**: 1 (0.9%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: concerned\n- **Organizations**: 2\n- **Key Arguments**:\n  - NFP-specific modifications should be deferred until there is clearer fit with the underlying baseline.\n  - ISSB’s investor-focused baseline may not map cleanly to NFP sector needs and primary users.\n  - Support maintaining wording as closely as possible to IFRS S1 and IFRS S2 to avoid divergence from international standards.\n\n> Deloitte disagrees (at this time) and recommends deferring NFP-specific modifications until the ISSB’s investor-focused baseline and differing primary users in the NFP sector are better reconciled, noting concerns about introducing NFP sector requirements in the short term.\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 3\n- **Key Arguments**:\n  - Concerns that the proposed not-for-profit amendments are confusing and reduce understandability, implying added complexity for preparers.\n  - Opposition to including NFP entities in the regime due to compliance burden.\n  - Support is conditional on the reporting being appropriate to the size, cost-benefit, and climate risk of individual entities.\n\n> ACCA states that the proposed not-for-profit amendments are confusing and reduce understandability, and recommends limiting modifications for specific sectors and addressing their needs through supplementary implementation guidance rather than changes to the standards’ object. ABS agrees and supports the appropriate reporting of not-for-profit entities, in line with the size, cost-benefit, and climate risk of the individual entities.\n\n### not_for_profit\n- **Sentiment**: supportive\n- **Organizations**: 19\n- **Key Arguments**:\n  - Some respondents argue the not-for-profit amendments are confusing and suggest using supplementary implementation guidance rather than changing the standards’ object.\n  - Most respondents agree with the proposed objective for not-for-profit entities to disclose climate-related risks and opportunities that could reasonably affect cash flows, access to finance/cost of capital, and the ability to further objectives.\n  - Public sector funding mechanisms (e.g., appropriations) raise questions about how to frame the objective and the relationship between climate impacts and the entity’s ability to further objectives.\n\n> ABS agrees and supports the appropriate reporting of not-for-profit entities, in line with the size, cost-benefit, and climate risk of the individual entities. The City of Ryde suggests that a template detailing the layout and information required to be reported specifically by Local Government would be beneficial and set consistency in benchmarking. ACCA notes the proposed not-for-profit amendments are confusing and reduce understandability, recommending limiting modifications for specific sectors and using supplementary implementation guidance. AGL states it does not fall into the not-for-profit category.\n\n"
+}

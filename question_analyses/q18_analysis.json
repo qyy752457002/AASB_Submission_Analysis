@@ -1,0 +1,1417 @@
+{
+  "question": {
+    "question_number": "18",
+    "question": "Do you agree with the proposals in [draft] ASRS 2 paragraphs Aus31.1(b) and AusB25.1?",
+    "expected_answer": "Agree or Disagree (with reasons).",
+    "other_context": "The AASB added paragraphs Aus31.1(b) and AusB25.1 in [draft] ASRS 2 to specify that an entity would be required to: (a) consider the measurement of its Scope 1 GHG emissions, location-based Scope 2 GHG emissions, market-based Scope 2 GHG emissions (when applicable) and Scope 3 GHG emissions separately; (b) apply methodologies set out in NGER Scheme legislation, using Australian-specific data sources and factors for the estimation of greenhouse gas emissions, to the extent practicable; and (c) when applying a methodology in NGER Scheme legislation is not practicable, apply: (i) a methodology that is consistent with measurement methods otherwise required by a jurisdictional authority or an exchange on which the entity is listed that are relevant to the sources of the greenhouse gas emissions; or (ii) in the absence of such a methodology, a relevant methodology that is consistent with GHG Protocol Standards."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Scope 3 emissions should be reported as a major source of emissions.",
+        "The City of Ryde has included scope 3 emissions in its Net Zero Emissions by 2035 (or sooner) target.",
+        "The City of Ryde is actively working to reduce emissions from key materials used in civil works and maintenance, addressing scope 3 emissions."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Scope 3 emissions reporting in the public sector should not be implemented until the definition of 'value chain' in a public sector context is appropriately clarified.",
+        "Further guidance is needed on the definition of 'value chain' in the public sector.",
+        "It may not be appropriate for all public sector entities to disclose Scope 3 emissions; the appropriate level should be determined via cost-benefit analysis (between whole-of-government and individual entity levels)."
+      ],
+      "key_rationale": [
+        "NSW/HoTARAC agree with the proposal to disclose Scope 3 emissions in the public sector, but implementation should wait for clarification of the 'value chain' definition in a public sector context.",
+        "Additional guidance is required to define 'value chain' for public sector reporting.",
+        "Disclosure may not be suitable for all entities; NSW is assessing the appropriate disclosure level using a cost-benefit approach."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports measuring Scope 1, location-based Scope 2, market-based Scope 2 (when applicable), and Scope 3 separately.",
+        "Endorses applying NGER methodologies with Australian data sources to improve comparability and reduce burden.",
+        "Supports using alternate methodologies transparently when not practicable, with a preference for NGERS alignment."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ACCA argues for minimising jurisdictional modifications and aligning measurement with globally consistent methodologies (GHG Protocol) to reduce duplication and costs for multinational entities.",
+        "Prioritising NGER methods would risk costly dual reporting and comparability problems, particularly because NGER does not require Scope 3 emissions.",
+        "Roundtable participants preferred the GHG Protocol; ACCA encourages guidance on how NGER and the GHG Protocol interact rather than mandating NGER first."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "They oppose mandating NGER methodologies, arguing it could disadvantage entities using global systems and require dual calculations.",
+        "They prefer allowing policy choice to use other appropriate methodologies rather than prescribing NGER methods.",
+        "They consider the 'not practicable' threshold too high."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ACSI agrees at a high level with the measurement proposals.",
+        "For comparability and comprehensibility, reporters not already reporting under the NGER Scheme should disclose emissions using GHG Protocol Standards.",
+        "ACSI recommends aligning NGER Scheme methodologies with globally recognised standards to support comparability."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "They acknowledge a preference for NGERS for Scope 1 and 2, but argue the priority should be alignment with internationally recognised frameworks.",
+        "They contend the mandatory regime will apply to many entities beyond NGERS, and NGERS does not cover international emissions."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "AGL agrees with the proposals.",
+        "AGL notes the GHG Protocol lacks detailed technical guidelines for Scope 3 methodologies.",
+        "AGL recommends requiring disclosure of material Scope 3 emissions while allowing estimations when data is unavailable or immaterial."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports prioritising NGER Scheme methodologies using Australian-specific data sources and factors for Scope 1, Scope 2 (location- and market-based) and Scope 3 emissions.",
+        "Supports using jurisdictional/exchange-required methods when available, and otherwise using methodologies consistent with GHG Protocol Standards when NGER methods are not practicable."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposed hierarchy is appropriate, prioritising NGER methodologies and Australian data sources to ensure consistency where practicable.",
+        "Where NGER methods are not practicable (e.g., for non-NGER entities), the approach allows use of methodologies consistent with relevant jurisdictional/exchange requirements or, failing that, methods aligned with the GHG Protocol Standards.",
+        "It balances consistency with practicality."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Not using the GHG Protocol as the basis for greenhouse gas emission calculation methods would create comparability issues for Australian entities across international financial markets.",
+        "APRA urges greater alignment with ISSB requirements and is concerned that prioritising NGER methodologies (with only a fallback to GHG Protocol) could reduce the quality and comparability of disclosures.",
+        "Scope 3 emissions are material for APRA-regulated entities, making consistent and comparable methodologies particularly important."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Prioritising NGER methodologies and Australian data where practicable reduces burden and promotes consistency for local reporters.",
+        "Fallback to jurisdictional requirements or GHG Protocol maintains international comparability.",
+        "Treating each scope separately enhances clarity and reliability."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports applying NGER methodologies using Australian-specific data where practicable.",
+        "Supports using jurisdictionally consistent methods, and where not available, adopting GHG Protocol Standards."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The methodologies allow entities to apply existing NGER Scheme approaches.",
+        "The methodologies provide alternatives when NGER is not practicable."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Do not mandate Scope 3 disclosures at this time for public sector entities (due to cost–benefit concerns)."
+      ],
+      "key_rationale": [
+        "Supports prioritising NGER methodologies and Australian-specific data sources, with a practical hierarchy for alternatives when NGER methods are not practicable.",
+        "Raises cost–benefit concerns regarding Scope 3 and recommends not mandating Scope 3 disclosures at this time for public sector entities."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Seek clarification of the meaning of “to the extent practicable.”",
+        "Apply NGER methodologies to Australian operations and relevant jurisdictional methods to international operations."
+      ],
+      "key_rationale": [
+        "The ABA broadly supports the proposed approach of using NGER methodologies to the extent practicable, then applying jurisdictional or GHG Protocol methods.",
+        "Requests clarification on how “to the extent practicable” should be interpreted and applied in practice.",
+        "Supports reporting both location- and market-based emissions."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "AFIA supports the proposed hierarchy of methodologies, noting the rationale for using NGER methodologies first, then jurisdictional/exchange methods, and finally the GHG Protocol.",
+        "AFIA highlights that NGER is not currently aligned with the GHG Protocol and stresses the need to clearly outline measurement differences to maintain comparability for global investors."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Supports standardised, machine-readable data to enable streamlined information sharing from NGER entities and reduce reporting burden.",
+        "Endorses using NGER methodologies and Australian-specific data sources where practicable, with fallback to jurisdictional or GHG Protocol methods when necessary to maintain consistency."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "AFPA states NGER does not mandate Scope 3 disclosures and does not provide suitable factors for reporting.",
+        "AFPA argues the standard should explicitly clarify acceptable methodologies (e.g., GHG Protocol, ISO 14064-1) to prevent inconsistent 'wild west' Scope 3 reporting and omission of Scope 3 by entities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports the proposed flexibility in GHG emissions accounting methodology, including use of Australian-specific NGER methods where practicable.",
+        "Allows use of jurisdictional or GHG Protocol methods otherwise to maintain consistency with existing international practices.",
+        "Aims to reduce compliance burden for multinational entities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states there is no explicit position in the AICD submission on the proposed measurement methodology hierarchy.",
+        "No agreement, disagreement, or conditional support is expressed regarding ASRS 2 paragraphs Aus31.1(b) and AusB25.1."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The NGER Scheme does not provide methods for estimating emissions from agricultural sources or land use, land use change and forestry, so the proposed approach is not workable.",
+        "Any methods must be fit-for-purpose and account for the natural carbon cycle; ALFA argues there is a lack of requisite expertise and guidance for agricultural entities.",
+        "ALFA recommends a moratorium for the feedlot sector until these deficiencies are rectified, indicating opposition to implementing the proposed measurement approach now."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Requiring NGER methodologies and Australian-specific data to the extent practicable supports domestic harmonisation, clarity, and practicality.",
+        "Flexible fallbacks to other jurisdictional or GHG Protocol methods address data limitations and the uniqueness of agriculture."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Opposes requiring NGER methodologies “to the extent practicable” for international companies, which could undermine cross-border consistency.",
+        "This requirement could increase administrative burden."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it was not addressed in ART’s submission.",
+        "No agreement, disagreement, or alternative view is provided regarding the proposals."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Requirements should be aligned with global steel industry best practice reporting",
+        "Reporting requirements should be kept simple and not create an administrative burden"
+      ],
+      "key_rationale": [
+        "ASI concurs that climate-related financial reporting must align with global steel industry best practice reporting",
+        "ASI emphasises that reporting should be simple and not an administrative burden",
+        "No explicit position is stated on using NGER methodologies and Australian-specific data/factors"
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit agreement or disagreement with the proposed measurement methodologies in ASRS 2 paragraphs Aus31.1(b) and AusB25.1.",
+        "It does not address or comment on the proposed measurement approaches (NGER, jurisdictional methods, or GHG Protocol) for Scope 1, 2, and 3 emissions."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "BDO believes Australia should adopt IFRS S2 without significant changes so entities can claim compliance, implying disagreement with the proposed ASRS 2 amendments.",
+        "BDO prefers using the GHG Protocol for measurement and recommends allowing existing NGER reporters to continue using NGER for Scope 1 and 2.",
+        "BDO highlights implementation concerns: operational control vs accounting group boundaries, unclear mapping of NGER requirements, gaps in NGER coverage for some industries, and ambiguity in 'to the extent practicable' requiring further guidance."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Further guidance is requested on the phrase 'to the extent practicable,' especially regarding market-based Scope 2 reporting."
+      ],
+      "key_rationale": [
+        "Alignment with NGER methodologies for Australian sources reduces reporting burden.",
+        "Flexibility to use other jurisdictional methods or GHG Protocol Standards is welcomed.",
+        "Clarification is needed on how 'to the extent practicable' should be applied for market-based Scope 2 reporting."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly agree or disagree with the proposed hierarchy in ASRS 2 paragraphs Aus31.1(b) and AusB25.1.",
+        "It focuses on applying the GHG Protocol for emissions measurement and independent validation, without addressing the NGER-based hierarchy to the extent practicable."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Recommends that ASRS 2 require the GHG Protocol Corporate Standard for measurement and disclosure of GHG emissions.",
+        "A hierarchy prioritizing NGER or other jurisdictional methodologies, with GHG Protocol only as a fallback, would erode interoperability and comparability across jurisdictions."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports using Australian-specific NGER methodologies where practicable, with fallback to jurisdictional methods or GHG Protocol.",
+        "Promotes clarity, practicality, and alignment with international frameworks.",
+        "Improves consistency and decision-usefulness."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Entities should be able to choose whether to disclose GHG emissions using relevant methodologies under the NGER Scheme or a methodology consistent with the GHG Protocol Standard.",
+        "Both referenced methodologies are considered to be of an acceptably high standard."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Requests clarification on challenges for financed emissions where it may not be possible or meaningful to separate customers’ Scope 1 and 2",
+        "Requests improved guidance for Scope 3 because NGERs does not cover it"
+      ],
+      "key_rationale": [
+        "Supports separate reporting of Scope 1, Scope 2 (location- and market-based), and Scope 3, aligned to NGERs methodologies where practicable",
+        "Highlights practical limitations for financed emissions in separating customers’ Scope 1 and 2",
+        "Seeks better Scope 3 guidance given NGERs does not cover Scope 3"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide Central Coast Council’s position on the proposals.",
+        "The response only reproduces the question and background without stating agreement, disagreement, or qualifications."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states it was not addressed and provides no view on the proposed methodologies and data sources for measuring GHG emissions.",
+        "No agreement, disagreement, or conditional support is expressed."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly address or state agreement/disagreement with the proposed measurement methodologies and hierarchy in ASRS 2 Aus31.1(b) and AusB25.1.",
+        "It only notes current practice (tracking Scope 1 and 2) and that Scope 3 is not well defined, implying potential need for specialist support, without commenting on the proposals themselves."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "CEIG supports measuring Scope 1, Scope 2 (location- and market-based when applicable), and Scope 3 separately using appropriate methodologies.",
+        "They endorse using NGER methodologies and Australian-specific data where practicable, otherwise using jurisdictional methods or GHG Protocol Standards.",
+        "They argue this enables accurate, region-specific and standardized reporting to support informed investment decisions."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states 'Not addressed', indicating no direct agreement or disagreement with the proposals.",
+        "It notes the update does not cover emissions measurement methodologies, but does not explicitly respond to whether the specific ASRS 2 paragraphs should be agreed."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should acknowledge weaknesses in NGER methodologies (notably methane).",
+        "AASB should signal differences with IFRS S1/S2.",
+        "AASB should note that NGER methodologies are under review to safeguard credibility."
+      ],
+      "key_rationale": [
+        "The tiered approach is pragmatic and reduces burden for entities already using NGER.",
+        "NGER methodological weaknesses (notably methane) should be acknowledged to maintain credibility.",
+        "Differences with IFRS S1/S2 should be signalled, and the ongoing review of NGER methodologies should be noted."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text states it was not addressed and that no position was found on required methodologies for measuring GHG emissions.",
+        "No agreement, disagreement, or alternative approach regarding ASRS 2 paragraphs Aus31.1(b) and AusB25.1 is provided."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Establishes a clear, practical hierarchy of methodologies (prioritising NGER with Australian-specific data, then jurisdictional/exchange methods, and otherwise GHG Protocol) that reduces burden.",
+        "Maintains international compatibility while ensuring standards are aligned internationally yet fit for Australia."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text provided contains no explicit response to the specific question about agreeing with ASRS 2 paragraphs Aus31.1(b) and AusB25.1.",
+        "No support, opposition, or conditional stance is stated."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "COBA urges the AASB to adopt Climate Active as the primary methodology rather than NGERS for non-financed emissions.",
+        "Climate Active is preferred due to its inclusion of Scope 3, annual review process, and existing use by members.",
+        "COBA advocates alignment with international standards (e.g., PCAF for financed emissions) rather than an NGERS-first approach."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [
+        "If Scope 3 is mandated, deferral should occur until a full cost–benefit analysis is completed.",
+        "Clear guidance is needed on what “reasonable and supportable information without undue cost or effort” means.",
+        "Scope 3 estimates should rely only on information available within the reporting entity, not data gathered from the value chain."
+      ],
+      "key_rationale": [
+        "The respondent opposes requiring Scope 3 emissions in Australia.",
+        "They argue that any requirement should be deferred until a full cost–benefit analysis is completed.",
+        "They call for clearer guidance on the standard for information and limit the basis of Scope 3 estimates to information within the reporting entity."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly agrees with the proposals.",
+        "It supports measuring scopes separately and applying NGER methodologies where practicable, otherwise using other jurisdictional methods or the GHG Protocol."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Deloitte favours requiring the GHG Protocol (or permitting its use without an 'impracticable' hurdle) to align with global requirements.",
+        "Deloitte seeks clarification on what 'practicable' means in the proposals."
+      ],
+      "key_rationale": [
+        "Requiring (or permitting) the GHG Protocol would better align with global requirements.",
+        "The proposals may create inconsistencies with NGER methodologies, particularly due to organisational boundary differences.",
+        "Clarification is needed on the meaning of 'practicable' to ensure workable application."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports accurate, consistent measurement using Australian-specific data and methodologies aligned with NGER.",
+        "Endorses improved guidance for LB estimation and robust methodologies, including fallback to recognised standards (e.g., GHG Protocol) when local methods are impracticable."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports convergence between CRFD and NGERS and making reporting across both frameworks consistent.",
+        "Requiring use of NGERS methodologies and Australian data, where practicable, aligns with the 'report/collect once, multiple use' objective and reduces duplication."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The additions provide clear guidance and expectations regarding required information and acceptable methodologies.",
+        "They support consistent and practicable measurement using NGER where possible and other relevant jurisdictional or GHG Protocol methods when not."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should clarify that entities not required to report under the NGER Scheme should use GHG Protocol methodologies to ensure global consistency.",
+        "Alternatively, clarify that 'not practicable' means not reporting under NGER."
+      ],
+      "key_rationale": [
+        "The respondent disagrees with the proposals as drafted and requests clarification on how entities not required to report under NGER should approach emissions reporting.",
+        "They argue for alignment with GHG Protocol methodologies to ensure global consistency, or alternatively a clarification that 'not practicable' equates to not reporting under NGER."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [
+        "EY recommends NGER methodologies be permitted but not required.",
+        "Mandating NGER “to the extent practicable” should not be imposed."
+      ],
+      "key_rationale": [
+        "Mandating NGER “to the extent practicable” imposes burden on entities with international operations or peers.",
+        "It reduces comparability and may misalign with how entities manage their business (e.g., operational vs financial control).",
+        "EY suggests allowing GHG Protocol methodologies and emphasising commonality between frameworks."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly comment on whether to apply NGER methodologies first, then jurisdictional/exchange methods, and finally GHG Protocol as a fallback.",
+        "While the FSC welcomes references to the GHG Protocol and seeks pragmatic, flexible approaches for Scope 3, this does not amount to an explicit position on the specific ASRS 2 paragraphs in question."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Referencing NGER legislation is not relevant to the land sector.",
+        "Fallback to the GHG Protocol standards is problematic because its approaches are contested among experts and should not be applied.",
+        "The submission argues that provision should allow development of appropriate Australian land sector methodologies or reference to ISO 14064-1 instead of the GHG Protocol."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "They do not support prioritising NGER methodologies and argue entities should retain flexibility to use GHG measurement standards that best suit practical needs and existing international reporting (e.g., GHG Protocol).",
+        "They note NGERs do not cover all industries or Scope 3 methodologies, so prioritising them could be inappropriate or incomplete.",
+        "They raise additional concerns about related requirements (disaggregation and implied equity-share approach) and mismatched reporting dates, which they say complicate assurance and increase error risk."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Prioritising NGER methodologies to the extent practicable would create material misalignment with IFRS S2 and other jurisdictions that use the GHG Protocol.",
+        "It would increase compliance costs and lead to dual reporting for entities involved in international consolidation.",
+        "There is a lack of tools and training aligned to NGER, and uncertainty about organisational boundary (operational control under NGER vs choices under the GHG Protocol)."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Supports alignment with the NGER scheme and use of operational control to reduce reporting burden and improve data quality.",
+        "Endorses applying Australian-specific NGER methodologies to the extent practicable.",
+        "Recommends clearly defining/disclosing boundaries (operational vs financial control) to enhance transparency and avoid double counting."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Separately measuring Scope 1, location-based Scope 2, market-based Scope 2 (when applicable), and Scope 3 improves clarity and aligns with TCFD/GRI practice.",
+        "Prioritising NGER methodologies (and using jurisdictional or GHG Protocol methods if not practicable) enhances data consistency and comparability while allowing flexibility for multi-jurisdictional entities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Need to address NF3 because it is not currently in the NGER Act."
+      ],
+      "key_rationale": [
+        "Measuring scopes separately and prioritizing NGER methodologies with Australian data would reduce regulatory burden for entities already reporting under NGER.",
+        "Fallback to jurisdictional or GHG Protocol methods provides a practical approach if NGER methodologies are not available.",
+        "NF3 needs to be specifically addressed given its current absence from the NGER Act."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Encourages mandatory disclosure of methodologies for Scope 1, Scope 2 (location-based and market-based where applicable), and Scope 3 emissions.",
+        "Separate measurement and use of NGER methodologies where practicable (with jurisdictional or GHG Protocol fallbacks) improves consistency, clarity, and comparability for users."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The respondent views separate measurement of Scope 1, location-based and market-based Scope 2 (when applicable), and Scope 3 as pragmatic.",
+        "They support applying NGER methodologies with Australian-specific data where practicable.",
+        "They agree that jurisdictional methodologies should be used when NGER is not practicable, and otherwise GHG Protocol methodologies."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Recommends flexibility to also allow use of later IPCC GWP values (e.g., AR6) where relevant for multinational groups."
+      ],
+      "key_rationale": [
+        "Prioritising NGER methodologies mitigates additional regulatory burden.",
+        "Allowing later IPCC GWP values (e.g., AR6) where relevant improves alignment for multinational groups and reduces duplication."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit answer to whether the proposals are agreed with.",
+        "No substantive content is provided to indicate support, opposition, or qualifications."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "KPMG identifies interpretive issues with the proposed hierarchy, including uncertainty around the meaning of “practicable,” boundary determinations, and the guidance on GWP.",
+        "KPMG recommends an alternative approach to improve alignment and reduce confusion: either clarify that only NGER reporters must use NGER methodology (with optional use for others) or remove the hierarchy and apply the GHG Protocol for all."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly agree or disagree with the proposals in ASRS 2 paragraphs Aus31.1(b) and AusB25.1.",
+        "It only notes that alignment with broader government initiatives would require additional resourcing and technical expertise, without addressing the specific NGER methodology or separate measurement requirements."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the proposals in ASRS 2 paragraphs Aus31.1(b) and AusB25.1.",
+        "No agreement, disagreement, or alternative position is stated."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Microsoft supports common international methodologies (ISSB/GHG Protocol) to ensure accurate, consistent, and comparable measurement.",
+        "Prioritizing NGER methodologies and Australian-specific data sources would risk fragmentation and reduced comparability for global reporters.",
+        "Microsoft prefers primary reliance on internationally recognized GHG Protocol methods consistent with ISSB."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Advocates applying NGERS methodologies and Australian-specific data sources wherever practicable to reduce duplication and increase consistency.",
+        "Supports allowing other jurisdictional or GHG Protocol methods when NGERS methods are not practicable, to maintain international alignment."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring separate measurement of Scope 1, location-based and (where applicable) market-based Scope 2, and Scope 3.",
+        "Supports using NGER methodologies with Australian-specific data where practicable, and otherwise using jurisdictional or GHG Protocol methods.",
+        "Notes that significant inconsistencies between NGER and international standards should be resolved by government in future."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly state agreement or disagreement with the specific proposals in ASRS 2 paragraphs Aus31.1(b) and AusB25.1.",
+        "MSCI provides only general guidance that it seeks alignment with the GHG Protocol over time and updates NGER accordingly, without directly commenting on the prioritization or methodology requirements in the proposals."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "NAB supports separate measurement of Scope 1, location-based Scope 2, market-based Scope 2 (when applicable), and Scope 3 emissions.",
+        "NAB supports using NGER methodologies and Australian-specific data where practicable, and using alternative jurisdictional/exchange-required methods or GHG Protocol-consistent methodologies where not practicable.",
+        "NAB states this approach aligns with its current practice and accommodates global operations."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Additional government/AASB guidance is needed for the current application guidance to be adequate for agriculture.",
+        "Acceptable methods should include carbon calculators.",
+        "Safeguards are required so non-captured suppliers are not compelled to provide primary data, consistent with the 'without undue cost or effort' principle."
+      ],
+      "key_rationale": [
+        "NFF supports a measurement hierarchy that prioritises NGER methodologies, then other jurisdictional/exchange methods, and then GHG Protocol for Scopes 1–3.",
+        "NFF considers the current application guidance inadequate for agriculture and seeks clearer, more suitable guidance and acceptable methods.",
+        "NFF requests protections to avoid undue burden on non-captured suppliers regarding primary data provision."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that it does not state a position.",
+        "No agreement, disagreement, or alternative views are provided regarding the proposals."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no direct comment on whether it agrees with the proposals in ASRS 2 paragraphs Aus31.1(b) and AusB25.1.",
+        "The response only notes a preference for referencing existing frameworks/tools and requests more guidance, without addressing the specific NGER methodologies, Australian-specific factors, or fallback to other jurisdictional methods/GHG Protocol."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Aligning measurement with NGER methodologies is appropriate.",
+        "Using jurisdictional or GHG Protocol methods where NGER is impracticable is acceptable."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Panasonic Australia disagrees with prescribing NGER/Australian-specific methodologies.",
+        "Methodologies should align with international standards/practices to avoid additional burden on local entities with foreign parents issuing global sustainability reports."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "PRI recommends prioritising the GHG Protocol or updating NGER to align with it.",
+        "Otherwise, mandate GHG Protocol with NGER as a component and clarify methodological differences during transition."
+      ],
+      "key_rationale": [
+        "Prioritising NGER methodologies can limit boundary alignment and scientific currency (e.g., GWP values).",
+        "NGER prioritisation is insufficient for global operations and Scope 3; PRI prefers GHG Protocol alignment or an updated NGER approach."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Prioritising NGER methodologies and Australian-specific data sources over internationally recognized approaches (e.g., GHG Protocol) adds local complexity.",
+        "This approach reduces international comparability and interoperability.",
+        "Close adherence to IFRS S2/GHG Protocol is preferred to avoid confusion and extra costs for global entities."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Guidance is needed for cases where aligning to NGER is not practical (e.g., market-based Scope 2, boundary approaches such as financial control/equity share, and gases like NF3).",
+        "Clarification is needed on using GHG Protocol methodologies in such non-NGER-practical cases."
+      ],
+      "key_rationale": [
+        "The organisation agrees in principle with the proposals and supports alignment to NGER where practical.",
+        "They highlight the need for additional guidance and clarification for scenarios where NGER alignment is not practical, including specific boundary and Scope 2 approaches and certain gases."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "PwC recommends providing a policy choice for entities not required to report under NGERS to use the GHG Protocol methodology.",
+        "PwC is unclear whether NGERS requires the operational control approach as the only approach."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports measuring Scope 1, Scope 2 (location- and market-based) and Scope 3 separately due to differing complexity and confidence levels.",
+        "Prioritises NGER methodologies for Australian entities.",
+        "Allows alternative jurisdictional or GHG Protocol methods when NGER is impracticable."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly state agreement or disagreement with the proposed ASRS 2 paragraphs.",
+        "It does not address the requirement to apply NGER methodologies or alternative jurisdictional/GHG Protocol methods, including the proposed measurement hierarchy.",
+        "It only notes challenges and variability in measuring emissions, without taking a clear stance on the proposals."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "RIAA opposes rigidly prescribing NGER methodologies.",
+        "RIAA recommends calculating GHG emissions using the GHG Protocol to improve international consistency and comparability, favouring flexibility over strict reliance on NGER methods."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not state an explicit agreement or disagreement with the proposed ASRS 2 paragraphs.",
+        "It does not address the proposed measurement methodologies (NGER and alternatives) for Scope 1, Scope 2 (location- and market-based), and Scope 3 emissions."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Separating measurement and reporting of Scope 1, location-based Scope 2, market-based Scope 2 (when applicable), and Scope 3 improves transparency and avoids obscuring emissions through aggregation.",
+        "Prioritising NGER methodologies with practicable alternatives (jurisdictional/exchange methods or GHG Protocol) balances consistency with practicality."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "USYD agrees scopes should be measured separately and methodologies should align with NGER where practicable, but disagrees with applying NGER methodologies to Scope 3.",
+        "USYD argues Scope 3 should use internationally comparable methodologies such as the GHG Protocol because NGER does not cover Scope 3.",
+        "USYD suggests reinstating a deleted sentence in Aus32.1 to better align with global standards."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it is not explicitly addressed and does not comment on the proposed hierarchy of methodologies or on measuring scopes separately.",
+        "The organisation focuses on alignment with ISSB and the GHG Protocol for Scope 3 treatment and requests regulatory guidance, which is not a direct position on the specific ASRS 2 proposals."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that no response was found to the specific question.",
+        "It notes that the Telstra submission provided only general comments and did not address the proposed paragraphs."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposed approach is considered excessively restrictive.",
+        "Businesses should be able to use specified internationally recognised greenhouse gas measurement methodologies when they are used for international disclosures comparable to SR1, rather than being confined primarily to NGER methodologies."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "IGCC opposes requiring non-NGER entities to apply NGER methods “to the extent practicable,” even though it supports allowing NGER reporters to use NGER methodologies.",
+        "Many entities already use GHG Protocol methods that better support risk assessment (including equity share approaches).",
+        "The response calls for clarification that Australian-specific factors can be used under GHG Protocol for Australian emissions."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Existing national schemes such as NGERs and their methodologies should be recognised and accepted where practicable."
+      ],
+      "key_rationale": [
+        "GHG Protocol and ISO 14064 are global standards, but national schemes like NGERs should also be recognised and accepted where practicable.",
+        "The proposal is supported with the view that alignment should be practical and not limited to global frameworks."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Need clearer guidance for asset owners on calculating Scope 3 financed emissions",
+        "Recommend clear distinctions between Scope 3 and financed emissions",
+        "Suggest adopting PCAF as the standard methodology to improve comparability"
+      ],
+      "key_rationale": [
+        "Supports measuring Scope 1, location-based (and where applicable market-based) Scope 2, and Scope 3 separately, using NGER methodologies where applicable and other jurisdictional/GHG Protocol-consistent methods where not practicable",
+        "Highlights gaps in guidance specifically for asset owners regarding Scope 3 financed emissions and the need for clearer definitions/distinctions",
+        "Recommends PCAF as a standard approach to improve comparability"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ASRS 2 should require the GHG Protocol Corporate Standard (or at least require reconciliation to it) rather than prioritising NGER methodologies.",
+        "Relying primarily on NGER-based measurement limits international comparability.",
+        "Scope 3 disclosure should use the 15 GHG Protocol categories."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no direct agreement or disagreement with the proposed ASRS 2 paragraphs.",
+        "It states that the submission does not address measurement methodologies for GHG emissions, indicating the proposals were not substantively engaged."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states there is no explicit position stated regarding the proposals.",
+        "No agreement, disagreement, or conditional support is provided in the response text."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states there is no explicit position stated regarding the proposals.",
+        "No agreement, disagreement, or conditional support is provided in the response text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit position on ASRS 2 paragraphs Aus31.1(b) and AusB25.1.",
+        "It states that no explicit position was provided, indicating absence of substantive agreement or disagreement."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Requests flexibility for entities to report under either NGERS or the GHG Protocol.",
+        "Applies NGERS methodologies to the extent practicable, using other relevant jurisdictional/exchange methods or, in their absence, GHG Protocol."
+      ],
+      "key_rationale": [
+        "Supports separate measurement of Scope 1, location-based Scope 2, market-based Scope 2 (when applicable), and Scope 3, using NGERS methodologies to the extent practicable.",
+        "Advocates for flexibility between NGERS and GHG Protocol reporting and encourages movement toward global standardisation under the GHG Protocol."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit agreement or disagreement with the proposed ASRS 2 paragraphs Aus31.1(b) and AusB25.1.",
+        "The response only notes that methodology requirements and the use of NGER Scheme methodologies are not addressed, without engaging with the proposals themselves."
+      ],
+      "confidence": 0.93
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Others recommend aligning with GHG Protocol (and/or IFRS S2) and updating NGER over time to maintain consistency with international standards.",
+        "NGER methodologies are not currently aligned with the GHG Protocol, creating comparability issues for global investors and multinational reporting.",
+        "Others support alignment indirectly by using GHG Protocol methods as a fallback when NGER is not practicable.",
+        "Any measurement differences between NGER and GHG Protocol should be clearly outlined to support comparability.",
+        "Support for using recognised international methodologies (e.g., GHG Protocol) as a fallback when Australian NGER methods are not practicable."
+      ],
+      "organizations": [
+        "ACCA",
+        "The Adamantem Group",
+        "ABA",
+        "BCI",
+        "KPMG",
+        "BHP",
+        "Sustainability Compliance team USYD",
+        "BDO Australia",
+        "Deakin University IR Centre",
+        "Grant Thornton Australia",
+        "Environmental Defenders Office",
+        "Investor Group on Climate Change (IGCC)",
+        "ALFA",
+        "AFPA",
+        "Panasonic Australia Pty Ltd",
+        "Business Council of Australia",
+        "Customer Owned Banking Association (COBA)",
+        "Herbert Smith Freehills (HSF)",
+        "AALC",
+        "ACSI",
+        "AIIA",
+        "Principles for Responsible Investment (PRI)",
+        "Insurance Council of Australia (ICA)",
+        "T. Rowe Price",
+        "Council of Financial Regulators (CFR) Climate Working Group",
+        "Deloitte",
+        "University Pension Plan (UPP)",
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)",
+        "AFIA",
+        "MSCI ESG Research LLC",
+        "ABS",
+        "BCSDA",
+        "The Australian Industry Group (AI)"
+      ],
+      "representative_quote": "ACCA urges minimising jurisdictional modifications and aligning measurement with globally consistent methodologies (GHG Protocol) to reduce duplication and costs for multinational entities. Prioritising NGER methods risks unhelpful, costly dual reporting and comparability issues, especially for entities already reporting under international frameworks."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Implementation burden is a concern, particularly where Scope 3 data is difficult to obtain or requires estimation.",
+        "Mandating specific methodologies (e.g., NGER) could create dual calculations for entities already using global systems, increasing cost and complexity.",
+        "A practical hierarchy and fallback approach is supported to reduce implementation complexity when NGER is not practicable.",
+        "Cost–benefit concerns are raised, particularly for Scope 3 disclosures, with a recommendation not to mandate Scope 3 at this time.",
+        "Concerns that mandating Scope 3 without clear guidance and cost–benefit justification could increase burden and uncertainty."
+      ],
+      "organizations": [
+        "ACCA",
+        "ABA",
+        "KPMG",
+        "Impax Asset Management",
+        "APL",
+        "CBA",
+        "AGL",
+        "BHP",
+        "BDO Australia",
+        "BCSDA",
+        "Deakin University IR Centre",
+        "Northern Beaches Council",
+        "National Farmers Federation (NFF)",
+        "Greenbase Pty Ltd",
+        "Panasonic Australia Pty Ltd",
+        "AFMA",
+        "ACSI",
+        "AALC",
+        "Herbert Smith Freehills (HSF)",
+        "HoTARAC",
+        "Aurizon",
+        "Council of Financial Regulators (CFR) Climate Working Group",
+        "ACAG",
+        "Deloitte",
+        "David Hardidge",
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)",
+        "ABS",
+        "Energy Efficiency Council (EEC)"
+      ],
+      "representative_quote": "AALC oppose mandating NGER methodologies, citing potential disadvantages for entities using global systems and the burden of dual calculations; they prefer a policy choice to use other appropriate methodologies. AGL also notes the need to allow estimations where data is unavailable or immaterial, recognising practical constraints in Scope 3 measurement."
+    },
+    "industry_metrics": {
+      "theme_name": "industry_metrics",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Some submissions reference existing sector-relevant frameworks/tools and request more guidance rather than strict methodology prescription.",
+        "Industry-specific natural carbon cycle considerations are highlighted as necessary for appropriate methodology.",
+        "Agricultural and land-use related emissions require fit-for-purpose methods; NGER is seen as lacking suitable estimation methods for these sources.",
+        "Agriculture-specific application guidance is considered inadequate, requiring additional government/AASB guidance for sector realities.",
+        "Concerns that insufficient guidance could lead to inconsistent or incomplete Scope 3 reporting across industries."
+      ],
+      "organizations": [
+        "ACAG",
+        "APL",
+        "Northern Beaches Council",
+        "ALFA",
+        "AFPA",
+        "National Farmers Federation (NFF)",
+        "Aurizon"
+      ],
+      "representative_quote": "ALFA notes the NGER Scheme does not provide methods for estimating emissions from agricultural sources or land use, land use change and forestry. They argue methods must be fit-for-purpose and consider the natural carbon cycle, highlight a lack of requisite expertise and guidance for agric..."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Request to allow estimations when Scope 3 data is unavailable or when emissions are immaterial.",
+        "Emphasis on comparability and comprehensibility while applying materiality to determine what must be disclosed.",
+        "Support for disclosing material Scope 3 emissions rather than all emissions regardless of significance."
+      ],
+      "organizations": [
+        "City of Ryde",
+        "AGL",
+        "ABS",
+        "ACSI"
+      ],
+      "representative_quote": "AGL recommends requiring disclosure of material Scope 3 emissions and allowing estimations where data is unavailable or immaterial. This approach balances the need for meaningful disclosure with practical limitations in obtaining complete Scope 3 data."
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "At least one respondent flags that NF3 is not currently covered in NGER and needs to be addressed for completeness.",
+        "Emphasis on reducing duplication and maintaining consistency through a clear methodology hierarchy, which can be particularly important for entities with limited resources.",
+        "Concerns that the proposals may not be straightforward to implement in public sector settings without clearer guidance.",
+        "Support for approaches that are practical for different entity types, including those using Australian NGER-aligned data and methodologies where possible.",
+        "Public sector/NFP context raises definitional and implementation challenges for Scope 3 reporting (e.g., applying 'value chain' concepts)."
+      ],
+      "organizations": [
+        "Council of Financial Regulators (CFR) Climate Working Group",
+        "Deakin University IR Centre",
+        "Environmental Defenders Office",
+        "NSW Treasury",
+        "HoTARAC",
+        "Environment Institute of Australia and New Zealand (EIANZ)",
+        "ABS",
+        "Energy Efficiency Council (EEC)"
+      ],
+      "representative_quote": "HoTARAC members expressed a number of concerns with implementing Scope 3 emissions reporting in the public sector until the definition of ‘value chain’ in a public sector context is clarified."
+    }
+  },
+  "report": "# Question 18: Summary\n\n## Question\nDo you agree with the proposals in [draft] ASRS 2 paragraphs Aus31.1(b) and AusB25.1?\n\n## Response Overview\n- Total Responses: 107\n- Classifications Completed: 107\n\n## Position Breakdown\n- **agree**: 36 (33.6%)\n- **disagree**: 28 (26.2%)\n- **no_response**: 33 (30.8%)\n- **qualified_agree**: 10 (9.3%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: concerned\n- **Organizations**: 33\n- **Key Arguments**:\n  - Others recommend aligning with GHG Protocol (and/or IFRS S2) and updating NGER over time to maintain consistency with international standards.\n  - NGER methodologies are not currently aligned with the GHG Protocol, creating comparability issues for global investors and multinational reporting.\n  - Others support alignment indirectly by using GHG Protocol methods as a fallback when NGER is not practicable.\n\n> ACCA urges minimising jurisdictional modifications and aligning measurement with globally consistent methodologies (GHG Protocol) to reduce duplication and costs for multinational entities. Prioritising NGER methods risks unhelpful, costly dual reporting and comparability issues, especially for entities already reporting under international frameworks.\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 28\n- **Key Arguments**:\n  - Implementation burden is a concern, particularly where Scope 3 data is difficult to obtain or requires estimation.\n  - Mandating specific methodologies (e.g., NGER) could create dual calculations for entities already using global systems, increasing cost and complexity.\n  - A practical hierarchy and fallback approach is supported to reduce implementation complexity when NGER is not practicable.\n\n> AALC oppose mandating NGER methodologies, citing potential disadvantages for entities using global systems and the burden of dual calculations; they prefer a policy choice to use other appropriate methodologies. AGL also notes the need to allow estimations where data is unavailable or immaterial, recognising practical constraints in Scope 3 measurement.\n\n### industry_metrics\n- **Sentiment**: concerned\n- **Organizations**: 7\n- **Key Arguments**:\n  - Some submissions reference existing sector-relevant frameworks/tools and request more guidance rather than strict methodology prescription.\n  - Industry-specific natural carbon cycle considerations are highlighted as necessary for appropriate methodology.\n  - Agricultural and land-use related emissions require fit-for-purpose methods; NGER is seen as lacking suitable estimation methods for these sources.\n\n> ALFA notes the NGER Scheme does not provide methods for estimating emissions from agricultural sources or land use, land use change and forestry. They argue methods must be fit-for-purpose and consider the natural carbon cycle, highlight a lack of requisite expertise and guidance for agric...\n\n### materiality\n- **Sentiment**: supportive\n- **Organizations**: 4\n- **Key Arguments**:\n  - Request to allow estimations when Scope 3 data is unavailable or when emissions are immaterial.\n  - Emphasis on comparability and comprehensibility while applying materiality to determine what must be disclosed.\n  - Support for disclosing material Scope 3 emissions rather than all emissions regardless of significance.\n\n> AGL recommends requiring disclosure of material Scope 3 emissions and allowing estimations where data is unavailable or immaterial. This approach balances the need for meaningful disclosure with practical limitations in obtaining complete Scope 3 data.\n\n### not_for_profit\n- **Sentiment**: supportive\n- **Organizations**: 8\n- **Key Arguments**:\n  - At least one respondent flags that NF3 is not currently covered in NGER and needs to be addressed for completeness.\n  - Emphasis on reducing duplication and maintaining consistency through a clear methodology hierarchy, which can be particularly important for entities with limited resources.\n  - Concerns that the proposals may not be straightforward to implement in public sector settings without clearer guidance.\n\n> HoTARAC members expressed a number of concerns with implementing Scope 3 emissions reporting in the public sector until the definition of ‘value chain’ in a public sector context is clarified.\n\n"
+}

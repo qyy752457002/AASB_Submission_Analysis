@@ -1,0 +1,1268 @@
+{
+  "question": {
+    "question_number": "2",
+    "question": "Do you agree with the AASB's approach to make references to its Conceptual Framework for Financial Reporting (in respect to for-profit entities) and the Framework for the Preparation and Presentation of Financial Statements (in respect to not-for-profit entities) instead of duplicating definitions and contents of those Frameworks in [draft] ASRS 1 and [draft] ASRS 2?",
+    "expected_answer": "Agree or Disagree (with reasons).",
+    "other_context": "The AASB is of the view that since the Conceptual Framework for Financial Reporting (in respect to for-profit entities) and the Framework for the Preparation and Presentation of Financial Statements (in respect to not-for-profit entities) are not legislative instruments and do not form part of the authoritative Australian Accounting Standards, they should not be made enforceable as part of [draft] ASRS Standards. Accordingly, where components of those Frameworks have been duplicated within IFRS S1 and IFRS S2 as requirements with which an entity must comply, the AASB is proposing to replace the relevant IFRS S1 and IFRS S2 paragraphs with Australian-specific paragraphs cross-referencing to those Frameworks."
+  },
+  "classifications": [
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Consistent with the approach AASB takes in developing Australian Accounting Standards",
+        "Preference to reference frameworks rather than duplicating definitions and contents in the Standards"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports referencing the Conceptual Framework rather than duplicating definitions.",
+        "Agrees that the Conceptual Framework should remain non-mandatory, aligning with conventional financial reporting."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Does not support referencing paragraph 1.2 of the Conceptual Framework for Financial Reporting to define users of superannuation fund reporting"
+      ],
+      "key_rationale": [
+        "Generally comfortable with references to the Conceptual Framework for Financial Reporting",
+        "Objects specifically to the use of paragraph 1.2 for defining users of superannuation fund reporting"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit position or rationale stated in the submission text."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response provided in submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports avoiding duplication of definitions and content"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The Frameworks are not legislative instruments and do not form part of the authoritative Australian Accounting Standards.",
+        "They should not be made enforceable as part of [draft] ASRS Standards, so referencing them is appropriate instead of duplicating their content."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The Frameworks are not legislative instruments and should not be enforceable as part of the standards.",
+        "Cross-referencing to the Frameworks rather than duplicating their content aligns with the appropriate approach."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Support is contingent on there being no compelling reason for departure from full IFRS S2 adoption.",
+        "AASB should ensure alignment with Australian government policy and international commitments.",
+        "AASB should consider the needs of entities operating in global markets and the benefits of international alignment."
+      ],
+      "key_rationale": [
+        "Preference for full adoption of IFRS S2 unless there are compelling reasons for departure, such as alignment with government policy.",
+        "Emphasis on the benefits of international alignment to reduce regulatory burden and improve market efficiency."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No position stated on the proposal.",
+        "Emphasizes importance of maintaining context and clarity of intent in standards."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Approach aligns with that adopted in developing Australian Accounting Standards",
+        "Supports referencing the Conceptual Framework rather than duplicating definitions"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "ASRS S1 should explicitly specify the aspects of the conceptual framework to be referred to, rather than just a general reference"
+      ],
+      "key_rationale": [
+        "Supports referencing the conceptual frameworks instead of duplicating definitions, as per reasons in BC25-BC27",
+        "Suggests greater specificity in referencing particular aspects of the conceptual framework, similar to ISSB S1"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The approach is consistent with the Australian Accounting Standards, as the Standards are legislative instruments while the Conceptual Framework is not.",
+        "Use of the conceptual frameworks would encourage international alignment and many organisations may apply them regardless."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "qualified_agree",
+      "strength": "weak",
+      "conditions": [
+        "Agreement is in principle; no explicit unconditional support"
+      ],
+      "key_rationale": [
+        "Reference to Conceptual Frameworks may help improve ease of reporting",
+        "Reference may help future proof the standard"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Prefers referencing the Conceptual Frameworks to reduce duplication and burden",
+        "Supports substituted compliance and cross-referencing to maintain alignment and avoid enforceability issues"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit answer provided.",
+        "No substantive response to the question."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Support is contingent on clarifications being provided for disclosure areas relevant to the Australian context",
+        "Support is linked to reducing compliance burden"
+      ],
+      "key_rationale": [
+        "Supports clarifications to address Australian-specific disclosure issues",
+        "Favors reducing compliance burden on entities"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission did not address the question."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Not explicitly stated in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Referencing the Frameworks avoids enshrining non-legislative instruments as enforceable standards.",
+        "Cross-referencing supports interoperability and alignment with ISSB standards."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Careful consideration of the interaction between the Frameworks and the Exposure Draft to avoid duplication and confusion",
+        "Provision of guidance and clarity for superannuation funds on disclosure expectations",
+        "Potential for changes if guidance does not provide sufficient clarity"
+      ],
+      "key_rationale": [
+        "Supports cross-referencing to the Frameworks rather than duplicating content",
+        "Highlights risk of confusion and duplication due to Frameworks not being legislative instruments and calls for consistency and efficiency",
+        "Emphasizes need for clear guidance for superannuation funds"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "ASRS Standards should maintain the elements of IFRS S1 and S2 as much as possible",
+        "Avoid unnecessary structural revisions that subtract from the global standards"
+      ],
+      "key_rationale": [
+        "Supports alignment with ISSB and comparability/interoperability of sustainability standards across regions",
+        "Expresses concern that replacing IFRS S1 and S2 paragraphs with Australian-specific references may reduce alignment and comparability"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Definitions sourced from the Conceptual Framework are part of the relevant IFRS Sustainability Standards and should not just be referenced.",
+        "[draft] ASRS 1 and ASRS 2 will be used by preparers and auditors unfamiliar with the Conceptual Framework, so referencing reduces usability.",
+        "Referencing instead of including definitions makes the drafts less readable and less compliant with IFRS S1 and IFRS S2."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Allows for efficient updates to supporting definitions and references",
+        "Supports adaptation as the Australian-specific reporting context evolves"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "BCI advocates for Australia to adopt a fully IFRS-aligned approach to sustainability disclosure.",
+        "The response implies preference for direct alignment with IFRS standards rather than the AASB's proposed approach."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address the question.",
+        "No clear agreement or disagreement is stated regarding referencing external Frameworks instead of duplicating definitions."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [
+        "Suggests providing links to where these frameworks are published for ease of reference"
+      ],
+      "key_rationale": [
+        "Agrees with referencing frameworks instead of duplicating definitions",
+        "Recommends facilitating access by providing publication links"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "alternative_proposal",
+      "strength": "moderate",
+      "conditions": [
+        "Encourages AASB to consider alternative options for Australia regarding industry-based disclosures",
+        "Supports voluntary disclosure of SASB-related information"
+      ],
+      "key_rationale": [
+        "Many international investors support the SASB framework’s use of industry-based disclosures",
+        "SASB standards can support meaningful comparisons on sustainability topics beyond climate"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission did not address the question."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The frameworks are not legislative instruments.",
+        "Cross-referencing is preferable to duplicating content."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Simplification of the source of information"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Reduces duplication",
+        "Maintains transparency and accountability",
+        "Focuses climate-related disclosures"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit agreement or disagreement stated.",
+        "Submission discusses alignment but does not address the specific proposal directly."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Emphasis on international alignment, particularly with IFRS S1/S2",
+        "Preference for cross-referencing rather than duplicating definitions"
+      ],
+      "key_rationale": [
+        "Supports cross-referencing frameworks to avoid duplication of definitions.",
+        "Stresses the importance of aligning with internationally recognized standards, specifically IFRS S1/S2."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the question.",
+        "No explicit stance is provided on cross-referencing versus duplicating definitions."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Cross-referencing is appropriate because the Frameworks are not legislative instruments and do not form part of the authoritative standards.",
+        "Supports alignment with ISSB and prefers cross-referencing over duplication."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Australia should be aligned with the ISSB and its standards to the maximum extent possible.",
+        "Does not support referencing the Conceptual Framework instead of duplicating its contents in the draft standards."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Modifications should not compromise interoperability.",
+        "Deleting Appendix D and replacing duplicated content with cross-references creates an unnecessary departure from ISSB Standards, as appendices are considered authoritative literature."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response discusses alignment with international best practices and distinctions between frameworks but does not address the specific proposal.",
+        "No explicit endorsement or opposition to duplicating or cross-referencing Framework definitions within the ASRS Standards is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission did not address the question.",
+        "No substantive response was provided regarding the AASB's approach."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Direct incorporation of qualitative characteristics into the Standards ensures intuitive application and consistency with existing Australian Accounting Standards.",
+        "Embedding concepts within the Standards enhances clarity and accessibility, reducing the need for cross-referencing and potential misinterpretation.",
+        "Departing from the ISSB Standards baseline is unnecessary and may create a perception of substantive difference, even if none exists."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports referencing frameworks rather than duplicating definitions within the draft standards.",
+        "Notes that frameworks are not legislative instruments and not part of authoritative standards, so cross-referencing is appropriate."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports integration by referencing existing frameworks",
+        "Avoids duplication of definitions and content"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Requires a clear definition of materiality and guidance on assessment methods or governance processes."
+      ],
+      "key_rationale": [
+        "Requests clarification on materiality and its assessment.",
+        "Seeks guidance on governance processes to meet regulatory requirements."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The approach is consistent with the Australian Accounting Standards.",
+        "The Frameworks are not legally enforceable and therefore their definitions and contents are not expected to be relied upon in a formal sense."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Agrees with the proposed approach to reference the frameworks instead of duplicating content.",
+        "Acknowledges that while the frameworks are not mandatory, they provide a point of reference."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should consider international users’ perspectives when replacing IFRS S1 and S2 paragraphs with Australian-specific references."
+      ],
+      "key_rationale": [
+        "Agreement that non-legislative frameworks should not be made enforceable as part of ASRS Standards.",
+        "Desire for AASB to consider international users’ perspectives in the process."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The IPA believes relevant sections of the Conceptual Framework and Framework should be included in ASRS 1 to ensure mandatory application, as referencing alone is insufficient.",
+        "They argue that, in the absence of an equivalent to AASB 108 for sustainability standards, including the content directly aligns with IFRS S1 and avoids unnecessary deviation."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports avoiding duplication of definitions and contents within the Conceptual Framework for Financial Reporting and the Framework for the Preparation and Presentation of Financial Statements"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide a clear explicit position on the question.",
+        "The main focus is on the burden and potential impact of the proposed reporting requirements, not on the referencing of the Frameworks."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Ensures consistency with the AASB in developing the Australian Accounting Standards"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not clearly state an explicit agree or disagree stance.",
+        "Emphasizes ongoing consultation and consideration rather than providing a substantive position."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "LGNSW's submission does not address the question of referencing the Conceptual Frameworks.",
+        "The response focuses on other issues such as cost, resourcing, voluntariness, and phased implementation."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Belief that this is an opportunity to improve company reporting",
+        "Opposition to adopting the status quo by merely referencing frameworks instead of duplicating definitions and contents"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly address the question regarding cross-referencing the Conceptual Frameworks.",
+        "Discussion is focused on interoperability and alignment with ISSB, not on the specific proposal."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The MCA submission does not explicitly state a position on the question."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the submission excerpt."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response simply repeats the proposal without expressing support, opposition, or providing rationale."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports replacing duplicated content with references to the Frameworks.",
+        "Notes consistency with current AASB approach in developing Australian Accounting Standards."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit position or substantive response provided in the excerpt."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports referencing the Frameworks rather than duplicating definitions in draft ASRS 1 and 2.",
+        "Notes that since the Frameworks are not legislative instruments, they should not be enforceable within ASRS Standards."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response provided in the submission.",
+        "The submission does not address agreement with cross-referencing to the Conceptual Framework or Framework for Not-for-Profit entities."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "This is appropriate",
+        "Reduces duplication"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [
+        "Alternative international standards should be allowed as the main reference for primary mandatory disclosure, especially for Australian entities with foreign parents issuing global sustainability reports."
+      ],
+      "key_rationale": [
+        "ASRS should align with international standards as much as possible.",
+        "Australian entities with foreign parents may need to use alternative international standards for global sustainability reporting."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text only restates the AASB's view and proposal without expressing agreement, disagreement, or any evaluative comment.",
+        "No substantive position or rationale from the respondents is provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The Frameworks should not be made enforceable as part of ASRS Standards.",
+        "Supports replacing duplicated IFRS S1 and S2 paragraphs with Australian-specific cross-references to the Frameworks."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Essential elements of the financial reporting conceptual frameworks must be mandatory for preparers to ensure the quality, relevance, and reliability of sustainability reports.",
+        "Referencing the frameworks as optional guidance is insufficient because sustainability standards lack a dedicated conceptual framework and rely on these elements for useful reporting.",
+        "The ISSB deliberately included these components as requirements in IFRS S1 and S2 due to the absence of a sustainability conceptual framework, making their mandatory application necessary."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Any move to make the existing conceptual frameworks mandatory would require a separate and thorough due process."
+      ],
+      "key_rationale": [
+        "Supports referencing the frameworks to ensure consistent concepts underpin both financial and sustainability reporting.",
+        "Believes conceptual frameworks are supporting principles for standard setters and stakeholders, not documents to be mandated without further process."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the RMAC submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Exception regarding the definition of 'users' in paragraph Aus1.2, particularly for superannuation entities.",
+        "Recommendation to clarify that ASRS refers to the AASB Conceptual Framework for Financial Reporting, due to potential confusion with the IFRS framework of the same name."
+      ],
+      "key_rationale": [
+        "General agreement with referencing the Conceptual Frameworks instead of duplicating definitions and content.",
+        "Concerns about clarity for preparers unfamiliar with accounting standards and the need to distinguish between similar framework names."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should use Australian-specific cross-references to the Frameworks instead of duplicating content.",
+        "Frameworks referenced are not legislative instruments and should not be enforceable as part of the Standards."
+      ],
+      "key_rationale": [
+        "Supports replacing duplicated content with cross-references to relevant Frameworks.",
+        "Emphasizes that the referenced Frameworks are not legislative instruments and should not be enforceable within the Standards."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Replacing duplicated content with references ensures consistency with the Australian approach to conceptual frameworks.",
+        "Using both frameworks guarantees sustainability reporting is based on the same principles and qualitative characteristics as financial reporting.",
+        "Referencing frameworks avoids making their definitions and content enforceable by inclusion in ASRSs 1 and 2."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports referencing framework content in ASRS",
+        "Prefers avoiding duplication of definitions and contents"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The referenced Frameworks are not legislative instruments and do not form part of the authoritative Australian Accounting Standards.",
+        "They should not be made enforceable as part of the draft ASRS Standards, so referencing them rather than duplicating content is appropriate."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit agreement or disagreement stated in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "qualified_agree",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "Preference for cross-referencing frameworks is discussed in related questions.",
+        "No explicit standalone answer, but implied support for cross-referencing over duplication."
+      ],
+      "confidence": 0.7
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The Frameworks are not legislative instruments and should not be made enforceable as part of the draft ASRS Standards.",
+        "Cross-referencing to the Frameworks supports clarity and avoids duplicative definitions within the draft standards."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Supports closer alignment with ISSB standards, including referencing SASB standards and industry-based guidance.",
+        "Encourages the AASB to conduct due diligence on recent internationalization of SASB standards."
+      ],
+      "key_rationale": [
+        "The current approach may reduce comparability and interoperability with international standards, particularly ISSB and GHG Protocol.",
+        "The lack of mandatory references to certain frameworks (e.g., SASB, GHG Protocol) and requirements (e.g., financed emissions disclosure) may reduce the usefulness and comparability of disclosures."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "References to Conceptual Frameworks are preferable to duplicating definitions.",
+        "Frameworks are not legislative instruments and are not enforceable as part of the draft ASRS Standards."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Further steps are needed to include a definition of primary users of reporting by superannuation entities that captures beneficiaries as the main users."
+      ],
+      "key_rationale": [
+        "Supports the proposed approach to cross-reference Australian-specific frameworks.",
+        "Requests additional clarification regarding the definition of primary users for superannuation entities."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Removing duplication with existing frameworks will remove doubt and improve transparency.",
+        "Cross-referencing existing standards supports efficient implementation."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Concern about the definition of 'users' in the Conceptual Framework being inappropriate for RSE reporting.",
+        "Recommendation to revise the definition of user and purpose of reporting to align with the audience of RSEs (i.e., fund members, not just sophisticated investors)."
+      ],
+      "key_rationale": [
+        "Supports cross-referencing the Conceptual Frameworks instead of duplicating content.",
+        "Objects to the current definition of 'users' as it does not reflect the intended audience for RSEs and is inconsistent with the Government’s Sustainable Finance Strategy."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports alignment with ISSB standards.",
+        "Prefers cross-referencing to the Frameworks rather than duplicating content, as the Frameworks are not legislative instruments or enforceable standards."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response was provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No response was provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The WSAA submission did not address the question.",
+        "No substantive response was provided regarding the AASB's approach."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response provided.",
+        "No substantive position or rationale stated."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Westpac did not provide an explicit agree/disagree stance on the proposed approach.",
+        "The submission focused on other topics unrelated to the question."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response found in the submission addressing the question."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [
+        "Australian standards should fully align with global sustainability disclosure standards (ISSB/IFRS), not just reference existing frameworks.",
+        "Flexibility should be incorporated to allow use of either NGERS or GHG Protocol initially, with encouragement to transition to GHG Protocol.",
+        "AASB should outline a timeline for adopting broader sustainability themes beyond climate."
+      ],
+      "key_rationale": [
+        "Alignment with global standards (ISSB/IFRS) is necessary for comparability and to meet the needs of global investors.",
+        "Current approach (referencing NGERS) may hinder global alignment and comparability, especially regarding emissions disclosures.",
+        "Providing flexibility and a clear roadmap will help entities prepare for broader sustainability reporting requirements."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Alignment with international standards (ISSB, IFRS) is viewed positively and seen as beneficial for consistency.",
+        "Referencing rather than duplicating definitions helps maintain consistency with global reporting frameworks.",
+        "Cross-referencing to the Conceptual Frameworks is consistent with international practice and supports alignment with ISSB and IFRS standards.",
+        "Noting that ISSB does not have a conceptual framework yet, raising questions about referencing frameworks.",
+        "Cross-referencing frameworks is seen as part of a balanced, globally aligned adoption strategy."
+      ],
+      "organizations": [
+        "Department of Accounting and Corporate Governance at Macquarie University",
+        "Thinkstep ANZ_edsr1_thinkstepanz",
+        "Ampol_edsr1_ampol",
+        "ABS_edsr1_abs",
+        "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+        "British Columbia Investment Management Corporation (BCI)",
+        "MSCI ESG Research LLC_edsr1_msci",
+        "Yarra Capital Management (YCM)_edsr1_ycm",
+        "University Pension Plan (UPP)_edsr1_upp",
+        "National Australia Bank (NAB)_edsr1_nab",
+        "Australian Retailers Association (ARA)",
+        "APRA_edsr1_apra",
+        "Council of Financial Regulators (CFR) Climate Working Group",
+        "EY",
+        "ASIC",
+        "Business Council for Sustainable Development Australia (BCSDA)",
+        "Australian Super",
+        "CBA",
+        "SESIO Research Group (Swinburne)_edsr1_sesio",
+        "Climateworks Centre",
+        "PwC_edsr1_pwc",
+        "Microsoft_edsr1_microsoft",
+        "Australian Financial Markets Association (AFMA)"
+      ],
+      "representative_quote": "We support the full adoption of IFRS S2 in Australia (and the adoption of those parts of IFRS S1 necessary to give effect to IFRS S2) unless the AASB establishes that there are compelling reasons for the Draft Climate Standards to depart (for example, the departure is to ensure consistency with Australian law or regulation)."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Referencing frameworks instead of duplicating content simplifies reporting requirements.",
+        "Concerns about increased cost and resourcing implications for entities, especially with new referencing requirements.",
+        "Cross-referencing frameworks reduces duplication and unnecessary complexity in reporting.",
+        "Requests for phased implementation or voluntary adoption to manage the reporting burden.",
+        "Referencing frameworks rather than duplicating content reduces complexity for preparers."
+      ],
+      "organizations": [
+        "Clean Energy Investor Group (CEIG)",
+        "Local Government NSW (LGNSW)_edsr1_lgnsw",
+        "APRA_edsr1_apra",
+        "Ampol_edsr1_ampol",
+        "University Pension Plan (UPP)_edsr1_upp",
+        "ABS_edsr1_abs",
+        "City of Newcastle",
+        "Thinkstep ANZ_edsr1_thinkstepanz",
+        "Australian Retirement Trust (ART)",
+        "Australian Institute of Company Directors (AICD)",
+        "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+        "RIAA_edsr1_riaa",
+        "Scyne Advisory_edsr1_scyneadvisory",
+        "Sustainability Compliance team USYD_edsr1_usyd",
+        "City of Ryde",
+        "QBE Insurance Group_edsr1_qbe",
+        "Anthesis Australia Pty_edsr1_anthesis",
+        "Australian Financial Markets Association (AFMA)"
+      ],
+      "representative_quote": "ABS’ preference is to make reference to those different frameworks rather than duplicating definitions and contents of each framework in the Standards."
+    },
+    "industry_metrics": {
+      "theme_name": "industry_metrics",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "International investors support the use of industry-based disclosures such as the SASB framework.",
+        "Consideration of alternative options for Australia is encouraged to ensure relevance to industry-specific reporting."
+      ],
+      "organizations": [
+        "CBA"
+      ],
+      "representative_quote": "We are supportive of the AASB engaging directly with the ISSB on the continued internationalisation of the SASB Standards and encourage the AASB to consider alternative options for Australia, noting that many international investors support the SASB framework’s use of industry-based disclosures."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Entities that do not have material climate-related risks or opportunities may have limited reporting obligations.",
+        "Concerns raised about the definition of users in the Conceptual Framework and its implications for materiality assessment.",
+        "Potential ambiguity regarding which stakeholders are considered in determining materiality.",
+        "Calls for a clear definition of materiality and guidance on assessment methods.",
+        "Cross-referencing to the Frameworks supports a principles-based approach to materiality."
+      ],
+      "organizations": [
+        "National Australia Bank (NAB)_edsr1_nab",
+        "HoTARAC",
+        "UniSuper_edsr1_unisuper",
+        "ABS_edsr1_abs",
+        "Governance Institute of Australia"
+      ],
+      "representative_quote": "Entities that do not have material climate-related risks or opportunities may have limited or no reporting obligations under the proposed standards."
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "References to the Framework for Not-for-Profit entities are acknowledged.",
+        "Recognition that frameworks are not legislative instruments but provide useful guidance.",
+        "Cross-referencing avoids unnecessary duplication and maintains clarity.",
+        "Ongoing consideration is needed regarding how the Frameworks should be treated for not-for-profit and public sector entities.",
+        "There are suggestions to make clear distinctions or provide guidance for not-for-profit and public sector entities."
+      ],
+      "organizations": [
+        "Clean Energy Investor Group (CEIG)",
+        "Financial Services Council",
+        "HoTARAC",
+        "ACCA_edsr1_acca",
+        "Herbert Smith Freehills",
+        "ABS_edsr1_abs",
+        "City of Newcastle",
+        "Australian Retirement Trust (ART)",
+        "Australian Institute of Company Directors (AICD)",
+        "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+        "RIAA_edsr1_riaa",
+        "Anthesis Australia Pty_edsr1_anthesis",
+        "Australian Financial Markets Association (AFMA)"
+      ],
+      "representative_quote": "We agree with the proposed approach to make references to the Conceptual Framework for Financial Reporting (in respect to for-profit entities) and the Framework for the Preparation and Presentation of Financial Statements (in respect to not-for-profit entities) instead of duplicating definitions and contents."
+    }
+  },
+  "report": "# Question 2: Summary\n\n## Question\nDo you agree with the AASB's approach to make references to its Conceptual Framework for Financial Reporting (in respect to for-profit entities) and the Framework for the Preparation and Presentation of Financial Statements (in respect to not-for-profit entities) instead of duplicating definitions and contents of those Frameworks in [draft] ASRS 1 and [draft] ASRS 2?\n\n## Response Overview\n- Total Responses: 100\n- Classifications Completed: 100\n\n## Position Breakdown\n- **agree**: 33 (33.0%)\n- **alternative_proposal**: 4 (4.0%)\n- **disagree**: 7 (7.0%)\n- **no_response**: 39 (39.0%)\n- **qualified_agree**: 15 (15.0%)\n- **qualified_disagree**: 2 (2.0%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: supportive\n- **Organizations**: 23\n- **Key Arguments**:\n  - Alignment with international standards (ISSB, IFRS) is viewed positively and seen as beneficial for consistency.\n  - Referencing rather than duplicating definitions helps maintain consistency with global reporting frameworks.\n  - Cross-referencing to the Conceptual Frameworks is consistent with international practice and supports alignment with ISSB and IFRS standards.\n\n> We support the full adoption of IFRS S2 in Australia (and the adoption of those parts of IFRS S1 necessary to give effect to IFRS S2) unless the AASB establishes that there are compelling reasons for the Draft Climate Standards to depart (for example, the departure is to ensure consistency with Australian law or regulation).\n\n### reporting_burden\n- **Sentiment**: supportive\n- **Organizations**: 18\n- **Key Arguments**:\n  - Referencing frameworks instead of duplicating content simplifies reporting requirements.\n  - Concerns about increased cost and resourcing implications for entities, especially with new referencing requirements.\n  - Cross-referencing frameworks reduces duplication and unnecessary complexity in reporting.\n\n> ABS’ preference is to make reference to those different frameworks rather than duplicating definitions and contents of each framework in the Standards.\n\n### industry_metrics\n- **Sentiment**: supportive\n- **Organizations**: 1\n- **Key Arguments**:\n  - International investors support the use of industry-based disclosures such as the SASB framework.\n  - Consideration of alternative options for Australia is encouraged to ensure relevance to industry-specific reporting.\n\n> We are supportive of the AASB engaging directly with the ISSB on the continued internationalisation of the SASB Standards and encourage the AASB to consider alternative options for Australia, noting that many international investors support the SASB framework’s use of industry-based disclosures.\n\n### materiality\n- **Sentiment**: concerned\n- **Organizations**: 5\n- **Key Arguments**:\n  - Entities that do not have material climate-related risks or opportunities may have limited reporting obligations.\n  - Concerns raised about the definition of users in the Conceptual Framework and its implications for materiality assessment.\n  - Potential ambiguity regarding which stakeholders are considered in determining materiality.\n\n> Entities that do not have material climate-related risks or opportunities may have limited or no reporting obligations under the proposed standards.\n\n### not_for_profit\n- **Sentiment**: supportive\n- **Organizations**: 13\n- **Key Arguments**:\n  - References to the Framework for Not-for-Profit entities are acknowledged.\n  - Recognition that frameworks are not legislative instruments but provide useful guidance.\n  - Cross-referencing avoids unnecessary duplication and maintains clarity.\n\n> We agree with the proposed approach to make references to the Conceptual Framework for Financial Reporting (in respect to for-profit entities) and the Framework for the Preparation and Presentation of Financial Statements (in respect to not-for-profit entities) instead of duplicating definitions and contents.\n\n"
+}

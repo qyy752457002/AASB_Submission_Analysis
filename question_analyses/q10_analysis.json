@@ -1,0 +1,1378 @@
+{
+  "question": {
+    "question_number": "10",
+    "question": "Do you agree with the proposal in [draft] ASRS 2 paragraph Aus22.1? Please provide reasons to support your view.",
+    "expected_answer": "Agree or Disagree (with reasons).",
+    "other_context": "IFRS S2 does not prescribe the number of scenarios an entity is required to assess to meet the disclosure objective of IFRS S2 paragraph 22. The AASB considered the Treasury's second consultation paper and added paragraph Aus22.1 to [draft] ASRS 2 to propose requiring an entity required by the Corporations Act 2001 to prepare climate-related financial disclosures to disclose its climate resilience assessments against at least two possible future states, one of which must be consistent with the most ambitious global temperature goal set out in the Climate Change Act 2022 (i.e. 1.5 degrees Celsius above pre-industrial levels). To avoid entities incurring unnecessary costs and effort in determining which temperature goal to select within the range of 1.5 degrees Celsius and below 2 degrees Celsius above pre-industrial levels, the AASB decided to specify the most ambitious global temperature goal set out in the Climate Change Act."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response explicitly supports the proposed approach.",
+        "It endorses quantitatively analysing and disclosing climate resilience against at least two relevant possible future states, including a 1.5-degree scenario."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Consistency in the chosen temperature setting would be helpful for a broader user base.",
+        "The same scenario limit should be used for all businesses, rather than entities selecting their own temperature settings."
+      ],
+      "key_rationale": [
+        "ABS supports the proposal, noting that providing more scenarios can give users more information.",
+        "ABS is mindful of the cost to entities in preparing multiple scenarios and recognises limited capacity (e.g., only 1–2 scenarios).",
+        "ABS encourages a consistent approach to temperature settings and scenario limits across businesses to improve usability and comparability."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that no explicit position is identified regarding the proposal.",
+        "It indicates the submission does not address the requirement to disclose resilience assessments against at least two scenarios including a 1.5°C scenario."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring assessment against at least two possible future states to reflect different climate futures.",
+        "Including one scenario consistent with the Climate Change Act 2022’s 1.5°C goal enables useful comparability across entities."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring climate resilience assessments against at least two scenarios, including one aligned with the Paris Agreement/most ambitious goal (1.5°C).",
+        "Recommends the second scenario reflect current warming trajectories (around 3–4°C) to test resilience under better- and worse-case conditions.",
+        "Highlights the need for sector-specific guidance, especially for unlisted superannuation funds, due to differences in purpose, methodology and outcomes of scenario analysis."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission endorses requiring climate resilience assessments against at least two scenarios, including one aligned with the most ambitious global temperature goal in the Climate Change Act 2022 (1.5°C).",
+        "It argues that Australia’s climate objectives and business expectations should be consistent across legislation and standards.",
+        "It urges the AASB to provide Australian-focused scenario guidance."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit agreement or disagreement with the proposal in ASRS 2 paragraph Aus22.1.",
+        "The letter does not address the scenario analysis requirements or the 1.5°C climate resilience assessment specified in Aus22.1."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Clarification is needed on whether both physical and transition analyses are required for each scenario.",
+        "AGL suggests allowing different scenarios for transition versus physical risk assessments."
+      ],
+      "key_rationale": [
+        "AGL agrees that modelling a minimum of two scenarios is appropriate.",
+        "AGL sees limited value in modelling a 1.5°C scenario for physical risk because material physical risks arise under higher temperature scenarios.",
+        "AGL considers disclosure of existing physical risk sufficient for risks equivalent to 1.5°C."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Entities should have optionality in selecting the second scenario based on their specific circumstances."
+      ],
+      "key_rationale": [
+        "Using the legislated global temperature goal in the Climate Change Act 2022 (1.5°C) as one of at least two scenarios improves comparability across entities and industries.",
+        "Allowing entities to choose an additional scenario provides flexibility to reflect their specific circumstances."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Requiring disclosure of climate resilience assessments against at least two future states, including a 1.5°C scenario, is reasonable and improves assessment quality.",
+        "Using multiple scenarios helps entities test diverse assumptions, understand a range of risks and opportunities, and improve decision-making.",
+        "Specifying the upper-temperature scenario in future (worst-case physical consequences) would better reflect the latest climate science and policy."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "APRA does not raise objections and supports the AASB’s use of a climate scenario aligned with the Climate Change Act 2022 for resilience assessments.",
+        "The specified scenario improves consistency and comparability across entities and reduces uncertainty in scenario selection."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states there is no explicit position provided on the proposed disclosure requirement.",
+        "ASIC indicates it does not comment on the specific requirement to disclose climate resilience assessments against at least two scenarios including a 1.5°C scenario.",
+        "The submission is described as generally supporting proportionality and alignment with IFRS S2, but without addressing the proposal directly."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ATCO opposes requiring entities to disclose climate resilience assessments against at least two future states (including a 1.5°C-consistent scenario), arguing it would demand considerable time and resources annually.",
+        "ATCO argues IFRS S2 paragraph 22 already permits disclosure as a single scenario or a range, which it believes is sufficient for stakeholder needs.",
+        "ATCO raises concerns about potential disclosure of market-sensitive information and questions whether scenario-based actions (e.g., divestment) would actually reduce emissions rather than merely shift them."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Requests detailed guidance on the other scenario(s) to use (e.g., specific global or local policy scenarios) to ensure consistency and comparability across entities and sectors."
+      ],
+      "key_rationale": [
+        "Supports the objective to limit warming to less than 2°C aligned with the Paris Agreement and the most ambitious 1.5°C goal in the Climate Change Act 2022.",
+        "Acknowledges the IPCC Special Report on 1.5°C and aligns with TCFD recommendations and widely used IEA scenarios."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Requiring disclosure of climate resilience assessments against at least two future states (including a 1.5°C-aligned scenario) provides clarity and enhances comparability.",
+        "It avoids unnecessary costs associated with selecting a temperature within the 1.5–<2°C range.",
+        "While directed at Corporations Act entities, the approach can also guide state treasuries for public sector entities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Further guidance is needed on the choice among multiple 1.5°C-aligned scenarios.",
+        "Further guidance is needed on the frequency of scenario analysis.",
+        "A potential concern exists if domestic goals diverge from future international agreements."
+      ],
+      "key_rationale": [
+        "Requiring disclosure of climate resilience assessments against at least two scenarios (including one aligned to the 1.5°C goal) would enhance comparability and align with international goals.",
+        "Additional guidance is required to ensure consistent implementation (scenario selection and frequency).",
+        "There is a potential risk if domestic goals diverge from future international agreements."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "AFIA prefers a non-prescriptive approach to scenario requirements.",
+        "Further guidance is needed.",
+        "Proportionality should be applied, including mandating fewer scenarios for smaller Group 3 entities."
+      ],
+      "key_rationale": [
+        "A non-prescriptive approach is preferred to allow flexibility for diverse reporting entities and to enable scenarios to evolve over time.",
+        "The proposal requires additional guidance and should be applied proportionately to avoid unnecessary costs, particularly for smaller Group 3 entities."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AFMA supports standardising baseline assumptions and scenario disclosures, but does not expressly comment on the specific requirement to include a scenario consistent with the 1.5°C goal."
+      ],
+      "key_rationale": [
+        "Calls for consistency in baseline assumptions and scenario analysis, including standard language and definitions, to support standardised scenario disclosures.",
+        "Advocates common minimum reporting requirements across different scenarios to improve comparability and clarity."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "AFPA supports requiring disclosure of climate resilience assessments against at least two future states, including one aligned to the 1.5°C goal.",
+        "1.5°C is a widely used benchmark (e.g., SBTi) and, even if likely to be overshot, remains relevant for climate risk analysis.",
+        "A 1.5°C pathway implies substantially different regulatory and market changes than a 2°C scenario, affecting transitional risk."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Scenario analysis should be limited to companies that already use that method; mandating it more broadly would not align with current practices.",
+        "Requiring assessment against at least two scenarios, including a 1.5°C pathway, would impose significant burden and cost with limited benefit."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring climate resilience assessment against at least two scenarios, including one aligned with the 1.5°C goal.",
+        "Opposes prescribing a third, upper-temperature scenario because it would increase the compliance burden, especially for Group 2 and Group 3 entities.",
+        "Argues that while many large entities already disclose a third scenario voluntarily, such disclosure should remain optional rather than mandated."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Scenarios assessing physical risk should be based on the entity’s specific facts and circumstances, including the nature and location of operations.",
+        "Specifying at least one upper-temperature scenario consistent with the 1.5°C goal reduces necessary flexibility and may impose unnecessary cost and effort."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Support clear parameters for scenario analysis to enable comparability",
+        "Recommend staged implementation and consultation with industry",
+        "Delay requirements until practical methodologies and data collection mechanisms are established",
+        "Avoid mandating at least two scenarios including a 1.5°C pathway at this time"
+      ],
+      "key_rationale": [
+        "Producers face significant cost and capability barriers and currently lack tools for quantitative scenario analysis, likely requiring external consultants",
+        "Mandating multiple scenarios including a 1.5°C pathway would impose substantial burdens at this time",
+        "Staged implementation and industry consultation are needed until practical methodologies and data collection mechanisms are in place"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The ARA is concerned the AASB interpretation effectively requires using a 1.5°C scenario for both transition and physical impacts, which limits the range of scenarios.",
+        "This approach is said to not align with Treasury’s second consultation, which envisages a 1.5°C transition scenario alongside a higher-temperature physical risk scenario.",
+        "The ARA recommends additional guidance if the AASB wants both impact types to match the 1.5°C goal, rather than mandating a specific scenario configuration."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "ART does not explicitly agree or disagree with the proposal requiring disclosure of climate resilience assessments against at least two scenarios including a 1.5°C scenario.",
+        "ART instead states that scenario analysis expectations for superannuation funds are unclear and requests guidance, referencing the ACSI submission for further detail."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Mandating disclosure of climate resilience assessments against at least two scenarios (including a 1.5°C-consistent scenario) is likely onerous, particularly for smaller entities.",
+        "Group 3 entities are likely to find it difficult to undertake the required climate change scenario analysis and planning.",
+        "Reporting should be kept simple and requirements should be imposed only once readiness, data availability, and resources are ensured."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the proposed requirement to disclose climate resilience assessments against at least two scenarios including one consistent with the 1.5°C goal.",
+        "No agreement, disagreement, or conditional support for the proposal is provided in the response text."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Specifying the most ambitious temperature goal as 1.5°C removes ambiguity and improves comparability of disclosures.",
+        "Entities should conduct resilience analysis against a second scenario to better capture physical risks, with some specificity suggested while retaining flexibility to choose an appropriate scenario."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission argues there is no benefit in mandating assessment of at least two scenarios.",
+        "It contends the minimum requirement should be one scenario."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring assessments against at least two future states, including one consistent with the 1.5 degrees Celsius goal.",
+        "Believes the amendment would not preclude compliance with IFRS S2."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Requiring assessment of at least two scenarios, including one aligned with the most ambitious goal (1.5°C above pre-industrial levels), reduces ambiguity and unnecessary effort in selecting temperature goals.",
+        "Allowing entities to use their own scenario sources preserves flexibility and encourages diverse perspectives, supporting continued improvements in climate scenario modelling."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly agree or disagree with the proposal in ASRS 2 paragraph Aus22.1.",
+        "It provides recommendations on how to specify scenario analysis parameters (e.g., time horizons, metrics, scope, and qualitative classifications) rather than addressing the specific requirement to include at least two scenarios with one aligned to the 1.5°C goal."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "BCI supports full alignment with IFRS S2 and argues it does not prescribe a specific number of scenarios or require a 1.5°C scenario.",
+        "BCI contends that adding prescriptive requirements would be a deviation that could increase cost and reduce flexibility.",
+        "BCI argues prescriptive requirements would be contrary to the ISSB’s phased approach and the goal of global comparability."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports aligning scenario analysis with the 1.5°C temperature goal as a requirement for climate resilience assessment.",
+        "Argues this alignment is important for accurately assessing and addressing transition risks.",
+        "Endorses disclosing resilience assessments against at least two future states, including one consistent with the 1.5°C goal."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "BCA supports requiring entities to disclose climate resilience assessments against at least two relevant possible future states.",
+        "BCA supports that one of the scenarios must align with the most ambitious global temperature goal under the Climate Change Act 2022."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports disclosing climate resilience assessments against at least two possible future states, including one consistent with the 1.5°C goal in the Climate Change Act 2022.",
+        "Aligns with ISSB’s approach of not prescribing a total number of scenarios, avoiding unnecessary costs from selecting within the 1.5–<2°C range and providing flexibility.",
+        "Encourages including a high-emissions/high physical risk scenario to align with international practice."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text does not state whether Central Coast Council agrees or disagrees with the proposal in ASRS 2 paragraph Aus22.1.",
+        "It only describes the proposal to disclose climate resilience assessments against at least two scenarios (including a 1.5°C scenario) without recording the council’s position."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response was provided in the submission.",
+        "The submission states the document does not address the scenario analysis requirements or the proposal to assess at least two future states including a 1.5°C scenario."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposal assumes a 1.5°C scenario is unlikely, which could understate risk.",
+        "The response argues for including a BAU and/or upper-range scenario (e.g., above 2°C) to illustrate what must be avoided.",
+        "It also calls for an upper limit on the number of scenarios and reduced reporting detail for higher-range scenarios to manage cost and effort."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "CEIG explicitly supports the proposal requiring disclosure of climate resilience assessments against at least two future states, including one aligned with the 1.5°C global temperature goal.",
+        "They view the requirement as a clear, ambitious benchmark that helps investors assess climate-related risks and opportunities.",
+        "CEIG agrees with not specifying the upper-temperature scenario for physical risk assessment to preserve flexibility for entity-specific circumstances."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The update explicitly includes “Climate-related scenario analysis” within scope.",
+        "Requiring disclosure of climate resilience assessments against at least two future states (including one consistent with the 1.5°C goal) improves comparability and anchors assessments to a clear national target.",
+        "It reduces costs from ambiguity in scenario selection while remaining aligned with IFRS S2 disclosure objectives."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring scenario analysis to include a 1.5°C-aligned scenario, consistent with the Climate Change Act 2022 and GFANZ/international expectations.",
+        "Recommends clarifying that scenarios should be Paris-consistent and Australia-specific to improve comparability and rigor for investors."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text contains no substantive comment on the proposal to require disclosure of climate resilience assessments against at least two scenarios, including a 1.5°C scenario.",
+        "It explicitly indicates that no response was identified regarding the proposed disclosure requirement."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not state a position on requiring disclosure of climate resilience assessments against at least two scenarios, including one aligned with the 1.5°C goal.",
+        "It provides only general support for international alignment and minimal modifications, without addressing the specific proposal."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring disclosure of climate resilience against multiple scenarios, including a 1.5°C pathway.",
+        "Agrees with not specifying an upper-temperature scenario because such effects may be difficult to quantify and could reduce consistency across jurisdictions.",
+        "Notes that entities can still disclose alternative scenarios to illustrate impacts on operations, strategy, governance, and metrics."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Seeks clarification on the 1.5-degree requirement and supports the objective of analysing both rapid and delayed decarbonisation pathways and physical risks.",
+        "Supports requiring at least two scenarios, including one consistent with 1.5°C, to ensure appropriate consideration of physical risks.",
+        "Encourages publishing default scenarios to help smaller, resource-constrained entities."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The mandated 1.5°C scenario is unlikely to be achieved and therefore would not provide useful information; achieving 1.5°C would require massive deindustrialisation and is unrealistic given ~1.1°C observed and current emissions trends.",
+        "The 1.5°C scenario appears to focus on physical risks while providing unclear treatment of transition risks and policy decisions.",
+        "Legislated emissions targets lack clear penalties and comprehensive transition plans (e.g., partial safeguard mechanism coverage), and the Standard should clarify whether to factor potential changes in government policy and legislated targets."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "agree",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response indicates no comment but states that IFRS S2 is not prescriptive about the number of scenarios.",
+        "It asserts that entities will comply with S2 by complying with paragraph Aus22.1, implying support for the proposal."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "The requirement to assess against at least two scenarios (including a 1.5°C scenario) should not modify the ISSB baseline.",
+        "There should be flexibility to update the mandated scenario over time, in liaison with Treasury.",
+        "AUS-specific requirements should be located in an AASB 1054-type appendix to clarify they are additive."
+      ],
+      "key_rationale": [
+        "Supports requiring assessment against at least two scenarios, including a 1.5°C scenario.",
+        "Ensuring this does not modify the ISSB baseline preserves alignment with the ISSB requirements.",
+        "Recommends practical implementation features: flexibility to update scenarios over time and clear separation of AUS-specific add-ons via an appendix."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no explicit agreement or disagreement with the proposal in ASRS 2 paragraph Aus22.1.",
+        "The letter does not comment on disclosing climate resilience assessments against at least two scenarios, including a 1.5°C scenario."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Requiring assessment against at least two scenarios including a 1.5°C pathway is appropriate because 1.5°C reflects the global objective.",
+        "Reporting at minimum on 1.5°C and 2°C scenarios enables like-for-like comparison and aligns with TCFD practice.",
+        "Defining scenarios in the Standard is necessary to ensure consistency and comparability."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring climate resilience assessments against at least two scenarios, including one consistent with limiting warming to 1.5°C.",
+        "Improves national and international comparability while keeping assessments aligned with Paris Agreement goals.",
+        "Recommends prescribing emissions scenarios aligned with the latest IPCC and IEA pathways to prevent scenario shopping."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [
+        "Clarify consistency with the latest international agreement on climate change.",
+        "Confirm that at least one additional, entity-specific scenario is analysed."
+      ],
+      "key_rationale": [
+        "Requiring at least two climate resilience scenarios (including one aligned to the most ambitious 1.5°C goal) improves durability, consistency, and comparability of assessments.",
+        "It aligns scenario analysis with potential government policy trajectories, providing useful jurisdictional clarification.",
+        "Additional clarification is needed to ensure alignment with the latest international climate agreement and to include at least one entity-specific scenario."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Specify the second scenario to reflect current global policy settings (or a no-transition ~4°C pathway).",
+        "Government guidance should be provided on how to apply scenario analysis, with allowance for estimates and capability building over time."
+      ],
+      "key_rationale": [
+        "Supports the requirement for climate resilience assessments against at least two scenarios, including the 1.5°C goal.",
+        "Recommends clarifying the second scenario to better reflect current global policy settings (or a no-transition ~4°C pathway).",
+        "Requests government guidance on applying scenario analysis, recognising estimation limitations and the need for capability building over time."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Would be ideal to include greater guidance/specifications on the sources for both scenarios."
+      ],
+      "key_rationale": [
+        "Two scenarios, including the most ambitious 1.5°C goal, are appropriate.",
+        "Additional guidance/specifications are needed on the sources used for both scenarios, with reference to suitable Australian organisations for projections."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Do not require three or more scenarios due to cost.",
+        "Allow flexibility for entities to choose the upper-bound temperature scenario.",
+        "Provide guidance on the models used.",
+        "Use simplified scenario analysis/reporting for smaller entities."
+      ],
+      "key_rationale": [
+        "Supports standardising a minimum of two scenarios and alignment with the most ambitious 1.5°C goal, while recognising current projections.",
+        "Cautions that requiring additional scenarios (three or more) would increase cost and reduce practicality.",
+        "Seeks flexibility and clearer guidance (including model selection) and proportionality for smaller entities."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Limiting the requirement to entities under the Corporations Act would create inconsistent, tiered application between mandatory and voluntary adopters and misalign with AASB 1053; they recommend expanding it to all ASRS reporters if retained.",
+        "Australia currently has limited high-quality physical risk data, which could impose disproportionate burden and costs and undermine proportionality and flexibility intended by IFRS S2; if retained, clearer implementation guidance for a 1.5°C scenario is needed.",
+        "Mandating a 1.5°C scenario may be useful for stress testing but may not reflect more plausible future states investors want; scenario selection should consider investor views rather than mandating an extreme scenario."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response was provided to address whether the proposal is agreed with.",
+        "The submission instead notes missing scenario analysis and lack of disclosure of resilience against at least two future states, including a 1.5°C scenario."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address whether it agrees or disagrees with the proposal in ASRS 2 paragraph Aus22.1.",
+        "It explicitly states there is no comment on the scenario analysis requirements, including disclosure of resilience against at least two scenarios with one aligned to 1.5°C."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Use more flexible wording to reference the most ambitious Australian Government temperature goal (whether set in legislation or policy), as it may change over time.",
+        "Provide transitional flexibility if the goal changes, to allow entities time to update scenarios and related systems."
+      ],
+      "key_rationale": [
+        "Requiring disclosure of climate resilience assessments against at least two future states, including one aligned with the 1.5°C goal, is appropriate.",
+        "The Australian Government’s temperature goal may change over time, so the standard should be adaptable to avoid misalignment and ensure entities can update scenarios and systems."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "HoTARAC supports disclosing climate resilience assessments against at least two possible future states, but opposes mandating that one scenario be the most ambitious goal (1.5°C).",
+        "Specifying 1.5°C departs from IFRS S2 principles that emphasise entity-specific, plausible scenarios based on facts and circumstances (BC66–BC67).",
+        "A fixed 1.5°C requirement may quickly become outdated and may be overly optimistic relative to current policy trajectories (~2.1–2.7°C), reducing usefulness; entities should self-select relevant lower- and upper-temperature scenarios."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "They agree in principle with the proposed approach to scenario analysis that does not specify an upper-temperature scenario, as it provides flexibility at this introductory stage for issuers.",
+        "They expect regulators to develop and provide a more robust disclosure plan as the disclosure regime matures."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Disclosure requirement should be proportionate to entities’ costs and capacity.",
+        "Adopt a tiered approach (e.g., at least two scenarios for Groups 1–2; for Group 3, two scenarios with an option to disclose more only if practicable).",
+        "Provide significant implementation guidance for smaller large entities."
+      ],
+      "key_rationale": [
+        "Supports requiring disclosure of climate resilience assessments against at least two future states, including one aligned with the 1.5°C goal in the Climate Change Act 2022.",
+        "Wants the requirement designed to be proportionate and feasible, using tiering and allowing additional disclosure only where practicable.",
+        "Emphasises the need for substantial implementation guidance for smaller large entities to support compliance."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "For international alignment, the 1.5°C scenario should be linked to the Paris Agreement rather than the Climate Change Act 2022.",
+        "Guidance should clarify how often to update scenario analyses (e.g., monitor annually and update when indicators show the analysis is no longer current)."
+      ],
+      "key_rationale": [
+        "Requiring disclosure against at least two scenarios, including a 1.5°C scenario, enhances comparability and helps entities select a baseline.",
+        "Linking the 1.5°C scenario to the Paris Agreement would strengthen international alignment.",
+        "Clear guidance on update frequency would improve the relevance and currency of scenario analyses."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Opposes prescriptive forward-looking sign-off requirements, arguing climate risk assessment is inherently uncertain and complex and that requiring sign-off on predictions would lead to overly cautious or inaccurate outcomes.",
+        "Argues the added reporting burden would divert resources from core operations, disproportionately affecting SMEs and agricultural businesses.",
+        "Suggests prioritising enforcement of existing environmental legislation rather than introducing additional reporting requirements."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Requiring climate resilience assessment against at least two scenarios, including one aligned to the 1.5°C goal in the Climate Change Act 2022, provides a common baseline.",
+        "This approach improves comparability across entities."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address or comment on the proposal in ASRS 2 paragraph Aus22.1.",
+        "It explicitly states that the requirement to disclose climate resilience assessments against at least two scenarios, including a 1.5°C scenario, is not addressed."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide a clear view on whether the organisation agrees with the proposal.",
+        "It does not address the specific requirement to disclose climate resilience assessments against at least two scenarios including a 1.5°C scenario.",
+        "The response is framed as general concerns about cost and resourcing and a preference for voluntary approaches, rather than a direct agreement/disagreement with the proposal."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not state agreement or disagreement with ASRS 2 paragraph Aus22.1’s requirement to disclose climate resilience against at least two scenarios, including one consistent with a 1.5°C global temperature goal.",
+        "The response instead focuses on incorporating workforce considerations into climate resilience disclosures, without addressing the specific scenario-disclosure requirement."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Microsoft prefers principles-based requirements and close alignment with ISSB; the proposal is more prescriptive than IFRS S2.",
+        "Mandating at least two scenarios and requiring one to be consistent with the 1.5°C goal would add burden and conflicts with concerns about near-term commencement and avoiding additional obligations beyond international standards.",
+        "Maintaining flexibility on scenario analysis supports interoperability and practical implementation."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "MCA prioritises international alignment and flexibility for dual-listed and multinational entities rather than mandating a specific scenario approach.",
+        "MCA recommends allowing reporting against a 'well below 2°C' scenario instead of mandating a 1.5°C scenario to avoid unnecessary cost and effort.",
+        "Optional additional scenarios would enable use of existing TCFD-aligned group scenarios."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring assessment against at least two future states, with one aligned to the most ambitious 1.5°C goal in the Climate Change Act 2022, improving alignment of capital with net-zero by 2050.",
+        "Addresses inconsistent scenario use, particularly for transition risks, by ensuring more robust and comparable scenario assessment.",
+        "Endorses flexibility by allowing entities to choose the upper-temperature scenario to maintain preparedness."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Endorses using a net-zero scenario and recommends entities also consider a high-temperature scenario (e.g., NGFS 3°C).",
+        "Assessing at least two future states, including the 1.5°C goal, improves evaluation of transition and physical risks.",
+        "Supports comparability and provides decision-useful information for investors."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Recommend also requiring assessment against a high physical risk scenario (without prescribing a precise temperature).",
+        "Recommend providing guidance on how often scenario analyses should be updated (e.g., aligned to NGFS update cycles), with disclosures made annually."
+      ],
+      "key_rationale": [
+        "Requiring climate resilience assessments against at least two scenarios, including the most ambitious 1.5°C goal, enhances comparability and provides useful transition risk stress testing.",
+        "Additional coverage of a high physical risk scenario and clearer guidance on update frequency would improve the robustness and usefulness of the assessments."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The requirement to include at least two scenarios (including one at 1.5°C) is viewed as an unnecessary regulatory burden with substantial cost, especially for Group 3 entities.",
+        "The additional scenario requirement may discourage investment by amplifying perceived climate-related risks.",
+        "NFF proposes an alternative approach: mandate only a lower- and upper-warming scenario, with any additional scenario made voluntary."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states: \"Not addressed in the submission.\"",
+        "No reasons or views are provided regarding agreement or disagreement with the proposal."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no explicit agreement or disagreement with the proposal in ASRS 2 paragraph Aus22.1.",
+        "It does not comment on scenario analysis or disclosing assessments against at least two future states, including a 1.5°C scenario."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No direct response was provided to the question in the NSW Treasury submission.",
+        "The submission only notes that if no response is provided, NSW’s views align with those expressed by HoTARAC, without stating agreement or reasons regarding the proposal itself."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Specifying the most ambitious global temperature goal (1.5°C) avoids uncertainty.",
+        "It prevents unnecessary costs."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "PRI supports requiring assessment against at least two scenarios, including one aligned with the 1.5°C goal.",
+        "Specifying a consistent set of scenarios (orderly net-zero/targets, disorderly late transition below goals, and a no-transition high-physical-risk scenario) would improve comparability and usefulness."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Requiring at least two scenarios and alignment of one scenario to a specific 1.5°C goal departs from IFRS S2’s principles-based approach.",
+        "The proposed requirements would add cost and complexity.",
+        "Maintaining IFRS wording closely supports interoperability, minimises confusion for analysts, and improves efficiency for global assurance providers."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Scenario selection for assessing physical risk should depend on the entity’s specific facts and circumstances, including the nature and location of operations.",
+        "Allowing flexibility to determine relevant future states for those locations is important to enable entities to manage climate-related financial risks effectively."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "PwC does not object to requiring disclosure of climate resilience assessments against at least two scenarios, including one aligned with the 1.5°C goal.",
+        "They consider the requirement reasonable and beneficial for improving comparability among entities.",
+        "They believe it would not result in misalignment with IFRS S2."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Requests further guidance on scenario analysis methodologies and uncertainties",
+        "Suggests endorsement of acceptable sectoral pathways",
+        "Reassessments should be triggered by indicators that the existing analysis no longer reflects current information rather than automatically every year"
+      ],
+      "key_rationale": [
+        "Requiring assessment of climate resilience against at least two scenarios, including one aligned with the most ambitious 1.5°C Climate Change Act goal, would improve comparability",
+        "Additional guidance is needed to ensure scenario analysis is methodologically sound and accounts for uncertainties",
+        "Scenario analysis is resource-intensive, so reassessment should be risk/indicator-based rather than on a fixed annual cycle"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Mandating disclosure of climate resilience assessments against at least two scenarios (including 1.5°C) would create significant compliance burden.",
+        "RMAC cites data, capability, and technological limitations in the land sector and argues for flexibility and further consultation rather than prescriptive requirements.",
+        "A prescriptive scenario requirement could impose substantial costs without clear, sector-appropriate benefits."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Strengthen the requirement from at least two scenarios to three scenarios by adding a 3°C or higher 'hot-house' scenario (and a scenario material to the business)."
+      ],
+      "key_rationale": [
+        "Ensures entities consider challenging physical-risk outcomes through greater scenario diversity.",
+        "Improves decision-usefulness by broadening the range of scenarios considered.",
+        "Aligns with New Zealand’s NZ CS 1 and investor expectations (IGCC, UN PRI)."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly state whether it agrees or disagrees with the proposal in ASRS 2 paragraph Aus22.1.",
+        "It only notes that scenario analysis is complex and would require capability and investment, without providing a clear stance on the requirement to assess climate resilience against at least two scenarios including a 1.5°C pathway."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The respondent argues the AASB should require at least three scenarios (1.5°C, ≥3°C, and an entity-selected scenario) rather than the proposed minimum of two, to improve clarity and scientific grounding.",
+        "They contend that three-scenario requirements enable clearer, more comparable assessments of exposure and resilience.",
+        "They highlight the benefit of trans-Tasman alignment with New Zealand under the Single Economic Market outcomes framework."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring climate resilience assessments against at least two future states, including a 1.5°C scenario.",
+        "Recommends best practice of using three IPCC-aligned scenarios (1.5°C by 2050; ~2.7°C by 2100 BAU; ~3.6°C by 2100 worst case) and continuing reporting against the 1.5°C target.",
+        "Proposes a mechanism to periodically review and update specified scenarios pegged to IPCC to account for scientific uncertainty."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide an explicit view on whether to require climate resilience assessments against at least two scenarios, including a 1.5°C scenario.",
+        "The response is effectively a statement of absence of position rather than agreement, disagreement, or a qualified stance."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no answer to whether Telstra agrees with the proposal in ASRS 2 paragraph Aus22.1.",
+        "No reasons or rationale are provided in the response text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that no position is taken and does not address the proposed requirement.",
+        "It does not provide agreement or disagreement with disclosing climate resilience assessments against at least two scenarios, including 1.5°C."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Strengthen the proposal to require at least three scenarios by adding a '3°C or more' scenario."
+      ],
+      "key_rationale": [
+        "Requiring at least two scenarios including a 1.5°C-aligned scenario is strongly supported, but adding a '3°C or more' scenario would better assess physical climate risks.",
+        "Aligns with New Zealand practice and improves decision-usefulness.",
+        "Does not limit entity discretion and supports proportionate and qualitative approaches where appropriate."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "New Zealand’s experience indicates that more specific guidance should be required.",
+        "Requiring scenarios at 1.5°C, 3.0°C, and one additional temperature improves comparability and reflects that annual mean global temperatures are already near the lower limit."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "A requirement to disclose climate resilience against at least two quantitative scenarios (including a 1.5°C scenario) is considered to have limited decision-usefulness for superannuation funds and would be difficult for members to interpret.",
+        "The approach would impose significant compliance costs and is challenging because portfolios are dynamic and top-down scenarios are often unsuitable for bottom-up investment decisions.",
+        "The scenario aggregation would not capture adaptation and active management, and aggregating scenarios across thousands of holdings would be costly; UniSuper recommends allowing qualitative, narrative approaches focused on decision-useful timeframes."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text states that no submitted text discusses the proposed requirement in ASRS 2 paragraph Aus22.1.",
+        "No agreement, disagreement, or alternative view is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The submission recommends mandating a single, science-based climate scenario aligned with the Paris Agreement (or latest equivalent) for not-for-profit entities, indicating disagreement with the proposal as drafted.",
+        "It argues this approach would improve consistency, comparability, and provide a robust baseline.",
+        "It also claims this would reduce burden given resource constraints."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Supports the proposal with suggested enhancements, including guidance on which 1.5°C scenario to use (e.g., RCP 1.9 vs RCP 2.6).",
+        "Recommends specifying one upper-temperature scenario (e.g., 4.0°C/RCP 8.5) to improve consistency, while allowing additional scenario analyses."
+      ],
+      "key_rationale": [
+        "Westpac supports the use of 1.5°C-aligned scenarios and increased standardisation to improve comparability for users.",
+        "They seek clearer guidance on selecting the appropriate 1.5°C scenario and recommend including a specified upper-temperature scenario to drive consistency.",
+        "They do not oppose additional scenario analyses beyond the standard, provided entities can conduct and report them."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Aligning ASRS 2 with IFRS S2 is appropriate because IFRS S2 does not prescribe a specific number of scenarios or a temperature goal; prescribing these could be impractical, quickly outdated, and reduce decision-usefulness.",
+        "Scenario analysis should reflect the entity’s circumstances and management’s view of plausible outcomes, and there are no Australian-specific characteristics warranting deviation from IFRS S2.",
+        "Any specified temperature requirement should align with the Paris Agreement (or the latest international agreement) and allow entity judgement; the upper-temperature scenario should not be prescribed."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring climate resilience assessments against at least two scenarios, including one consistent with the 1.5°C goal.",
+        "Aligns forward-looking risk assessments with global climate goals."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not state any agree/disagree position on the proposed disclosure requirement.",
+        "It explicitly notes that the requirement to disclose resilience assessments against at least two scenarios (including 1.5°C) is not addressed."
+      ],
+      "confidence": 0.97
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "The proposal’s scenario prescription may not be consistent with IFRS S2, which does not mandate a specific number of scenarios or a particular temperature goal.",
+        "Some respondents support the proposal while noting it would not prevent compliance with IFRS S2 and is consistent with the ISSB’s approach (e.g., not prescribing a specific number of scenarios).",
+        "Prescribing specific scenarios (including a mandated 1.5°C alignment) departs from IFRS S2’s principles-based approach.",
+        "Guidance should better align the scenario requirement with international expectations as the regime develops.",
+        "Others seek guidance to ensure scenario definitions and baseline assumptions are consistent with broader international practice, while avoiding over-prescription."
+      ],
+      "organizations": [
+        "BDO Australia",
+        "BCI",
+        "Australian Banking Association (ABA)",
+        "Australian Forrest Products Association (AFPA)",
+        "BCA",
+        "Curtin University and Macquarie University",
+        "EY",
+        "Environmental Defenders Office (EDO)",
+        "CBA",
+        "Deloitte",
+        "Australasian Council of Auditors-General (ACAG)",
+        "Environment Institute of Australia and New Zealand (EIANZ)",
+        "Australian Finance Industry Association (AFIA)",
+        "Insurance Council of Australia (ICA)_edsr1_ica",
+        "Australian Financial Markets Association (AFMA)",
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)",
+        "Whitehaven Coal",
+        "BHP"
+      ],
+      "representative_quote": "Agree — Requiring disclosure of climate resilience assessments against at least two scenarios, including one aligned to the most ambitious temperature goal (1.5°C) in the Climate Change Act, will enhance comparability and aligns with international goals. The ABA requests further guidance on the choice among mu..."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Mandating at least two scenarios (including a 1.5°C pathway) is viewed as imposing significant compliance burden and cost, especially where quantitative tools are limited.",
+        "Some respondents seek limits on the number of scenarios required to reduce reporting burden.",
+        "Prescriptive scenario requirements (e.g., minimum number and mandatory 1.5°C scenario) could increase cost and complexity.",
+        "Scenario prescription is expected to increase complexity and may discourage investment by amplifying perceived risks.",
+        "Prescriptive scenario requirements are argued to add cost and complexity beyond principles-based IFRS wording."
+      ],
+      "organizations": [
+        "BCI",
+        "ABS_edsr1_abs",
+        "AALC_edsr1_aalc",
+        "Australian Finance Industry Association (AFIA)",
+        "City of Newcastle",
+        "National Farmers Federation (NFF)",
+        "Kate McNicholl_edsr1_katemcnicholl",
+        "UniSuper",
+        "City of Ryde_edsr1_cityofryde",
+        "Australian Retailers Association (ARA)",
+        "Whitehaven Coal",
+        "Australian Pork Limited (APL)",
+        "Scyne Advisory",
+        "Australian Institute of Company Directors (AICD)",
+        "Institute of Public Accountants (IPA)_edsr1_ipa",
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)",
+        "ACSI_edsr1_acsi",
+        "The Adamantem Group_edsr1_the-adamantem-group",
+        "Australian Information Industry Association (AIIA)"
+      ],
+      "representative_quote": "ABS agrees that more scenarios provide more information, but is mindful of the cost to entities in providing multiple scenarios. Businesses may only have capacity to prepare data for 1–2 scenarios; ABS agrees that consistency in the chosen temperature setting would be helpful for a broader user base."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Disclosure of existing physical risk may be sufficient for risks equivalent to the proposed scenario analysis.",
+        "Some respondents question the value of modelling a 1.5°C scenario for physical risk where material physical risks may arise at higher temperature outcomes."
+      ],
+      "organizations": [
+        "AGL_edsr1_agl"
+      ],
+      "representative_quote": "AGL agrees that a minimum of two scenarios is appropriate, but sees limited value in modelling a 1.5°C scenario for physical risk (as material physical risks arise under higher temperature scenarios) and considers disclosure of existing physical risk sufficient for risks equivalent to the proposed scenario analysis."
+    }
+  },
+  "report": "# Question 10: Summary\n\n## Question\nDo you agree with the proposal in [draft] ASRS 2 paragraph Aus22.1? Please provide reasons to support your view.\n\n## Response Overview\n- Total Responses: 108\n- Classifications Completed: 108\n\n## Position Breakdown\n- **agree**: 41 (38.0%)\n- **disagree**: 24 (22.2%)\n- **no_response**: 32 (29.6%)\n- **qualified_agree**: 11 (10.2%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: concerned\n- **Organizations**: 18\n- **Key Arguments**:\n  - The proposal’s scenario prescription may not be consistent with IFRS S2, which does not mandate a specific number of scenarios or a particular temperature goal.\n  - Some respondents support the proposal while noting it would not prevent compliance with IFRS S2 and is consistent with the ISSB’s approach (e.g., not prescribing a specific number of scenarios).\n  - Prescribing specific scenarios (including a mandated 1.5°C alignment) departs from IFRS S2’s principles-based approach.\n\n> Agree — Requiring disclosure of climate resilience assessments against at least two scenarios, including one aligned to the most ambitious temperature goal (1.5°C) in the Climate Change Act, will enhance comparability and aligns with international goals. The ABA requests further guidance on the choice among mu...\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 19\n- **Key Arguments**:\n  - Mandating at least two scenarios (including a 1.5°C pathway) is viewed as imposing significant compliance burden and cost, especially where quantitative tools are limited.\n  - Some respondents seek limits on the number of scenarios required to reduce reporting burden.\n  - Prescriptive scenario requirements (e.g., minimum number and mandatory 1.5°C scenario) could increase cost and complexity.\n\n> ABS agrees that more scenarios provide more information, but is mindful of the cost to entities in providing multiple scenarios. Businesses may only have capacity to prepare data for 1–2 scenarios; ABS agrees that consistency in the chosen temperature setting would be helpful for a broader user base.\n\n### materiality\n- **Sentiment**: concerned\n- **Organizations**: 1\n- **Key Arguments**:\n  - Disclosure of existing physical risk may be sufficient for risks equivalent to the proposed scenario analysis.\n  - Some respondents question the value of modelling a 1.5°C scenario for physical risk where material physical risks may arise at higher temperature outcomes.\n\n> AGL agrees that a minimum of two scenarios is appropriate, but sees limited value in modelling a 1.5°C scenario for physical risk (as material physical risks arise under higher temperature scenarios) and considers disclosure of existing physical risk sufficient for risks equivalent to the proposed scenario analysis.\n\n"
+}

@@ -1,0 +1,1375 @@
+{
+  "question": {
+    "question_number": "5",
+    "question": "Do you agree with the AASB's view that if an entity elects to make industry-based disclosures, the entity should consider the applicability of well-established and understood metrics associated with particular business models, activities or other common features that characterise participation in the same industry, as classified in ANZSIC?",
+    "expected_answer": "Agree or Disagree (with reasons).",
+    "other_context": "The industry classification system used in Australia is the Australian and New Zealand Standard Industrial Classification (ANZSIC) issued by the Australian Bureau of Statistics. To avoid introducing requirements that would require an entity to use another industry classification system, the AASB is proposing to specify in [draft] ASRS Standards that, if an entity elects to make industry-based disclosures, the entity shall consider the applicability of well-established and understood metrics associated with particular business models, activities or other common features that characterise participation in the same industry, as classified in ANZSIC."
+  },
+  "classifications": [
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ABS supports the use of ANZSIC for industry classification and associated metrics.",
+        "Entities already report to the ABS based on ANZSIC, aligning with common metrics for their business type."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [
+        "Entity should be permitted to apply different classification systems if they are well-established, widely understood, and robust"
+      ],
+      "key_rationale": [
+        "Flexibility is needed to avoid additional costs that do not benefit users",
+        "Many Australian insurers are part of global groups using different classification systems, so mandating ANZSIC would disadvantage these entities"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Restricting to ANZSIC codes may limit the relevance of industry-based metrics disclosed.",
+        "International comparability is better supported by using the Global Industry Classification Standard (GICS), which is widely used by investors."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text does not explicitly state a position on the question."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response provided in submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Requirement to consider industry-based metrics should be limited to material aspects of an entity’s business operations"
+      ],
+      "key_rationale": [
+        "AGL agrees with the proposed approach and notes consistency with current disclosures",
+        "Entities may operate across various sectors, so industry-based metrics should only apply to material aspects"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Well-established and understood metrics may not be appropriate for all industries or entities.",
+        "Entities should have optionality to introduce new metrics where appropriate."
+      ],
+      "key_rationale": [
+        "Use of common metrics allows for better comparison between entities in the same industry.",
+        "The evolving nature of climate-related information and entity-specific differences require flexibility to introduce new metrics."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "qualified_agree",
+      "strength": "strong",
+      "conditions": [
+        "ASRS Standards should permit entities to refer to and disclose in line with other standards such as SASB.",
+        "Entities should have the option to incorporate SASB's industry-specific metrics if not compatible with ANZSIC."
+      ],
+      "key_rationale": [
+        "Australian entities participate in the global economy and often need to comply with international reporting standards.",
+        "Allowing use of SASB metrics enables internationally comparable disclosures and reduces reporting burden.",
+        "Removing the option to use international standards would hinder alignment with global best practice and increase reporting complexity."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring industry-based disclosures and consideration of well-established metrics aligned to ANZSIC to avoid introducing other industry classification systems.",
+        "Promotes comparability and relevance of disclosures across entities within the same industry.",
+        "Reliance on ANZSIC-based metrics helps maintain consistency with Australian industry reporting norms."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit position on ANZSIC-based industry metrics is provided.",
+        "Focus is on alignment with IFRS S2 and international comparability rather than the specific proposal."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "There may be instances where climate-related risks and opportunities are not covered by AASB guidelines or relevant standards.",
+        "ATCO wishes to disclose such information with appropriate notes clarifying the framework used."
+      ],
+      "key_rationale": [
+        "Applying the ANZSIC framework would provide consistency across industry for metrics.",
+        "Flexibility is needed to disclose information not specifically covered by existing guidelines, with clear disclosure of the framework applied."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should address practical challenges such as entities not knowing or sharing ANZSIC codes, and clarify responsibility for developing ANZSIC-specific disclosures.",
+        "Consistency and comparability may be compromised unless these challenges are resolved."
+      ],
+      "key_rationale": [
+        "ACAG broadly aligns with the AASB’s view but highlights practical difficulties in applying industry-based disclosures using ANZSIC codes.",
+        "Concerns about lack of awareness of ANZSIC codes, multiple codes, and unclear responsibility for developing disclosures could lead to inconsistency."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "A mapping document should be created to translate global classifications into ANZSIC codes to reduce duplication and improve comparability.",
+        "Consider updating ANZSIC coding to a more granular level, especially for climate-related disclosures.",
+        "Allow reporting entities to align with the industry classification (domestic or global) best suited to their needs in the interim."
+      ],
+      "key_rationale": [
+        "Adoption of ANZSIC codes alone creates duplication for entities operating internationally and complicates global comparability.",
+        "Domestic banks' systems are already set up for ANZSIC, so adopting international codes would also be problematic and duplicative.",
+        "A mapping solution and potential ANZSIC updates would address these challenges and support both domestic and international comparability."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Need for flexibility for reporting entities to decide which industry-based disclosures are appropriate",
+        "Support for express provision permitting additional voluntary disclosures beyond minimum requirements"
+      ],
+      "key_rationale": [
+        "Supports reference to well-established metrics for industry-based disclosures",
+        "Emphasizes flexibility and voluntary disclosures to assist international entities in streamlining reporting"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided",
+        "The submission does not address the question"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposal is too open to interpretation and will result in inconsistent metrics within the same industry.",
+        "The approach undermines the goal of consistent and comparable reporting.",
+        "Suggests retaining original IFRS wording and mapping SASB terminology to ANZSIC as an alternative."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Disclosures should be based on financial materiality over industry-based criteria",
+        "Flexibility in applying the most relevant standards is recommended",
+        "Future guidance should prioritise interoperability and consistency with existing standards"
+      ],
+      "key_rationale": [
+        "Prioritisation of financial materiality over strict industry-based criteria",
+        "Need for flexibility and alignment with existing standards for interoperability and consistency"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Supports industry-based metrics being voluntary",
+        "Questions the utility of requiring ANZSIC classification"
+      ],
+      "key_rationale": [
+        "Requirement to apply ANZSIC classifications is unhelpful to users and reduces international comparability",
+        "Neither ANZSIC nor GICS provide industry-based metrics, making the classification requirement of unclear utility"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Supports voluntary disclosures",
+        "Emphasises need for interim flexibility due to knowledge gaps",
+        "Notes concerns about cost and burden"
+      ],
+      "key_rationale": [
+        "Supports voluntary industry-based disclosures and linkages to existing frameworks",
+        "Highlights concerns about cost, burden, and knowledge gaps in climate-related disclosures for agriculture"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly state a position on the question."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports use of well-established metrics associated with ANZSIC-classified industries for disclosures.",
+        "Emphasizes flexibility for entities with multi-industry participation and relevance of ANZSIC-based metrics."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Guidance is needed on what information is expected from superannuation funds.",
+        "If guidance is insufficient, changes to the reporting standard may be required to reflect materiality principles and focus on investments rather than operations."
+      ],
+      "key_rationale": [
+        "Supports using ANZSIC and well-established metrics to avoid introducing additional classification systems.",
+        "Emphasizes the need for clear guidance and potential adjustments to ensure disclosures are relevant to superannuation funds."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Development of customised sector guidance and metrics for asset owners is needed"
+      ],
+      "key_rationale": [
+        "Asset owners such as pension and superannuation funds have unique characteristics as both preparers and users of climate disclosures.",
+        "There is a reliance on external entities for climate-related information, necessitating industry-specific disclosure requirements."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Flexibility should be provided by removing the reference to ANZSIC, as global investors may use other classification systems."
+      ],
+      "key_rationale": [
+        "Supports considering well-established and understood metrics for industry-based disclosures.",
+        "Notes that while ANZSIC is commonly used in Australia, global investors may use other systems, so flexibility is preferable."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [
+        "Suggests an 'if not, why not' approach requiring entities to explain non-disclosure of SASB metrics",
+        "Recommends explicit requirement to refer to and consider SASB Standards"
+      ],
+      "key_rationale": [
+        "Industry-specific information (such as SASB Standards) is fundamental for users' understanding of climate risks and opportunities",
+        "Omitting SASB Standards reduces comparability and relevance of disclosures for Australian stakeholders"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Mandating use of ANZSIC industry classifications may add significant additional costs for entities that also report under international standards such as IFRS S2 or SASB.",
+        "ANZSIC is only a classification mechanism and does not guarantee access to suitable or comparable industry metrics, potentially limiting usefulness.",
+        "Preference for allowing entities to choose between ANZSIC and other frameworks (e.g., SASB) for industry-based disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Further investigation into the suitability of the ANZSIC system is needed, especially for entities spanning multiple industry classifications.",
+        "Consideration of whether further guidance on classification is required.",
+        "Assessment of how the ANZSIC system maps to other prominent classification systems such as the NACE system."
+      ],
+      "key_rationale": [
+        "The ANZSIC system may not be suitable for entities operating across multiple industry classifications.",
+        "There may be a need for additional guidance or mapping to other classification systems to ensure suitability."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Recommend AASB provides a mapping between key global classification frameworks to support interoperability and market participants operating in multiple jurisdictions"
+      ],
+      "key_rationale": [
+        "Supports the proposal and the application of ANZSIC classification for industry-based disclosures",
+        "Emphasizes the need for interoperability by recommending mapping to other global classification frameworks"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "BCI recommends the AASB reconsider the decision to omit industry-specific disclosures from its standards.",
+        "Investors require consistent, industry-specific sustainability information, as demonstrated by public statements from major pension plans."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not mention ANZSIC.",
+        "No reference to related metrics or the specific proposal."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Guidance should be provided by the AASB to assist entities with applying the metrics."
+      ],
+      "key_rationale": [
+        "Supports considering well-established and understood metrics for industry-based disclosures.",
+        "Requests additional guidance from the AASB to help entities implement this approach."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "This approach is common market practice in Australia today.",
+        "It supports comparability with industry-level reporting and data provided by the Australian Bureau of Statistics."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission did not address the question.",
+        "No substantive response was provided regarding the AASB's view."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports specifying that industry-based disclosures should consider well-established metrics within ANZSIC.",
+        "Supports use of ANZSIC to avoid introducing an alternative industry classification system."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Consistency enables the efficient application of the standard"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "CEIG agrees with the proposed ANZSIC-based industry disclosures.",
+        "CEIG supports considering well-established metrics associated with the ANZSIC class."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit answer found in submission.",
+        "Climateworks submission does not provide a direct Agree/Disagree statement on ANZSIC-based metrics within industry disclosures."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit agreement or disagreement is stated.",
+        "The submission does not provide a direct position on the question."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address industry-based disclosures.",
+        "No explicit stance is provided on ANZSIC metrics or the AASB's proposal."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly address the question regarding industry-based disclosures or ANZSIC metrics.",
+        "COBA's comments focus on adoption of IFRS S1/S2 and emissions accounting, emphasizing alignment and cross-referencing rather than industry-based metrics."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ASRS 2 using ANZSIC classifications is not significantly misaligned with ISSB S2.",
+        "ANZSIC codes are widely used by the ATO and other government agencies."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Concerns about duplication of reporting effort for foreign entities and Australian entities reporting overseas",
+        "Potential misalignment with global industry classifications leading to lack of global comparability",
+        "Additional cost burdens for affected organizations"
+      ],
+      "key_rationale": [
+        "Use of ANZSIC classification may cause duplication of reporting and increased costs for multinational entities",
+        "Misalignment with global industry classifications could reduce comparability and usefulness of disclosures"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address ANZSIC or propose ANZSIC-based metrics.",
+        "The response discusses industry-specific guidelines and references SASB, not the AASB's ANZSIC-based proposal."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission did not address the question.",
+        "No substantive response provided regarding the proposal."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Entities should be able to choose to use industry-based disclosure guidelines as long as they meet the requirements of the new Standards and are based on the current state of knowledge for climate-related reporting for the relevant industry."
+      ],
+      "key_rationale": [
+        "Supports flexibility for entities to choose industry-based disclosure guidelines.",
+        "Emphasizes alignment with the requirements of the new Standards and current climate-related reporting knowledge."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Industry specificity is essential for useful disclosures, and climate-related risks and opportunities vary significantly by industry.",
+        "The SICS is more internationally applicable than ANZSIC, and the AASB should support standardised, comparable disclosures worldwide rather than centering on an Australian classification system."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Industry-based Guidance should also be referenced",
+        "Industry-based Guidance should be sufficiently internationalised and undergo full due process including AASB’s due process"
+      ],
+      "key_rationale": [
+        "The ANZSIC approach is a reasonable supplement to ISSB’s requirements until international guidance is fully developed",
+        "The proposal provides useful interim guidance to promote comparability between entities in the same industry"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Recommends adopting globally mature industry guidance as industry-based metrics mature to ensure consistency and comparability across entities"
+      ],
+      "key_rationale": [
+        "Supports industry-based disclosures and use of ANZSIC-based metrics",
+        "Emphasizes the importance of globally mature industry guidance for consistency and comparability"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address the question.",
+        "No substantive response is provided regarding the AASB's view on industry-based disclosures."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "qualified_disagree",
+      "strength": "strong",
+      "conditions": [
+        "Clarification needed on what constitutes 'well-established and understood' metrics.",
+        "Concerns about the relevance and applicability of ANZSIC for users of financial statements.",
+        "Compliance burden for preparers due to ANZSIC requirement.",
+        "Potential mismatch between ANZSIC classification and sustainability-related risks/opportunities.",
+        "Departure from international baseline reduces comparability and increases risk of Australian divergence."
+      ],
+      "key_rationale": [
+        "ANZSIC classification is rarely used in general business and may not be relevant for users of financial statements.",
+        "ANZSIC may not align with sustainability-related risks and opportunities, and its use increases compliance burden and risks divergence from international standards."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No response was provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Proposal may not suit diversified entities; Suggests 'if not, why not' disclosure requirement"
+      ],
+      "key_rationale": [
+        "Supports considering applicability of well-established metrics for industry-based disclosures",
+        "Notes that the approach may not suit all entities, especially diversified ones with climate risks outside their main industry classification"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "ANZSIC is not relevant to the public sector and may cause inconsistency.",
+        "Entities must use professional judgment and materiality when industry metrics are unclear or unavailable.",
+        "AASB should provide guidance for identifying appropriate industries and handling entities operating across multiple industries.",
+        "Potential for reduced comparability if multiple metric frameworks are used."
+      ],
+      "key_rationale": [
+        "Industry-based disclosures using recognised metrics improve communication and comparability.",
+        "ANZSIC provides a useful framework for tailoring sustainability reporting, but practical challenges exist regarding relevance, metric selection, and comparability."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports ASRS Standards expressly permitting voluntary disclosures based on other frameworks",
+        "Mentions relevant frameworks such as GRI or SASB as examples"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The IPA describes the proposal as pragmatic and workable for industry-based disclosures.",
+        "The IPA commends alignment with current Australian frameworks and legislation, reducing reporting burden on stakeholders."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Allow flexibility for Australian subsidiaries of multinational entities to use well-recognised industry classification systems other than ANZSIC.",
+        "AASB should establish a timeline for introducing internationally aligned industry-based metrics.",
+        "Recommend field testing ISSB baseline metrics with large Australian entities."
+      ],
+      "key_rationale": [
+        "Facilitates international alignment and allows subsidiaries to leverage parent company disclosures.",
+        "Streamlines reporting processes and minimises duplication of effort."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly express agreement or disagreement with the ANZSIC-based industry metrics requirement.",
+        "Focuses on concerns about regulatory burden and impact on SMEs rather than specific metric choices or industry-based disclosures."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [
+        "AASB should consider allowing optionality between ANZSIC and GIC codes",
+        "ASRSs should permit voluntary disclosures based on other relevant frameworks"
+      ],
+      "key_rationale": [
+        "ASX uses GIC codes, which may be more appropriate for some entities",
+        "Optionality and flexibility enhance international comparability and shareholder understanding"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide an explicit agree or disagree stance on the use of ANZSIC-based industry metrics.",
+        "Focus is placed on tailoring to the local government context and avoiding undue cost, rather than addressing the specific proposal."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the question of ANZSIC-based industry metrics.",
+        "Focus is on resource constraints, voluntary adoption, and phased implementation rather than industry-based disclosures."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Express clear agreement with the proposed requirements in the draft ASRS Standards.",
+        "Supports consideration of well-established and understood metrics as classified in ANZSIC for industry-based disclosures."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly agree or disagree with the proposal.",
+        "It notes related considerations (industry-based segmentation and interoperability) but does not address the ANZSIC-based metric requirement directly."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The MCA submission does not explicitly address the question.",
+        "No substantive position or rationale is provided regarding the use of ANZSIC for industry-based disclosures."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Support is for the interim approach; entities may provide additional voluntary disclosures as long as they do not obscure or conflict with required disclosures."
+      ],
+      "key_rationale": [
+        "The approach is generally supported as it encourages high quality and comparable disclosures.",
+        "Allowing voluntary disclosures using other standards is appropriate provided they do not obscure or conflict with required disclosures."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Consideration of globally accepted industry classification standards such as GICS and NACE in addition to ANZSIC"
+      ],
+      "key_rationale": [
+        "ANZSIC is widely accepted in Australia and New Zealand, but global comparability requires consideration of other standards.",
+        "Inclusion of core industry-specific metrics from different classification systems enhances comparability of industry-specific risks for investors."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ANZSIC is the logical industry classification to be applied in the Australian context and is already used in existing financial and regulatory reporting.",
+        "The SASB Standards are US-centric and not representative of the Australian or global market."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the excerpt."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Cautions against requiring a different classification system",
+        "Supports cross-referencing with SASB where appropriate"
+      ],
+      "key_rationale": [
+        "Supports using ANZSIC as Australia's industry classification for industry-based disclosures",
+        "Prefers ANZSIC metrics and cross-referencing with SASB where appropriate"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address ANZSIC-based industry disclosures.",
+        "No explicit response provided regarding the proposal or related metrics."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "qualified_agree",
+      "strength": "weak",
+      "conditions": [
+        "There must be transparency over which organisations are classified under which industry division."
+      ],
+      "key_rationale": [
+        "Support is contingent on transparency regarding industry classification.",
+        "The response does not express outright opposition but raises a prerequisite for agreement."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Alignment with international standards (i.e., IFRS) will help reduce burdens on local entities with foreign parent."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit comment on the ANZSIC-based industry metrics proposal.",
+        "General preference for IFRS S1/S2 wording to maximise interoperability, but not directly addressing the question."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Flexibility should be allowed by permitting but not requiring the use of a particular source of metrics.",
+        "Optionality to consider the relevance of other industry classifications (such as GICS) should be supported, especially for entities already complying with ISSB standards."
+      ],
+      "key_rationale": [
+        "Industry-based disclosures should refer only to well-established and understood metrics.",
+        "The property industry uses a variety of globally recognised, locally tailored frameworks, so flexibility is needed rather than mandating a single classification system."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Recommend allowing flexibility for entities to apply SASB guidance"
+      ],
+      "key_rationale": [
+        "Harmonisation among entities within the same industry is important",
+        "Flexibility to use SASB guidance is recommended"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [
+        "Entities should be permitted to use different well-established, widely understood, and robust classification systems, not just ANZSIC.",
+        "Entities should disclose which classification system(s) they have applied.",
+        "Flexibility should be provided for entities with a global footprint to avoid unnecessary costs and confusion."
+      ],
+      "key_rationale": [
+        "Flexibility in classification systems avoids additional costs and confusion for entities with global operations.",
+        "Allowing use of other well-established classification systems (e.g., NAICS, NACE) can result in similar outcomes and is more cost-effective.",
+        "Disclosure of the classification system used increases transparency for users."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the RMAC submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "qualified_disagree",
+      "strength": "strong",
+      "conditions": [
+        "ASRS should not restrict entities to using only ANZSIC classifications",
+        "Entities should be allowed to use well-established global disclosure frameworks and metrics",
+        "AASB should align with IFRS S1 and provide guiding principles for classification"
+      ],
+      "key_rationale": [
+        "Restricting to ANZSIC may cause confusion and additional regulatory burden due to inconsistency with global standards",
+        "Flexibility is needed to allow use of globally recognized frameworks and metrics for comparability and effective sustainability reporting"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports the use of well-established and understood metrics within the ANZSIC framework for industry-based disclosures.",
+        "Aims to avoid requiring the use of another industry classification system, emphasizing consistency within ANZSIC."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Relating disclosures to industry-based norms using well-established and best practice metrics enhances comparability and clarity.",
+        "Application of the AASB’s view balances consistency and relevance of disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Entities should follow the ANZSIC classification of industry disclosures.",
+        "Physical and transitional risks should be captured."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should consider requiring disclosure of industry-based metrics for consistency",
+        "Consider phasing in the requirement to a later date as relief"
+      ],
+      "key_rationale": [
+        "Supports the proposal to use well-established industry metrics",
+        "Emphasizes the importance of consistency in disclosures locally and globally",
+        "Suggests phased implementation to ease transition"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit agreement or disagreement stated in the submission.",
+        "No substantive response provided to the specific question."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly address the question.",
+        "No direct or substantive answer to the proposal is provided in the supplied extract."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Harmonise with IFRS S1 to avoid confusion",
+        "Entities should consider disclosures by others in same industry or region as per IFRS S1"
+      ],
+      "key_rationale": [
+        "Requirement to use ANZSIC may cause confusion due to multiple industry classification frameworks in use",
+        "Harmonisation with IFRS S1 would reduce confusion and improve consistency"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response repeats the consultation context without expressing a clear opinion.",
+        "No substantive support, opposition, or qualification is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response provided in the excerpt."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Cross-industry metrics are useful for comparability across industry-specific standards and multiple sectors.",
+        "The ANZSIC-based approach avoids introducing a different industry-classification system."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Industry-based metrics should be encouraged but not mandated in a way that discourages their consideration.",
+        "Emphasis should be on relevant sustainability-related information, not just sector classification tools like ANZSIC.",
+        "Baseline alignment with IFRS S2 should be maintained, with clarifications as needed."
+      ],
+      "key_rationale": [
+        "Industry-based metrics are relevant and useful for decision making, but ANZSIC is only a classification tool and does not provide guidance on climate-related disclosures.",
+        "A common, standardised approach (like IFRS S2) provides a baseline for consistent and comparable disclosures, but entities should not be limited to only sector-based guidance."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Using ANZSIC avoids introducing requirements to use another industry classification system.",
+        "Supports comparability of entity disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "alternative_proposal",
+      "strength": "strong",
+      "conditions": [
+        "Supports voluntary disclosures outside the standard"
+      ],
+      "key_rationale": [
+        "GICS is the standard used by most listed companies and is globally recognized.",
+        "Adopting GICS will support comparability and comprehensibility of entity disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not contain a clear agree/disagree stance on the ANZSIC-related requirement.",
+        "No substantive response to the specific question was provided."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No response was provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "No answer was provided in the submission."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports the use of well-established metrics for industry classifications (ANZSIC)",
+        "Believes deferring to sector-developed metrics promotes consistency and reduces duplication",
+        "Highlights WSAA's capability to develop sector-specific metrics and guidelines for consistent disclosure"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No explicit response provided.",
+        "No substantive position or rationale stated."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Westpac did not explicitly state agreement or disagreement with the proposal.",
+        "The response focused on other topics such as climate-related disclosures and did not address ANZSIC-based industry metrics."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Explicit agreement with AASB’s view on industry-based disclosures.",
+        "Supports use of well-established and understood metrics as classified in ANZSIC."
+      ],
+      "confidence": 1.0
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "ANZSIC may not be the most relevant classification system for climate and sustainability disclosures",
+        "Alignment with global standards such as SASB may be preferable, especially in early years"
+      ],
+      "key_rationale": [
+        "Supports considering well-established and understood metrics within the industry",
+        "Notes that global standards like SASB may better align with material issues for sustainability disclosures than ANZSIC"
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Some respondents prefer flexibility to use other internationally recognized classification systems.",
+        "Concerns that ANZSIC classifications are inconsistent with global standards such as SASB, ISSB, and IFRS.",
+        "Optionality or flexibility in classification systems is preferred to support international interoperability.",
+        "Calls for flexibility to allow entities to apply international classification systems or guidance.",
+        "Emphasis on the importance of harmonisation and comparability with global peers."
+      ],
+      "organizations": [
+        "Financial Services Council (FSC)_edsr1_fsc",
+        "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+        "ASIC",
+        "Australian Sustainable Finance Institute_edsr1_asfi",
+        "Clean Energy Investor Group (CEIG)",
+        "Australian Information Industry Association (AIIA)_edsr1_aiia",
+        "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+        "EY_edsr1_ey",
+        "UniSuper_edsr1_unisuper",
+        "APRA",
+        "MSCI ESG Research LLC_edsr1_msci",
+        "ACCA_edsr1_acca",
+        "ACSI",
+        "Australian Retirement Trust (ART)_edsr1_art",
+        "PwC_edsr1_pwc",
+        "Accountants and Actuaries Liaison Committee (AALC)",
+        "KPMG_edsr1_kpmg",
+        "Thinkstep ANZ_edsr1_thinkstepanz",
+        "Ampol"
+      ],
+      "representative_quote": "The correspondence emphasizes alignment with IFRS S2 and related considerations for international comparability and governance, rather than a specific stance on ANZSIC-based disclosures. (ASIC)"
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Deferring to sector-developed metrics can reduce duplication and complexity.",
+        "Rigid requirements may increase implementation complexity without clear benefits.",
+        "Phasing in requirements could provide relief and reduce immediate burden.",
+        "Using a familiar classification system (ANZSIC) avoids the burden of adopting new systems.",
+        "Support for voluntary adoption to allow entities time to upskill."
+      ],
+      "organizations": [
+        "Accountants and Actuaries Liaison Committee (AALC)",
+        "ACCA_edsr1_acca",
+        "Thinkstep ANZ_edsr1_thinkstepanz",
+        "ACSI",
+        "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+        "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+        "QBE Insurance Group_edsr1_qbe",
+        "Local Government NSW (LGNSW)_edsr1_lgnsw",
+        "WSAA_edsr1_wsaa",
+        "Ampol",
+        "Australian Institute of Company Directors (AICD)_edsr1_aicd"
+      ],
+      "representative_quote": "We consider there needs to be flexibility around the industry classifications applied to avoid additional costs being incurred that yield no benefits for users. (AALC)"
+    },
+    "industry_metrics": {
+      "theme_name": "industry_metrics",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Industry-based disclosures should be based on current knowledge and frameworks.",
+        "Support for entities electing to make disclosures based on industry classification.",
+        "Entities should consider well-established and understood metrics relevant to their industry.",
+        "Deferring to sector-developed metrics supports comparability and reduces duplication.",
+        "Industry-based disclosures enhance comparability and relevance for users."
+      ],
+      "organizations": [
+        "Financial Services Council (FSC)_edsr1_fsc",
+        "City of Newcastle",
+        "Maritime Union of Australia (MUA)_edsr1_mua",
+        "Monash University_edsr1_monashuniversity",
+        "Herbert Smith Freehills (HSF)_edsr1_hsf",
+        "National Australia Bank (NAB)_edsr1_nab",
+        "Whitehaven Coal_edsr1_whitehavencoal",
+        "Grant Thornton Australia_edsr1_grantthornton",
+        "AGL",
+        "Australian Sustainable Finance Institute_edsr1_asfi",
+        "Clean Energy Investor Group (CEIG)",
+        "City of Ryde",
+        "CBA",
+        "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+        "EY_edsr1_ey",
+        "APRA",
+        "ABS",
+        "Business Council of Australia (BCA)",
+        "Australian Retailers Association (ARA)_edsr1_ara",
+        "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+        "IGCC_edsr1_igcc",
+        "SESIO Research Group (Swinburne)_edsr1_sesio",
+        "Australian Retirement Trust (ART)_edsr1_art",
+        "PwC_edsr1_pwc",
+        "Property Council of Australia (PCA)_edsr1_pca",
+        "Scyne Advisory_edsr1_scyneadvisory",
+        "WSAA_edsr1_wsaa",
+        "Sustainability Compliance team USYD_edsr1_usyd",
+        "Anthesis Australia Pty",
+        "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+        "Ampol"
+      ],
+      "representative_quote": "APRA supports requiring industry-based disclosures and the consideration of well-established metrics aligned to ANZSIC, to avoid introducing other industry classification systems and to promote comparability and relevance of disclosures across entities within the same industry. (APRA)"
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Recommendation for flexibility in applying the most relevant standards based on materiality.",
+        "Materiality assessment should guide the selection of metrics and disclosures.",
+        "Recognition that not all industry metrics will be material or relevant to every entity.",
+        "Materiality should guide the selection and application of disclosure metrics.",
+        "Entities should focus on material aspects of their business when considering industry-based metrics."
+      ],
+      "organizations": [
+        "Ampol",
+        "Australian Information Industry Association (AIIA)_edsr1_aiia",
+        "AGL"
+      ],
+      "representative_quote": "AGL suggests that any requirement to consider industry-based metrics be limited to the material aspects of an entity’s business operations. (AGL)"
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Avoiding undue cost is particularly important for NFP and public sector organizations.",
+        "Capacity-building and consultation are necessary for NFP sector adoption.",
+        "Local government and public sector entities require tailored approaches."
+      ],
+      "organizations": [
+        "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+        "Local Government NSW (LGNSW)_edsr1_lgnsw"
+      ],
+      "representative_quote": "It emphasizes the broader need for tailoring to the local government context, avoiding undue cost, and enabling consultation and capacity-building."
+    }
+  },
+  "report": "# Question 5: Summary\n\n## Question\nDo you agree with the AASB's view that if an entity elects to make industry-based disclosures, the entity should consider the applicability of well-established and understood metrics associated with particular business models, activities or other common features that characterise participation in the same industry, as classified in ANZSIC?\n\n## Response Overview\n- Total Responses: 101\n- Classifications Completed: 101\n\n## Position Breakdown\n- **agree**: 21 (20.8%)\n- **alternative_proposal**: 4 (4.0%)\n- **disagree**: 6 (5.9%)\n- **no_response**: 35 (34.7%)\n- **qualified_agree**: 31 (30.7%)\n- **qualified_disagree**: 4 (4.0%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: concerned\n- **Organizations**: 19\n- **Key Arguments**:\n  - Some respondents prefer flexibility to use other internationally recognized classification systems.\n  - Concerns that ANZSIC classifications are inconsistent with global standards such as SASB, ISSB, and IFRS.\n  - Optionality or flexibility in classification systems is preferred to support international interoperability.\n\n> The correspondence emphasizes alignment with IFRS S2 and related considerations for international comparability and governance, rather than a specific stance on ANZSIC-based disclosures. (ASIC)\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 11\n- **Key Arguments**:\n  - Deferring to sector-developed metrics can reduce duplication and complexity.\n  - Rigid requirements may increase implementation complexity without clear benefits.\n  - Phasing in requirements could provide relief and reduce immediate burden.\n\n> We consider there needs to be flexibility around the industry classifications applied to avoid additional costs being incurred that yield no benefits for users. (AALC)\n\n### industry_metrics\n- **Sentiment**: supportive\n- **Organizations**: 31\n- **Key Arguments**:\n  - Industry-based disclosures should be based on current knowledge and frameworks.\n  - Support for entities electing to make disclosures based on industry classification.\n  - Entities should consider well-established and understood metrics relevant to their industry.\n\n> APRA supports requiring industry-based disclosures and the consideration of well-established metrics aligned to ANZSIC, to avoid introducing other industry classification systems and to promote comparability and relevance of disclosures across entities within the same industry. (APRA)\n\n### materiality\n- **Sentiment**: supportive\n- **Organizations**: 3\n- **Key Arguments**:\n  - Recommendation for flexibility in applying the most relevant standards based on materiality.\n  - Materiality assessment should guide the selection of metrics and disclosures.\n  - Recognition that not all industry metrics will be material or relevant to every entity.\n\n> AGL suggests that any requirement to consider industry-based metrics be limited to the material aspects of an entity’s business operations. (AGL)\n\n### not_for_profit\n- **Sentiment**: concerned\n- **Organizations**: 2\n- **Key Arguments**:\n  - Avoiding undue cost is particularly important for NFP and public sector organizations.\n  - Capacity-building and consultation are necessary for NFP sector adoption.\n  - Local government and public sector entities require tailored approaches.\n\n> It emphasizes the broader need for tailoring to the local government context, avoiding undue cost, and enabling consultation and capacity-building.\n\n"
+}

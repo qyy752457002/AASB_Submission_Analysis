@@ -1,0 +1,1329 @@
+{
+  "question": {
+    "question_number": "19",
+    "question": "Do you agree with the proposal in paragraph AusB39.1 of [draft] ASRS 2? Please provide reasons to support your view.",
+    "expected_answer": "Agree or Disagree (with reasons).",
+    "other_context": "The AASB decided to add paragraph AusB39.1 to [draft] ASRS 2 to propose permitting an entity to disclose in the current reporting period its Scope 3 GHG emissions using data for the immediately preceding reporting period, if reasonable and supportable data related to the current reporting period is unavailable."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response states the approach is not supported.",
+        "It argues that the GHG Protocol Standards provide an international methodology that aligns with the national Climate Active program for calculating Scope 3 emissions.",
+        "It notes the City of Ryde seeks Climate Active certification by measuring emissions using GHG Protocol standards."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Including Scope 3 categories as examples improves comparability between entities and helps assess exposure to Scope 3 emissions over time.",
+        "The GHG Protocol is well understood, widely used internationally, and consistent with IPCC Guidelines; the 15 categories are broad enough to avoid gaps.",
+        "Because entities are only required to consider (not report against all) categories, they can start with categories where accuracy is reasonable and expand as data improves."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [
+        "Provided this is transparently disclosed to support coherent reporting and comparability."
+      ],
+      "key_rationale": [
+        "Permitting use of the immediately preceding period’s data for Scope 3 when current-period data is unavailable supports coherent reporting.",
+        "Transparent disclosure is necessary to maintain comparability."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it is not explicitly addressed in ACCA's submission.",
+        "No agreement, disagreement, or substantive reasoning is provided regarding paragraph AusB39.1."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports allowing prior-period data for Scope 3 emissions when current-period data are unavailable.",
+        "Aligns with a phased approach and provides time to develop systems for timely information."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Allowing entities to use prior-period data for Scope 3 emissions when current-period data is unavailable is appropriate.",
+        "For unlisted superannuation funds and other investors, financed emissions depend on investee disclosures and typically lag by about a year.",
+        "Clear guidance is needed on building financed emissions over time using the data hierarchy (from verified data to estimates) and applying the ‘undue cost and effort’ principle."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports providing relief to disclose current-period Scope 3 emissions using the immediately preceding period’s data when reasonable and supportable current-period data are unavailable.",
+        "Supports the requirement that entities clearly specify which elements of Scope 3 data pertain to each period."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "AGL supports permitting the use of prior-period data for Scope 3 when current-period data is unavailable."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports permitting use of prior-period data for Scope 3 when reasonable and supportable current-period data is unavailable, due to difficulty quantifying and verifying Scope 3 emissions that rely on third-party data.",
+        "Supports relief from disclosing Scope 3 in the first annual reporting period."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [
+        "If the proposal is retained, clearer guidance on the meaning of “reasonable and supportable data” is needed."
+      ],
+      "key_rationale": [
+        "Relief should be provided through the proposed delayed onset of Scope 3 reporting and assurance rather than allowing use of prior-period Scope 3 data.",
+        "Using lagged data could undermine year-on-year performance tracking, target monitoring, and trend analysis, particularly because Scope 3 often represents a large share of total emissions."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "APRA is concerned the proposed relief could be used to avoid disclosing significant changes in Scope 3 emissions in the relevant reporting period.",
+        "APRA prefers alignment with the ISSB approach, which permits use of information from a different reporting period only in specific circumstances (IFRS S2 para B19) to maintain disclosure quality and comparability."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Permits use of prior-period data for Scope 3 when current-period data are not reasonably and supportably available, providing proportionate and pragmatic relief.",
+        "Supports timely reporting while entities improve their data collection processes, consistent with the “without undue cost or effort” principle."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Allowing use of prior-period data for Scope 3 when current-period data is unavailable is pragmatic given the challenges of Scope 3 reporting.",
+        "Since NGER does not yet require Scope 3, providing this flexibility is sensible."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Permitting use of the immediately preceding period’s data for Scope 3 emissions provides flexibility when current-period data is unavailable."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "ACAG recommends not mandating Scope 3 at this time.",
+        "Permitting use of prior-period data for Scope 3 is acceptable only where current-period data is unavailable.",
+        "Entities must clearly disclose the extent and nature of prior-period inputs used."
+      ],
+      "key_rationale": [
+        "Supports allowing prior-period data for Scope 3 when current-period data is not available.",
+        "Emphasises transparency by requiring clear disclosure of the extent and nature of prior-period inputs used.",
+        "Notes a broader concern about not mandating Scope 3 at this time."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Seek clarification of what constitutes “reasonable and supportable information.”",
+        "Clarify how the approach applies across entities with different reporting years.",
+        "Clarify whether restatements are expected as more current data become available.",
+        "Clarify whether the relief is intended for using prior-period inputs versus reporting prior-period emissions.",
+        "Prefer greater flexibility on the age of data used.",
+        "Prefer using “estimation” terminology for Scope 3.",
+        "Encourage ISSB-level relief for international alignment."
+      ],
+      "key_rationale": [
+        "Supports allowing prior-period data for Scope 3 when current-period data are unavailable.",
+        "Requests important clarifications to ensure the approach is practical and consistent (e.g., definition of reasonable/supportable information, treatment across different reporting years, and whether restatements are required).",
+        "Advocates for flexibility and terminology alignment (data age, “estimation” wording) and for relief consistent with ISSB requirements to support international comparability."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question of whether AFIA agrees with the proposal in paragraph AusB39.1.",
+        "No reasons, arguments, or qualifications are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposal addresses significant data inaccuracies and reliance on third-party data for Scope 3.",
+        "It provides pragmatic transitional relief to reduce reporting burden, including deferring Scope 3 reporting in the first period and extending disclosure to the third year.",
+        "Allowing prior-period data when current-period data is unavailable aligns with improving data quality and feasibility."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "AFPA very strongly disagrees, arguing that jurisdictions with commonplace Scope 3 reporting take years to refine estimates, so businesses should begin using current-period data as soon as possible and engage value-chain partners.",
+        "AFPA considers reliefs around Scope 3 contradictory to a holistic risk approach."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Scope 3 data quality is expected to improve slowly and is dependent on third parties with varying fiscal year-ends, creating timing and availability issues.",
+        "There is inherent uncertainty in Scope 3 data, so allowing prior-period Scope 3 data when current-period data is unavailable is pragmatic.",
+        "Extended safe harbour and flexible reporting timelines reduce reporting burden while supporting disclosure quality."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "AICD explicitly supports permitting entities to disclose current-period Scope 3 emissions using immediately preceding-period data when reasonable and supportable current-period data is unavailable.",
+        "The approach is viewed as practical relief in circumstances where up-to-date data cannot be obtained."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states it was not addressed in the submission.",
+        "No reasons, support, opposition, or alternative views are provided regarding the proposal in AusB39.1."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Using prior-period data for Scope 3 when current-period data are unavailable is a pragmatic relief that recognises data lags.",
+        "It reduces duplication and complexity in Scope 3 reporting.",
+        "It helps manage the significant burden of Scope 3 data collection."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that no explicit position was provided.",
+        "It does not address whether prior-period data should be permitted for Scope 3 emissions when current-period data is unavailable."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "ART does not address whether it agrees or disagrees with the proposal in paragraph AusB39.1.",
+        "The response only notes that most financed emissions are Scope 3 and does not comment on the specific issue of using prior-period data for Scope 3."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Scope 3 emissions reporting should be voluntary until all reporting participants have access to high quality and accurate data."
+      ],
+      "key_rationale": [
+        "Access to accurate and qualified Scope 3 data is likely to be extremely difficult for many reporting participants, especially when relying on prior-period information.",
+        "Scope 3 information may often be estimates, increasing the risk of inaccuracy.",
+        "There is legal risk associated with the use of potentially inaccurate or non-robust Scope 3 data."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit agreement or disagreement with the proposal in AusB39.1.",
+        "It does not address the use of prior-period data for Scope 3 emissions when current-period data is unavailable."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ASFI supports allowing entities to use immediately preceding period data for Scope 3 when current-period data are unavailable.",
+        "The approach is supported provided entities explain why current data are not available."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "BDO supports permitting disclosure of Scope 3 emissions using prior-period data when current-period data is unavailable.",
+        "BDO considers the approach consistent with the Treasury Exposure Draft (section 296D(1)(d)(i))."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Allowing use of immediately preceding period data for Scope 3 when current period data is unavailable is practical.",
+        "It improves usability given common lags in supplier/customer reporting cycles."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "alternative_proposal",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Bloomberg does not explicitly agree/disagree, instead proposing an alternative relief measure: allow Scope 3 emissions to be reported later (up to one reporting year) to improve accuracy and validation.",
+        "The proposal acknowledges the trade-off that reporting later than Scope 1 and 2 is a drawback."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Introducing additional local relief to allow prior-period Scope 3 data would create divergence from IFRS S2.",
+        "This approach may reduce comparability across jurisdictions.",
+        "BCI prefers adhering closely to the ISSB baseline rather than adding jurisdiction-specific provisions."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Provides needed flexibility when current-period Scope 3 emissions data is not reasonably available",
+        "Supports timely reporting and reduces reporting burden during the data maturity phase",
+        "Aligned with a pragmatic implementation approach"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [
+        "Scope 3 GHG emissions disclosures should align with the period of related financial statements unless reasonable and supportable data for that period is not available without undue cost or effort.",
+        "If such data is not available without undue cost or effort, entities should be allowed to use scope 3 GHG data for the immediately preceding reporting period."
+      ],
+      "key_rationale": [
+        "Supports aligning scope 3 GHG emissions disclosure scope with the period of related financial statements.",
+        "Recognises a practical exception where relevant data for that period is not available without undue cost or effort, allowing use of the immediately preceding period."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Permitting use of prior-period data for Scope 3 when current-period reasonable and supportable data are unavailable reduces reporting burden.",
+        "Leveraging publicly available and verified data (e.g., NGERs, CERT, Climate Active) improves robustness."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide Central Coast Council’s view on whether it agrees or disagrees with the proposal.",
+        "The response only reproduces the question/background and contains no substantive position or reasoning."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the topic was not addressed and no comment was provided.",
+        "There is no indication of agreement, disagreement, or any conditions related to allowing prior-period data for Scope 3 emissions."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it was not addressed and that the organization does not comment on the proposal.",
+        "No agreement, disagreement, or conditional support is provided regarding permitting prior-period data for Scope 3 emissions."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports permitting prior-period data for Scope 3 when current-period data is unavailable due to value-chain complexity.",
+        "Provides practical flexibility while maintaining transparency.",
+        "Recommends requiring explanatory information about why current-period data could not be captured."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not state agreement or disagreement with the proposal in AusB39.1.",
+        "It only notes that the document does not address permitting the use of prior-period data for Scope 3 emissions when current-period data are unavailable."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Permits practical relief by allowing disclosure of prior-period Scope 3 data when current-period data are unavailable, supporting timely implementation while capabilities build.",
+        "Maintains usefulness for users if the approach and plans to improve data quality are transparently disclosed."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text does not address whether the organization agrees or disagrees with the proposal in AusB39.1.",
+        "It explicitly states that no position was found regarding permitting prior-period data for current-period Scope 3 emissions when current-period data are unavailable."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Permits use of prior-period Scope 3 data when current-period data are not reasonably available, enabling timely reporting and reducing initial burden.",
+        "Encourages progressive improvement of disclosures over time, supporting market efficiency."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports relief allowing entities to use prior-period data for Scope 3 emissions when current-period data is unavailable.",
+        "Argues many Australian entities are not yet prepared for comprehensive Scope 1, 2, and 3 reporting and assurance, making the relief practical.",
+        "Cites research on ASX300 voluntary disclosures indicating limited current readiness."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "COBA supports acknowledging that data gaps will exist and seeks guidance on consistent approaches.",
+        "Allowing use of prior-period data for Scope 3 when current data is unavailable is described as pragmatic and improves feasibility, particularly for smaller, resource-constrained entities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "If Scope 3 disclosures are mandated, using the immediately preceding period’s data is pragmatic because obtaining current-period value chain data is very difficult within financial reporting deadlines.",
+        "Climate-related reporting is intended to be published alongside the financial statements, so using prior-period data supports timely publication."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports allowing use of prior-period data for Scope 3 emissions when current-period data are unavailable.",
+        "Notes that this approach would comply with ASRS 2."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The proposal is viewed as more stringent than the ISSB approach based on ‘latest available information’.",
+        "It may be impractical due to challenges in obtaining value chain data for the current period."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the proposal in paragraph AusB39.1.",
+        "No explicit agreement, disagreement, or alternative view is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that no position is stated.",
+        "The submission does not address the use of prior-period data for Scope 3 emissions."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Scope 3 should use current-period data to enable better-informed decisions.",
+        "Most Scope 3 analysis relies on financial spend available at the financial year close; requiring current data would improve data systems and likely increase accuracy."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Additional relief to use prior-period data for Scope 3 is unnecessary because IFRS S2 already permits value-chain data with differing reporting periods and includes a measurement framework.",
+        "Existing transitional relief already addresses implementation needs; therefore the proposed additional relief is not warranted.",
+        "If any relief is adopted, it should be limited to direct measurement only and should exclude estimation."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Revise the drafting (e.g., the “Notwithstanding paragraph B19…” phrasing) to clarify that applying the relief may produce disclosures not fully consistent with IFRS S2.",
+        "Avoid unintentionally extending beyond ISSB relief."
+      ],
+      "key_rationale": [
+        "Supports relief permitting prior-period data for Scope 3 when current-period data are unavailable, recognizing measurement complexities.",
+        "Recommends drafting changes to ensure clarity about potential non-compliance with IFRS S2 and to prevent scope creep beyond ISSB relief."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "FSC supports recognition that reporting periods may differ between reporting entities and value chain entities, and that allowances should enable use of information obtained without undue cost or effort, including from different periods.",
+        "FSC considers the standards strike the right balance for Scope 3 by permitting estimates and use of reasonable, supportable information available at the reporting date, including use of prior-period data when current-period data is unavailable."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Using immediately preceding period data when current Scope 3 emissions data are unavailable is pragmatic and addresses timing/data availability constraints.",
+        "The relief would reduce undue reporting burden and lower the risk of errors or misstatements that could arise from expediting other reporting."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "IFRS S2.B19 already provides sufficient relief to use value chain data from a different reporting period when it is the most recent available without undue cost or effort, along with disclosure of significant events since that date.",
+        "AusB39.1 is unnecessary and weaker because it allows prior-period data without requiring it to be the most recent available and omits the obligation to disclose significant intervening events.",
+        "The submission recommends removing AusB39.1."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Clear definitions of “reasonable and supportable” and “unavailable” are needed",
+        "The relief should be revisited as data availability matures"
+      ],
+      "key_rationale": [
+        "Short-term relief to use prior-period data for Scope 3 when current-period data is unavailable is practical (e.g., M&A and suppliers with different financial years)",
+        "The relief should be supported by clear definitions of the criteria for when it can be used and should be revisited as data availability improves"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Allowing prior-period data for Scope 3 when current-period data are unavailable is pragmatic and supports more accurate reporting.",
+        "Extending the general relief for Scope 3 reporting to 3–4 years is recommended due to data and assurance challenges.",
+        "Notes potential analogous relief for Scope 2 in the public sector if current-year data are unavailable at reporting dates."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports the proposal by agreeing with all other proposals.",
+        "Allows use of prior-period data for Scope 3 when current-period data is unavailable, described as pragmatic and burden-reducing.",
+        "Helps enable timely reporting during the introductory phase."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Prior-period Scope 3 data should be allowed only when current-period reasonable and supportable data is unavailable.",
+        "Disclosures should be proportionate to costs/capacity.",
+        "Scope 3 should be mandated for Groups 1 and 2, and applied to Group 3 only where practicable.",
+        "Application to Group 3 should be supported by significant guidance."
+      ],
+      "key_rationale": [
+        "Provides practical relief by allowing prior-period Scope 3 data when current-period data is not available on a reasonable and supportable basis.",
+        "Ensures disclosures remain proportionate to costs and capacity, with a phased approach by group (mandatory for Groups 1 and 2; only practicable for Group 3).",
+        "Emphasises the need for significant guidance to support implementation, particularly for Group 3."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Allowing use of prior-period data for Scope 3 when current-period data is unavailable is pragmatic due to supply-chain data lags and disclosure deadlines.",
+        "It will reduce undue cost or effort."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports permitting entities to disclose Scope 3 emissions using prior-period data when current-period data is unavailable",
+        "Views this as practicable relief"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide an explicit agreement or disagreement with the proposal in AusB39.1.",
+        "It does not address the specific issue of permitting prior-period data for Scope 3 emissions when current-period data are unavailable."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports a tiered rollout approach for Scope 3 reporting, enabling phased implementation.",
+        "Permitting use of prior-period data when current-period data are unavailable reduces reporting burden.",
+        "Facilitates timely disclosure while data systems mature."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports allowing Scope 3 emissions disclosure using prior-year data when current-period data is unavailable, as Scope 3 is difficult to calculate and assure.",
+        "Recognizes that many suppliers lack resources to provide timely, high-quality data, so the relief enables more reasonable efforts and more accurate reporting."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Opposes allowing entities to disclose current-period Scope 3 emissions using prior-period data when current-period data are unavailable due to risks to comparability and clarity.",
+        "Highlights that using different periods for Scope 1/2 versus Scope 3 (and across entities) would undermine consistency and comparability.",
+        "Advocates an alternative approach: a three-year grace period using prior-period Scope 3 data, after which only current-period data should be used."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide an explicit view on permitting use of prior-period data for Scope 3 when current-period data are unavailable.",
+        "The response states the point is not addressed, indicating no substantive agreement or disagreement with the proposal."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Requests clarity on the term “immediately preceding period,” given differing financial year and NGER reporting periods.",
+        "Recommends maintaining flexibility with transparent disclosure of the periods to which reported data relates."
+      ],
+      "key_rationale": [
+        "Using the immediately preceding period’s Scope 3 data when current-period data is unavailable provides necessary relief due to timing and data availability constraints.",
+        "Customer-reported financed emissions often lag by a year or more, making the proposed approach practical.",
+        "Seeks clarity and transparency to ensure the reporting periods are correctly understood given different financial year and NGER reporting cycles."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports permitting entities to disclose current-period Scope 3 emissions using prior-period data when current-period data are unavailable.",
+        "Views the approach as providing regulatory relief for Scope 3 reporting."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No response was provided in the submission to address the proposal in AusB39.1.",
+        "The submission only notes that it does not address allowing prior-period data for Scope 3 emissions, rather than expressing agreement or disagreement."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Permitting use of prior-period data for Scope 3 when current-period data is unavailable provides flexibility.",
+        "Acknowledges potential comparability issues versus entities that can report current-period Scope 3 emissions."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Allowing prior-period Scope 3 data when current-period data are unavailable is practical.",
+        "It supports feasible reporting."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Allowing prior-period data for Scope 3 when current-period data is unavailable is proportionate relief.",
+        "The approach is consistent with IFRS S2.",
+        "Entities should explain the use of the relief and the basis for selecting the data."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Allowing Scope 3 emissions to be disclosed using prior-period data when current-period data is unavailable provides only local relief not reflected in IFRS S2.",
+        "It risks reducing comparability and timeliness of disclosures.",
+        "Consistent application of IFRS S2 without Australian-specific carve-outs supports analyst use, assurance efficiency, and international alignment."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Allowing use of prior-period data for Scope 3 when current-period data is unavailable is pragmatic given data challenges.",
+        "Recommends Treasury delay Scope 3 reporting to align with the draft standard’s relief."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The proposal is not aligned with IFRS S2.",
+        "PwC suggests alternative approaches, such as tiered reporting with extended deadlines or limiting the expedient to specific tiers (e.g., 'tier 2' entities)."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Permitting use of the immediately preceding period’s data for Scope 3 emissions when current-period data is unavailable provides pragmatic relief given timing and data constraints.",
+        "Scope 3 data may be unavailable or delayed across supply chains, making reliance on proxy/previous period data necessary."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly state agreement or disagreement with the proposal regarding permitting prior-period data for Scope 3 emissions when current-period data is unavailable.",
+        "While it highlights data availability challenges and short compliance timeframes, it does not translate these points into a clear position on the specific relief proposed."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Permits use of prior-period data for Scope 3 when current-period data are not reasonably available, providing pragmatic relief.",
+        "Supports sequencing of value chain data collection, improving reliability and assurance of disclosures.",
+        "Enhances usability of disclosures for investors."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly agree or disagree with the proposal in paragraph AusB39.1.",
+        "It does not address the specific issue of permitting prior-period data for current-period Scope 3 disclosures."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Remove the phrase “without undue cost or effort” to avoid vagueness and potential misuse.",
+        "If current-period data exist but are costly to extract, disclose that fact."
+      ],
+      "key_rationale": [
+        "Allowing prior-period data for Scope 3 when current-period data are unavailable is pragmatic.",
+        "The wording “without undue cost or effort” is too vague and could be misused, so it should be removed.",
+        "Transparency is needed when current-period data exist but are costly to obtain."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The proposal is vaguely worded and appears to allow ongoing use of prior-period data.",
+        "USYD recommends aligning with IFRS S2 by providing a clear, temporary one-year exemption for Scope 3 rather than an open-ended allowance."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not explicitly state agreement or disagreement with the proposal in AusB39.1.",
+        "It only notes that the submission requests safe harbor and guidance for Scope 3 estimation, but does not address whether prior-period Scope 3 data may be used when current-period data are unavailable."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response was provided to the specific question about paragraph AusB39.1.",
+        "The submission contained only general comments and did not address agreement or disagreement."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Using prior-period Scope 3 emissions data when current-period data is unavailable is practical given data availability constraints.",
+        "The approach aligns with data and assurance timelines, particularly for financed emissions.",
+        "Requests additional guidance on how the proposal interacts with IFRS S2 paragraph B19."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Allowing disclosure of Scope 3 emissions using data from the immediately preceding reporting period supports continuous reporting when current-period data are unavailable.",
+        "It improves users’ understanding of value-chain risks, opportunities, and entity responses."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Request explicit clarification that the relief covers financed emissions",
+        "Clarify that “immediately preceding reporting period” refers to company-reported emissions data (which may be older than one year in practice)",
+        "Ensure alignment with PCAF’s acceptance of lagged data"
+      ],
+      "key_rationale": [
+        "Financed emissions depend on investee and third-party data that are typically lagged 12–18 months, so prior-period data is often necessary",
+        "The proposal provides practical disclosure relief when current-period data is unavailable"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no substantive response to whether the organization agrees with the proposal.",
+        "It does not address permitting prior-period data for Scope 3 GHG emissions when current-period data are unavailable."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Using prior-period (ex-post static) data may not reflect entities’ current strategic priorities and focus.",
+        "Outcome-focused metrics can miss the processes and practical measures used to reduce emissions.",
+        "SMEs may have poor-quality records, leading to data errors that can make aggregate results meaningless."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that there is no explicit position stated regarding the proposal.",
+        "No reasons or arguments are provided to support agreement or disagreement with the proposal."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that no explicit position is provided regarding the proposal in AusB39.1.",
+        "No reasons, support, opposition, or alternative approach are offered."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports permitting disclosure of Scope 3 emissions using prior-period data when current-period data is unavailable.",
+        "Scope 3 reporting is complex with value-chain data availability challenges and reliance on estimates; prior-year data is unlikely to materially affect decision-usefulness.",
+        "Using prior-year data helps entities meet shorter reporting timelines."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports permitting use of immediately preceding period data for current-period Scope 3 emissions when current-period data are not reasonably available.",
+        "Recognizes practical delays in aggregating upstream data, including reliance on investee disclosures by investors."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit agreement or disagreement with the proposal in AusB39.1.",
+        "It does not address the permissibility of using prior-period data for Scope 3 emissions."
+      ],
+      "confidence": 0.97
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Another respondent asks for additional guidance on how the proposal interacts with IFRS S2 paragraph B19.",
+        "Another respondent contends IFRS S2 already permits value-chain data with differing reporting periods and includes a measurement framework, making additional relief unnecessary.",
+        "Deviation from IFRS S2 could reduce comparability for analysts and investors relying on consistent reporting across jurisdictions.",
+        "Views the proposal as consistent with IFRS S2 approach by treating Scope 3 categories as examples rather than mandatory reporting against all categories.",
+        "One respondent recommends aligning with IFRS S2 by using a clear, temporary one-year exemption rather than an open-ended allowance for prior-period Scope 3 data."
+      ],
+      "organizations": [
+        "City of Ryde",
+        "Environmental Defenders Office",
+        "Deloitte",
+        "NSW Treasury",
+        "Monash University",
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)",
+        "IGCC",
+        "British Columbia Investment Management Corporation (BCI)",
+        "Sustainability Compliance team USYD",
+        "ABS"
+      ],
+      "representative_quote": "HoTARAC agrees with the proposal to include the Scope 3 GHG emission categories in IFRS S2 as examples of categories that an entity could consider, as opposed to requiring an entity to report against all 15 of these categories. NSW supports this proposal for the following reasons. • Re..."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Transitional relief is needed to manage inaccuracies and uncertainty in Scope 3 calculations, including safe-harbour style approaches.",
+        "Permitting use of immediately preceding-period data reduces duplication, complexity, and the operational burden of repeated data collection.",
+        "Customer-reported financed emissions often lag by a year or more, making current-period data impracticable.",
+        "Prior-period Scope 3 data relief is pragmatic because current-period supply-chain data often lags and is unavailable by reporting deadlines.",
+        "Permitting prior-period data is practical when current-period Scope 3 data are unavailable due to data and assurance timelines."
+      ],
+      "organizations": [
+        "The Adamantem Group",
+        "Australian Banking Association (ABA)",
+        "Impax Asset Management",
+        "Origin",
+        "CBA",
+        "Basford Consulting",
+        "AGL",
+        "BHP",
+        "BDO Australia",
+        "Deakin University IR Centre",
+        "Institute of Public Accountants (IPA)",
+        "Curtin University and Macquarie University",
+        "National Farmers Federation (NFF)",
+        "Panasonic Australia Pty Ltd",
+        "IGCC",
+        "Thinkstep ANZ",
+        "UniSuper",
+        "Customer Owned Banking Association (COBA)",
+        "Herbert Smith Freehills (HSF)",
+        "ACSI",
+        "AALC",
+        "Principles for Responsible Investment (PRI)",
+        "Insurance Council of Australia (ICA)",
+        "Yarra Capital Management (YCM)",
+        "HoTARAC",
+        "Aurizon",
+        "Whitehaven Coal",
+        "Australian Financial Markets Association (AFMA)",
+        "Australian Pork Limited (APL)",
+        "National Australia Bank (NAB)",
+        "Council of Financial Regulators (CFR) Climate Working Group",
+        "ACAG",
+        "SESIO Research Group (Swinburne)",
+        "David Hardidge",
+        "ABS",
+        "BCSDA"
+      ],
+      "representative_quote": "Agree – they support allowing the use of prior-period data for Scope 3 emissions when current-period data is unavailable, as it aligns with a phased approach and provides time to develop systems for timely information."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Using prior-year Scope 3 data is unlikely to materially affect the disclosure.",
+        "The approach is framed as acceptable when prior-period data remains reasonable and supportable."
+      ],
+      "organizations": [
+        "Whitehaven Coal"
+      ],
+      "representative_quote": "Whitehaven supports permitting disclosure of Scope 3 emissions using prior‑period data when current‑period data is unavailable, stating that using prior‑year data is unlikely to materially affect the disclosure."
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Recognizes that for unlisted superannuation funds and other investors, financed emissions depend on investee disclosures and typically lag by a year.",
+        "Supports clear guidance so entities can apply the prior-period approach appropriately in contexts with delayed underlying data."
+      ],
+      "organizations": [
+        "ACSI"
+      ],
+      "representative_quote": "For unlisted superannuation funds and other investors, financed emissions depend on investee disclosures and typically lag by a year. Clear guidance should be developed o..."
+    }
+  },
+  "report": "# Question 19: Summary\n\n## Question\nDo you agree with the proposal in paragraph AusB39.1 of [draft] ASRS 2? Please provide reasons to support your view.\n\n## Response Overview\n- Total Responses: 108\n- Classifications Completed: 108\n\n## Position Breakdown\n- **agree**: 50 (46.3%)\n- **alternative_proposal**: 1 (0.9%)\n- **disagree**: 14 (13.0%)\n- **no_response**: 37 (34.3%)\n- **qualified_agree**: 5 (4.6%)\n- **qualified_disagree**: 1 (0.9%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: concerned\n- **Organizations**: 10\n- **Key Arguments**:\n  - Another respondent asks for additional guidance on how the proposal interacts with IFRS S2 paragraph B19.\n  - Another respondent contends IFRS S2 already permits value-chain data with differing reporting periods and includes a measurement framework, making additional relief unnecessary.\n  - Deviation from IFRS S2 could reduce comparability for analysts and investors relying on consistent reporting across jurisdictions.\n\n> HoTARAC agrees with the proposal to include the Scope 3 GHG emission categories in IFRS S2 as examples of categories that an entity could consider, as opposed to requiring an entity to report against all 15 of these categories. NSW supports this proposal for the following reasons. • Re...\n\n### reporting_burden\n- **Sentiment**: supportive\n- **Organizations**: 36\n- **Key Arguments**:\n  - Transitional relief is needed to manage inaccuracies and uncertainty in Scope 3 calculations, including safe-harbour style approaches.\n  - Permitting use of immediately preceding-period data reduces duplication, complexity, and the operational burden of repeated data collection.\n  - Customer-reported financed emissions often lag by a year or more, making current-period data impracticable.\n\n> Agree – they support allowing the use of prior-period data for Scope 3 emissions when current-period data is unavailable, as it aligns with a phased approach and provides time to develop systems for timely information.\n\n### materiality\n- **Sentiment**: supportive\n- **Organizations**: 1\n- **Key Arguments**:\n  - Using prior-year Scope 3 data is unlikely to materially affect the disclosure.\n  - The approach is framed as acceptable when prior-period data remains reasonable and supportable.\n\n> Whitehaven supports permitting disclosure of Scope 3 emissions using prior‑period data when current‑period data is unavailable, stating that using prior‑year data is unlikely to materially affect the disclosure.\n\n### not_for_profit\n- **Sentiment**: supportive\n- **Organizations**: 1\n- **Key Arguments**:\n  - Recognizes that for unlisted superannuation funds and other investors, financed emissions depend on investee disclosures and typically lag by a year.\n  - Supports clear guidance so entities can apply the prior-period approach appropriately in contexts with delayed underlying data.\n\n> For unlisted superannuation funds and other investors, financed emissions depend on investee disclosures and typically lag by a year. Clear guidance should be developed o...\n\n"
+}

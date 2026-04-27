@@ -1,0 +1,1324 @@
+{
+  "question": {
+    "question_number": "7",
+    "question": "Do you agree with that proposed requirement [in paragraph Aus60.1 of [draft] ASRS 1]? Please provide reasons to support your view.",
+    "expected_answer": "Agree or Disagree (with reasons).",
+    "other_context": "However, the AASB was concerned that requiring an entity to include a detailed index table in its GPFR could be onerous to prepare. The AASB is of the view that the benefits of having such a detailed index table presented in an entity's GPFR would not outweigh the cost and effort required to prepare the index table. Instead of requiring a detailed index table to be included in GPFR, the AASB added paragraph Aus60.1 to [draft] ASRS 1 to propose requiring an entity to apply judgement in providing information in a manner that enables users to locate its climate-related financial disclosures."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposed requirement enables an organisation to make a resource and risk-based decision.",
+        "It supports users being able to locate climate-related financial disclosures effectively."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ABS supports the proposed requirement because it reduces providers’ burden.",
+        "ABS also supports the proposal as it makes information easier to locate within disclosures."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The provided text does not state whether ACCA agrees or disagrees with the proposed Aus60.1 requirement.",
+        "The submission content is described as not addressing whether an index table should be required or whether judgement alone is sufficient."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Using judgement to provide information that enables users to locate climate-related disclosures is preferable to mandating a detailed index table.",
+        "The usefulness of a detailed index table depends on entity-specific circumstances and could be unnecessarily onerous."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring entities to apply judgement to present information in a way that enables users to locate climate-related financial disclosures.",
+        "Prefers clarity of disclosure location over mandating a detailed index table, which could be onerous.",
+        "Notes that while a detailed index table is not required, it may in practice be the clearest way for users to find disclosures."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit agreement or disagreement with the proposed requirement in Aus60.1.",
+        "The letter does not provide reasons addressing how entities enable users to locate climate-related financial disclosures."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "AGL supports flexibility for entities to present disclosures either integrated throughout the Annual Report or in a separate chapter.",
+        "AGL considers an ASRS Index a useful optional tool to help users locate information.",
+        "AGL encourages alignment between AASB and Treasury on location requirements to avoid ambiguity."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposal allows entities to apply judgement in providing information, offering flexibility to do so efficiently.",
+        "Enabling users to locate climate-related financial disclosures is likely to improve readability."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "An index table should be required; relying solely on judgement and cross-referencing could hinder readability.",
+        "A detailed index table would make it easier for users to locate climate disclosures.",
+        "It would improve usability of GPFR and help ensure requirements are consistently captured across reporters."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no explicit agreement or disagreement with the proposed Aus60.1 requirement.",
+        "ASIC states it does not comment on the requirement, indicating no substantive position was taken."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Supports the generalised approach, with allowance for cross-referencing to a separate Sustainability Report or Sustainability Datasheet.",
+        "If disclosures are covered by ASRS 1 paragraph 62, ATCO considers the Aus60.1 drafting sufficient."
+      ],
+      "key_rationale": [
+        "ATCO supports the generalised approach of applying judgement to enable users to locate climate-related disclosures.",
+        "They suggest permitting cross-referencing to separate sustainability materials (Sustainability Report or Sustainability Datasheet).",
+        "They consider the Aus60.1 drafting sufficient where ASRS 1 paragraph 62 applies."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text contains no explicit agreement or disagreement with the proposed requirement.",
+        "It states that no explicit answer was found, indicating no substantive position was provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "The Aus60.1 approach may be adequate for smaller entities but not for larger or more complex reporters."
+      ],
+      "key_rationale": [
+        "A detailed index is essential for entities with material and complex climate-related disclosures to help users navigate and clearly distinguish audited from unaudited information, supporting assurance reporting expectations.",
+        "The cost of preparing an index is likely small because many entities already provide indices.",
+        "Complexity will increase as more sustainability topics emerge, making a detailed index more important over time."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The ABA seeks clearer, more explicit requirements on the location of climate-related disclosures and on the use of an index, noting confusion from divergent positions between Treasury and the AASB.",
+        "While flexibility has benefits, the ABA does not consider preparing an index table onerous and supports further clarity on how the index should be prepared and where it should be located rather than relying solely on judgment."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "AFIA agrees in principle that the benefits of a detailed index table would not outweigh the cost and effort to prepare it.",
+        "A judgment-based approach better reflects flexibility and proportionality for users locating disclosures."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "AFMA’s submission does not address Aus60.1 or the proposed requirement.",
+        "The response indicates no comment on the approach to enabling users to locate climate-related disclosures (including whether an index table or judgement-based location is preferable)."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "AFPA argues that a mandated, standardised index table is indispensable as sustainability disclosures increase in volume.",
+        "A standard index improves stakeholder ability to find relevant information and reduces the risk of unfavourable information being hidden.",
+        "AFPA points to GRI’s mandated index table as a model and recommends a similar approach rather than relying on entity judgement alone."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "AIIA supports limiting reporting burdens and prefers flexibility in the location and timing of reports.",
+        "Requiring entities to apply judgment to help users locate climate-related disclosures is seen as preferable to mandating an onerous, detailed index table.",
+        "An index table would add cost with limited benefit."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address paragraph Aus60.1 or the proposed requirement.",
+        "It provides no view on whether a detailed index table should be required versus using judgement to locate climate-related disclosures."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "A detailed index table is considered onerous and unacceptable for farming enterprises.",
+        "ALFA supports the view that the benefits of reporting should not outweigh the cost and effort required.",
+        "ALFA prefers applying judgement so information is provided in a way that enables users to locate climate-related disclosures."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Concern about the resource and cost burden of new reporting requirements on producers, and support for measures that reduce onerous preparation.",
+        "Supporting a requirement that uses judgement to present information so users can locate climate-related disclosures, rather than mandating a detailed index table, aligns with minimising administrative burden and adopting a staged, practical approach."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The ARA supports limiting reporting burden and avoiding superfluous requirements, noting the draft ED SR1 already creates heavy administrative burden.",
+        "They argue some proposed disclosures are unnecessary (e.g., explaining when no material climate-related risks/opportunities exist).",
+        "They prefer a judgement-based approach to help users locate disclosures rather than mandating a detailed index table, to reduce compliance costs and allow flexibility."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "ART explicitly states it does not express a view on paragraph Aus60.1.",
+        "The response does not provide reasons supporting agreement or disagreement with the proposed requirement."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Permitting entities to use judgement to present information in a way that enables users to locate disclosures reduces unnecessary burden compared with mandating a detailed index table.",
+        "Keeping reports simple avoids making them an administrative burden and cost prohibitive, especially for Group 3 entities that lack specialised sustainability resources."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not comment on the proposed Aus60.1 requirement.",
+        "No agreement, disagreement, or alternative view is provided regarding the requirement to provide information in a manner that enables users to locate climate-related financial disclosures."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "agree",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response indicates agreement with the proposed requirement (answers 'Yes').",
+        "No additional reasons or justification are provided beyond the agreement."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring entities to apply judgement to provide information in a way that enables users to locate climate-related disclosures.",
+        "Opposes mandating a detailed index table, implying the judgement-based approach is more appropriate for disclosure usability."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Recommend clarifying the requirement",
+        "Align the requirement with Treasury’s policy (which currently suggests an index)",
+        "Explicitly define GPFR expectations and how climate disclosures relate to the financial report, sustainability report and directors’ report"
+      ],
+      "key_rationale": [
+        "Allowing entities to apply judgment in how they signpost the location of climate-related disclosures accommodates different reporting contexts and supports integration across an annual reporting suite",
+        "Avoids the cost and burden of requiring a detailed index table",
+        "Clarification and alignment with Treasury policy, plus explicit GPFR expectations, would improve consistency and understanding of how climate disclosures relate to other reports"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Bloomberg argues that instead of relying on judgment, disclosures should be facilitated through accessibility and transparency via a consistent location across companies.",
+        "They emphasize machine-readable, common, and comparable information to improve usability and comparability.",
+        "They recommend consolidated-level reporting and aligning the scope with the financial statements to avoid misleading information."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that no explicit position was provided.",
+        "There are no reasons or arguments given regarding agreement or disagreement with the proposed requirement."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly agree or disagree with the proposed requirement in paragraph Aus60.1.",
+        "It provides only general comments about clarity, structured approaches, and alignment with international standards without addressing the specific judgement/index-table requirement."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Entities should apply judgement in providing information in a way that enables users to locate climate-related financial disclosures.",
+        "This approach provides flexibility for integrating climate disclosures within the wider annual report, which is in the best interests of users."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Clarify drafting to avoid inconsistent reporting between entities."
+      ],
+      "key_rationale": [
+        "The requirement provides flexibility for entities to present information in the way that best serves users and helps them locate climate-related disclosures.",
+        "While a navigational table may be helpful, mandating a detailed index table would be onerous.",
+        "Drafting should be clarified to avoid inconsistent reporting between entities."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text states that no explicit agree/disagree position was provided.",
+        "It only describes that the document includes the AASB’s rationale and the proposed requirement, without recording Central Coast Council’s view."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response was provided in the submission.",
+        "The submission states that the document does not address the proposed requirement in Aus60.1, rather than expressing agreement or disagreement."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about agreeing with the proposed requirement.",
+        "No reasons or views are provided regarding paragraph Aus60.1 of the draft ASRS 1."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "CEIG supports streamlined, efficient reporting that reduces compliance burdens and avoids redundancy.",
+        "They consider the draft standards to strike a balance between valuable disclosure and pragmatic expectations.",
+        "They endorse requiring entities to use judgment to present information so users can locate climate disclosures without a detailed index table, as appropriate and proportionate."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The consultation update emphasises alignment and practicality, including omitting industry-based disclosures as an interim measure to reduce unnecessary burden.",
+        "Requiring entities to use judgement to present information helps users locate climate-related disclosures without imposing an onerous detailed index table where costs may outweigh benefits."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The submission emphasizes transparency, clarity, and usability of disclosures, supporting a principle-based requirement that helps users find climate-related information efficiently.",
+        "Moving toward digital reporting and interoperability will improve users’ ability to locate information, making strict index table requirements potentially unnecessary and onerous.",
+        "A principle-based approach aligns with the aims of efficient information retrieval and avoids potentially burdensome index table obligations as digital tagging becomes available."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text provided does not contain a direct agreement or disagreement with the proposed requirement in paragraph Aus60.1.",
+        "It states that no response was identified and does not address the requirement substantively."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the proposed Aus60.1 requirement about applying judgement to enable users to locate climate-related financial disclosures.",
+        "No reasons are provided for agreement or disagreement, and the response only notes that the alternative of a detailed index table is not addressed."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Entities should exercise judgment in providing information that enables users to locate climate-related financial disclosures.",
+        "A detailed mandated index could be onerous; an index table would help but should not necessarily be required in a detailed form."
+      ],
+      "key_rationale": [
+        "The organization agrees with Aus60.1 and supports the intent to improve users’ ability to locate disclosures.",
+        "While an index table would be helpful, mandating a detailed index may be burdensome, so flexibility is needed."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "COBA supports streamlined, practical reporting that reduces unnecessary burden, particularly for smaller and resource-constrained entities.",
+        "Applying judgement to present information so users can locate climate-related disclosures is viewed as a pragmatic approach that balances usability and cost, rather than requiring a detailed index table."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "They concur with adding Aus60.1 to require entities to apply judgement so information is provided in a way that enables users to locate climate-related financial disclosures.",
+        "They support the proposal for the reasons set out in the AASB’s Basis for Conclusions.",
+        "They suggest an online repository (including an index table and detailed disclosures) and linking from an integrated report’s Basis of Preparation and Presentation as an ideal implementation approach."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Deloitte considers the proposed requirement unnecessary in the Australian context.",
+        "ISSB Standards already promote integration and interconnected information, so the additional requirement is not needed.",
+        "Preparers should focus on clear disclosures and avoid obscuring material information."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states it was not addressed, providing no view on the proposed requirement.",
+        "No reasons or arguments are provided to support agreement or disagreement."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit agreement or disagreement with the proposed Aus60.1 requirement.",
+        "The letter does not comment on the requirement about enabling users to locate disclosures instead of including a detailed index table."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Entities should be required to include an index table indicating where specific information is presented.",
+        "Preparing such an index is not onerous and can be derived from the working checklist.",
+        "Relying on judgement alone makes information harder to locate because judgements vary; an index improves verification and aligns with practices such as GRI."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "EDO believes an index table should be required so users can readily locate climate-related financial disclosures within GPFR.",
+        "An index provides clarity for users and a means for preparers, assurance providers, and regulators to check compliance, especially when disclosures are integrated with other sustainability information."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports the judgment-based requirement to provide information in a way that enables users to locate climate-related disclosures without requiring a detailed index table.",
+        "Agrees with the ED’s view that a detailed index table would be onerous to prepare and that its benefits would not outweigh the cost and effort."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "FSC advocates a pragmatic, flexible approach that avoids undue cost or effort, which aligns with the proposed judgement-based requirement.",
+        "Replacing a prescriptive, potentially onerous index table with a judgement-based requirement supports proportionality and reduces reporting burden."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The organization disagrees with the proposed requirement.",
+        "They prefer to keep a detailed index.",
+        "They believe preparing the detailed index is not too onerous."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the proposed Aus60.1 requirement.",
+        "No alternative (such as a detailed index table) is discussed and no view is stated."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response was provided to the question about agreeing with the proposed Aus60.1 requirement.",
+        "The submission explicitly does not discuss the proposed requirement or any alternative approach."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address Aus60.1 or whether the proposed requirement is agreed with.",
+        "It provides no position on the requirement itself, only noting the absence of comments on navigational aids/index tables."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "An index table should not be mandated to appear inside the annual report itself; entities should be able to place it elsewhere (e.g., an ESG data book) and include a statement and hyperlink in the annual report to its location."
+      ],
+      "key_rationale": [
+        "Requiring only judgment to enable users to locate disclosures is less effective than requiring a detailed index table mapping the climate-related disclosure requirements to the relevant sections/pages.",
+        "A detailed index table would aid stakeholders, assist companies as a cross-check, support board declarations, and help external assurance.",
+        "The index table should be flexible in where it is published (not necessarily within the annual report) while still being clearly referenced via a statement and hyperlink."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring entities to use judgement to present information so users can locate climate-related disclosures, rather than requiring a detailed index table.",
+        "A detailed index table would likely be onerous, and in the public sector the costs would outweigh the benefits."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Impax prefers requiring an index table rather than relying solely on judgement, to enable users to locate disclosures.",
+        "They believe an index table is essential for stakeholders to understand how companies manage climate risk exposures.",
+        "They consider the benefits to outweigh the costs and expect it should not be significantly onerous for companies that effectively manage climate-related financial risks."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "A detailed index table could help users link GPFR to climate disclosures, but the costs may outweigh the benefits for some entities.",
+        "Requiring entities to exercise judgement to present information in a way that enables users to locate climate-related disclosures achieves benefits commensurate with costs."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "A detailed index table is not needed.",
+        "Disclosures must clearly demonstrate the relationship between climate risk and financial implications so users can locate and understand the information."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit agreement or disagreement with the proposed requirement in Aus60.1.",
+        "It does not provide reasons supporting a view; it only notes that there is no comment on applying judgement versus including a detailed index table."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Supports flexibility to provide information in a meaningful manner so users can locate climate-related disclosures.",
+        "Recommends explicitly enabling flexibility of reporting location to reduce duplication and facilitate connected information.",
+        "Notes uncertainty about whether a separate, discrete sustainability section is required within the Annual report."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it was not addressed and provides no position on the Aus60.1 approach.",
+        "There is no support, opposition, or alternative proposal regarding whether users should use judgement to locate disclosures versus a detailed index table."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not comment on Aus60.1 or the index/locatability requirement, so there is no direct agreement or disagreement stated.",
+        "The response is general and focuses on minimizing administrative burden and resourcing pressures on councils rather than addressing the proposed requirement."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The MUA opposes relying only on judgement as proposed in Aus60.1 and instead supports a mandatory index table mapping climate-related disclosure requirements to report sections and page numbers.",
+        "They view the index as essential information for investors.",
+        "They see no persuasive evidence that preparing such an index would be too onerous."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Supports principles-based disclosure requirements that evolve over time and cautions against onerous or duplicative obligations.",
+        "Prefers requiring judgment to present information in a way that enables users to locate disclosures, rather than mandating a detailed index table, to minimize burden while maintaining usability.",
+        "Aligns with a broader call for practical, principles-based approaches."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports requiring entities to apply judgement to provide information that enables users to locate climate-related disclosures, rather than mandating a detailed index table.",
+        "Reduces regulatory burden without diminishing transparency.",
+        "Improves usability for users locating disclosures."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The authors oppose relying on judgement in lieu of a detailed index, arguing it would reduce clarity and usability.",
+        "They contend a detailed index is not unduly onerous and would improve clarity, comparability, and usability.",
+        "They recommend a pro forma index and clearer direction on where to discuss climate risks/opportunities (management commentary, quantified disclosures in financial statements as needed, and cross-referencing to a detailed report)."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "A detailed index table would be onerous to prepare and similar to a disclosure checklist, with benefits unlikely to outweigh the costs.",
+        "Requiring entities to use judgement to present information so users can locate climate-related disclosures is sufficient."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "NFF supports not requiring a detailed index table in the GPFR because it would be onerous.",
+        "NFF supports allowing entities to use judgement in how and where climate-related disclosures are presented so users can locate them."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states: \"Not addressed in the submission,\" providing no view on the proposed requirement.",
+        "No reasons, support, opposition, or alternative approach are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly state agreement or disagreement with the proposed requirement in Aus60.1.",
+        "It does not address whether a detailed index table should be required; instead it requests additional guidance on materiality and the presentation of risks, opportunities, and associated dollar values."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No direct response was provided to the question of whether NSW Treasury agrees with the proposed requirement.",
+        "The submission only indicates that if no response is provided, NSW’s views align with those expressed by HoTARAC, without stating agreement or reasons."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "If an index table is required (per the subsequent Treasury exposure draft), the level of detail should be clear."
+      ],
+      "key_rationale": [
+        "Clear signposts can help users locate climate-related disclosures.",
+        "The response notes a subsequent Treasury exposure draft requiring an index table and emphasizes that, if required, the expected level of detail should be clear."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "PRI acknowledges the burden of a detailed index table but recommends requiring at least a summary index identifying where key disclosures are reported.",
+        "Relying solely on judgment may not sufficiently enable users to locate climate-related disclosures."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "They oppose adding Australian-specific wording and requirements, preferring wording to remain as close as possible to IFRS S1.",
+        "They argue that Australian modifications would create confusion for international users (especially analysts) and reduce efficiency in joint audit/assurance engagements.",
+        "They contend that changing the wording would increase costs."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Requiring entities to apply judgement supports flexibility in how users can locate climate-related financial disclosures.",
+        "Many entities already produce sustainability reports covering broader ESG topics, and the standard/legislative framework should work cohesively to maximise flexibility in presentation.",
+        "This approach may involve voluntary disclosures."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "PwC supports the proposed requirement to apply judgement when providing information so users can locate climate-related financial disclosures.",
+        "PwC suggests an enhancement: encouraging preparers to provide a summary or similar navigational aid to help readers find sustainability-related information within annual reports."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "QBE considers an index table may or may not be necessary and should be left to entity judgement, consistent with conventional financial reporting practices (e.g., contents pages).",
+        "Practice will develop, including where sustainability information may be located outside the annual report and cross-referenced."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "RMAC is concerned about onerous compliance burdens, costs, and short timeframes.",
+        "A judgement-based requirement to present information in a way that enables users to locate climate-related disclosures avoids mandating a detailed index table, reducing effort and cost while still meeting user needs."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Ease of use and findability are critical for users, and a streamlined index table would help them navigate the disclosures.",
+        "Prior consultation feedback supported including an index, indicating stakeholder expectations for improved accessibility.",
+        "A concise index helps prevent material information from being obscured when disclosures are dispersed."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly agree or disagree with the proposed requirement in Aus60.1.",
+        "It provides no direct comment on the Aus60.1 requirement or the alternative of a detailed index table.",
+        "The response instead discusses broader public sector cost-benefit considerations and capability constraints without taking a position on the specific proposal."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "A judgment-only approach reduces transparency and usability for users trying to locate disclosures.",
+        "A mandatory index table would improve efficient navigation and searchability across governance, strategy, risk management, and metrics/targets despite variation in reporting practices.",
+        "Preparing an index is not onerous, as entities using GRI already produce similar index information."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Disclosures should be included within the GPFR to recognise financial impact and ensure visibility.",
+        "Additional guidance on structure, format and layout is needed to promote consistency and avoid disclosures being lost."
+      ],
+      "key_rationale": [
+        "Supports applying judgement to present information in a way that enables users to locate climate-related disclosures.",
+        "Recommends including disclosures within the GPFR to reflect financial impact and improve visibility, consistent with integrated reporting.",
+        "Requests further guidance on structure/format/layout to ensure consistency and prevent disclosures from being overlooked."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that no explicit view was provided regarding paragraph Aus60.1 or any alternative to a detailed index table.",
+        "There are no reasons, arguments, or preferences expressed that would indicate agreement or disagreement with the proposed requirement."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text provided contains no answer to whether Telstra agrees with the proposed requirement.",
+        "No reasons or rationale are provided in relation to paragraph Aus60.1 of the draft ASRS 1."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address paragraph Aus60.1 or the proposed replacement of a detailed index table with a judgement-based approach.",
+        "No agreement, disagreement, or conditional support is expressed regarding the requirement."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Aus60.1 appropriately builds on the ISSB baseline and strikes a sensible balance between readability and preparer judgment.",
+        "While an index table can be helpful and guidance/examples may assist, mandating a table is unnecessary."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "A detailed index would be time-consuming and costly to prepare.",
+        "It is unlikely to add significant value because disclosures are already structured around governance, risk management, strategy, and metrics/targets.",
+        "Existing structuring enables users to locate information without needing a detailed index."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "UniSuper agrees with Aus60.1 and supports using judgement to present information so users can locate climate-related disclosures.",
+        "They already publish a separate annual Climate report and believe flexibility in where information is located and how it is signposted is more useful to members than requiring a detailed index table within the GPFR."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text is not provided and does not address the proposed Aus60.1 requirement.",
+        "No reasons, support, opposition, or alternative approach are given."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "WSAA supports flexibility in how climate-related financial disclosures are presented, including an either/or model (within the corporate report or as a separate document).",
+        "Different state-based requirements and varying levels of control across government-owned water utilities make a judgement-based approach to disclosure location practical and appropriate."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not provide an explicit agreement or disagreement with the proposed judgement-based requirement in Aus60.1.",
+        "It focuses on resource constraints and the need for a clear, concise reporting template, without addressing the specific requirement about enabling users to locate disclosures or the use of detailed index tables."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Whitehaven argues the requirement for a detailed index table imposes regulatory burden that outweighs the benefits, making paragraph Aus60.1 unnecessary.",
+        "The company contends entities are already incentivised to provide disclosures that maximise readability and transparency, reducing the need for this additional mandated requirement.",
+        "Whitehaven notes Treasury’s ED locates climate-related disclosures in a sustainability report within the annual reporting suite, helping users find information without requiring an extra index-table requirement."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The key is enabling users to navigate and locate specific information.",
+        "The format should not be prescribed; applying judgement to present information in a way that facilitates locating climate-related disclosures is appropriate."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not state an agree/disagree position on the proposed requirement in Aus60.1.",
+        "The response only notes challenges related to the location and availability of MIS annual reports, without addressing the specific requirement."
+      ],
+      "confidence": 0.97
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "neutral",
+      "key_arguments": [
+        "Australian-specific changes may increase costs without clear benefits.",
+        "Some submissions reference the need for clarity and structured approaches consistent with international standards, but do not directly address Aus60.1’s specific index-table requirement.",
+        "Opponents prefer wording to remain as close as possible to IFRS S1 to avoid creating Australian-specific deviations.",
+        "One respondent argues ISSB Standards already promote integration and interconnected information, making the proposed requirement unnecessary in the Australian context.",
+        "Aus60.1 is viewed as appropriately building on the ISSB baseline."
+      ],
+      "organizations": [
+        "Sustainability Compliance team USYD",
+        "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+        "Deloitte",
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+        "Investor Group on Climate Change (IGCC)"
+      ],
+      "representative_quote": "The submission offers general support for clarity, structured approaches, and alignment with international standards but does not state agreement or disagreement with the specific requir..."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "A navigational approach is seen as sufficient without mandating onerous, detailed indexing.",
+        "Requiring entities to apply judgment to locate disclosures is viewed as more proportionate and flexible, reducing unnecessary administrative effort.",
+        "Mandating a detailed index table could be unnecessarily onerous and add compliance effort.",
+        "Views paragraph Aus60.1 as unnecessary given existing incentives to provide clear, readable, transparent disclosures.",
+        "Requiring judgement to present information clearly is seen as a less burdensome approach."
+      ],
+      "organizations": [
+        "Principles for Responsible Investment (PRI)_edsr1_pri",
+        "Business Council of Australia (BCA)_edsr1_bca",
+        "The Australian Industry Group (AI)",
+        "HoTARAC_edsr1_hotarac",
+        "Whitehaven Coal",
+        "Australian Pork Limited (APL)",
+        "BHP_edsr1_bhp",
+        "CBA_edsr1_cba",
+        "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+        "UniSuper",
+        "Australian Information Industry Association (AIIA)",
+        "ABS_edsr1_abs",
+        "Insurance Council of Australia (ICA)_edsr1_ica",
+        "Origin_edsr1_origin",
+        "Australian Retailers Association (ARA)",
+        "AALC_edsr1_aalc",
+        "Institute of Public Accountants (IPA)_edsr1_ipa",
+        "National Farmers Federation (NFF)_edsr1_nff",
+        "National Australia Bank (NAB)_edsr1_nab",
+        "Scyne Advisory",
+        "EY_edsr1_ey",
+        "Thinkstep ANZ",
+        "BDO Australia_edsr1_bdo",
+        "Deakin University IR Centre_edsr1_deakinircentre",
+        "Herbert Smith Freehills (HSF)_edsr1_hsf",
+        "AGL_edsr1_agl",
+        "Customer Owned Banking Association (COBA)_edsr1_coba",
+        "Australian Lot Feeders Association (ALFA)",
+        "Investor Group on Climate Change (IGCC)",
+        "Ampol_edsr1_ampol",
+        "KPMG_edsr1_kpmg",
+        "ACSI_edsr1_acsi",
+        "Australian Finance Industry Association (AFIA)"
+      ],
+      "representative_quote": "AALC agrees that requiring entities to use judgement to provide information that enables users to locate climate-related financial disclosures is preferable to mandating a detailed index table, whose usefulness depends on entity-specific circumstances and could be unnecessarily onerous."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "The concern implies that preparers should prioritise material, clear disclosures over prescriptive structuring.",
+        "Materiality is implicitly used to justify the need for clearer navigation/structure when disclosures are extensive and complex.",
+        "Some submissions emphasize that entities should use judgment to present climate-related disclosures in a way users can locate them.",
+        "For entities with material and complex climate-related disclosures, a detailed index is seen as essential to help users navigate information and distinguish audited from unaudited content.",
+        "Requests for more guidance focus on materiality and how risks/opportunities and associated dollar values are presented."
+      ],
+      "organizations": [
+        "Northern Beaches Council_edsr1_northernbeacherscouncil",
+        "Australasian Council of Auditors-General (ACAG)",
+        "National Farmers Federation (NFF)_edsr1_nff",
+        "Deloitte",
+        "National Australia Bank (NAB)_edsr1_nab",
+        "Australian Banking Association (ABA)"
+      ],
+      "representative_quote": "ACAG disagrees and considers a detailed index essential, particularly for entities with material and complex climate-related disclosures, to help users navigate and to clearly distinguish audited from unaudited information, which also supports assurance reporting."
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "neutral",
+      "key_arguments": [
+        "A judgement-based approach is viewed as more feasible for resource-constrained public sector contexts.",
+        "Public sector cost-benefit and capability constraints are highlighted as reasons not to impose overly prescriptive requirements.",
+        "Tailored guidance is requested to account for differing capacity and implementation realities.",
+        "Public sector/NFP entities may face disproportionate costs if a detailed index table is mandated."
+      ],
+      "organizations": [
+        "HoTARAC_edsr1_hotarac",
+        "Scyne Advisory"
+      ],
+      "representative_quote": "HoTARAC supports requiring entities to exercise judgement to present information in a way that enables users to locate climate-related disclosures, rather than mandating a detailed index table. Preparing a detailed index table would likely be onerous and, in the public sector, the costs would be disproportionate."
+    }
+  },
+  "report": "# Question 7: Summary\n\n## Question\nDo you agree with that proposed requirement [in paragraph Aus60.1 of [draft] ASRS 1]? Please provide reasons to support your view.\n\n## Response Overview\n- Total Responses: 108\n- Classifications Completed: 108\n\n## Position Breakdown\n- **agree**: 42 (38.9%)\n- **disagree**: 18 (16.7%)\n- **no_response**: 45 (41.7%)\n- **qualified_agree**: 3 (2.8%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: neutral\n- **Organizations**: 5\n- **Key Arguments**:\n  - Australian-specific changes may increase costs without clear benefits.\n  - Some submissions reference the need for clarity and structured approaches consistent with international standards, but do not directly address Aus60.1’s specific index-table requirement.\n  - Opponents prefer wording to remain as close as possible to IFRS S1 to avoid creating Australian-specific deviations.\n\n> The submission offers general support for clarity, structured approaches, and alignment with international standards but does not state agreement or disagreement with the specific requir...\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 33\n- **Key Arguments**:\n  - A navigational approach is seen as sufficient without mandating onerous, detailed indexing.\n  - Requiring entities to apply judgment to locate disclosures is viewed as more proportionate and flexible, reducing unnecessary administrative effort.\n  - Mandating a detailed index table could be unnecessarily onerous and add compliance effort.\n\n> AALC agrees that requiring entities to use judgement to provide information that enables users to locate climate-related financial disclosures is preferable to mandating a detailed index table, whose usefulness depends on entity-specific circumstances and could be unnecessarily onerous.\n\n### materiality\n- **Sentiment**: supportive\n- **Organizations**: 6\n- **Key Arguments**:\n  - The concern implies that preparers should prioritise material, clear disclosures over prescriptive structuring.\n  - Materiality is implicitly used to justify the need for clearer navigation/structure when disclosures are extensive and complex.\n  - Some submissions emphasize that entities should use judgment to present climate-related disclosures in a way users can locate them.\n\n> ACAG disagrees and considers a detailed index essential, particularly for entities with material and complex climate-related disclosures, to help users navigate and to clearly distinguish audited from unaudited information, which also supports assurance reporting.\n\n### not_for_profit\n- **Sentiment**: neutral\n- **Organizations**: 2\n- **Key Arguments**:\n  - A judgement-based approach is viewed as more feasible for resource-constrained public sector contexts.\n  - Public sector cost-benefit and capability constraints are highlighted as reasons not to impose overly prescriptive requirements.\n  - Tailored guidance is requested to account for differing capacity and implementation realities.\n\n> HoTARAC supports requiring entities to exercise judgement to present information in a way that enables users to locate climate-related disclosures, rather than mandating a detailed index table. Preparing a detailed index table would likely be onerous and, in the public sector, the costs would be disproportionate.\n\n"
+}

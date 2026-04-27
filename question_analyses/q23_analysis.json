@@ -1,0 +1,1187 @@
+{
+  "question": {
+    "question_number": "23",
+    "question": "Do you agree with the AASB's proposal to modify the definition of carbon credit in [draft] ASRS 2?",
+    "expected_answer": "Agree or Disagree (with reasons).",
+    "other_context": "IFRS S2 defines a carbon credit as 'An emissions unit that is issued by a carbon crediting programme... Carbon credits are uniquely serialised...'. As noted in paragraphs BC90-BC92, non-Kyoto Australian carbon credit units (ACCUs) are not uniquely serialised. The AASB is proposing to modify the definition of carbon credit in [draft] ASRS 2 to specify that carbon credits issued under the Australian Carbon Credits Units Scheme meet the definition of carbon credit, to ensure non-Kyoto ACCUs can also be recognised as carbon credits in the context of the [draft] Standard."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Financial impact disclosure may be challenging unless detailed analysis is conducted with ample information provided."
+      ],
+      "key_rationale": [
+        "Supports transparency and provides assurance to the community that Council is preparing for future climate-related impacts.",
+        "Notes that accurately determining financial impact will be difficult without detailed analysis and sufficient information."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ABS agrees with the AASB’s proposal.",
+        "The proposal is seen as sensible and would ensure recognition of all carbon credit schemes in Australia."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states the issue was not addressed.",
+        "ACCA indicates it does not comment on the proposed modification to the definition of carbon credit or the treatment of ACCUs."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports modifying the definition so Australian Carbon Credit Units (including non-Kyoto ACCUs) can be recognised as carbon credits under the draft Standard."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports modifying the definition to include carbon credits issued under the Australian Carbon Credit Unit Scheme.",
+        "Ensures non-Kyoto ACCUs are recognised as carbon credits within the context of the draft Standard."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address or take a position on modifying the definition of carbon credit to address non‑Kyoto ACCUs.",
+        "The only related statement is support for adopting IFRS S2-aligned definitions for greenhouse gases, which is not a clear endorsement of the specific carbon credit definition change."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no comments on the proposed modification to the definition of carbon credits or ACCUs.",
+        "It explicitly states that there is no response provided regarding the definition."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports modifying the definition of 'carbon credit' to explicitly recognise non-Kyoto Australian Carbon Credit Units (ACCUs) as carbon credits.",
+        "Argues that referencing the ACCU Scheme while retaining the general 'uniquely serialised' concept would allow non-Kyoto ACCUs to be recognised under IFRS S2’s definition."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address the proposal.",
+        "No explicit position is provided on modifying the carbon credit definition to include non‑Kyoto ACCUs."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states the issue was not addressed and APRA did not comment on the proposed modification to the carbon credit definition.",
+        "No support, opposition, or conditional views regarding the proposal (including treatment of ACCUs) are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address the proposal.",
+        "No view is provided on modifying the carbon credit definition to include non-Kyoto ACCUs."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ATCO supports modifying the definition so ACCUs, including non-Kyoto ACCUs, are recognised.",
+        "The change is viewed as a prudent approach."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Consistency should be maintained to recognise carbon credits under the Australian Carbon Credit Unit Scheme."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Further work is needed to understand the impacts before finalising the proposals."
+      ],
+      "key_rationale": [
+        "Modifying the definition has merit to ensure non-Kyoto ACCUs are recognised as carbon credits even if they are not uniquely serialised.",
+        "Practical challenges exist, particularly around tracking credits back to their source to determine whether they represent reductions or removals."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Any changes should not erode confidence or credibility in the ACCU Scheme."
+      ],
+      "key_rationale": [
+        "ACCUs are well adopted by community and corporate players in Australia, supporting recognition of non-Kyoto ACCUs as carbon credits.",
+        "AFPA supports the proposal while cautioning that modifications must preserve confidence and credibility in the ACCU Scheme."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not comment on the definition of carbon credit or ACCUs.",
+        "No agreement, disagreement, or alternative views regarding the proposed modification are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address or comment on the AASB's proposal to modify the definition of carbon credit in [draft] ASRS 2.",
+        "No agreement, disagreement, or alternative views are provided in the response text."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not comment on the definition of carbon credit or ACCUs.",
+        "There is no explicit support, opposition, or qualification regarding the AASB's proposed modification."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not comment on the proposed modification to the definition of carbon credit or ACCUs.",
+        "No agreement, disagreement, or alternative view is provided regarding the AASB's proposal."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit comment on modifying the definition of carbon credit in [draft] ASRS 2.",
+        "It does not express agreement, disagreement, or any alternative view regarding the proposed definition change."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Modifying the definition to recognise ACCUs will cause non-compliance with IFRS S2."
+      ],
+      "key_rationale": [
+        "BDO agrees with modifying the definition so ACCUs under the Australian Carbon Credits Units Scheme are recognised.",
+        "BDO notes that this change would result in non-compliance with IFRS S2."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposed approach is described as logical and reasonable for the Australian context.",
+        "It would allow recognition of carbon credits issued under the Australian Carbon Credits Unit Scheme to meet the Standard’s definition."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text contains no substantive response to the question.",
+        "No agreement, disagreement, or alternative views are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "BCA agrees with modifying the definition of 'carbon credit' to recognise non-Kyoto ACCUs.",
+        "They argue that attributes such as third-party verification, nature-based vs technological, reduction vs removal, and permanence affect the environmental and transitional quality of credits.",
+        "These attributes help users assess entities’ risks and opportunities when using credits to meet emissions targets."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that no specific response was provided regarding the carbon credit definition or ACCUs.",
+        "There is no indication of agreement, disagreement, or any alternative proposal concerning the AASB's proposed definition changes."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states the issue was not addressed.",
+        "The City of Newcastle indicates it does not comment on the definition of carbon credits or ACCUs."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit agreement or disagreement with the AASB proposal to modify the definition of carbon credit.",
+        "The response text indicates that no substantive response was provided regarding including non-Kyoto ACCUs."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly state agreement or disagreement with the AASB’s proposed modification to the definition of carbon credit.",
+        "The update only indicates that 'Carbon credits' are within the scope, without addressing whether the definition should be changed to include non-Kyoto ACCUs."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Climateworks proposes ACCUs be included in a separate, time-limited category rather than changing the carbon credit definition to include them.",
+        "ACCUs are not uniquely serialised, so they do not meet the ISSB carbon credit definition.",
+        "Including non-serialised ACCUs in the definition would undermine integrity and international alignment."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text explicitly states the issue was not addressed.",
+        "No agreement, disagreement, or alternative view regarding the proposed definition change is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the proposed modification to the carbon credit definition.",
+        "It explicitly states that the submission does not address the issue of encompassing non-Kyoto ACCUs."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Endorses modifying [draft] ASRS 2 so ACCUs issued under the Australian Carbon Credit Units (ACCU) Scheme meet the definition of carbon credit.",
+        "ACCU credits are crucial to Australia’s emissions reduction efforts and can be sold for revenue to government or private buyers.",
+        "Demand for ACCUs is projected to rise significantly under the Safeguard Mechanism, so recognising non-Kyoto ACCUs supports practical climate policy implementation."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it was not addressed.",
+        "No agreement, disagreement, or alternative views are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The organization agrees with the AASB’s proposal to modify the definition of carbon credit in [draft] ASRS 2.",
+        "They consider the modification would not be inconsistent with S2."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Non‑Kyoto ACCUs are not uniquely serialised and therefore do not meet the IFRS S2 carbon credit definition.",
+        "Modifying the definition could undermine global alignment and confidence in Australian climate reporting.",
+        "Recommends retaining the global definition and instead adding Australian‑specific disclosure requirements about the use of non‑Kyoto ACCUs."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address or comment on the definition of carbon credits or ACCUs.",
+        "No position is provided regarding the AASB's proposed modification to the definition in [draft] ASRS 2."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Unique serialisation is valuable for market integrity, transparency and accountability, but it may be necessary to allow non-uniquely serialised credits to support the Australian market.",
+        "Modifying the definition to recognise ACCUs (including non-Kyoto) is accepted, and mandating unique serialisation would require major legislative change."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response was provided to the question.",
+        "The submission explicitly noted that the organization did not provide feedback on this question."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "EY agrees that non-Kyoto ACCUs should be addressed due to their economic consequences for entities.",
+        "To maintain consistency with the ISSB baseline, EY recommends not changing the definition of carbon credit.",
+        "Instead, EY suggests requiring separate disclosure of ACCUs that do not meet the IFRS S2 definition using existing disclosure requirements to support credibility and integrity."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states no explicit position on modifying the definition of carbon credit in [draft] ASRS 2.",
+        "The FSC focuses on supporting transparency around the use of offsets/carbon credits rather than commenting on whether the definition should be changed to include non-Kyoto ACCUs."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "qualified_agree",
+      "strength": "weak",
+      "conditions": [
+        "Specifications distinguishing the use of GHG reduction units should be required and consistent across the standards.",
+        "A new section should be included to distinguish and disclose the use or sale of generated certified GHG reduction units (e.g., ACCUs) from project-level activities."
+      ],
+      "key_rationale": [
+        "The response indicates the need for clear specifications distinguishing the use of GHG reduction units and ensuring consistency across standards.",
+        "It requests additional disclosure requirements separating the use/sale of generated certified units from project-level activities."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Retain the original IFRS S2 definition of a carbon credit to maintain international alignment.",
+        "Instead of modifying the core definition, add an Australian paragraph clarifying that carbon credits for the Standard include credits recognised under the Australian Carbon Credit Unit Scheme."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states it does not address the definition of carbon credits or ACCUs.",
+        "No agreement, disagreement, or alternative view on the proposed definition change is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about modifying the definition of carbon credit in [draft] ASRS 2.",
+        "No support, opposition, or qualifications are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Recognising carbon credits issued under the Australian Carbon Credits Units Scheme ensures non-Kyoto ACCUs qualify as carbon credits.",
+        "Integrates the Australian scheme with ASRS and improves the accuracy of net emissions disclosures.",
+        "Supports development of Australia’s carbon market."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports modifying the definition to include ACCUs (including non‑Kyoto units) to avoid confusion and disruption in local carbon markets.",
+        "Views ACCUs as generally credible offsets and argues recognition improves consistency with international crediting programs and enables Australian participation in international markets."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states agreement with the AASB’s proposal.",
+        "It clarifies that it does not comment on carbon credit definitions, implying agreement is not based on specific analysis of the definition change."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports modifying the definition to ensure non-Kyoto Australian Carbon Credit Units (ACCUs) are recognised as carbon credits.",
+        "Views the modification as suitable for the Australian context."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [
+        "Recommends clarification regarding other types of Australian Carbon Certificates (e.g., Safeguard Mechanism Certificates) to reduce potential misunderstanding."
+      ],
+      "key_rationale": [
+        "KPMG supports the AASB’s proposal to modify the definition of carbon credit in [draft] ASRS 2.",
+        "KPMG recommends clarifying how other Australian Carbon Certificates (such as Safeguard Mechanism Certificates) are treated to avoid potential misunderstanding."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Request clarity on the proposed scope",
+        "Explicit treatment of Safeguard Mechanism Credits (SMCs)",
+        "Definition should be consistent with instruments used in Australian carbon emissions compliance schemes, including the safeguard mechanism"
+      ],
+      "key_rationale": [
+        "Supports amending the definition of carbon credits to ensure ACCUs, including non-Kyoto ACCUs, are recognised",
+        "Seeks clarity on scope and explicit treatment of Safeguard Mechanism Credits (SMCs)",
+        "Recommends alignment of the definition with instruments used in Australian carbon emissions compliance schemes"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports modifying the definition so that carbon credits issued under the Australian Carbon Credit Units Scheme, including non-Kyoto ACCUs, are recognised as carbon credits.",
+        "Recommends strengthening related target disclosures by requiring disclosure of both planned and actual use of carbon credits, and for Safeguard Mechanism-covered entities, the proportion of ACCUs used/planned for compliance versus voluntary net-zero targets."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "NAB supports modifying the definition so that ACCUs issued under the Australian Carbon Credit Units Scheme are recognised as carbon credits.",
+        "The clarification is helpful and necessary to avoid ACCUs being excluded from disclosures about the planned use of carbon credits to offset GHG emissions."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports modifying the definition to include carbon credits issued under the ACCU Scheme.",
+        "Ensures non-Kyoto ACCUs that are not uniquely serialised are appropriately recognised within the standard."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the issue was not addressed.",
+        "No agreement, disagreement, or alternative views are provided regarding the proposed modification to the definition of carbon credit."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the AASB proposal to modify the definition of carbon credit.",
+        "NSW only notes that where it provided no response, its views are consistent with those expressed by HoTARAC, without stating agreement or disagreement with the proposal itself."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Origin agrees with the proposal to modify the definition of carbon credits.",
+        "An updated definition would enable use of carbon credits in both voluntary markets and the Australian Safeguard Mechanism."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the AASB proposal to modify the definition of carbon credit in [draft] ASRS 2 explicitly.",
+        "It provides only a general preference to minimise departures from IFRS S2 except for jurisdictional issues, without taking a specific stance on the carbon credit definition or non-Kyoto ACCUs."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "It should be open to Australian entities to utilise Australia’s legislated voluntary carbon market (ACCUs) for offsetting emissions.",
+        "Including non-Kyoto ACCUs within the definition is appropriate."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Modifying the definition is not aligned with IFRS S2, even though disclosures about non-Kyoto ACCUs are useful.",
+        "Existing IFRS S2 requirements already allow disclosure of non-Kyoto ACCUs via paragraphs 33–36, including paragraph 36(e).",
+        "PwC recommends adding a separate disclosure clarification to distinguish non-Kyoto ACCUs rather than changing the definition."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports recognising non-Kyoto ACCUs as carbon credits given Australia’s domestic arrangements.",
+        "Suggests a drafting approach: retain the IFRS S2 definition verbatim and add an Australian-specific clarification that ACCUs are included even if not uniquely serialised."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly does not comment on the proposed modification to the definition of carbon credit or ACCUs.",
+        "It provides only general observations about difficulties measuring on-farm emissions and sequestration, without taking a position on the definition change."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Non-Kyoto ACCUs should be captured so they can be recognised as carbon credits for climate-related financial disclosure.",
+        "RIAA considers the modification does not have a material impact on the standards."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address the proposal to modify the definition of carbon credit.",
+        "It does not comment on modifying the definition of carbon credit or the treatment of ACCUs."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Explicitly including credits issued under the Australian Carbon Credits Units Scheme ensures non-Kyoto ACCUs are recognised.",
+        "Serialisation retains uniqueness, so the modification aligns with the Australian context without fundamentally changing recognition or treatment."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The organization agrees the modification is necessary.",
+        "The change is needed to ensure alignment with the Australian context."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address the proposed modification to the definition of carbon credit or ACCUs.",
+        "No agreement, disagreement, or alternative view is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The provided Telstra submission text contains no explicit response to the proposal to modify the definition of carbon credit in [draft] ASRS 2.",
+        "No support, opposition, or conditional views are stated in the excerpt."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The modification is appropriate to ensure ACCUs (including non-Kyoto ACCUs) meet the definition of carbon credit.",
+        "It enables relevant Australian credits to be recognised without changing the underlying meaning or application of the ISSB definition."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The organization supports the proposed modification to the definition of carbon credit.",
+        "They believe the change will assist with transparent disclosures.",
+        "They expect the modification will reduce the reporting burden."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive response was found in the submission text provided.",
+        "The submission does not state agreement, disagreement, or any conditions regarding the proposed modification to the definition of carbon credit in [draft] ASRS 2."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it was not addressed.",
+        "No support, opposition, or alternative view regarding the proposed definition change is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text states the issue was not addressed.",
+        "No agreement, disagreement, or alternative views are provided regarding the proposed modification to the definition of carbon credit."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no explicit view on the proposed modification to the definition of carbon credit in [draft] ASRS 2.",
+        "It states that it does not comment on the definition of carbon credit or ACCUs."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states the issue was not addressed.",
+        "No agreement, disagreement, or alternative view regarding the proposed definition modification is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the issue was not addressed.",
+        "No agreement, disagreement, or alternative view is provided regarding the proposed definition change."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Recognition of carbon credits under the Australian Carbon Credits Unit Scheme needs to be considered in the context of broader international reporting frameworks.",
+        "General preference to minimise departures from IFRS S2 except where necessary for jurisdictional issues.",
+        "Support for modifying the definition to ensure Australian carbon credit schemes (including non-Kyoto ACCUs) are recognised within the draft Standard.",
+        "Modifying the definition to recognize Australian ACCUs is supported, but may create non-compliance with IFRS S2 requirements.",
+        "Non-Kyoto ACCUs may not meet the IFRS S2 carbon credit definition due to lack of unique serialisation."
+      ],
+      "organizations": [
+        "Sustainability Compliance team USYD",
+        "Deloitte",
+        "ACSI",
+        "Herbert Smith Freehills (HSF)",
+        "EY",
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)",
+        "AALC",
+        "HoTARAC",
+        "Ampol",
+        "BDO Australia",
+        "The Adamantem Group",
+        "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)",
+        "Investor Group on Climate Change (IGCC)",
+        "ABS",
+        "Insurance Council of Australia (ICA)"
+      ],
+      "representative_quote": "ABS agrees. AASB’s proposal seems like a sensible option as it will ensure recognition of all carbon credit schemes in Australia."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Implied need for sufficient data to support recognition/measurement outcomes.",
+        "Practical challenges in tracking credits back to their source to determine whether they represent reductions or removals.",
+        "Clarifying the definition is expected to improve transparency of disclosures.",
+        "While agreeing in principle, determining actual financial impact may be challenging without detailed analysis and ample information.",
+        "The modification is expected to reduce reporting burden by avoiding ambiguity about which credits qualify."
+      ],
+      "organizations": [
+        "Thinkstep ANZ",
+        "City of Ryde",
+        "ACAG"
+      ],
+      "representative_quote": "Yes, to ensure transparency and provide assurance to the community that Council is preparing for future climate-related impacts. However, determining the actual financial impact in most cases will prove challenging unless detailed analysis is conducted with ample information provided."
+    },
+    "industry_metrics": {
+      "theme_name": "industry_metrics",
+      "present": true,
+      "sentiment": "neutral",
+      "key_arguments": [
+        "Attributes of carbon credits (e.g., third-party verification) are relevant to how credits should be recognized under the definition.",
+        "Distinctions such as nature-based versus technological credits, and reduction versus removal, affect the assessment of carbon credits."
+      ],
+      "organizations": [
+        "Business Council of Australia"
+      ],
+      "representative_quote": "BCA agrees with the proposal to modify the definition of ‘carbon credit’ in the Australian Standards so that non-Kyoto ACCUs are recognised. They note attributes such as third-party verification, nature-based versus technological, reduction versus removal, and permanence affect the environme..."
+    }
+  },
+  "report": "# Question 23: Summary\n\n## Question\nDo you agree with the AASB's proposal to modify the definition of carbon credit in [draft] ASRS 2?\n\n## Response Overview\n- Total Responses: 108\n- Classifications Completed: 108\n\n## Position Breakdown\n- **agree**: 30 (27.8%)\n- **disagree**: 5 (4.6%)\n- **no_response**: 68 (63.0%)\n- **qualified_agree**: 5 (4.6%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: supportive\n- **Organizations**: 15\n- **Key Arguments**:\n  - Recognition of carbon credits under the Australian Carbon Credits Unit Scheme needs to be considered in the context of broader international reporting frameworks.\n  - General preference to minimise departures from IFRS S2 except where necessary for jurisdictional issues.\n  - Support for modifying the definition to ensure Australian carbon credit schemes (including non-Kyoto ACCUs) are recognised within the draft Standard.\n\n> ABS agrees. AASB’s proposal seems like a sensible option as it will ensure recognition of all carbon credit schemes in Australia.\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 3\n- **Key Arguments**:\n  - Implied need for sufficient data to support recognition/measurement outcomes.\n  - Practical challenges in tracking credits back to their source to determine whether they represent reductions or removals.\n  - Clarifying the definition is expected to improve transparency of disclosures.\n\n> Yes, to ensure transparency and provide assurance to the community that Council is preparing for future climate-related impacts. However, determining the actual financial impact in most cases will prove challenging unless detailed analysis is conducted with ample information provided.\n\n### industry_metrics\n- **Sentiment**: neutral\n- **Organizations**: 1\n- **Key Arguments**:\n  - Attributes of carbon credits (e.g., third-party verification) are relevant to how credits should be recognized under the definition.\n  - Distinctions such as nature-based versus technological credits, and reduction versus removal, affect the assessment of carbon credits.\n\n> BCA agrees with the proposal to modify the definition of ‘carbon credit’ in the Australian Standards so that non-Kyoto ACCUs are recognised. They note attributes such as third-party verification, nature-based versus technological, reduction versus removal, and permanence affect the environme...\n\n"
+}

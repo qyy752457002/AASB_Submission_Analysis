@@ -1,0 +1,1108 @@
+{
+  "question": {
+    "question_number": "29",
+    "question": "Do you agree with the AASB's proposed approach of deferring consideration of whether to undertake a domestic standard-setting project to address Australian public sector climate-related impact reporting?",
+    "expected_answer": "Agree or Disagree (with reasons).",
+    "other_context": "The AASB is proposing to defer consideration of whether to undertake a domestic standard-setting project to develop Australian requirements or guidance for not-for-profit public sector entities to report the effect of climate-related risks and opportunities, and related government policies, on the economy, environment and people (i.e. climate-related impact reporting) until it has considered the results of the International Public Sector Accounting Standards Board's project on Climate-related Disclosures in due course."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Deferring consideration provides a timeframe for the domestic standard to establish an industry-wide benchmark.",
+        "It allows local governments sufficient time to implement internal processes to enable the required reporting.",
+        "Alignment with existing IP & R reporting requirements would be useful because the data will come from various internal teams."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Deferring consideration is consistent with AASB precedent to set public sector standards after initial release of private sector standards.",
+        "ABS considers consistency in reporting information for both public and private sectors important where possible."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states the issue was not addressed.",
+        "ACCA indicates it does not express a view on deferring a domestic public sector climate-impact reporting project pending IPSASB outcomes."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text states that no explicit response was found regarding deferring consideration of a domestic public sector climate-related impact reporting project.",
+        "There is no stated agreement, disagreement, or alternative view presented in the provided response."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response or commentary on whether to defer consideration of a domestic standard-setting project.",
+        "It explicitly states that the submission does not comment on the proposed deferral approach."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The proposal is described as referring to a requirement for not-for-profit entities.",
+        "AGL does not fall into the not-for-profit category."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address the question.",
+        "No view is provided on whether to defer consideration of a domestic standard-setting project."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Supports deferring consideration until IPSASB’s Climate-related Disclosures project outcomes are available.",
+        "Recommends interim guidance for public sector issues where some entities must or may report earlier to reduce inconsistent interpretations and inefficiencies."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the question or the proposed approach.",
+        "No support, opposition, or alternative views are provided in the response text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not comment on whether to defer consideration of a domestic public sector climate-related impact reporting standard-setting project.",
+        "No support, opposition, or alternative approach is provided regarding the proposed deferral."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly address whether ALFA agrees with deferring consideration of a domestic standard-setting project.",
+        "No support, opposition, or alternative approach is provided in the response text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states it is not explicitly addressed.",
+        "No support, opposition, or alternative approach is provided."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address or comment on the proposed approach of deferring consideration of a domestic public sector climate-related impact reporting project.",
+        "No support, opposition, or alternative view is provided in the response text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit comment on whether to defer consideration of a domestic public sector climate-related impact reporting standard-setting project.",
+        "No support, opposition, or alternative approach is provided regarding the proposed deferral."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "State and Commonwealth governments access global capital markets and need to provide sustainability-related risk information to investors.",
+        "As stewards of public assets, government agencies should provide sustainability-related financial information to the public, which is also of interest to investors."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the proposed approach.",
+        "No support, opposition, or alternative views are stated."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "No substantive submission text was provided, so there is no stated agreement or disagreement with the proposed approach.",
+        "The response explicitly indicates that no response was included in the supplied submission text."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no specific response addressing whether to defer consideration of a domestic public sector climate-related impact reporting standard-setting project.",
+        "No agreement, disagreement, or alternative view is expressed in the provided response text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [
+        "Requests practical guidance from the Office of Local Government if domestic standard-setting proceeds",
+        "Seeks feedback after the first year of implementation"
+      ],
+      "key_rationale": [
+        "Supports deferring a domestic standard-setting project until the IPSASB’s project on Climate-related Disclosures is considered",
+        "Requests practical guidance to support implementation if domestic standard-setting proceeds, and feedback after the first year"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response regarding deferring consideration of a domestic public sector climate-related impact reporting project.",
+        "No support, opposition, or conditional views are stated in the provided response text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not specify whether it agrees or disagrees with deferring consideration of a domestic public sector climate-related impact reporting standard-setting project.",
+        "The update explicitly states it does not address the proposed deferral approach."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit position on deferring a domestic standard-setting project.",
+        "It does not comment on whether to wait for the IPSASB project before undertaking domestic public sector climate-related impact reporting work."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text does not address the question or the proposed approach.",
+        "No agreement, opposition, or alternative view is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not comment on whether to defer consideration of a domestic public sector climate-related impact reporting project.",
+        "No support, opposition, or alternative approach is provided regarding the proposed deferral."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the proposed approach.",
+        "No support, opposition, or alternative views are provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response provides no comment on the proposed approach for Australian public sector climate-related impact reporting.",
+        "It only states that there is no comment provided in relation to public sector not-for-profit entities, which does not address the question."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports deferring the domestic public-sector project to prioritise establishing requirements for for-profit entities.",
+        "Recommends leveraging IPSASB work on climate-related disclosures to build on existing international developments.",
+        "Acknowledges public-sector transparency but supports sequencing based on capacity and implementation experience."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly does not address the question of deferring consideration of a domestic public sector climate-related impact reporting project.",
+        "No comments, support, opposition, or alternative approach are provided regarding the AASB’s proposed deferral."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "There is significant work to do on climate change, and resources should not be spent developing parallel solutions.",
+        "Consideration should await the IPSASB’s Climate-related Disclosures project outcomes."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question.",
+        "The EDO explicitly noted that they did not provide feedback on this question."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Developing an ASRS Standard for public sector climate-related impact reporting could be a significant undertaking.",
+        "AASB should further analyze feasibility, costs and benefits before deciding, supporting prudence in deferring consideration at this stage."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states there is no explicit position on deferring consideration of a domestic public sector climate-related impact reporting standard-setting project.",
+        "The FSC explicitly indicates it does not comment on the proposed deferral."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the issue was not addressed.",
+        "No agreement, disagreement, or alternative views are provided regarding deferring consideration of a domestic standard-setting project."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address the proposed deferral.",
+        "No agreement, disagreement, or alternative view is provided regarding the AASB's approach."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Expressly permit voluntary climate impact disclosures, provided they do not obscure or conflict with required disclosures."
+      ],
+      "key_rationale": [
+        "Deferring consideration until IPSASB outcomes are known will ensure consistency.",
+        "Voluntary climate impact disclosures should be allowed as long as they do not obscure or conflict with required disclosures."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly agrees with the proposed approach.",
+        "It does not provide specific comments on public sector climate-related impact reporting, indicating agreement without further elaboration."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No support, opposition, or conditional views regarding deferring consideration of a domestic standard-setting project were identified."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The organization explicitly states it provided no view on deferring consideration of the proposed domestic standard-setting project.",
+        "The response is limited to 'No comment – Not applicable,' indicating absence of substantive support or opposition."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "KPMG explicitly agrees with the AASB’s proposed approach to defer consideration of whether to undertake a domestic standard-setting project.",
+        "KPMG supports following the IPSASB on related projects and notes that separate Government consultation is consistent with deferring consideration."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the issue was not addressed.",
+        "No support, opposition, or alternative view regarding deferring consideration of a domestic standard-setting project is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the proposed approach.",
+        "No agreement, opposition, or alternative view is provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No support, opposition, or qualifications regarding deferring consideration of a domestic standard-setting project are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "NAB prefers that the public sector has the same timeframes for mandatory disclosure.",
+        "Deferral would delay banks’ ability to report government-related financed emissions."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no explicit position on whether to defer consideration of a domestic public sector climate-related impact reporting standard-setting project.",
+        "It states that it does not comment on the proposed deferral approach."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the proposed approach.",
+        "No agreement, disagreement, or alternative views are stated."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the proposal to defer consideration of a domestic standard-setting project.",
+        "NSW indicates that where it provided no response, its views align with those expressed by HoTARAC, but does not directly address the proposal itself."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the proposed approach.",
+        "No support, opposition, or conditions regarding deferring consideration of a domestic standard-setting project are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The organization states it has no specific comments on the question.",
+        "No agreement, disagreement, or alternative approach is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Recommends the AASB consider the results of the IPSASB’s climate-related disclosures project before progressing.",
+        "Supports a coordinated approach (including a public sector working group) to assess impacts, timing, guidance, and transition.",
+        "Aims to avoid duplication and ensure public sector-specific needs are addressed."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The provided Telstra submission text contains no explicit response to the question about deferring consideration of a domestic standard-setting project.",
+        "No support, opposition, or conditional views are stated in the excerpt."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the issue was not addressed.",
+        "No support, opposition, or conditional views regarding deferring consideration of a domestic standard-setting project are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response text or substantive commentary on the proposed approach.",
+        "There is no indication of agreement, disagreement, or any conditions/qualifications."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Government entities above the specified thresholds should be required to report rather than having consideration deferred.",
+        "These entities are significant and should demonstrate leadership on climate-related impact reporting.",
+        "Climate change affects these entities and, in some cases, they set important policy that should be guided by specific climate risk and opportunity assessment and disclosures."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the issue was not addressed.",
+        "No agreement, disagreement, or alternative views are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit comment on whether to defer consideration of a domestic public sector climate-related impact reporting standard-setting project.",
+        "It does not express agreement, disagreement, or any conditional support regarding the AASB's proposed approach."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No support, opposition, or alternative view is provided regarding deferring consideration of a domestic standard-setting project."
+      ],
+      "confidence": 0.98
+    }
+  ],
+  "themes": {
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "AASB should further analyze feasibility, costs, and benefits before deciding whether to proceed.",
+        "Sequencing is needed to reflect capacity and avoid overextending resources.",
+        "A coordinated approach (e.g., public sector working group) is needed to assess impacts, timing, guidance, and transition to manage practical rollout challenges.",
+        "Deferring domestic project consideration can help avoid duplication of work and reduce implementation complexity.",
+        "Developing a domestic public-sector climate-related impact reporting standard would be a significant undertaking."
+      ],
+      "organizations": [
+        "Scyne Advisory",
+        "EY",
+        "Deloitte"
+      ],
+      "representative_quote": "Deloitte supports deferring the domestic public-sector climate-related impact reporting project, prioritising establishment of requirements for for-profit entities and leveraging the IPSASB’s work. Deloitte also recommends sequencing to reflect capacity, acknowledging that public-sector transparency is important but that developing an additional domestic standard at this stage may be premature. EY similarly agrees with deferral, noting that developing an ASRS Standard for public sector climate-related impact reporting could be a significant undertaking and encouraging the AASB to further analyze feasibility, costs and benefits before deciding."
+    },
+    "industry_metrics": {
+      "theme_name": "industry_metrics",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Data required for reporting would be sourced from various internal teams.",
+        "A domestic standard would provide a benchmark that is industry-wide.",
+        "A timeframe would give local governments enough time to implement internal processes to enable reporting."
+      ],
+      "organizations": [
+        "City of Ryde"
+      ],
+      "representative_quote": "A timeframe in which the domestic standard will assist in providing a benchmark that is industry wide and allow Local Governments enough time to implement internal processes to enable this reporting to occur. The data required to report on the Standards will be obtained from various teams within the..."
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Supports deferring consideration of a domestic public sector standard-setting project until IPSASB’s Climate-related Disclosures project outcomes are available.",
+        "Requests practical guidance if domestic standard-setting proceeds.",
+        "Notes that some public sector entities may be required or may choose to report earlier, creating a need for interim support.",
+        "Recommends that the AASB provide interim guidance to address early reporting by some entities.",
+        "Leadership and guidance should be informed by specific climate risk and opportunity assessment for entities setting policy."
+      ],
+      "organizations": [
+        "Central Coast Council",
+        "Thinkstep ANZ",
+        "AGL",
+        "City of Newcastle",
+        "HoTARAC",
+        "ACAG",
+        "KPMG"
+      ],
+      "representative_quote": "This proposal refers to a requirement for not-for-profit entities. AGL does not fall into this category."
+    }
+  },
+  "report": "# Question 29: Summary\n\n## Question\nDo you agree with the AASB's proposed approach of deferring consideration of whether to undertake a domestic standard-setting project to address Australian public sector climate-related impact reporting?\n\n## Response Overview\n- Total Responses: 108\n- Classifications Completed: 108\n\n## Position Breakdown\n- **agree**: 12 (11.1%)\n- **disagree**: 4 (3.7%)\n- **no_response**: 92 (85.2%)\n\n## Themes Identified\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 3\n- **Key Arguments**:\n  - AASB should further analyze feasibility, costs, and benefits before deciding whether to proceed.\n  - Sequencing is needed to reflect capacity and avoid overextending resources.\n  - A coordinated approach (e.g., public sector working group) is needed to assess impacts, timing, guidance, and transition to manage practical rollout challenges.\n\n> Deloitte supports deferring the domestic public-sector climate-related impact reporting project, prioritising establishment of requirements for for-profit entities and leveraging the IPSASB’s work. Deloitte also recommends sequencing to reflect capacity, acknowledging that public-sector transparency is important but that developing an additional domestic standard at this stage may be premature. EY similarly agrees with deferral, noting that developing an ASRS Standard for public sector climate-related impact reporting could be a significant undertaking and encouraging the AASB to further analyze feasibility, costs and benefits before deciding.\n\n### industry_metrics\n- **Sentiment**: supportive\n- **Organizations**: 1\n- **Key Arguments**:\n  - Data required for reporting would be sourced from various internal teams.\n  - A domestic standard would provide a benchmark that is industry-wide.\n  - A timeframe would give local governments enough time to implement internal processes to enable reporting.\n\n> A timeframe in which the domestic standard will assist in providing a benchmark that is industry wide and allow Local Governments enough time to implement internal processes to enable this reporting to occur. The data required to report on the Standards will be obtained from various teams within the...\n\n### not_for_profit\n- **Sentiment**: supportive\n- **Organizations**: 7\n- **Key Arguments**:\n  - Supports deferring consideration of a domestic public sector standard-setting project until IPSASB’s Climate-related Disclosures project outcomes are available.\n  - Requests practical guidance if domestic standard-setting proceeds.\n  - Notes that some public sector entities may be required or may choose to report earlier, creating a need for interim support.\n\n> This proposal refers to a requirement for not-for-profit entities. AGL does not fall into this category.\n\n"
+}

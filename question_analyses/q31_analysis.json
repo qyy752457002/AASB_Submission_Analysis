@@ -1,0 +1,1813 @@
+{
+  "question": {
+    "question_number": "31",
+    "question": "Are there any regulatory issues or other issues arising in the Australian environment that may affect the implementation of the proposals, including any issues relating to: (a) not-for-profit entities; and (b) public sector entities?",
+    "expected_answer": "General Matter for Comment.",
+    "other_context": "General comment on regulatory issues."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response provides no specific regulatory issues or other concerns affecting implementation.",
+        "It does not indicate support, opposition, or any conditions regarding the proposals."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "agree",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response supports the idea that standardisation across private, public, and not-for-profit sectors benefits ABS statistical compilation and analysis.",
+        "It implies that regulatory or implementation issues are not a primary concern, focusing instead on statistical standardisation."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide guidance and alignment between NGER and the GHG Protocol to minimise duplication and costs (especially for multinational entities).",
+        "Address the reduced global comparability and increased compliance burden arising from the proposed narrowing of ASRS 2’s scope relative to IFRS S2.",
+        "AASB (with Treasury) should set out a clear roadmap for broader sustainability reporting beyond climate to give businesses certainty and support investment in systems.",
+        "For not-for-profit entities, limit sector-specific modifications and instead use supplementary implementation guidance to improve understandability.",
+        "Mitigate implementation cost impacts by addressing the skills and human resources gap across the reporting ecosystem."
+      ],
+      "key_rationale": [
+        "Australian regulatory/methodology interactions (notably NGER not requiring Scope 3) could create duplication and higher costs versus global reporting expectations under IFRS S2/GHG Protocol.",
+        "Scope differences and jurisdictional modifications (ASRS 2 narrowing vs IFRS S2) may reduce global comparability and increase compliance burden.",
+        "Implementation feasibility concerns include confusing NFP amendments and a significant skills/human resources gap; public sector is not detailed but supportive guidance is referenced."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Align with ISSB Standards to facilitate global convergence and avoid unnecessary departures.",
+        "Do not narrow the Australian scope to ‘climate-change’; treat the proposed scope clarification as unnecessary and potentially counterproductive.",
+        "Explicitly exclude insurance-associated emissions from the scope (consistent with ISSB), while allowing voluntary disclosure when relevant to commitments and targets.",
+        "Do not mandate the use of NGER GWP values and methodologies; instead update NGER legislation to align with the most current IPCC values and allow policy choice of appropriate methodologies.",
+        "Avoid mandating ANZSIC industry classification; use flexibility or mapping to ANZSIC when other classification systems are used.",
+        "Apply the same climate-related disclosure requirements to NFP entities with insurance activities operating in the same markets as for-profit insurers."
+      ],
+      "key_rationale": [
+        "Mandating or narrowing scope and specific methodologies/classifications would add complexity, create divergence from ISSB, and increase effort and cost (including for assurance engagements).",
+        "Excluding insurance-associated emissions from the scope (consistent with ISSB) would reduce uncertainty, while voluntary disclosure can still capture commitments and targets.",
+        "For NFP entities, disclosures should be comparable to for-profit insurers in the same markets to provide an overall picture of the Australian insurance industry."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Review existing regulation over superannuation fund activities and reporting for consistency with the proposals.",
+        "Carefully consider the interaction between the proposed requirements and existing regulations to ensure consistency, efficiency, and avoid duplication."
+      ],
+      "key_rationale": [
+        "There is existing regulation governing superannuation fund activities and reporting (e.g., Superannuation Performance Test, APRA guidance, and PDS requirements) that should be reviewed for consistency.",
+        "The interaction between the proposed approach and existing regulatory requirements should be managed to achieve consistency and efficiency and avoid duplication."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Ensure international alignment of the ASRS Standards to the greatest extent feasible.",
+        "Avoid deviation from the ISSB baseline; maintain consistency with IFRS S1 and IFRS S2 to reduce compliance burden and ensure comparability.",
+        "Align Australian greenhouse gas reporting with internationally accepted frameworks, noting limitations of using NGERS for Scope 1 and 2.",
+        "Provide detailed guidance on determining material climate-related risks and opportunities, including whether independent third-party validation will be required.",
+        "Provide Australian-focused scenario guidance for climate resilience."
+      ],
+      "key_rationale": [
+        "Regulatory alignment with international standards (IFRS S1/IFRS S2 and ISSB baseline) is crucial to reduce compliance burden and improve investor comparability.",
+        "Current Australian-specific approaches (e.g., reliance on NGERS for Scope 1 and 2) may not fully capture international emissions considerations relevant under the mandatory climate reporting framework.",
+        "Implementation would benefit from detailed, Australia-specific guidance on materiality determinations and scenario analysis, including clarity on validation expectations."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide further clarification on Table 2 of ED SR1 (October 2023) regarding which entities must disclose and how the Chapter 2M thresholds relate to the NGER Act 'controlling corporation' and publication threshold."
+      ],
+      "key_rationale": [
+        "Table 2 is ambiguous about whether disclosure criteria under Chapter 2M and the NGER Act publication threshold are mutually exclusive or cumulative (use of 'AND' suggests both may apply).",
+        "Conflicting interpretations create uncertainty for medium-sized enterprises that may not meet the NGER publication threshold, affecting implementation certainty."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should provide clarity on whether section 46 SOCI Act exemptions apply to ASRS disclosures.",
+        "An exemption to the SOCI Act should be carved out for the purposes of reporting physical risks under the ASRS."
+      ],
+      "key_rationale": [
+        "Disclosure of protected information under the SOCI Act may restrict reporting of material physical climate risks if they are categorised as protected information for critical infrastructure entities/assets.",
+        "Uncertainty exists as to whether the SOCI Act exemption (section 46) would apply to ASRS disclosures, creating implementation risk.",
+        "AGL recommends a specific carve-out to enable compliant reporting of physical risks under ASRS."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide clear guidance and defined expectations for the standards to avoid subjective interpretation and inconsistent industry application.",
+        "Treat mandatory disclosure of an internal carbon price as commercially sensitive, implying it should be handled with appropriate safeguards or reconsidered.",
+        "Apply a materiality criterion for Scope 2 measurement (e.g., allow estimation when Scope 2 is below 5% of total emissions) to limit compliance costs.",
+        "Allow flexibility to deviate from GHG Protocol Scope 3 categories where industry structures are not contemplated (e.g., gentailers) and where allocation is difficult."
+      ],
+      "key_rationale": [
+        "The proposed standards are described as subjective and open to interpretation, which would lead to inconsistent disclosures and misleading cross-industry comparisons without clear guidance.",
+        "Mandatory internal carbon price disclosure is viewed as commercially sensitive and could expose competitors to cost and strategic information.",
+        "Scope 2 and Scope 3 measurement/disclosure requirements may impose high compliance costs and may not fit all industry structures, warranting materiality thresholds and flexibility in category application."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states the issue is not relevant to Ampol, without addressing regulatory or implementation impacts.",
+        "No substantive analysis is provided regarding not-for-profit or public sector regulatory considerations."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should release accompanying guidance to assist preparation and assurance of sustainability reports.",
+        "A mechanism should be established to regularly review and update the ASRS in line with global best practice.",
+        "Standards should be monitored against Commonwealth legislative and international developments and adapted accordingly.",
+        "Use of NGA Factors is ideal, but burdens may arise for entities not reporting under NGER."
+      ],
+      "key_rationale": [
+        "Supports alignment with international standards (ISSB) and recommends accompanying AASB guidance and ongoing review/update of ASRS to reflect global best practice.",
+        "Highlights interactions with existing Australian frameworks (e.g., ANZSIC classification and NGER Scheme for GWP conversions) and notes potential implementation burdens where entities are not NGER reporters.",
+        "Emphasises the need to monitor Commonwealth legislative and international developments to adapt standards accordingly."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Align Australian Sustainability Reporting Standards (ASRS) as much as possible with the ISSB baseline.",
+        "Limit Australian modifications to those that enhance interoperability (with ISSB and ESRS) and connectivity with financial reporting and regulatory capital.",
+        "Avoid deviations that reduce comparability or create implementation issues (e.g., removing industry guidance, weakening financed emissions/Scope 3 requirements, or limiting standards to climate-only)."
+      ],
+      "key_rationale": [
+        "APRA supports using ISSB Standards as the baseline because climate-related disclosures are fundamental to a sound financial system, reducing information asymmetry and improving comparability of risk profiles.",
+        "APRA warns that Australian-specific deviations could reduce international comparability, conflict with international regulatory standard-setter guidance, and increase regulatory burden—potentially preventing APRA-regulated entities from asserting compliance with ISSB Standards.",
+        "APRA argues that certain proposed modifications (e.g., making financed emissions/Scope 3 only 'to be considered' and allowing relief via prior-period data, removing industry guidance, and limiting to climate-only) would reduce disclosure quality and weaken connectivity with financial reporting and regulatory capital."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "ASIC supports full adoption of IFRS S2 unless the AASB establishes compelling reasons to depart (e.g., to ensure consistency with Australian government policy).",
+        "AASB should consider the position of Australian entities operating in global capital markets or with reporting obligations in other jurisdictions, to avoid/minimise divergent climate reporting requirements."
+      ],
+      "key_rationale": [
+        "Encourages adoption of IFRS S2 to support consistency, while allowing departures only where compelling reasons exist (e.g., alignment with Australian government policy).",
+        "Seeks international comity and reduced regulatory burden by minimising divergence between jurisdictions, improving market efficiency and competitiveness.",
+        "Supports proportionality/scalability via the ASRS 2 mechanism and notes the Government’s phased approach for smaller Group 3 entities."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "qualified_agree",
+      "strength": "weak",
+      "conditions": [
+        "A ‘subsidiary exemption’ should be available to entities with parent corporations that report climate-related financial disclosures at an aggregated level in jurisdictions aligned to ISSB standards."
+      ],
+      "key_rationale": [
+        "The response focuses on creating regulatory relief via a subsidiary exemption for group entities.",
+        "It links eligibility to aggregated climate-related financial disclosures and alignment with ISSB standards in relevant jurisdictions."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Maintain consistency with the NGER Scheme legislation to avoid undue regulatory burden for entities captured under NGER and responsible emitters under the Safeguard Mechanism."
+      ],
+      "key_rationale": [
+        "Supports replacing or aligning relevant content with Australian-specific references (e.g., NGER Act 2007 and related regulations) to reduce undue cost or effort for covered entities.",
+        "Views consistency with the NGER Scheme legislation as favourable to avoid regulatory burden.",
+        "Notes potential regulatory implications (immunity from suit and interaction with Corporations Act reporting obligations) and indicates these comments are applicable to the exposure draft context."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states that ACAG is not aware of any regulatory issues at this stage, without addressing support or opposition to the proposals.",
+        "No specific concerns, conditions, or implementation impacts for not-for-profit or public sector entities are identified."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Treasury should align the approach for Group 3 entities with the AASB approach (including the basis for conclusions), rather than allowing only a simple statement that no material risks/opportunities exist.",
+        "Treasury should provide clearer, aligned guidance on the location/indexing of disclosures (including whether an index table is required).",
+        "Treasury should give explicit direction on interim reporting requirements (including whether interim disclosures are required).",
+        "Greenhouse gas conversion factors should be handled in a way that supports international comparability (e.g., allow internationally aligned factors or jurisdiction-specific calculations with clear disclosure).",
+        "Treasury should not exclude large active superannuation funds, as this would undermine legislative intent and public confidence.",
+        "For not-for-profit entities, AASB should consider a focused set of key metrics to maintain some comparability if full standards do not apply."
+      ],
+      "key_rationale": [
+        "The submission identifies multiple regulatory/implementation alignment issues (e.g., divergence with Treasury’s climate disclosure exposure draft, disclosure location/indexing, and interim reporting clarity) that could affect effective implementation.",
+        "Comparability and data challenges are significant (e.g., industry classification mapping and greenhouse gas conversion factor alignment), requiring clearer guidance and coordinated action.",
+        "The ABA raises strong concerns about excluding large active superannuation funds and suggests tailored considerations for not-for-profit entities to preserve comparability."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Ensure clear alignment between the legislation and the ASRS, consistent with Treasury’s draft Climate-related Financial Disclosure Bill (including treatment of entities with no material climate risks).",
+        "Maintain structural/paragraph consistency with the ISSB to avoid confusion for international tracking.",
+        "Apply proportionality, flexibility, and a tiered reporting structure with extended transition periods, especially for smaller Group 3 entities.",
+        "Avoid scope creep beyond climate change without due process.",
+        "Provide further AASB guidance on materiality and scenarios."
+      ],
+      "key_rationale": [
+        "Aligning ASRS with ISSB IFRS S1 and IFRS S2 is needed to avoid regulatory fragmentation and support interoperability, comparability, and clarity of obligations.",
+        "Implementation should be coherent with Australian legislative requirements and practical measurement frameworks (e.g., differences between NGER and the GHG Protocol) to improve comparability and reduce confusion.",
+        "Proportionality and transition time are necessary to manage supply-chain flow-on effects and ensure smaller entities can comply."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Need consolidated, machine-readable and democratised data.",
+        "Provide support and resources for later in-scope SMEs.",
+        "Ensure consistency in baseline assumptions and scenario analysis and common minimum reporting requirements.",
+        "Streamline information sharing from NGER entities, with NGER requirements expanded to other sectors and relevant SMEs.",
+        "Align with IFRS S1 presentation (Option 2) to ensure international compatibility and avoid perceived non-compliance.",
+        "Allow substituted compliance for Australian subsidiaries relying on parent climate/sustainability reports under globally acceptable frameworks that include subsidiary activities.",
+        "Provide transitional relief: defer Scope 3 in the first reporting period, phase market-based Scope 2, extend Scope 3 disclosure duration to the third year, and allow an additional three months for climate-related filing beyond Corporations Act timing.",
+        "Upscale assurance providers and coordinate on financed emissions for prudential HQLA holdings, with APRA consultation."
+      ],
+      "key_rationale": [
+        "Implementation in Australia requires practical regulatory and operational adjustments (data infrastructure, reporting consistency, and streamlined information sharing, including leveraging/expanding NGER).",
+        "International compatibility and compliance risk can be mitigated by aligning presentation with IFRS S1 (Option 2) and enabling substituted compliance for subsidiaries.",
+        "Transitional relief and coordination with assurance and prudential regulators (APRA) are needed to make the proposals workable, including implications for public sector-related prudential holdings."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should develop and publish Australian-specific guidance on methods and data for scope 1 and scope 3 emissions disclosure for agricultural sources and land use, land use change and forestry.",
+        "If the intention is to use Greenhouse Gas Protocol Land Sector and Removals Guidance (finalised in 2024) or other guidance in lieu of Australian methodologies, this should be explicitly clarified in the Standards text.",
+        "ASRS should clearly specify which assessment report values/methodologies are preferred (ideally AR6) while allowing AR5 where appropriate.",
+        "ASRS should be more explicit about acceptable protocols/methodologies (e.g., ISO 14064-1) to avoid inconsistent or incomplete scope 3 disclosures."
+      ],
+      "key_rationale": [
+        "There is a key gap: the draft ASRS 2 does not provide the promised guidance for estimating emissions from agricultural sources and land use/forestry, despite Treasury noting such guidance would be provided over time using national inventory methods.",
+        "NGER Scheme legislation does not mandate scope 3 disclosures and does not provide suitable emissions factors for scope 3 calculation, so the draft’s reliance on NGER methodologies risks misalignment and inconsistent reporting.",
+        "The Standards should avoid a 'wild west' of scope 3 approaches by clarifying acceptable methodologies and preferred assessment report values (ideally AR6), with flexibility for AR5 where appropriate."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Delay the reporting period for Group 1 companies to begin in July 2025 (or January 2026 for calendar year reporting) rather than 1 July 2024.",
+        "Align first reporting for Group 1 entities with international reporting timelines (e.g., financial years beginning on/after 1 January 2025 to align with EU CSRD).",
+        "Ensure interoperability between government requirements and AASB standards, including with IFRS/ISSB and ESRS/CSRD regimes.",
+        "Avoid multiple reporting formats across jurisdictions to maintain comparability and reporting quality.",
+        "Provide exemptions for subsidiary entities where parent corporations report aggregated sustainability-related disclosures inclusive of the country’s data.",
+        "Allow flexibility for reporting periods to align with parent company fiscal calendars.",
+        "Do not mandate NGER methodology exclusively; avoid administrative burdens and ensure precision for cross-border operations.",
+        "Broaden exemptions for commercially sensitive and security-related information, with explicit safeguards for trade secrets.",
+        "Extend or broaden safe harbour provisions beyond the current three-year scope 3 GHG/scenario analysis safe harbour, including transition planning and forward-looking statements more broadly.",
+        "Limit disclosure requirements that are considered superfluous/confusing (e.g., disclosure of no material climate-related risks and opportunities under Draft ASRS 1).",
+        "Limit scenario analysis discussion to companies that use that method.",
+        "Permit flexibility to publish sustainability information separately from financial statements and on a later deadline (e.g., 9 months after fiscal year end)."
+      ],
+      "key_rationale": [
+        "Interoperability and alignment with international regimes (IFRS/ISSB and EU CSRD/ESRS) are essential to avoid inconsistent formats and improve comparability and reporting quality.",
+        "Implementation should reduce administrative burden and protect sensitive information (e.g., trade secrets), while providing appropriate exemptions and flexibility (e.g., subsidiary/parent reporting and fiscal calendar alignment).",
+        "Safe harbour and disclosure requirements should be sufficiently workable and not create confusion or unnecessary disclosures (e.g., extend safe harbours and limit scenario analysis disclosures to relevant companies)."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Any director sign-off must be consistent with whatever approach is finally adopted in legislation.",
+        "If NFPs and Group 3 entities are covered by the mandatory climate reporting regime, they should be subject to simplified reporting standards (including removal and/or simplification of scope 3, scenario analysis, and forward-looking financial impact disclosures).",
+        "More guidance is needed on the application of the 'reasonable and supportable information' test, ideally with ASIC and the AASB taking a consistent and shared approach.",
+        "Group 3 thresholds should be raised."
+      ],
+      "key_rationale": [
+        "The proposed explicit and unreserved statement of compliance would expose directors and entities to significant liability risk, much of which would fall outside the scope of the proposed Limited Immunity, especially given the uncertain nature of climate disclosures and the lack of reasonable assurance over all disclosures until 1 July 2030.",
+        "AICD opposes including Not-for-Profit entities in the climate reporting regime because the compliance burden is not commensurate with their climate impact or user benefit from reporting, and the proposed NFP relief mechanisms are insufficient/unclear.",
+        "The proposed deviations from ISSB standards and confusion around materiality (including the Group 3 materiality threshold) would undermine international comparability and increase compliance burden; guidance is needed to support consistent application."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Feedlots and the livestock industry should be excluded from CRFD requirements.",
+        "If climate-related disclosure is required, adequate provision must be given for fit-for-purpose reporting development and ongoing engagement to build expertise.",
+        "ASRS should avoid duplication and not create regulatory burden for entities subject to reporting requirements.",
+        "Interim reporting should be flexible given lack of knowledge and available expertise in the feedlot/agricultural sector.",
+        "A moratorium should be extended to the feedlot sector until deficiencies are rectified."
+      ],
+      "key_rationale": [
+        "CRFD reporting would create significant compliance burden, especially due to scope 3 emissions obligations, short timeframes, and lack of access to requisite expertise.",
+        "There is insufficient understanding of impacts on producers, lot feeders and smaller businesses in supply chains; reporting requirements may not be workable for the sector.",
+        "Existing NGER scheme legislation does not provide suitable methods for estimating agricultural emissions/land-use emissions; guidance and fit-for-purpose estimation methods are lacking."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Delay implementation until government policy is finalised",
+        "Undertake a full impact assessment demonstrating no significant impacts from Scope 3 reporting on agricultural businesses",
+        "Better harmonise the proposed standards with Treasury policy"
+      ],
+      "key_rationale": [
+        "The draft standard is ahead of government policy currently before parliament and is not harmonised with Treasury’s evolving financial disclosure settings",
+        "Proposed NGER thresholds reflect an earlier Treasury position (June 2023) rather than the 12 January 2024 update, creating misalignment and confusion",
+        "Interaction with the NGER Act could significantly expand mandatory sustainability reporting, imposing a large burden on many small agricultural businesses, alongside already complex multi-jurisdiction regulatory oversight"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Defer commencement to July 2025 (or January 2026 for calendar reporters) to address timing/lead-time constraints.",
+        "Ensure interoperability with ISSB and EU CSRD (and alignment with other regimes such as the US) to avoid duplicative/conflicting obligations.",
+        "Introduce parent-level reporting and subsidiary exemptions (or at minimum allow re-use of global assessments) to reduce reporting burden.",
+        "Retain flexibility in emissions methodology and do not mandate NGER for international companies.",
+        "Do not require industry-based standards (e.g., SASB); focus on financial materiality and cross-industry metrics.",
+        "Broaden exemptions to cover commercially sensitive and security-related information beyond opportunities.",
+        "Provide additional guidance for climate resilience/scenario analysis to align with Treasury’s second consultation (1.5°C transition scenarios and higher-temperature physical risk scenarios).",
+        "Provide additional guidance on materiality, including how to determine and disclose when there are no material climate-related risks/opportunities.",
+        "Extend safe harbour duration and scope beyond three years for Scope 3 and scenario analysis, including transition planning and forward-looking statements, and cover inaccuracies outside the entity’s control."
+      ],
+      "key_rationale": [
+        "Implementation would face significant practical constraints (especially very short lead time) and increased compliance burden without adjustments.",
+        "Interoperability, exemptions, and methodological flexibility are critical to avoid duplicative/conflicting obligations and unnecessary administrative cost/risk.",
+        "Additional guidance and broader exemptions are needed to address sensitive information, materiality determinations, scenario analysis alignment, and safe harbour coverage."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide clarity and/or sector-specific guidance on how the Exposure Draft applies to superannuation funds that are not issuers of capital.",
+        "Carefully consider the interaction between the ED’s obligations and existing superannuation and disclosure/climate risk regulations to ensure consistency and avoid duplication."
+      ],
+      "key_rationale": [
+        "The Exposure Draft is based on ISSB standards designed for capital issuers, so ART seeks clarity on applicability to superannuation funds that are not capital issuers.",
+        "Existing Australian regulatory requirements already apply to superannuation fund activities and reporting; ART recommends ensuring the ED aligns with these frameworks (e.g., Your Future, Your Super, APRA CPG 229, ASIC RG 168) without duplication.",
+        "ART did not specifically address regulatory issues for not-for-profit or public sector entities."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Undertake a rigorous government-led readiness assessment before rollout",
+        "Provide education and awareness programs to build industry capacity",
+        "Avoid premature implementation due to high risk to industry members"
+      ],
+      "key_rationale": [
+        "Mandatory Scope 3 reporting from the second year would be very challenging for small to medium entities due to lack of access to accurate/qualified Scope 3 data, including limited access to LCA data and Environmental Product Declarations",
+        "An 'iron clad' accuracy guarantee via audited certification/assurance would likely create legal risk and could deter entities from supplying customers",
+        "Reporting requirements must be kept simple and not cost-prohibitive; SMEs also face difficulty with climate change scenario analysis and there are significant skills/capacity constraints across industry"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response focuses on alignment with ISSB/IFRS S1 and S2 and on disclosure quality and guidance for asset owners, not on regulatory issues affecting implementation in Australia.",
+        "No specific comments are provided regarding regulatory issues or other issues relating to not-for-profit entities or public sector entities."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "qualified_agree",
+      "strength": "weak",
+      "conditions": [
+        "No regulatory or other issues are identified that may affect implementation (as far as the respondent is aware)."
+      ],
+      "key_rationale": [
+        "The respondent is not aware of any regulatory issues in the Australian environment that would affect implementation.",
+        "No specific concerns were raised regarding not-for-profit or public sector entities."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question about regulatory or other issues in the Australian environment.",
+        "No information is provided regarding impacts on not-for-profit or public sector entities."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Entities should be encouraged (not required) to consider international frameworks (e.g., GRI or SASB) to support interoperability.",
+        "Use ANZSIC for industry-based disclosures, with mapping to other global classifications (e.g., NACE, BICS, ISIC).",
+        "Disclosures should be delivered in a consistent location and in machine-readable form, with consolidated-level reporting and consistent scope of business activities as in financial statements."
+      ],
+      "key_rationale": [
+        "The submission does not identify specific regulatory issues for not-for-profit or public sector entities and supports the AASB rationale to remove a requirement to consider SASB.",
+        "It recommends flexibility/encouragement rather than mandates for international framework alignment to improve interoperability.",
+        "It provides practical implementation guidance (consistent location, machine-readable format, consolidated reporting, and consistent scope) and suggests regulator focus on asset locations and economic value metrics for physical risk assessment."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Maintain closer alignment with ISSB standards (including IFRS S1 and S2 requirements).",
+        "Extend the transition period to report on all relevant sustainability topics to reduce costs and regulatory disruption."
+      ],
+      "key_rationale": [
+        "Deviations from IFRS S1 and S2 (e.g., limiting ASRS 1 to climate-related risks, omitting industry-specific disclosures, and not requiring the GHG Protocol) would reduce comparability and increase the burden and cost on businesses.",
+        "Closer alignment with ISSB standards and a longer transition period would mitigate cost impacts and reduce regulatory disruption."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Uniform adoption across all jurisdictions with a balanced approach that respects global consistency while allowing nuanced adaptation to Australian specifics.",
+        "Alignment on definitions and guidance across all ISSB Standards, with careful consideration of Australian-specific adaptations (including industry-based disclosures and application of SASB standards).",
+        "Reporting flexibility to allow voluntary disclosures that align with international frameworks.",
+        "Further investigation into specific areas (e.g., scenario analysis aligned with the 1.5°C goal, disclosure of credible transition plans, substantiation of claims of non-material climate risks, and expanding disclosures to include financed emissions and links to executive compensation).",
+        "Collaboration with ASIC to advance digital sustainable financial reporting and broadening assurance requirements."
+      ],
+      "key_rationale": [
+        "Supports a structured, consistent approach to implementation across jurisdictions, emphasizing clarity and avoiding redundancy through alignment on ISSB definitions and guidance.",
+        "Advocates Australian-specific adaptations and flexibility (including voluntary disclosures) to ensure alignment with international frameworks while addressing local context.",
+        "Highlights additional regulatory/implementation considerations such as assurance, digital reporting, and specific disclosure content areas requiring further investigation."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no comment and does not address regulatory or other issues in the Australian environment.",
+        "There is no substantive response regarding impacts on not-for-profit or public sector entities."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide specific comments on regulatory issues affecting not-for-profit entities or public sector entities.",
+        "While it discusses several Australian regulatory and implementation considerations, it explicitly omits targeted analysis for (a) not-for-profit entities and (b) public sector entities."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no answer to the question about regulatory or other issues affecting implementation.",
+        "The document lists the question but does not provide any substantive content addressing not-for-profit or public sector entities."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should explicitly note that ASRS 2 does not require disclosure of the associated emissions of an insurer’s underwriting portfolio to align with IFRS S2 and ensure consistent, comparable reporting.",
+        "Regulatory coverage should be considered because not all relevant corporations will be captured by Treasury’s proposed sustainability reporting laws, which may affect availability of data for insurers."
+      ],
+      "key_rationale": [
+        "Chubb supports requiring entities to consider the applicability of financed emissions disclosures, but seeks clarification that ASRS 2 does not mandate underwriting-portfolio emissions disclosures for insurers.",
+        "They identify an Australian regulatory context issue: some corporations may fall outside Treasury’s proposed sustainability reporting requirements, potentially limiting the data available to insurers."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Defer consideration of domestic standard-setting for not-for-profit entities until the International Public Sector Accounting Standards Board's project is considered.",
+        "Tailor disclosure requirements for the not-for-profit public sector context so they can be implemented in a cost-effective and meaningful manner.",
+        "Provide in-depth support and guidance for practical application by the Office of Local Government.",
+        "Seek feedback at the end of the first year of implementation to assess resourcing and efficiencies.",
+        "Do not mandate disclosures for not-for-profit public sector entities until requirements are appropriately tailored."
+      ],
+      "key_rationale": [
+        "Additional disclosure requirements would impose a significant burden on the local government sector due to limited resources and administrative capacity.",
+        "The exposure drafts are aimed at for-profit entities and are not sufficiently aligned with the unique nature and objectives of the local government sector.",
+        "The usefulness of the information is questioned because the primary users of council financial statements are the Office of Local Government rather than potential investors, and community expectations created by disclosures should be considered."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Framework should ensure international alignment while maintaining Australian relevance.",
+        "GHG reporting should align with IFRS S2 while using NGER-aligned methodologies (including specified approaches for Scope 2 and allowance of prior-period data for Scope 3 when current data is unavailable).",
+        "Expectations for Scope 3 categories and financed emissions should allow flexibility due to current data limitations, with a recommendation to revisit expectations as data capture improves."
+      ],
+      "key_rationale": [
+        "CEIG supports an internationally aligned framework tailored to Australian context, which will aid implementation.",
+        "It identifies practical Australian-context methodological issues (e.g., ANZSIC use, avoiding US-centric SASB requirements, referencing the Conceptual Framework) to reduce duplication and improve usability.",
+        "It highlights data availability challenges (including for superannuation entities) and recommends phased/ flexible approaches for Scope 2 and Scope 3/financed emissions."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not address any regulatory issues affecting implementation for not-for-profit or public sector entities.",
+        "It only states that new standards will be issued shortly after passage of legislation, without discussing impacts or concerns."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Public sector reporting standards should be developed to align closely with AASB standards so mandatory disclosure ambition is not undermined by different reporting mechanisms.",
+        "NGER methodologies should not be relied on solely; weaknesses (especially for methane) must be addressed and differences from IFRS S1/S2 should be noted in ASRS.",
+        "ACCUs should be treated in a separate, time-limited category due to an integrity/definition gap relative to IFRS S2 carbon credit requirements.",
+        "Data withholding for commercially sensitive reasons should be clarified to avoid overuse of confidentiality.",
+        "Digital reporting should be pursued in coordination with ASIC once IFRS Digital Financial Reporting is finalised to support interoperability."
+      ],
+      "key_rationale": [
+        "Implementation in Australia requires regulatory alignment for public sector entities to preserve the ambition of mandatory disclosure.",
+        "Methodological and carbon credit integrity issues (e.g., reliance on NGER for methane and ACCUs not meeting IFRS S2 carbon credit definitions) need to be explicitly addressed in ASRS and government guidance.",
+        "Practical implementation depends on clear rules for confidentiality, coordinated digital reporting, and capability-building/training for entities."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Increase the employee-based reporting threshold to better reflect the commercial footprint and capacity to generate emissions.",
+        "Use risk-based and proportionate compliance measures to manage public benefit and regulatory costs.",
+        "Enhance climate compliance requirements only for clubs with a more substantial commercial footprint."
+      ],
+      "key_rationale": [
+        "Clubs are labour-intensive, not-for-profit, member-owned organisations and are more likely to meet employee-count thresholds than other industries of similar financial/commercial size.",
+        "Employee-count thresholds do not adequately reflect commercial footprint or emissions capacity; higher thresholds would improve proportionality.",
+        "Compliance should be risk-based and proportionate, with stronger requirements targeted to clubs with larger commercial footprints."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Adopt ISSB IFRS S2 in Australia with modifications limited to those necessary to ensure the standard is fit for purpose for Australia."
+      ],
+      "key_rationale": [
+        "The CFR encourages the AASB to adopt ISSB IFRS S2 Climate-related Disclosures in Australia, with only necessary modifications to ensure it is fit for purpose.",
+        "The submission does not identify specific regulatory issues affecting implementation for not-for-profit or public sector entities, noting that Treasury, ASIC and APRA have provided separate, entity-specific considerations."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Maintain consistency with IFRS S2’s greenhouse gas definition despite mismatch with NGER, while remaining vigilant as requirements evolve.",
+        "Provide transitional relief for Scope 3 disclosure, including allowing use of prior-period data, because many entities are not yet prepared."
+      ],
+      "key_rationale": [
+        "Supports several Australia-specific regulatory adjustments to reduce confusion, streamline reporting processes, and improve decision-usefulness (e.g., omitting IFRS S1 interim requirements, aligning conversion methods with NGER, and requiring both market-based and location-based Scope 2 disclosures).",
+        "Endorses targeted modifications to Australian carbon credit unit definitions and emphasizes the need for consistency and comparability in Scope 3 categorisation aligned with the GHG Protocol.",
+        "Recognises definitional and implementation mismatches (e.g., NF3 under IFRS S2 vs NGER) and supports transitional relief to reduce burden for entities commencing reporting."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not provide any specific comments on regulatory issues affecting not-for-profit or public sector entities.",
+        "The submission focuses on commencement timing, alignment with IFRS/ISSB standards, disclosure requirements for financial institutions, and methodological guidance rather than NFP/public sector implementation issues."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "More research is needed on the relevance and usefulness of climate-related disclosures for not-for-profit and public sector entities.",
+        "Proposals should be available to all reporting entities, not restricted to not-for-profit entities.",
+        "For Corporations Act reporters, the mandated use of a 1.5°C scenario linked to the Climate Change Act is unlikely to provide useful information; guidance is needed on whether to factor in potential changes to legislated targets (including changes in government policy and public objections)."
+      ],
+      "key_rationale": [
+        "Implementation may be problematic for not-for-profit and public sector entities because service delivery (e.g., roads, hospitals, schools, infrastructure) can increase emissions, and reducing services solely to report lower emissions would conflict with the public benefit.",
+        "For entities under the Corporations Act, a mandated 1.5°C scenario linked to the Climate Change Act is unlikely to yield useful information given unclear transition plans, lack of penalties/consequences for missing legislated emissions targets, and gaps in coverage of the safeguard mechanism; guidance is needed on how to treat potential changes to legislated targets.",
+        "The submission disagrees with restricting proposals to not-for-profit entities and argues they should apply to all reporting entities."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Effective enforcement of Australian Sustainability Reporting Standards would require an appropriate Registered Company Auditor regime for sustainability reporting and assurance.",
+        "Implementation depends on whole-of-system capacity across market participants (preparers, assurance practitioners, investors, data providers, advisors, regulators and standard-setters) to make and use required reporting within envisaged timeframes.",
+        "Progress may be affected by Australia’s current lack of ISSB recognition for Australian Sustainability Reporting Standards being sufficiently aligned with IFRS Sustainability Disclosure Standards, and by uncertainty around integrated reporting adoption (including absence of an integrated reporting mandate)."
+      ],
+      "key_rationale": [
+        "Australia’s standards alignment and recognition by the ISSB is not yet established, which may affect implementation.",
+        "Integrated reporting adoption momentum is stalled and there is no integrated reporting mandate in Australia, creating regulatory/standards uncertainty.",
+        "A whole-of-system capacity constraint exists and enforcement mechanisms (including auditor regime applicability to sustainability assurance) are unclear."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Ensure full adoption and international alignment with ISSB Standards; avoid modifications that compromise interoperability, comparability and credibility.",
+        "Clarify the meaning of 'practicable' for allowing alternative methodologies and permit use of the GHG Protocol to support global comparability.",
+        "Do not modify ISSB definitions to include non-Kyoto ACCUs; instead add Australian-specific disclosures on their use.",
+        "Do not make financed emissions disclosures optional for asset management, banking and insurance; align wording with IFRS S2.",
+        "For not-for-profit and public sector entities, defer consideration of NFP/public sector requirements and consider leveraging for-profit implementation experience, coordinating with Treasury, potentially deferring effective dates, and later adding NFP-specific guidance while monitoring IPSASB public sector sustainability work."
+      ],
+      "key_rationale": [
+        "Proposed changes risk undermining global interoperability, comparability and credibility (e.g., scope narrowing, weaker Scope 3 requirements, optional financed emissions, altered carbon credit definitions, removal of SASB references).",
+        "Regulatory alignment issues arise from prioritising NGER methodologies over the GHG Protocol, creating inconsistency and added costs; harmonisation with ISSB/IFRS wording is needed to minimise duplication.",
+        "For NFP and public sector entities, ISSB Standards are investor-focused with different primary users; Deloitte recommends deferring NFP/public sector requirements and addressing them later with guidance informed by implementation experience and ongoing IPSASB work."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Clarify the role of sustainability standards as providing non-financial information and the relationship between sustainability standards and climate action to avoid harm to Australia’s international reputation.",
+        "Balance local compliance requirements (e.g., NGER Scheme/AR5 alignment) with evolving global standards to maintain international comparability.",
+        "Allow specialist ESG assurance providers and set competence criteria, with strengthened AUASB oversight and guidance to avoid entrenching Big Four dominance and limiting innovation.",
+        "Provide industry-specific guidance to reduce greenwashing risk arising from subjective time horizons and ambiguous terms (e.g., “reasonably expected”)."
+      ],
+      "key_rationale": [
+        "The submission argues that current framing (single materiality and treating sustainability as an extension of financial reporting) mischaracterises sustainability reporting and needs clearer acknowledgement of non-financial information.",
+        "It highlights practical implementation concerns, including international comparability of greenhouse gas conversion methods, assurance market concentration risks, and greenwashing risks due to ambiguous/subjective requirements."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "CRFD should be designed to align with NGERS as soon as possible, including measures to make reporting across NGERS and CRFD consistent.",
+        "Transition planning disclosure should be made mandatory, with a staged requirement by 2027 and minimum standards/guidance for transition plans."
+      ],
+      "key_rationale": [
+        "There is little value in having two separate sets of emissions reporting requirements; NGERS and CRFD should converge to avoid duplication and inconsistency.",
+        "Mandatory transition planning disclosure is critical to managing transition risks and better serves the policy intent of a net zero transition.",
+        "CRFD should be internationally aligned and support both financial markets and broader stakeholder interests, using a report/collect once, multiple use approach."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide clear requirements for not-for-profit entities, which can be significant emitters.",
+        "Set firm boundaries for data accuracy and currency.",
+        "Require disclosure of climate-related financial information for significant emitters not already required to report under Chapter 2M of the Corporations Act (e.g., exporters and local governments) to avoid gaps in emissions data.",
+        "Policymakers and regulators should work with the superannuation industry and others to overcome implementation challenges; avoid allowing dispensation that could encourage broader avoidance.",
+        "Defer development of an Australian public sector climate-related impacting reporting standard (as proposed), due to resource constraints."
+      ],
+      "key_rationale": [
+        "Without clear requirements and firm data standards, significant emitters (including not-for-profits) will create gaps in emissions data and may miss mitigation opportunities.",
+        "Allowing entities to avoid reporting via dispensation would likely encourage similar demands and would require a new department to assess applications, likely favoring those with greater legal resources.",
+        "Deferring public sector climate-related impacting reporting standard development is supported because climate change work should not be diverted to parallel solutions; unique serialisation of carbon credits has value but would require major legislative change."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not address the question about regulatory or other issues affecting implementation in the Australian environment.",
+        "It states that no feedback was provided because the questions raise technical issues beyond the EDO’s scope, rather than offering a position on the proposals."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Regulatory clarification is needed on financed emissions and reporting boundaries for fund managers and superannuation funds.",
+        "Clarify that asset management provisions can be applied at the relevant group head/reporting entity for consolidation purposes to avoid duplicate reporting.",
+        "Provide explicit guidance for external investment managers under investment management agreements and for fund-of-fund structures (MIS/RSE investing in another MIS).",
+        "Clarify treatment of choice-based investment platforms, excluding platforms that only administer assets from asset management-related requirements and guiding how to determine reporting boundaries.",
+        "Allow consolidated reporting at the RSEL/RE level and provide clearer guidance on what to disclose at the entity level versus the fund level.",
+        "Provide guidance on the threshold for 'undue cost or effort' and when estimates are appropriate, especially for Scope 3 data with differing reporting periods or outside mandatory regimes.",
+        "Provide government-developed guidance on scenario analysis (including key assumptions), including consideration of a scenario based on current global policy settings.",
+        "Provide industry-specific guidance (including for managed funds and superannuation) on Scope 3/financed emissions boundaries, consolidated reporting for complex structures, industry metrics, and scenario analysis, aligned with maturing international (IFRS S2) industry-based guidance."
+      ],
+      "key_rationale": [
+        "The draft framework’s treatment of entities involved in asset management is unclear for RSELs/REs/RSEs/MISs, creating risk of unnecessary duplication and cost if financed emissions are reported multiple times.",
+        "Additional clarity is needed for complex structures and arrangements (external investment managers, fund-of-funds, and choice-based platforms) to correctly determine reporting boundaries and disclosure levels.",
+        "Further guidance is requested on practical implementation issues such as 'undue cost or effort', estimation for Scope 3 data, and how to apply scenario analysis, including assumptions and industry-specific approaches."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "The response implies that alignment with existing Australian disclosure expectations (ASX Corporate Governance Council Principles—section 7.4) should be considered, and that ISSB S1’s reference to sustainability may be challenging."
+      ],
+      "key_rationale": [
+        "ISSB S1’s reference to sustainability is viewed as having challenges in the Australian context.",
+        "Australia is not expected to be well placed for TNFD requirements.",
+        "Existing Australian expectations already require disclosure of material environmental and social risks under ASX Corporate Governance Council’s Principles (section 7.4), suggesting implementation constraints."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Develop appropriate Australian land sector methodologies or reference ISO 14064-1 instead of the GHG Protocol.",
+        "Amend Aus31.1(a) to account for removals (not only absolute gross emissions) and require disclosure distinguishing the use or sale of certified GHG reduction units (e.g., ACCUs) from project-level activities."
+      ],
+      "key_rationale": [
+        "The submission does not support the current draft due to significant issues for the land sector, including Aus31.1(b) referencing NGER legislation as not relevant to the land sector.",
+        "Fallback to the GHG Protocol is problematic because land sector approaches are contested among experts; ISO 14064-1 or Australian-specific methodologies are recommended.",
+        "Aus31.1(a) is problematic because it focuses only on absolute gross emissions and does not acknowledge removals, and it overlooks entities that account for both emissions and removals; it also calls for clearer disclosure around ACCU use/sale versus project-level activities."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Confine initial scope of 'sustainability' to 'climate' with a scope paragraph to allow agile adjustments as international standards evolve.",
+        "Provide a clear, consistent definition of materiality, including guidance on methods and governance processes, with attention to not-for-profits and member-based entities.",
+        "Implement climate resilience guidance using at least two scenarios, with models guidance; avoid requiring three or more scenarios to prevent significant compliance costs for smaller entities.",
+        "Align GHG emissions definitions with the National Greenhouse and Energy Reporting (NGER) Scheme (e.g., remove NF3 if not listed under NGER).",
+        "Allow flexibility between NGER and GHG Protocol methodologies; address timing misalignment between NGER (31 October) and financial reporting (30 June) to reduce risk of errors and misstatements.",
+        "Resolve conflicts between proposed equity-share disaggregation and NGER’s operational control approach to avoid duplication risks.",
+        "Prescribe Scope 3 categorisation to GHG Protocol categories and keep definitions up to date to ensure consistency over time.",
+        "Make cross-industry remuneration disclosures practical and clear, or recommend abolition or deferral.",
+        "Apply scalability and proportionality for not-for-profits and smaller entities, including excluding not-for-profits from reporting requirements or adopting a reduced/voluntary regime."
+      ],
+      "key_rationale": [
+        "Multiple Australian regulatory and implementation issues would affect feasibility, cost, and consistency (e.g., divergence from IFRS S1/S2 drafting, materiality guidance, scenario requirements, and Scope 3 definitions).",
+        "Alignment with existing Australian frameworks and timing is necessary (e.g., NGER definitions, measurement methodologies, and reporting cycles) to avoid duplication, compliance burden, and increased risk of errors.",
+        "Not-for-profit and smaller entities require proportionality (including potential exclusion from reporting requirements) and simplified approaches to manage compliance costs."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [
+        "Revert the basis of measurement of greenhouse gas emissions to IFRS S2 (GHG Protocol Corporate Standards) to align with international practice.",
+        "Revisit/clarify the language in the not-for-profit entity objective wording to ensure clarity.",
+        "Do not include an additional Aus paragraph specific to not-for-profit entities, as the existing Aus paragraphs are already consistent with other draft ASRS language."
+      ],
+      "key_rationale": [
+        "Using NGER Scheme Legislation methodologies (including IPCC 5th report GWP) instead of the GHG Protocol would create significant misalignment and reduce international reporting comparability.",
+        "It would impose significant regulatory burden and compliance cost for non-NGER controlling corporations, including limited availability of tools/software and increased resourcing constraints.",
+        "The ANZSIC peer classification requirement is questioned as potentially misaligned with international standards (SASB/SICS), increasing compliance burden and further reducing international comparability; additionally, not-for-profit related drafting language should be clarified."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "alternative_proposal",
+      "strength": "moderate",
+      "conditions": [
+        "Remove sAusC4.2.",
+        "Align market-based Scope 2 disclosures with Scope 1 and location-based Scope 2 timelines."
+      ],
+      "key_rationale": [
+        "The proposed delay in market-based Scope 2 reporting is not consistent with ISSB’s IFRS S2 Climate-related Disclosures standard.",
+        "The GHG Protocol Scope 3 Standard is the required method for Scope 3 measurement under IFRS S2, and the Australian NGER Scheme does not provide methods for measuring Scope 3 emissions.",
+        "GHG Protocol Standards are widely used across for-profit, not-for-profit, and public sector entities in Australia, supporting alignment with those standards and timelines."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "The standards should clearly define the boundary to use for Scope 1 and 2 inventories, or explicitly state that entities may choose either operational control or financial control.",
+        "If choice is permitted, entities should be required to disclose the boundary applied for transparency.",
+        "Clarity is needed to avoid double counting or gaps in Scope 1 emissions reporting, especially for jointly owned facilities."
+      ],
+      "key_rationale": [
+        "Boundary selection (operational vs financial control) is a key Australian implementation issue; under NGER reporting is based on operational control, while IFRS sustainability disclosures may allow choice, creating risks of double counting or gaps.",
+        "Using operational control would align with NGER, generally reducing reporting burden and improving data quality, whereas financial control may increase burden where AASB and NGER Scope 1 and 2 boundaries differ.",
+        "Not-for-profit and government entities are expected to disclose Scope 1 and 2 emissions because they form part of the supply chain of the for-profit sector."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "qualified_agree",
+      "strength": "weak",
+      "conditions": [
+        "AASB should review the implementation of Exposure Draft SR1 after 12 months and invite submissions to correct unintended consequences or matters not workable in practice."
+      ],
+      "key_rationale": [
+        "Given the volume of changes, stakeholders would benefit from a post-implementation review.",
+        "The review should address unintended consequences and practical implementation issues."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Sector-neutral sustainability standards should address fundamental issues for the not-for-profit public sector, including due process and practical guidance.",
+        "Clear, cost-effective implementation guidance and pathways should be developed for not-for-profit and public sector entities.",
+        "The appropriate level(s) for Commonwealth and State public sector sustainability reporting (whole-of-state, whole-of-government, individual agencies) should be formally considered and discussed with the public sector and the AASB.",
+        "Relevance of IPSASB and GRI outcomes to public sector reporting in Australia should be clarified before concluding the framework is appropriately applied."
+      ],
+      "key_rationale": [
+        "Risk of costly and sub-optimal implementation if sector neutrality is pursued without sufficiently clear practical guidance and attention to due process.",
+        "Uncertainty about how public sector sustainability reporting should be structured (whole-of-state/whole-of-government/agency level) and lack of formal discussion between AASB and the public sector.",
+        "Insufficient information on how IPSASB and GRI project outcomes relate to Australian public sector reporting, and concern about time and monetary cost impost for not-for-profit and public sector entities."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should consider international users’ perspectives when replacing IFRS text with Australian-specific paragraphs and cross-reference the relevant for-profit and not-for-profit frameworks.",
+        "While supporting omission of interim reporting requirements and not specifying an upper-temperature scenario initially, Impax expects a more solid regulatory plan for these disclosures after the introductory phase.",
+        "Treasury’s proposal to require an index table in annual reports should be adopted, as Impax considers the table essential despite AASB’s view on cost/benefit."
+      ],
+      "key_rationale": [
+        "Prefers a single ASRS Standard combining relevant IFRS S1 content with an Australian equivalent of IFRS S2 to make reporting easier and reduce the risk of omitting key information.",
+        "Agrees that the relevant financial reporting frameworks are not legislative instruments and should not be enforceable as part of ASRS, but asks for careful cross-referencing and consideration of international users when adapting IFRS text.",
+        "Supports certain proposed flexibilities (e.g., omission of interim reporting requirements and no upper-temperature scenario initially) but argues for stronger follow-through on disclosure requirements and supports the index table requirement as essential for stakeholders."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Successful implementation should depend on proportionate requirements across Treasury’s Groups 1–3.",
+        "Smaller large entities (Group 3) should receive relief and practical expedients (e.g., scenario analysis and Scope 3 disclosures) rather than the same reporting burden as Groups 1 and 2.",
+        "For-profit entities should be permitted the same relief currently proposed for not-for-profit entities.",
+        "Significant guidance is needed in complex areas (materiality assessment, climate resilience, cross-industry metrics, Scope 3 measurement, and NFP objective terms).",
+        "Flexibility should be provided to use recognised methodologies and voluntary disclosures.",
+        "The AASB’s proposed deviation from IFRS S1 (limiting ASRS 1 to climate) should be avoided or clarified to reduce confusion for multinationals; mirroring ISSB standards (Option 2) is recommended."
+      ],
+      "key_rationale": [
+        "IPA supports the majority of the ED’s proposals as pragmatic and workable for larger entities and aligned with current Australian sustainability frameworks and legislation.",
+        "Implementation risk is mainly about proportionality and capacity—Group 3 entities have limited resources and applying the same reporting as Groups 1 and 2 would be disproportionately onerous.",
+        "Regulatory clarity and consistency are needed, including guidance on complex measurement/assessment areas and alignment with IFRS/ISSB standards to avoid confusion."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Include standard wording for disclaimers or modified liability to address uncertainty and mitigate legal risks from forward-looking disclosures.",
+        "Ensure modified liability applies at least to both scenario analysis and transition planning, as they are intrinsically linked and form part of an entity’s climate risk strategy.",
+        "Consider a safe harbour regime (or regulator-only actions for a fixed period) to reduce exposure for entities, directors and officers."
+      ],
+      "key_rationale": [
+        "Forward-looking statements under the draft Standards may create liability for misleading and deceptive disclosures, and the current Australian framework lacks a safe harbour regime.",
+        "The draft legislation’s limitation of modified liability to scope 3 emissions and scenario analysis leaves many other required forward-looking disclosures inherently uncertain and exposed.",
+        "Regulatory risk mitigation is needed because transition planning is closely linked to scenario analysis and is part of climate risk strategy."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Mandated disclosures would create additional regulatory burden ('red/green tape'), diverting time and resources from productive activities to compliance rather than the economy’s best interests.",
+        "The burden would disproportionately affect SMEs and family-owned agricultural producers, potentially forcing consolidation and reducing competition (withering away of family cattle businesses).",
+        "More regulation would benefit larger corporate entities that can better absorb compliance costs; the respondent argues Australia already has sufficient environmental legislation and companies should be required to adhere to it rather than adding new disclosure requirements."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Government should consider flexibility to allow Australian entities to report using the entity’s choice of the GHG Protocol methodology or the methodologies included in the NGER (Measurement) Determination 2008.",
+        "Flexibility of reporting location should be explicitly enabled to reduce duplication and compliance costs and facilitate connected information.",
+        "For not-for-profit and public sector entities, alignment of Australian Accounting Standards with relevant standards should be maintained (including AASB following IPSASB on related projects)."
+      ],
+      "key_rationale": [
+        "Adopting NGER (Measurement) Determination 2008 methodologies instead of the GHG Protocol may increase reporting and assurance costs, particularly for entities with operations outside Australia that may need to prepare Scope 1, 2 and 3 reporting under the GHG Protocol.",
+        "Flexibility in methodology choice and reporting location would reduce compliance costs, duplication, and improve connected information flows.",
+        "KPMG supports alignment of Australian Accounting Standards for not-for-profit entities and for not-for-profit public sector entities, noting separate government consultation and AASB alignment with IPSASB."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Would not support the State mandating the standard for councils.",
+        "If mandatory disclosure were proposed by the State, requirements should be tailored to local government.",
+        "Not-for-profit modification should ensure entities are not required to undertake an exhaustive search for information and should use information available at the reporting date without undue cost or effort.",
+        "Seek clarification on application of reforms to not-for-profit organisations (including LGAQ itself) to avoid unintended consequences and adverse resourcing impacts.",
+        "Need for training, advice, templates and guidance."
+      ],
+      "key_rationale": [
+        "Queensland councils are not captured by the proposed mandatory framework (not entities required to lodge under Chapter 2M of the Corporations Act 2001), and LGAQ would not support State mandating the standard for councils.",
+        "Mandatory disclosures would impose high costs for local governments due to management of many assets and diverse services, and these costs must be balanced against benefits.",
+        "Requirements should be climate-impact focused rather than financial disclosure, and not-for-profit entities need modifications to avoid exhaustive information searches and resourcing impacts, with supporting guidance."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Any amendments should be voluntary given councils’ capacity constraints.",
+        "AASB should consider cost/resourcing implications and provide options for technical assistance and guidance.",
+        "A phased approach is supported, but the proposed timeline is not adequate."
+      ],
+      "key_rationale": [
+        "NSW councils face existing financial constraints and administrative burdens; complying with the proposed amendments would require additional resourcing and technical expertise that many councils do not have.",
+        "Climate-related financial disclosure requirements should not be mandated for not-for-profit public sector entities until they are appropriately tailored to the not-for-profit context and can be implemented in a cost-effective and meaningful way.",
+        "Local governments manage many assets and provide diverse services, making the cost of preparing climate-related financial disclosures high; the proposed implementation timeline does not appear adequate."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The MUA disagrees with the AASB approach of referencing existing frameworks instead of duplicating definitions and contents in the draft standards, arguing it misses an opportunity to improve reporting rather than maintain the status quo.",
+        "The MUA argues that emerging Australian regulatory requirements (e.g., modern slavery and human rights due diligence laws, including climate-related supply chain vulnerabilities) are useful for identifying material workforce risks and should be referenced in the AASB standards.",
+        "The MUA urges adoption of the concept of double materiality to keep the standards contemporary and broaden what is considered material."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Commencement date should be delayed to 1 July 2025 to enable meaningful compliance, education/upskilling, and sufficient time to compile and assess data.",
+        "Australian Sustainability Reporting Standards should not add additional or duplicative obligations for companies already meeting internationally recognised reporting standards; clarify that comparable filings in other markets can be used (and specify which markets).",
+        "Ensure interoperability with other reporting regimes; prepare reporting in line with ISSB standards with a tiered rollout (e.g., Scope 3 later; mandate the fifteen GHG protocol categories).",
+        "Provide transparent timelines and expand standards over time to include nature-based and holistic sustainability disclosures aligned with international standards."
+      ],
+      "key_rationale": [
+        "The proposed timing (1 July 2024) is too soon for meaningful compliance and requires time for education, upskilling, and data compilation.",
+        "The standards risk duplicative reporting obligations for firms already reporting under internationally recognised regimes; interoperability and allowance for comparable filings are needed.",
+        "Interoperability with ISSB standards and a phased approach (including later Scope 3 requirements) are critical, with future evolution aligned to broader sustainability disclosures."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Delay the proposed 1 July 2024 ASRS commencement to allow thorough consideration and potentially further consultation, given overlap with Treasury’s CRFD consultation and likely Group 1 CRFD start dates of 1 January 2025.",
+        "Provide clarity on consolidation and interoperability for multinational and dual-listed entities, including that Australian subsidiaries can rely on ISSB-aligned CRFD of parent companies.",
+        "Undertake an impact assessment of risks and consequences of international misalignment and avoid unnecessary resourcing/cost burdens.",
+        "Use existing regulatory frameworks (e.g., permit utilisation of NGERS data) to avoid duplication and improve reporting quality.",
+        "Amend and clarify the definition of carbon credits to align with Australian compliance schemes, including explicit treatment of ACCUs and Safeguard Mechanism Credits (SMCs).",
+        "Allow flexibility in climate resilience scenario reporting (e.g., permit ‘well below 2°C’ where needed for international alignment).",
+        "Adopt a judgement-based approach for disclosure location rather than mandating index tables to reduce regulatory burden.",
+        "Do not require consideration of SASB Standards without separate consultation due to resourcing implications.",
+        "Support disclosure of the fact that entities have no material climate-related risks, with explanation to enhance transparency while reducing unnecessary burden."
+      ],
+      "key_rationale": [
+        "Implementation timing and sequencing should be adjusted to align with CRFD consultation and likely start dates, and to allow adequate consideration and consultation.",
+        "Regulatory design should ensure international alignment/interoperability and minimise cost burdens, including clarity on consolidation, carbon credit definitions, and scenario flexibility.",
+        "Use existing frameworks and avoid unnecessary prescriptive requirements (e.g., NGERS data use, judgement-based disclosure location, and no SASB consideration without separate consultation)."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Agree with the proposals provided there are no significant inconsistencies between the NGER and international standards.",
+        "If inconsistencies exist, the Australian government should consider resolving them in the future.",
+        "A 3-year grace period should be provided so entities can use data from the immediately preceding reporting period where reasonable and supportable data for the current period is unavailable.",
+        "Reduced obligations for financial and superannuation entities do not accord with the policy intent of the reforms."
+      ],
+      "key_rationale": [
+        "The reforms would promote consistency across relevant Australian climate change laws, improving the flow of useful information to regulators and investors and helping businesses understand their obligations.",
+        "Scope 3 emissions reporting and reduction have not been required under the NGER and 2023 Safeguard Mechanism reforms, so gathering scope 3 data may be new for some entities; a grace period is needed.",
+        "The proposals should align with policy intent and avoid unnecessary divergence, particularly regarding thresholds/definitions for large financial institutions making CRFDs."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Align Australian requirements with IFRS S1 and S2.",
+        "Avoid restricting ASRS-1 to climate only, as this could make Australian companies outliers versus global practice.",
+        "Align GHG emissions disclosure with the GHG Protocol, which may require cross-government collaboration to update the NGER Scheme legislation.",
+        "For financial institutions, align NGER Scheme legislation with PCAF standards to enable ASRS 2 alignment with IFRS S2 on financed emissions.",
+        "Provide clearer differentiation in scenario analysis expectations between financial and non-financial firms.",
+        "Provide additional guidance for asset owners (e.g., superannuation/pension funds), including financed emissions calculations, since they were not originally captured in the ISSB scope."
+      ],
+      "key_rationale": [
+        "Restricting ASRS-1 to climate only could diverge from global practice and place Australian companies at a disadvantage.",
+        "Alignment with IFRS S1/S2 and the GHG Protocol (including updating NGER Scheme legislation) is needed for consistent, comparable disclosures.",
+        "Additional guidance and clearer expectations are required for different firm types (financial vs non-financial) and for asset owners not originally covered in the ISSB scope."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Public sector climate-related impact reporting should have the same timeframes for mandatory disclosure as bank reporting entities (i.e., not be deferred)."
+      ],
+      "key_rationale": [
+        "Existing regulatory reporting requirements should be considered for how they interact with the proposed requirements under the draft ASRS Standards.",
+        "Deferring public sector climate-related impact reporting would delay banks’ ability to report government-related financed emissions."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Publish a Fatal-Flaw Review Draft and an additional Exposure Draft aligned with Government policy",
+        "Provide a Scope 3 reporting requirement date no earlier than 2035 for all Groups due to novelty and complexity of supply-chain infrastructure needs",
+        "Include protections in ASRS Standards and subsequent legislation to safeguard supply-chain elements from repercussion if they choose not to provide data",
+        "Confirm businesses not captured by the regime remain not required to measure/estimate or provide GHG data",
+        "Provide clearer guidance on materiality, consistent risk definitions, and practical Scope 3 methodologies",
+        "Avoid expansion of the NGER Scheme to include agriculture and land",
+        "Address risks of unconscionable conduct by reporting entities against suppliers through proactive engagement with ACCC, ASIC, Treasury and Government",
+        "Limit/clarify the Minister’s ability to adjust Group 3 thresholds by legislative instrument to prevent increased data demands from the supply chain"
+      ],
+      "key_rationale": [
+        "Significant regulatory and implementation concerns, including lack of a Scope 3 reporting exemption for agricultural entities and the potential for burdensome supply-chain data demands",
+        "Concerns about legal/regulatory protections and conduct risks, including safeguarding supply-chain elements from repercussion and preventing unconscionable conduct by reporting entities",
+        "Process and governance concerns with the AASB consultation (outdated information, incomplete and rushed, and lacking robust stakeholder engagement) and uncertainty around thresholds/materiality and practical methodologies"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "alternative_proposal",
+      "strength": "moderate",
+      "conditions": [
+        "If a climate-first policy goal is intended, it should be addressed by extending the ISSB’s transition relief rather than limiting the scope of the standard to climate only.",
+        "Include references to SASB Standards and retain GHG Protocol Scope 3 category disclosures and financed emissions requirements to maintain comparability with international frameworks."
+      ],
+      "key_rationale": [
+        "The drafting of the Australian Sustainability Reporting Standards undermines global comparability due to inconsistent implementation of ISSB baseline standards.",
+        "Limiting scope to climate only (instead of using transition relief) would increase reporting burden for cross-border corporates and hinder consistency for users of disclosures.",
+        "Retaining specific international framework elements (SASB references, GHG Protocol Scope 3 category disclosures, and financed emissions requirements) would better maintain comparability."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Holistic and geographically specific training must be provided to all Councils by OLG so both finance and climate staff understand reporting requirements.",
+        "Guidance is needed around materiality and presentation of risks, opportunities and associated dollar value.",
+        "Sufficient time is required; earliest feasible reporting would be from July 2026 to allow review of Group 1 2025 financial statements and to budget for external resources and specialist advice."
+      ],
+      "key_rationale": [
+        "Implementation for councils (public sector/not-for-profit) depends on targeted training and understanding of reporting requirements across finance and climate functions.",
+        "Councils need the ability to reference and align with existing frameworks and tools (e.g., Climate Risk Ready NSW Guide, SDMP Guidelines, CDP) to meet standard deliverables.",
+        "Additional guidance and lead time are necessary, particularly on materiality/presentation and to prepare budgets and external/specialist support."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB should develop public sector guidance urgently (e.g. FAQs/training materials) if sector-neutral ASRS are issued now.",
+        "Further guidance is needed on the definition of ‘value chain’ in the public sector.",
+        "Scope 3 disclosure may not be appropriate for all public sector entities; NSW will determine the appropriate level via a cost-benefit analysis (between whole-of-government and individual entity levels).",
+        "Consideration of a size threshold for cross-industry metrics could be appropriate."
+      ],
+      "key_rationale": [
+        "Concerns exist about the applicability of the draft ASRS to the public sector in its current form, but issuing sector-neutral ASRS now could still provide benefits if accompanied by urgent public sector guidance.",
+        "Aligning emission scope/hierarchy of methods with GHG Protocol as a reference of last resort reduces regulatory burden for entities already reporting under the NGER Act.",
+        "Scope 3 disclosure in the public sector requires clearer guidance (particularly around ‘value chain’) and may need to be tailored based on cost-benefit considerations and potentially entity size."
+      ],
+      "confidence": 0.84
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "Response states 'N/A to Origin' and provides no substantive discussion of regulatory or other issues.",
+        "No information is provided regarding impacts on not-for-profit or public sector entities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not provide a response to the general matter for comment.",
+        "No regulatory issues or other implementation concerns (including for not-for-profit or public sector entities) are identified in the response text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB and the Australian Government should coordinate and align policy instruments, especially the proposed taxonomy and reporting requirements.",
+        "During the initial regulatory phase, the taxonomy should not have formal regulatory status, but ultimately it needs to be embedded in the overall regulatory architecture and disclosure requirements.",
+        "Disclosure from businesses should be mandated or otherwise incentivised and subject to appropriate regulatory oversight to provide data needed for financial institutions and investor confidence.",
+        "The taxonomy should be developed in parallel with other instruments (e.g., climate-related disclosure requirements) and interact with stewardship and broader disclosure requirements."
+      ],
+      "key_rationale": [
+        "Effective implementation requires coordination and alignment of policy instruments so the taxonomy fits within the broader regulatory and disclosure architecture.",
+        "For financial institutions and investors to use the taxonomy, underlying alignment data must be available, which requires mandated/incentivised business disclosure with regulatory oversight.",
+        "A taxonomy alone will not drive transition; it must be developed alongside other related disclosure and stewardship instruments for a coordinated approach."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Maintain wording as closely as possible to IFRS S1 and IFRS S2 to avoid costs and confusion in Australia.",
+        "Rely on ISSB/SASB industry categorisation to maximise interoperability and reduce costs."
+      ],
+      "key_rationale": [
+        "Limiting disclosure scope to climate-related financial disclosures and using selective adoption/changed wording relative to IFRS S1/S2 would create costs and confusion, with negative capital market implications.",
+        "Non-standardised wording would reduce efficiency for joint audit/assurance engagements and require additional training/adaptation for global firms and cross/dual-listed companies.",
+        "Aligning closely with IFRS S1/S2 and using ISSB/SASB industry categorisation would improve interoperability and reduce implementation costs."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Provide further guidance and industry capacity building to support use of the ASRS.",
+        "Revise the proposed timing/phase-in of mandatory reporting to allow adequate industry preparedness.",
+        "Manage legal risk by aligning ASRS disclosure requirements with ASX Listing Rules (e.g., Rule 3.1) to avoid inappropriate market-sensitive disclosures.",
+        "Provide clarity on Corporations Act reporting entity definitions and how stapled structures should be treated to avoid unintended separate reporting.",
+        "Adopt a flexible approach for Scope 3 emissions given technical and legislative barriers, with a clear pathway in the ASRS and Corporations Act for disclosure.",
+        "Reconsider the emissions measurement hierarchy and clarify accepted use of GHG Protocol methodologies, given gaps in NGER (especially market-based Scope 2 and many Scope 3 categories).",
+        "Align accepted GWP values with IPCC AR5 and ensure NF3 is appropriately addressed.",
+        "Require both location- and market-based Scope 2 emissions aligned with the GHG Protocol.",
+        "Modify the definition so non-Kyoto ACCUs are recognised.",
+        "Use a judgement-based approach for the location of disclosures rather than mandating a detailed index."
+      ],
+      "key_rationale": [
+        "While supporting the standards, PCA identifies multiple Australian-specific regulatory and practical implementation issues (guidance/capacity, phase-in timing, and legal risk around market-sensitive disclosures).",
+        "PCA highlights technical and legislative barriers affecting emissions disclosures (especially Scope 3 and measurement hierarchy), and requests clearer pathways and alignment with established methodologies (NGER/GHG Protocol).",
+        "PCA raises entity-structure and disclosure-location concerns (Corporations Act reporting definitions/stapled groups and how disclosures should be presented) that could affect compliance."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "qualified_agree",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The respondent states they are unaware of any regulatory or other issues affecting implementation.",
+        "No further analysis or detail is provided regarding not-for-profit or public sector entities."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Undertake land sector–specific, extended consultation to understand downstream regulatory impacts and avoid unintended consequences that could undermine food production and industry sustainability progress.",
+        "Ensure sustainability standards created by the AASB are applicable to the red meat and livestock sector (i.e., not sector-inappropriate).",
+        "Avoid requirements that effectively discriminate against parts of the economy that cannot capture and transfer the necessary data to comply."
+      ],
+      "key_rationale": [
+        "The proposals would impose a heavy compliance burden driven by Scope 3 obligations and short timeframes, with unclear impacts on producers and smaller businesses in supply chains.",
+        "There is concern that the regulatory approach may not be sufficiently tailored/consulted for the land sector, risking downstream regulatory impacts and unintended consequences for food production and industry sustainability.",
+        "RMAC is concerned that sustainability standards may be created by the AASB in a way that does not appropriately apply to the red meat and livestock sector, and that data-related requirements could disadvantage parts of the economy unable to comply."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Clarify materiality to allow for double materiality from commencement.",
+        "Retain ISSB language that points preparers to SASB where applicable.",
+        "Retain IFRS S1 interim reporting provisions with clarifying guidance.",
+        "Mandatorily disclose financed emissions (at least for financial institutions).",
+        "Revise the definition of “users” for superannuation entities to include fund members/beneficiaries (e.g., aligning with AASB 1056) and provide timely guidance.",
+        "Support ease of navigation via a streamlined index table."
+      ],
+      "key_rationale": [
+        "The Draft Standards depart from the ISSB global baseline (climate-only scope and removal of SASB references), risking misalignment, interoperability issues, and reduced comparability for globally reporting entities.",
+        "Reliance on domestic frameworks and methodologies (e.g., ANZSIC and NGER Scheme/GWP values) may conflict with widely used international frameworks (SASB, GHG Protocol, IPCC AR6), increasing duplication and compliance burden.",
+        "Key technical and usability gaps (materiality guidance, omission of IFRS S1 interim provisions, and insufficient guidance for asset owners/superannuation users) could undermine decision-useful disclosures and implementation flexibility."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Develop tailored implementation guidance for public sector and not-for-profit entities (including reporting entity identification, materiality, and cost-benefit).",
+        "Clarify which government level should report (individual agency vs General Government Sector vs whole of government) and whether application should be voluntary until tailored for the not-for-profit context.",
+        "Clarify value-chain definitions for government entities to avoid overlap/duplication or excessive breadth and cost.",
+        "Address misalignment/duplication risks with existing jurisdictional climate-reporting guidance and clarify precedence and interoperability when transitioning to AASB climate reporting.",
+        "If entity-level reporting is mandated, address implications for AASB 1049 and whole-of-government climate reporting.",
+        "Establish a coordinated public-sector-focused working group (AASB, HoTARAC and other stakeholders) to produce worked examples and determine timing, and plan for more frequent early-year reviews."
+      ],
+      "key_rationale": [
+        "There is considerable ambiguity for public sector and not-for-profit entities in applying key principles (reporting entity identification, materiality, and cost-benefit).",
+        "Unresolved issues around reporting scope/level, value-chain definition, and interoperability with existing state-based climate reporting create risks of misalignment, duplication, and excessive cost.",
+        "Mandating entity-level reporting would require clarification of interactions with AASB 1049 and whole-of-government climate reporting, and tailored guidance is needed."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "qualified_agree",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states they are not aware of any regulatory issues affecting implementation for not-for-profit or public sector entities.",
+        "No specific concerns, conditions, or alternative approaches are identified in the response."
+      ],
+      "confidence": 0.62
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Align Australian climate-related financial reporting standards closely with the ISSB (IFRS S1 and IFRS S2) to ensure comparability and interoperability.",
+        "Provide a sufficient transition period (e.g., large-cap companies not required to make ISSB-type disclosures earlier than 2026; longer timelines for smaller-cap companies).",
+        "Avoid forcing rapid changes that would be an undue burden on companies already using SASB/TCFD infrastructure.",
+        "Provide regulatory guidance and safe harbor for Scope 3 emissions estimation given nascent methodologies, data sourcing challenges, and legal liability concerns.",
+        "Align with ISSB elements such as GHG Protocol categorization for Scope 3 and financed emissions requirements for financial institutions.",
+        "Encourage timely disclosure of Scope 1–2 emissions close to financial results."
+      ],
+      "key_rationale": [
+        "Closer alignment with ISSB standards is needed to avoid lack of comparability and interoperability across jurisdictions.",
+        "Implementation requires practical transition timing and consideration of existing company investments (e.g., SASB/TCFD infrastructure) to prevent undue burden.",
+        "Scope 3 reporting needs clear guidance/safe harbor due to methodological immaturity, data challenges, and legal liability risk."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text provided contains no substantive content addressing regulatory or other issues in the Australian environment.",
+        "The excerpt indicates that Telstra's table of comments is missing, so no position on the question can be determined."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Amend related legislation to delay commencement of reporting by 12 months to allow covered businesses, supply chains and advisory services to prepare.",
+        "Extend the proposed light enforcement period for Scope 3 emissions by one year to the year commencing 1 July 2028, and apply it to the first year in which a business must report Scope 3 even if that year commences after 1 July 2028.",
+        "Expand the light enforcement period to cover transition plans and forward-looking statements.",
+        "Allow flexibility in reporting level so entities with international parents can report at parent level where it provides the most investment-relevant information, provided Australian climate risks and opportunities are captured.",
+        "Permit greater flexibility in greenhouse gas accounting methodologies by allowing specified internationally recognised frameworks not only when NGER methodologies are impracticable, but also where those frameworks are used for comparable international disclosures.",
+        "Add an explicit exception to avoid disclosure of information that could compromise the security of critical infrastructure assets, with safeguards to prevent broad non-disclosure.",
+        "Provide guidance for Aus6.2 so that where no material climate-related risks or opportunities exist, a brief statement of assessments undertaken and by whom is sufficient."
+      ],
+      "key_rationale": [
+        "Implementation would be improved by adjusting timing and enforcement (e.g., delaying reporting commencement and extending the Scope 3 light enforcement period) to give businesses and supply chains time to prepare.",
+        "The proposals should be made more workable and investment-relevant through flexibility in reporting level and greenhouse gas accounting methodologies, and by addressing practical disclosure burdens (e.g., Aus6.2 guidance).",
+        "Additional safeguards are needed to prevent harmful disclosures, such as an exception for information that could compromise critical infrastructure security."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Preserve alignment with the ISSB baseline by promoting international alignment and avoiding restructuring or removing ISSB provisions (e.g., keep industry-based metrics and maintain the IFRS S1/S2 structure).",
+        "Enable NGER reporters to align with NGER methodologies for scope 1 and 2 without imposing additional burden on non-NGER entities already using the GHG Protocol, including optionality on GWP values (AR5 for NGER alignment, AR6 otherwise).",
+        "Clarify and support scenario analysis requirements (including adding a 3°C or more scenario to capture physical risks) and resolve interim reporting confusion through guidance rather than omissions.",
+        "Modify definitions and provide guidance to appropriately include superannuation entities (including defining users aligned with AASB 1056 and explicitly including superannuation in financed emissions disclosures).",
+        "Provide industry-specific guidance for asset managers and superannuation entities, particularly for financed emissions and scenario analysis."
+      ],
+      "key_rationale": [
+        "Implementation in Australia should be handled to maintain alignment with the ISSB baseline, including retaining the IFRS S1/S2 structure and industry-based metrics.",
+        "Regulatory compatibility matters: NGER reporters should be able to use NGER methodologies with appropriate optionality, while non-NGER entities should not face added burden.",
+        "Scenario analysis and entity coverage (notably superannuation) require clarification and tailored guidance to avoid confusion and ensure appropriate inclusion."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "alternative_proposal",
+      "strength": "moderate",
+      "conditions": [
+        "A superannuation-specific climate reporting standard or guidance should be developed.",
+        "The baseline should not be based on ISSB S1 and S2 in a way that makes application to non-profit/profit-not-oriented entities inappropriate."
+      ],
+      "key_rationale": [
+        "The Draft ASRS Standard baseline is based on ISSB S1 and S2, making application to entities that are not profit-orientated inappropriate.",
+        "There is a misalignment between the identified users of general-purpose financial reports and the users of superannuation fund reporting, significantly impacting applicability to superannuation entities."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Grant transition relief rather than narrowing the scope to avoid cost and disruption of future comprehensive consultation and to enable subsequent expansion to other sustainability topics."
+      ],
+      "key_rationale": [
+        "ED SR1/ASRS diverges from ISSB Standards in key respects (scope limited to climate, removal of industry-specific requirements, not requiring use of the GHG Protocol, and only requiring consideration of financed emissions), which risks undermining global comparability and increasing cross-border compliance burden.",
+        "Limiting the scope to climate could impair comparability with European Sustainability Reporting Standards, making Australian disclosures harder for international investors to interpret."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Regulatory compliance burdens should be minimised, particularly for SMEs and not-for-profit entities.",
+        "Support should be provided (e.g., training/education) to help SMEs and not-for-profits meet sophisticated reporting requirements.",
+        "Approaches should avoid pushing reporting obligations down supply chains in ways that exclude SMEs unable to provide required disclosures.",
+        "Data privacy and data quality/record-keeping issues should be addressed, potentially through AI techniques to reduce unnecessary burdens."
+      ],
+      "key_rationale": [
+        "Expansion of climate reporting is likely to impose disproportionate compliance costs on SMEs and not-for-profits, which lack resources and expertise.",
+        "Cross-industry metrics and Scope 3 requirements may shift reporting responsibilities to supply chains, disadvantaging SMEs that cannot provide disclosures.",
+        "Implementation risks include data privacy concerns and low data quality/poor record-keeping among SMEs, undermining reporting effectiveness."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Sector-specific metrics/guidelines should be developed to support consistent disclosures and manage risks of self-regulation.",
+        "Emerging regulatory directions (e.g., Scope 3 coverage and treatment of emissions from flooded land) should be accounted for in emissions accounting approaches.",
+        "Public sector reporting requirements and sector-wide data consolidation frameworks (e.g., via the Bureau of Meteorology’s National Water Initiative) should be integrated to reduce duplication and improve consistency."
+      ],
+      "key_rationale": [
+        "Most water utilities are government-owned and not directly captured under Chapter 2M of the Corporations Act 2001; they instead rely on NGER and state/public sector reporting requirements, affecting how proposals would be implemented.",
+        "State-based control and reporting constraints (including inability to issue separate disclosure reports) make the AASB’s publication model important for practical implementation.",
+        "The AASB’s lack of published IFRS S2 industry-based guidance/reference to SASB Standards creates interpretation inefficiencies and inconsistencies, and emerging emissions accounting requirements (e.g., Scope 3 and land sector guidance) will further affect implementation."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "A clear and concise reporting template should be tailored for organisations with funding and resource constraints (including local government and NFP entities) to enable efficient compliance.",
+        "A single, science-based climate scenario should be mandated for not-for-profit entities, aligned with the Paris Agreement (or any superseding scientifically-backed global agreement).",
+        "ASRS should be clarified in terms of how it aligns with existing legislative frameworks, including the NSW Climate Change (Net Zero Future) Act and the Federal Climate Change Act 2022."
+      ],
+      "key_rationale": [
+        "Resource limitations for local government and not-for-profit entities require tailored reporting guidance and templates to support effective data collation and compliance.",
+        "Mandating a single science-based climate scenario for NFP entities would improve robustness and comparability of baseline data across reporting entities.",
+        "Clarifying alignment between ASRS and existing state and federal climate legislation would improve coherence and effectiveness of sustainability reporting."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Clarify the reporting period for quantitative metrics (e.g., scope 1, 2 and 3 emissions) to align with NGER (30 June) rather than always requiring alignment with financial statement periods.",
+        "Clarify whether scope 1 and 2 emissions would need to be reported at both 30 June and 30 September; aligning with NGER is preferred.",
+        "Provide more detailed definitions for financed emissions terms (funded and undrawn commitments) and include references to relevant AASB financial standards to ensure consistency.",
+        "Include a pro-forma reporting template for financed emissions to streamline reporting and improve comparability.",
+        "Specify a single upper-temperature scenario for climate scenario disclosures to reduce confusion (e.g., one 1.5°C-aligned scenario or a defined alternative).",
+        "Exclude certain superannuation funds/choice-based investment platforms that do not make active investment decisions from the standards."
+      ],
+      "key_rationale": [
+        "Reporting alignment and clarity are needed to reduce cost, estimation burden, and confusion (especially for emissions metrics aligned with NGER).",
+        "Financed emissions disclosures require clearer definitions and linkage to AASB standards to ensure consistency and comparability, supported by a pro-forma template.",
+        "Climate scenario disclosures should be standardized to avoid multiple equivalent 1.5°C-aligned scenarios creating confusion; superannuation reporting should follow impact and avoid unnecessary administrative burden/double counting."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Any inclusion of climate-related industry metrics should be subject to comprehensive public consultation to assess fitness for purpose in Australia."
+      ],
+      "key_rationale": [
+        "Supports alignment of Australian climate reporting standards with ISSB’s IFRS S1 and S2 to promote comparability, consistency, and harmonisation for entities reporting across jurisdictions.",
+        "Argues that certain AASB proposals (e.g., removing SASB references/industry guidance, not adding detailed disclosure index tables, and not adding ASRS 1 paragraph Aus60.1) would reduce unnecessary regulatory burden without reducing usefulness.",
+        "Supports using Australian regulatory framework data for emissions (e.g., NGER Scheme values) and allowing practical relief (e.g., prior-period Scope 3 data), while noting no Australia-specific characteristics require misalignment on climate resilience."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB standards should incorporate flexibility in the early years to adopt either NGERS or the GHG Protocol, with encouragement to move toward the GHG Protocol for global alignment.",
+        "AASB should clarify acceptable methodologies for reporting scope 3 financed emissions.",
+        "AASB should specify acceptable methodologies for scenario analysis.",
+        "AASB should provide resources for successful implementation and capacity building, particularly for smaller entities not previously using sophisticated climate-related financial disclosures."
+      ],
+      "key_rationale": [
+        "Aligning Australian sustainability reporting with international standards (ISSB/Greenhouse Gas Protocol) would improve investor understanding of how climate risks are concentrated and distributed across portfolios.",
+        "Current regulation requires certain entities to report under NGERS, but new standards should address gaps for entities not currently reporting, potentially via transitional flexibility.",
+        "Clear methodological guidance (scenario analysis and scope 3 financed emissions) and implementation support would reduce reporting inefficiencies and improve feasibility, including for smaller entities."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Additional clarification is urgently required to address differences between the ASSB’s ED SR1 and Treasury’s draft legislation, particularly for registered Managed Investment Schemes (MIS).",
+        "Clarify the definition and reporting obligations for the new “Asset Owners” category, including who is required to report.",
+        "Consider how MIS annual report disclosure location and availability differ between listed companies and unlisted MIS."
+      ],
+      "key_rationale": [
+        "There are material differences between the ASSB’s ED SR1 and Treasury’s draft legislation, especially regarding treatment of registered MIS and the resulting scope of entities subject to reporting.",
+        "The introduction of “Asset Owners” creates legal/regulatory ambiguity because it is not a defined entity, leaving uncertainty over who must report.",
+        "Disclosure feasibility is questioned because many unlisted MIS do not make annual reports publicly available to non-members, affecting where and how disclosures can be made."
+      ],
+      "confidence": 0.78
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Some submissions note Australia’s recognition/alignment status with the ISSB as a potential implementation constraint.",
+        "Supports implementation of Australian climate reporting standards closely aligned with ISSB’s IFRS S1 and S2 to improve comparability and consistency across jurisdictions.",
+        "Raise concerns where the draft standard is not yet harmonised with evolving Australian government policy and Treasury settings.",
+        "Stakeholders urge alignment of Australian Sustainability Reporting Standards with IFRS S1 and S2 to maintain global comparability.",
+        "Seek clear alignment between legislation and the ASRS so obligations are coherent and implementable."
+      ],
+      "organizations": [
+        "Norges Bank Investment Management (NBIM)",
+        "APL",
+        "Deakin University IR Centre",
+        "Impax Asset Management_edsr1_impax",
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)",
+        "COBA",
+        "Chubb_edsr1_chubb",
+        "Principles for Responsible Investment (PRI)",
+        "AALC_edsr1_aalc",
+        "Green Power_edsr1_greenpower",
+        "T. Rowe Price",
+        "AFIA",
+        "MSCI ESG Research LLC",
+        "KPMG_edsr1_kpmg",
+        "Deloitte",
+        "Yarra Capital Management (YCM)",
+        "Bloomberg_edsr1_bloomberg",
+        "Investor Group on Climate Change (IGCC)",
+        "Whitehaven Coal",
+        "BCI_edsr1_bci",
+        "AIIA",
+        "ABA",
+        "ACCA_edsr1_acca",
+        "University Pension Plan (UPP)",
+        "Energy Efficiency Council (EEC)",
+        "CBA_edsr1_cba",
+        "UniSuper",
+        "Curtin University and Macquarie University",
+        "The Adamantem Group_edsr1_the-adamantem-group"
+      ],
+      "representative_quote": "“Ensuring international alignment of the ASRS Standards to the greatest extent feasible is crucial… [and] concern about ‘deviation from the ISSB baseline,’ stressing that consistency with IFRS S1 and IFRS S2 is important to reduce compl…”"
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Need for consolidated, machine-readable, democratised data to reduce operational complexity.",
+        "Implementation may divert significant staff time and create opportunity costs for organizations and the broader economy.",
+        "Complexity and volume of changes may require follow-up review to address unintended consequences and matters not workable in practice.",
+        "Concerns about the practical effort required to implement Scope 3-related requirements and enforcement approach.",
+        "Implementation ambiguity increases complexity, particularly for identifying the reporting entity and applying materiality and cost-benefit principles."
+      ],
+      "organizations": [
+        "Scyne Advisory",
+        "AFMA",
+        "Impax Asset Management_edsr1_impax",
+        "David Hardidge",
+        "ARA",
+        "COBA",
+        "AALC_edsr1_aalc",
+        "The Australian Industry Group (AI)",
+        "Alinta Energy_edsr1_alintaenergy",
+        "ADCO Construction_edsr1_adcoconstructions",
+        "Deloitte",
+        "Herbert Smith Freehills (HSF)_edsr1_hsf",
+        "AIIA",
+        "Kate McNicholl_edsr1_katemcnicholl",
+        "City of Newcastle_edsr1_cityofnewcastle",
+        "AICD",
+        "ACCA_edsr1_acca",
+        "EY",
+        "Curtin University and Macquarie University"
+      ],
+      "representative_quote": "“Reliance on the NGER legislation as the default GHG methodology may create duplication and increase costs for entities that also need to report to global users under IFRS S2/GHG Protocol…”"
+    },
+    "industry_metrics": {
+      "theme_name": "industry_metrics",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Concerns that existing emissions measurement frameworks (e.g., NGER) do not provide suitable methods for certain agricultural/land-use/forestry emissions estimation.",
+        "Industry-specific concerns about whether certain sectors should be excluded or treated differently due to practical measurement and relevance issues.",
+        "Requests for guidance on estimation methods for emissions relevant to specific industries."
+      ],
+      "organizations": [
+        "ALFA",
+        "AFPA",
+        "APL"
+      ],
+      "representative_quote": "AFPA notes that the Treasury paper acknowledged the NGER Scheme does not provide methods for estimating emissions from agricultural sources or land use, land use change and forestry, and that guidance on estimation is needed. This creates implementation risk for sectors reliant on those emissions categories."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Need for consistency in baseline assumptions and scenario analysis to support materiality judgments.",
+        "Concerns that relying on a single materiality concept may be too narrow and mischaracterise sustainability reporting as an extension of financial reporting.",
+        "Materiality assessment is linked to cost-benefit considerations, creating uncertainty about thresholds and application.",
+        "Concerns that Group 3 entities may be permitted a simplified statement where risks/opportunities are not material, creating inconsistency.",
+        "Material physical climate risk information may be treated as protected information under the Security of Critical Infrastructure (SOCI) Act, creating constraints on disclosure."
+      ],
+      "organizations": [
+        "AGL_edsr1_agl",
+        "ABA",
+        "Department of Accounting and Corporate Governance at Macquarie University",
+        "APL",
+        "Scyne Advisory",
+        "EY",
+        "AFMA",
+        "Curtin University and Macquarie University",
+        "David Hardidge",
+        "Alinta Energy_edsr1_alintaenergy",
+        "Deloitte"
+      ],
+      "representative_quote": "“Under section 45 of the Security of Critical Infrastructure (SOCI) Act 2018, it is a criminal offence to disclose protected information and that some information relating to material physical climate risks may be categorised as protected information…”"
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Some stakeholders note misalignment between the identified users of general-purpose financial reports and the users relevant to entities like superannuation funds.",
+        "NFP/public sector implementation issues are not widely raised in the provided responses, with limited direct discussion.",
+        "Some submissions indicate they do not identify specific regulatory issues for not-for-profit or public sector entities, implying limited targeted consideration in those responses.",
+        "Calls for research on the relevance and usefulness of climate disclosures for not-for-profit and public sector entities.",
+        "Another submission flags that existing regulation over superannuation fund activities and reporting should be reviewed for consistency (noting unlisted superannuation fund reporting as a related area)."
+      ],
+      "organizations": [
+        "ACSI_edsr1_acsi",
+        "Environment Institute of Australia and New Zealand (EIANZ)",
+        "Scyne Advisory",
+        "AFPA",
+        "David Hardidge",
+        "NSW Treasury",
+        "Curtin University and Macquarie University",
+        "Bloomberg_edsr1_bloomberg",
+        "ACAG",
+        "Greenbase Pty Ltd_edsr1_greenabase",
+        "HoTARAC members (referenced via NSW Treasury)",
+        "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+        "BCI_edsr1_bci",
+        "Northern Beaches Council",
+        "City of Newcastle_edsr1_cityofnewcastle",
+        "Department of Accounting and Corporate Governance at Macquarie University",
+        "National Australia Bank (NAB)",
+        "HoTARAC_edsr1_hotarac",
+        "UniSuper",
+        "EIANZ"
+      ],
+      "representative_quote": "“ACSI does not have comments regarding NFP entities and public sector entities. Comments on unlisted superannuation fund reporting: There is existing regulation over superannuation fund activities and reporting that should be reviewed for consistency…”"
+    }
+  },
+  "report": "# Question 31: Summary\n\n## Question\nAre there any regulatory issues or other issues arising in the Australian environment that may affect the implementation of the proposals, including any issues relating to: (a) not-for-profit entities; and (b) public sector entities?\n\n## Response Overview\n- Total Responses: 108\n- Classifications Completed: 108\n\n## Position Breakdown\n- **agree**: 4 (3.7%)\n- **alternative_proposal**: 3 (2.8%)\n- **disagree**: 4 (3.7%)\n- **no_response**: 21 (19.4%)\n- **qualified_agree**: 63 (58.3%)\n- **qualified_disagree**: 13 (12.0%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: concerned\n- **Organizations**: 29\n- **Key Arguments**:\n  - Some submissions note Australia’s recognition/alignment status with the ISSB as a potential implementation constraint.\n  - Supports implementation of Australian climate reporting standards closely aligned with ISSB’s IFRS S1 and S2 to improve comparability and consistency across jurisdictions.\n  - Raise concerns where the draft standard is not yet harmonised with evolving Australian government policy and Treasury settings.\n\n> “Ensuring international alignment of the ASRS Standards to the greatest extent feasible is crucial… [and] concern about ‘deviation from the ISSB baseline,’ stressing that consistency with IFRS S1 and IFRS S2 is important to reduce compl…”\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 19\n- **Key Arguments**:\n  - Need for consolidated, machine-readable, democratised data to reduce operational complexity.\n  - Implementation may divert significant staff time and create opportunity costs for organizations and the broader economy.\n  - Complexity and volume of changes may require follow-up review to address unintended consequences and matters not workable in practice.\n\n> “Reliance on the NGER legislation as the default GHG methodology may create duplication and increase costs for entities that also need to report to global users under IFRS S2/GHG Protocol…”\n\n### industry_metrics\n- **Sentiment**: concerned\n- **Organizations**: 3\n- **Key Arguments**:\n  - Concerns that existing emissions measurement frameworks (e.g., NGER) do not provide suitable methods for certain agricultural/land-use/forestry emissions estimation.\n  - Industry-specific concerns about whether certain sectors should be excluded or treated differently due to practical measurement and relevance issues.\n  - Requests for guidance on estimation methods for emissions relevant to specific industries.\n\n> AFPA notes that the Treasury paper acknowledged the NGER Scheme does not provide methods for estimating emissions from agricultural sources or land use, land use change and forestry, and that guidance on estimation is needed. This creates implementation risk for sectors reliant on those emissions categories.\n\n### materiality\n- **Sentiment**: concerned\n- **Organizations**: 11\n- **Key Arguments**:\n  - Need for consistency in baseline assumptions and scenario analysis to support materiality judgments.\n  - Concerns that relying on a single materiality concept may be too narrow and mischaracterise sustainability reporting as an extension of financial reporting.\n  - Materiality assessment is linked to cost-benefit considerations, creating uncertainty about thresholds and application.\n\n> “Under section 45 of the Security of Critical Infrastructure (SOCI) Act 2018, it is a criminal offence to disclose protected information and that some information relating to material physical climate risks may be categorised as protected information…”\n\n### not_for_profit\n- **Sentiment**: concerned\n- **Organizations**: 20\n- **Key Arguments**:\n  - Some stakeholders note misalignment between the identified users of general-purpose financial reports and the users relevant to entities like superannuation funds.\n  - NFP/public sector implementation issues are not widely raised in the provided responses, with limited direct discussion.\n  - Some submissions indicate they do not identify specific regulatory issues for not-for-profit or public sector entities, implying limited targeted consideration in those responses.\n\n> “ACSI does not have comments regarding NFP entities and public sector entities. Comments on unlisted superannuation fund reporting: There is existing regulation over superannuation fund activities and reporting that should be reviewed for consistency…”\n\n"
+}

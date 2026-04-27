@@ -1,0 +1,26 @@
+{{ content | trim }}
+
+You are classifying one stakeholder submission on a single AASB climate-related consultation question.
+
+The input above is JSON with fields: question (the consultation hook), organization (submitter id), conditions (may be empty or NONE), key_rationale (may be empty or NONE).
+
+First, write your brief step-by-step thinking inside <thinking></thinking> tags (plain text, no JSON or markdown headings).
+
+Then output the final label inside <answer></answer> tags on its own line after the thinking block.
+
+The label must be exactly one token, lowercase ASCII, no spaces, chosen from:
+- agree
+- qualified_agree
+- disagree
+- qualified_disagree
+- mixed
+- alternative_proposal
+- no_response
+
+Do not output anything outside these two tag pairs. Do not repeat the input JSON.
+
+Format strictly as:
+<thinking>
+your step-by-step thinking here
+</thinking>
+<answer>label_here</answer>

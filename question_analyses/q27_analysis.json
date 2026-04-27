@@ -1,0 +1,1262 @@
+{
+  "question": {
+    "question_number": "27",
+    "question": "Do you agree with the AASB's view noted in paragraphs BC31-BC33 that the proposed clarification in [draft] ASRS 1 paragraph Aus6.1 and [draft] ASRS 2 paragraph Aus4.1, together with the practical expedients already provided through the baseline of IFRS S1 and IFRS S2, would be sufficient to address the cost-benefit and scalability concerns for not-for-profit entities preparing climate-related financial disclosures?",
+    "expected_answer": "Agree or Disagree (with reasons).",
+    "other_context": "The AASB is of the view that the clarification in [draft] ASRS 1 paragraph Aus6.1 and [draft] ASRS 2 paragraph Aus4.1, together with the practical expedients already provided in the baseline of IFRS S1 and IFRS S2 (and the [draft] ASRS) relating to certain quantitative disclosures, would be sufficient to address cost-benefit concerns for not-for-profit entities to prepare climate-related financial disclosures and concerns with the scalability of [draft] ASRS 1 and [draft] ASRS 2 for not-for-profit entities. If disagreeing, respondents are asked to specify what other modifications could be made."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "Response text is 'N/A', providing no substantive views on modifications to IFRS S1/IFRS S2 for not-for-profit entities.",
+        "No requirements, suggested changes, or reasons were provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Scope 3 emissions reporting should be mandatory for not-for-profit entities (including public sector) where material, but a longer phase-in period should be considered for reporting Scope 3 emissions."
+      ],
+      "key_rationale": [
+        "Scope 3 emissions can be material for not-for-profit entities, supporting the need for mandatory reporting.",
+        "A longer phase-in period would help entities report Scope 3 emissions without undue cost or effort."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ABS agrees that the proposed clarification, together with existing practical expedients, is sufficient to address cost-benefit and scalability concerns for not-for-profit entities.",
+        "ABS supports appropriate reporting for not-for-profit entities aligned with their size, cost-benefit considerations, and the level of climate risk to reduce provider burden."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ACCA believes the proposed clarifications and existing IFRS S1/IFRS S2 practical expedients are not sufficient to address cost-benefit and scalability concerns for not-for-profit entities.",
+        "ACCA recommends additional interventions such as transition reliefs (including for financed emissions and industry-based metrics) to reduce reporting burden.",
+        "ACCA calls for extensive application guidance and education materials to support implementation and improve scalability."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no specific comments or views on the proposed clarification or the AASB's assessment of cost-benefit and scalability concerns.",
+        "Because there is no substantive response, the organization's position cannot be determined from the provided text."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text states that no explicit response was found regarding whether the proposed clarification and existing practical expedients address cost-benefit and scalability concerns.",
+        "There is no stated agreement, disagreement, or alternative proposal—only an absence of substantive commentary."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question.",
+        "It states that cost-benefit and scalability concerns for not-for-profit entities are not addressed, without engaging with whether the proposed clarification would be sufficient."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "AGL states it is not a not-for-profit entity, so it does not address whether the proposed clarification would address cost-benefit and scalability concerns for not-for-profits.",
+        "No agreement or disagreement with the AASB’s view is expressed in substance."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The supplied submission text contains no response to the question.",
+        "No agreement, disagreement, or alternative view is provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the issue is not addressed.",
+        "No view is provided on whether the proposed clarification and existing practical expedients sufficiently address cost-benefit and scalability concerns."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it is not addressed in the submission.",
+        "No position is provided regarding whether the proposed clarification and existing practical expedients sufficiently address cost-benefit and scalability concerns."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly assess whether the proposed clarification and existing IFRS S1/S2 practical expedients are sufficient for not-for-profit entities.",
+        "It only supports proportionality for scalability generally, without addressing the specific cost-benefit and scalability concerns for not-for-profits."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states 'Not Applicable (NA) – no response provided,' providing no substantive position on the AASB view.",
+        "No arguments, agreement, disagreement, or qualifications are offered regarding cost-benefit and scalability concerns."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question.",
+        "No position, agreement, disagreement, or rationale is provided."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Outcomes of recommended research (Questions 24 and 28) are needed before concluding the proposals sufficiently address cost-benefit and scalability concerns.",
+        "Further guidance or practical expedients may be required as practice develops.",
+        "Do not mandate Scope 3 disclosures at this time."
+      ],
+      "key_rationale": [
+        "It is unclear whether the draft ASRS 1 and ASRS 2, together with existing practical expedients under IFRS S1 and IFRS S2, sufficiently address cost–benefit and scalability concerns for not-for-profit entities at this stage.",
+        "Recommended research outcomes (Questions 24 and 28) are needed, and additional guidance or practical expedients may be required as practice develops.",
+        "ACAG recommends not mandating Scope 3 disclosures at this time."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it was not addressed in the AFMA submission.",
+        "No view is provided on whether the proposed clarification and existing practical expedients sufficiently address cost-benefit and scalability concerns."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposed NFP relief mechanisms are insufficient because they mainly clarify applicability rather than remove or reduce disclosure requirements.",
+        "AICD recommends simplified reporting standards for NFPs and Group 3 entities (including lifting thresholds) due to limited user benefit and undue burden.",
+        "They suggest potential removal or simplification of specific high-burden disclosures (e.g., scope 3, scenario analysis, and forward-looking financial impact disclosures)."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ALFA argues the proposed clarification and existing IFRS S1/S2 practical expedients are insufficient to address cost-benefit and scalability concerns for not-for-profit entities, given limited guidance and sector expertise.",
+        "They cite labour and capability shortages in the agricultural sector, making it unacceptable to require onerous elements (e.g., a detailed index table of disclosures).",
+        "They recommend flexible interim reporting and even a moratorium for the feedlot sector until key deficiencies are rectified, including lack of fit-for-purpose methods for agricultural emissions under the NGER Scheme."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Delay implementation until government policy is finalised",
+        "Complete a full impact assessment before proceeding"
+      ],
+      "key_rationale": [
+        "The response is not explicitly addressed to not-for-profit entities and does not indicate that the proposed clarification would be sufficient to address their cost-benefit and scalability concerns",
+        "More generally, APL raises significant cost and practicality concerns for agricultural producers, including burdens related to Scope 3 reporting and scenario analysis, and limitations in available data and technologies",
+        "APL recommends delaying implementation pending final government policy and a full impact assessment"
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it is not addressed and does not provide a view on sufficiency for not-for-profit entities.",
+        "No agreement, disagreement, or conditional support is expressed regarding the proposed clarifications and practical expedients."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "There is no stated agreement, disagreement, or qualification regarding the AASB’s view or the sufficiency of the proposed clarifications and practical expedients."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no explicit response to whether the proposed clarification would address cost-benefit and scalability concerns for not-for-profit entities.",
+        "It instead raises general concerns about cost, data availability, and scalability for Group 3 entities and about Scope 3 reporting, without addressing the specific AASB view for not-for-profit entities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Additional sector-specific guidance is needed for asset owners beyond the baseline expedients."
+      ],
+      "key_rationale": [
+        "AustralianSuper generally supports alignment with ISSB but indicates that further support is required beyond the proposed clarification and existing baseline practical expedients.",
+        "The response highlights a need for additional sector-specific guidance for asset owners, implying the current measures may not fully address cost-benefit and scalability concerns for not-for-profit entities."
+      ],
+      "confidence": 0.66
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "While the clarification and practical expedients may address cost-benefit and scalability concerns, the amendments to IFRS S2 that reduce preparation costs may also reduce the usefulness and comparability of information disclosed to users."
+      ],
+      "key_rationale": [
+        "The respondent agrees that the proposed clarification and existing practical expedients are sufficient to address cost-benefit and scalability concerns for not-for-profit entities.",
+        "They caution that cost reductions may come at the expense of information usefulness and comparability for users due to amendments to IFRS S2."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No position, agreement, disagreement, or rationale is provided regarding the sufficiency of the proposed clarifications and practical expedients for not-for-profit entities."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text contains no response to the question.",
+        "No position, rationale, or commentary is provided regarding the AASB's view or the sufficiency of the proposed clarifications and practical expedients."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the issue is not addressed.",
+        "No agreement, disagreement, or alternative view is provided regarding the sufficiency of the proposed clarifications and practical expedients for not-for-profit entities."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "BCA agrees that requiring use of all reasonable and supportable information available at the reporting date without undue cost or effort addresses cost-benefit concerns.",
+        "BCA agrees that the practical expedients already in IFRS S1 and IFRS S2, together with the proposed clarification, are sufficient to address scalability concerns for not-for-profit entities."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no substantive statement addressing whether the proposed clarification and existing practical expedients are sufficient for not-for-profit entities.",
+        "It explicitly notes that no specific response was provided to the question."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No position, agreement, disagreement, or alternative view is provided regarding the sufficiency of the proposed clarifications and practical expedients."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The City of Newcastle raises concerns that limited resources and capabilities in the local government sector mean the proposed clarification and existing practical expedients would not sufficiently address cost-benefit and scalability concerns.",
+        "It questions the usefulness of including climate-related disclosures in financial statements for primary users and supports not mandating such disclosures for NFP public sector entities until appropriately tailored.",
+        "It highlights uncertainties around resourcing, potential impacts on community expectations, and audit/assurance challenges for less quantifiable climate risks."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit view on whether the proposed clarification and existing IFRS S1/S2 practical expedients sufficiently address cost-benefit and scalability concerns for not-for-profit entities.",
+        "The response explicitly states that no response was provided on this question."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not provide any view on whether the proposed clarification and existing IFRS S1/S2 practical expedients address cost-benefit and scalability concerns for not-for-profit entities.",
+        "The update references a 'Back to baseline approach' but does not discuss cost-benefit, scalability, or not-for-profit-specific implications."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not evaluate whether the proposed clarification and existing practical expedients address cost-benefit and scalability concerns for not-for-profit entities.",
+        "Instead, it recommends capability-building and training to support implementation, without taking a stance on sufficiency of the proposed amendments."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text explicitly states that the issue is not addressed.",
+        "No agreement, disagreement, or alternative view is provided regarding the sufficiency of the proposed clarifications and practical expedients."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the cost-benefit or scalability concerns for not-for-profit entities.",
+        "It does not comment on whether the proposed clarifications and existing IFRS S1/S2 practical expedients would be sufficient."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states: \"Not addressed in submission,\" providing no view on the AASB’s proposal.",
+        "No agreement, disagreement, or alternative approach is expressed regarding cost-benefit and scalability concerns for not-for-profit entities."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response states 'Not applicable (no comment provided)', providing no substantive view on the AASB's proposal.",
+        "No agreement, disagreement, or conditions regarding cost-benefit and scalability concerns are expressed."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Deloitte recommends deferring not-for-profit (NFP) requirements, indicating the proposed clarification and existing practical expedients are not sufficient to address cost-benefit and scalability concerns.",
+        "Deloitte questions sufficiency due to resourcing pressures and differing primary users for NFP entities.",
+        "Deloitte suggests prioritising implementation for for-profit entities first, followed by later development of NFP-specific guidance and transition approaches."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address cost-benefit or scalability concerns for not-for-profit entities.",
+        "It does not comment on whether the proposed clarifications are sufficient to address those concerns."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text states that no position was specified.",
+        "There is no substantive discussion addressing the cost-benefit and scalability concerns or the sufficiency of the proposed clarifications and practical expedients."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question.",
+        "The EDO explicitly noted that they did not provide feedback on this question."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "EY believes the proposed clarification plus existing IFRS S1/S2 practical expedients would not be sufficient to address cost-benefit and scalability concerns for not-for-profit entities.",
+        "EY recommends further work, including a dedicated NFP project, to assess whether additional NFP-specific amendments or clarifications are needed.",
+        "EY calls for clearer proportionality guidance to prevent misinterpretation."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not state an explicit position on whether the proposed clarifications and existing IFRS S1/S2 practical expedients are sufficient for not-for-profit entities.",
+        "While the FSC indicates general support for the undue cost or effort clarification and other flexibilities, it does not address the specific cost-benefit and scalability concerns for not-for-profits."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission highlights significant scalability and cost-benefit concerns for not-for-profits and smaller entities, indicating the proposed clarifications and existing expedients are not sufficient.",
+        "It points to practical implementation barriers such as upskilling needs and limited resource constraints for these entities.",
+        "It recommends a reduced or voluntary disclosure regime for not-for-profits and smaller entities instead of relying on the proposed clarifications."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it has no comment.",
+        "It does not address the cost-benefit or scalability concerns for not-for-profit entities."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "There are no stated views on whether the proposed clarifications and practical expedients address cost-benefit and scalability concerns for not-for-profit entities."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "HoTARAC considers it premature to conclude the proposed clarification plus existing IFRS S1/S2 practical expedients are sufficient to address cost-benefit and scalability concerns for not-for-profit entities.",
+        "The proposals provide limited practical assistance for scalability between whole-of-government and individual agencies and do not specifically address government cost-benefit considerations.",
+        "They highlight significant administrative costs for Scope 3 reporting and challenges/costs for climate scenario analysis (including alignment with whole-of-government models), calling for further practical guidance or disclosure relief."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response explicitly agrees with the AASB’s view.",
+        "It does not provide substantive comments on not-for-profit cost-benefit or scalability concerns, indicating agreement by default rather than detailed analysis."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "IPA agrees the proposed clarification, together with existing IFRS S1/S2 practical expedients, is sufficient to address cost-benefit and scalability concerns for not-for-profit entities.",
+        "IPA recommends extending similar relief to Group 3 for-profit entities."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The organization stated 'No comment – Not applicable' and did not provide a view on the cost-benefit and scalability concerns.",
+        "No support, opposition, or alternative approach was offered regarding the sufficiency of the proposed clarifications and existing practical expedients."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No support, opposition, or qualifications regarding the AASB's view are provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "KPMG expressed general support for the AASB view that the proposed clarifications, together with existing IFRS S1 and IFRS S2 practical expedients, are sufficient for not-for-profit entities.",
+        "KPMG did not propose further modifications, implying no additional concerns about cost-benefit and scalability."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Funding and capacity building are critical if requirements are mandated.",
+        "The clarification and existing practical expedients alone are not sufficient to address cost-benefit and scalability concerns."
+      ],
+      "key_rationale": [
+        "Cost would be high for public sector entities (including local governments) due to managing many assets and delivering diverse services, and this cost needs to be balanced against benefits.",
+        "Users’ main interest appears to be climate-related impact reporting rather than financial disclosures, reducing the relative benefit of the proposed disclosures.",
+        "There is a critical need for funding and capacity building if requirements are mandated, implying additional support beyond the proposed clarification and existing expedients."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Cost and scalability concerns remain for not-for-profit public sector entities (e.g., local governments) due to high asset volumes and diverse services, making disclosure preparation costly.",
+        "Capacity constraints (limited expertise and resourcing) hinder the ability to prepare climate-related disclosures, so existing clarification and expedients are not sufficient.",
+        "The benefits are not clearly aligned with users’ needs (users’ main interest appears to be climate-related impact reporting rather than financial disclosures), and the proposed timeline is inadequate; climate-related disclosures should not be mandated until tailored, implementable, and cost-effective."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states 'Not addressed in the submission,' providing no view on whether the proposed clarification and practical expedients address cost-benefit and scalability concerns.",
+        "No supporting, opposing, or conditional statements are provided regarding the AASB's view in paragraphs BC31-BC33."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states 'Not addressed in the submission,' providing no view on the AASB's proposed clarification or its sufficiency for not-for-profit entities.",
+        "No arguments, support, opposition, or conditions are provided regarding cost-benefit and scalability concerns."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question about whether the proposed clarification and existing practical expedients address cost-benefit and scalability concerns for not-for-profit entities.",
+        "The response text states: \"No explicit response found in the submission.\""
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "NAB does not provide a direct answer to whether the proposed clarification and existing practical expedients are sufficient for not-for-profit entities.",
+        "NAB indicates it will refer to its response to another question (Question 23) rather than addressing the sufficiency issue in this response."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The NFF believes the proposed clarification and existing IFRS S1/S2 practical expedients are insufficient to address not-for-profit cost-benefit and scalability concerns, given significant implementation costs (e.g., scenario analysis and Scope 3 modelling).",
+        "Additional relief and more detailed guidance are needed, particularly for Scope 3 methodologies, along with protections for supply chain participants against coercion.",
+        "Further modifications are needed to climate resilience scenario requirements and alignment of GHG metrics (including AR6/GWP*)."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the issue was not addressed.",
+        "No position, reasoning, or assessment of the AASB view is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly agree or disagree with the AASB’s view that the proposed clarifications and existing IFRS S1/S2 practical expedients would address cost-benefit and scalability concerns.",
+        "It instead highlights resource and capability constraints (external funding, specialist advice, database access, and training) and notes a later implementation timeframe, implying concerns may persist."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text is 'N/A to Origin', providing no substantive view on the AASB's proposal.",
+        "No agreement, disagreement, or alternative position is expressed regarding cost-benefit and scalability concerns for not-for-profit entities."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no response to the question.",
+        "No agreement, disagreement, or alternative view is provided regarding the sufficiency of the proposed clarifications and practical expedients for not-for-profit entities."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "PwC argues that the proposed clarification and existing IFRS S1/S2 practical expedients are not sufficient to address cost-benefit and scalability concerns for not-for-profit entities.",
+        "PwC recommends a tiered reporting approach for not-for-profit entities, assessing by tier whether disclosure levels are proportionate to stakeholder needs."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly assess the proposed clarifications in draft ASRS 1 Aus6.1 and draft ASRS 2 Aus4.1 or whether they address the stated concerns.",
+        "It instead raises broader cost-benefit and scalability concerns for not-for-profit entities, especially regarding Scope 3/value-chain data and capability constraints, and requests further consultation and cost quantification."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The provided document contains no submission or substantive comments on the AASB’s view.",
+        "No agreement, disagreement, or alternative position is stated regarding the sufficiency of the proposed clarifications and practical expedients for not-for-profit entities."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [
+        "Further cost-benefit analysis specific to public sector and not-for-profit entities is required",
+        "Additional implementation guidance, public sector-specific exemptions/tailoring, and transition relief (including incremental implementation) are needed",
+        "Significant investment in education and capability building is required"
+      ],
+      "key_rationale": [
+        "The clarification and existing IFRS S1/S2 expedients are not sufficient to address cost-benefit and scalability concerns for not-for-profit entities",
+        "Costs could outweigh benefits due to the breadth of assets and services, including whole-of-value-chain reporting",
+        "More practical support is needed, including implementation guidance, exemptions/tailoring, and transition relief"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response text is 'N/A', providing no substantive position on the AASB's view or the sufficiency of the proposed clarifications and practical expedients.",
+        "No agreement, disagreement, or conditional support is expressed."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states 'No comment' and does not address the question of whether the proposed clarifications and existing expedients are sufficient for not-for-profit entities.",
+        "No support, opposition, or alternative view is provided regarding cost-benefit and scalability concerns."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The provided Telstra submission text contains no explicit response to the question.",
+        "No support, opposition, or conditional views regarding the sufficiency of the proposed clarifications and practical expedients were identified."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states that the issue was not addressed.",
+        "No agreement, disagreement, or alternative view is provided regarding the AASB's proposed clarification and its sufficiency for not-for-profit entities."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text contains no response to the question.",
+        "No position, agreement, disagreement, or rationale is provided regarding the AASB's view or the sufficiency of the proposed clarifications and practical expedients."
+      ],
+      "confidence": 0.99
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states that the issue was not addressed.",
+        "No agreement, disagreement, or alternative view regarding the AASB's proposed clarification is provided."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The respondent argues the proposed approach is not sufficient because not-for-profits vary widely in size and capability and generally lack the resources and capacity to manage regulatory compliance, including sophisticated climate reporting requirements.",
+        "They state that training and education are necessary to raise not-for-profits’ awareness of climate reporting and compliance requirements, implying the proposed clarification and expedients do not adequately address the underlying capacity issue.",
+        "They suggest AI techniques may help alleviate compliance costs, indicating the respondent believes additional or different measures beyond the proposed clarification are needed."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission provides no explicit view on whether the proposed clarifications and practical expedients address cost-benefit and scalability concerns for not-for-profit entities.",
+        "It does not comment on the sufficiency of the AASB’s approach in the referenced paragraphs."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not address the question or the AASB view explicitly.",
+        "It only recommends additional enhancements (e.g., tailored template, mandated scenario, and legislative alignment), implying that further support may be needed, but without directly agreeing or disagreeing with the sufficiency of the proposed clarification."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states 'Not addressed in the submission,' providing no view on the AASB's proposed clarification or its sufficiency for not-for-profit entities.",
+        "No arguments, support, opposition, or conditions are provided regarding cost-benefit and scalability concerns."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission states: \"Not addressed in the submission,\" providing no view on the AASB's proposed clarification or its sufficiency for not-for-profit entities.",
+        "No supporting, opposing, or conditional statements are provided regarding cost-benefit and scalability concerns."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no explicit response to the question.",
+        "No position, support, opposition, or qualifications are provided regarding the AASB's view or the sufficiency of the proposed clarifications and practical expedients."
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "neutral",
+      "key_arguments": [
+        "Support for the proposed clarification is framed as consistent with the IFRS S1/IFRS S2 baseline and related practical expedients.",
+        "One respondent flags that AASB amendments to IFRS S2 may reduce usefulness and comparability, implying potential trade-offs in alignment with international expectations."
+      ],
+      "organizations": [
+        "Basford Consulting",
+        "Business Council of Australia"
+      ],
+      "representative_quote": "Basford Consulting agrees, noting that while the AASB’s amendments to IFRS S2 reduce preparation costs, they also reduce the usefulness and comparability of information disclosed to users. Business Council of Australia agrees that using all reasonable and supportable information available at the reporting date, together with the practical expedients in IFRS S1 and IFRS S2, is sufficient to address cost-benefit and scalability concerns for not-for-profit entities."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "A phased approach is suggested: focus first on for-profit implementation before finalizing/expanding NFP requirements.",
+        "Concerns are raised about limited guidance, limited internal expertise, and capability shortages (including in specific sectors) making compliance difficult.",
+        "Further cost-benefit analysis is needed specifically for public sector and not-for-profit entities, beyond the proposed clarifications and existing IFRS S1/S2 expedients.",
+        "Several submissions did not address cost-benefit or scalability concerns for not-for-profit entities.",
+        "Practical implementation issues (e.g., data availability and effort required for climate-related disclosures) are cited as reasons to reconsider timing or scope."
+      ],
+      "organizations": [
+        "Business Council of Australia",
+        "Australian Institute of Company Directors (AICD)",
+        "National Farmers Federation (NFF)",
+        "Institute of Public Accountants (IPA)",
+        "Deloitte",
+        "Basford Consulting",
+        "HoTARAC",
+        "Scyne Advisory",
+        "Green Power",
+        "Australasian Council of Auditors-General (ACAG)",
+        "Impax Asset Management",
+        "ABS",
+        "KPMG",
+        "Australian Pork Limited (APL)",
+        "Northern Beaches Council",
+        "Australian Lot Feeders Association (ALFA)",
+        "NSW Treasury",
+        "ACCA"
+      ],
+      "representative_quote": "ACCA disagrees that the proposed clarification plus existing practical expedients are sufficient. ACCA recommends additional interventions beyond the clarifications and baseline expedients, including transition reliefs (including for financed emissions and industry-based metrics), extensive application guidance, and education materials to reduce reporting burden and improve scalability for not-for-profit entities."
+    },
+    "industry_metrics": {
+      "theme_name": "industry_metrics",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Industry-based metrics may increase complexity and reporting burden, requiring transition reliefs.",
+        "Guidance and support are needed to apply industry-related disclosures consistently and feasibly."
+      ],
+      "organizations": [
+        "ACCA"
+      ],
+      "representative_quote": "ACCA recommends transition reliefs, including for financed emissions and industry-based metrics, and extensive application guidance and education materials, indicating that industry-related metrics could otherwise create scalability and cost-benefit challenges."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Scope 3 emissions reporting can be material for not-for-profit entities, supporting the need for mandatory reporting where material.",
+        "The approach implicitly supports a pragmatic thresholding/assessment consistent with materiality and feasibility considerations.",
+        "Use of 'reasonable and supportable information' at the reporting date is treated as an appropriate basis for disclosures without undue cost or effort.",
+        "Approach should be proportionate to the size, cost-benefit, and climate risk of individual entities."
+      ],
+      "organizations": [
+        "Business Council of Australia",
+        "NSW Treasury",
+        "ABS"
+      ],
+      "representative_quote": "NSW Treasury supports mandatory Scope 3 emissions reporting for not-for-profit entities where these can be material, while ABS agrees that reporting should be appropriate to the size, cost–benefit, and climate risk of individual entities to address provider burden."
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "It calls for NFP/public sector-specific analysis rather than relying on general expedients.",
+        "Opposition that additional measures beyond clarifications and existing expedients are required to ensure scalability for not-for-profits.",
+        "Clarification and existing expedients do not adequately address the scalability and cost-benefit challenges faced by not-for-profit entities.",
+        "Multiple submissions do not provide an explicit view on not-for-profit cost-benefit or scalability.",
+        "Respondents explicitly address not-for-profit (NFP) scalability and cost-benefit concerns."
+      ],
+      "organizations": [
+        "Business Council of Australia",
+        "Australian Institute of Company Directors (AICD)",
+        "National Farmers Federation (NFF)",
+        "Institute of Public Accountants (IPA)",
+        "Deloitte",
+        "Basford Consulting",
+        "HoTARAC",
+        "Scyne Advisory",
+        "Australasian Council of Auditors-General (ACAG)",
+        "Impax Asset Management",
+        "ABS",
+        "KPMG",
+        "Australian Pork Limited (APL)",
+        "Greenbase Pty Ltd",
+        "Australian Lot Feeders Association (ALFA)",
+        "Northern Beaches Council",
+        "NSW Treasury",
+        "ACCA"
+      ],
+      "representative_quote": "ABS agrees that the proposed clarification and existing expedients should be sufficient when reporting is appropriate to the size, cost–benefit, and climate risk of individual not-for-profit entities. NSW Treasury supports mandatory Scope 3 emissions reporting for not-for-profits where material, but recommends a longer phase-in period. ACCA, however, disagrees and argues further interventions are needed to address scalability and cost-benefit concerns."
+    }
+  },
+  "report": "# Question 27: Summary\n\n## Question\nDo you agree with the AASB's view noted in paragraphs BC31-BC33 that the proposed clarification in [draft] ASRS 1 paragraph Aus6.1 and [draft] ASRS 2 paragraph Aus4.1, together with the practical expedients already provided through the baseline of IFRS S1 and IFRS S2, would be sufficient to address the cost-benefit and scalability concerns for not-for-profit entities preparing climate-related financial disclosures?\n\n## Response Overview\n- Total Responses: 108\n- Classifications Completed: 108\n\n## Position Breakdown\n- **agree**: 6 (5.6%)\n- **disagree**: 15 (13.9%)\n- **no_response**: 83 (76.9%)\n- **qualified_agree**: 2 (1.9%)\n- **qualified_disagree**: 2 (1.9%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: neutral\n- **Organizations**: 2\n- **Key Arguments**:\n  - Support for the proposed clarification is framed as consistent with the IFRS S1/IFRS S2 baseline and related practical expedients.\n  - One respondent flags that AASB amendments to IFRS S2 may reduce usefulness and comparability, implying potential trade-offs in alignment with international expectations.\n\n> Basford Consulting agrees, noting that while the AASB’s amendments to IFRS S2 reduce preparation costs, they also reduce the usefulness and comparability of information disclosed to users. Business Council of Australia agrees that using all reasonable and supportable information available at the reporting date, together with the practical expedients in IFRS S1 and IFRS S2, is sufficient to address cost-benefit and scalability concerns for not-for-profit entities.\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 18\n- **Key Arguments**:\n  - A phased approach is suggested: focus first on for-profit implementation before finalizing/expanding NFP requirements.\n  - Concerns are raised about limited guidance, limited internal expertise, and capability shortages (including in specific sectors) making compliance difficult.\n  - Further cost-benefit analysis is needed specifically for public sector and not-for-profit entities, beyond the proposed clarifications and existing IFRS S1/S2 expedients.\n\n> ACCA disagrees that the proposed clarification plus existing practical expedients are sufficient. ACCA recommends additional interventions beyond the clarifications and baseline expedients, including transition reliefs (including for financed emissions and industry-based metrics), extensive application guidance, and education materials to reduce reporting burden and improve scalability for not-for-profit entities.\n\n### industry_metrics\n- **Sentiment**: concerned\n- **Organizations**: 1\n- **Key Arguments**:\n  - Industry-based metrics may increase complexity and reporting burden, requiring transition reliefs.\n  - Guidance and support are needed to apply industry-related disclosures consistently and feasibly.\n\n> ACCA recommends transition reliefs, including for financed emissions and industry-based metrics, and extensive application guidance and education materials, indicating that industry-related metrics could otherwise create scalability and cost-benefit challenges.\n\n### materiality\n- **Sentiment**: supportive\n- **Organizations**: 3\n- **Key Arguments**:\n  - Scope 3 emissions reporting can be material for not-for-profit entities, supporting the need for mandatory reporting where material.\n  - The approach implicitly supports a pragmatic thresholding/assessment consistent with materiality and feasibility considerations.\n  - Use of 'reasonable and supportable information' at the reporting date is treated as an appropriate basis for disclosures without undue cost or effort.\n\n> NSW Treasury supports mandatory Scope 3 emissions reporting for not-for-profit entities where these can be material, while ABS agrees that reporting should be appropriate to the size, cost–benefit, and climate risk of individual entities to address provider burden.\n\n### not_for_profit\n- **Sentiment**: concerned\n- **Organizations**: 18\n- **Key Arguments**:\n  - It calls for NFP/public sector-specific analysis rather than relying on general expedients.\n  - Opposition that additional measures beyond clarifications and existing expedients are required to ensure scalability for not-for-profits.\n  - Clarification and existing expedients do not adequately address the scalability and cost-benefit challenges faced by not-for-profit entities.\n\n> ABS agrees that the proposed clarification and existing expedients should be sufficient when reporting is appropriate to the size, cost–benefit, and climate risk of individual not-for-profit entities. NSW Treasury supports mandatory Scope 3 emissions reporting for not-for-profits where material, but recommends a longer phase-in period. ACCA, however, disagrees and argues further interventions are needed to address scalability and cost-benefit concerns.\n\n"
+}

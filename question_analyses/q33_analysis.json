@@ -1,0 +1,1624 @@
+{
+  "question": {
+    "question_number": "33",
+    "question": "Would the proposals result overall in climate-related financial information that is useful to users?",
+    "expected_answer": "General Matter for Comment.",
+    "other_context": "General comment on usefulness to users."
+  },
+  "classifications": [
+    {
+      "org_name": "City of Ryde_edsr1_cityofryde",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Although the disclosures aim to improve transparency, it is often difficult to accurately quantify the financial impact.",
+        "This difficulty suggests the resulting climate-related financial information may not be reliably useful to users overall."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "ABS_edsr1_abs",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Usefulness depends on whether the information can be incorporated into NGER scheme reporting and improves the quality of reporting.",
+        "Standardised reporting should be used to enable effective analysis and statistical outputs."
+      ],
+      "key_rationale": [
+        "Disclosures are beneficial for data confrontation purposes, even if ABS is not a primary user of general-purpose financial reports.",
+        "Information that can be incorporated into NGER scheme reporting would be of use, particularly if it improves reporting quality.",
+        "Standardised reporting is the gold standard for analysis and statistical outputs from a statistical perspective."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "ACCA_edsr1_acca",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Maintain global consistency, comparability, and reliability of climate-related financial information.",
+        "Retain IFRS S2 requirements, including Scope 3 categories and financed emissions.",
+        "Avoid narrowing ASRS 2’s scope in ways that reduce detail and comparability.",
+        "Consider industry-based metrics to enhance usefulness."
+      ],
+      "key_rationale": [
+        "Usefulness to users depends on global consistency, comparability, and reliability; alignment with ISSB IFRS Sustainability Disclosure Standards improves relevance across jurisdictions and reduces investor uncertainty.",
+        "Narrowing ASRS 2’s scope, not mandating Scope 3 category disclosures per the GHG Protocol, and omitting financed emissions would reduce detail and comparability, making information less useful for decision-making.",
+        "Retaining IFRS S2 requirements (including Scope 3 categories and financed emissions) and using industry-based metrics would enhance the usefulness of the disclosures."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Accountants and Actuaries Liaison Committee (AALC)_edsr1_aalc",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Proposals should be closely aligned with ISSB to maintain usefulness and comparability.",
+        "Operational guidance is needed for remuneration link disclosures.",
+        "Voluntary disclosures from other frameworks should only be allowed when they enhance understanding and do not obscure required information.",
+        "Departures from ISSB (e.g., scope clarifications and rigid local classification requirements) could reduce comparability and usefulness."
+      ],
+      "key_rationale": [
+        "The proposals, aligned with ISSB, would produce useful cross-industry climate metric disclosures (IFRS S2/ASRS 2) for assessing performance relative to climate-related risks and opportunities.",
+        "Requiring climate resilience scenario analysis against at least two future states (including one consistent with the Climate Change Act 2022 goal) would enable useful comparisons.",
+        "Transparency would improve through disclosure of non-materiality assessments and rationale, and remuneration link disclosures would be useful to users (with the need for operational guidance)."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "ACSI_edsr1_acsi",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "The presentation of the Exposure Draft should be improved to enhance comparability and comprehensibility of the reporting requirements.",
+        "The ISSB standard should be better suited to unlisted superannuation fund reporting, or tailored guidance should address the resulting challenges."
+      ],
+      "key_rationale": [
+        "ACSI supports internationally comparable and comprehensible climate-related financial reporting standards.",
+        "The Exposure Draft’s presentation reduces comparability and comprehensibility of the requirements.",
+        "For unlisted superannuation funds, the ISSB standard was not designed for such entities, creating practical challenges."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Adamantem Capital and Melior Investment Management (The Adamantem Group)_edsr1_the-adamantem-group",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Useful only if alignment with ISSB is maintained and clear guidance is provided."
+      ],
+      "key_rationale": [
+        "Alignment with ISSB is crucial to ensure comparability for investors.",
+        "Climate resilience assessments across at least two scenarios (including one consistent with Australia’s most ambitious temperature goal) would improve usefulness of information.",
+        "A cross-industry metric requiring disclosure of climate-related factors in executive remuneration would enhance the efficacy of climate management and benefit users of the ASRS Standards."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ADCO Construction_edsr1_adcoconstructions",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not address whether the proposed climate-related financial information would be useful to users.",
+        "ADCO provides no comments or assessment regarding usefulness, implying no substantive position on the question."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "AGL_edsr1_agl",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "AASB and Treasury should align on a uniform approach regarding the required location of the proposed disclosures.",
+        "Entities should be able to choose to meet ASRS requirements either by integrating disclosures throughout the Annual Report or by reporting them in a separate chapter."
+      ],
+      "key_rationale": [
+        "AGL supports the AASB and Treasury mandating climate-related financial reporting for Australian entities.",
+        "AGL emphasizes the need for alignment between AASB and Treasury on where disclosures should be located to ensure a consistent approach.",
+        "AGL believes flexibility in disclosure placement (integrated vs separate chapter) would still meet the requirements."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Alinta Energy_edsr1_alintaenergy",
+      "position": "mixed",
+      "strength": "moderate",
+      "conditions": [
+        "Supports disclosure of both market- and location-based Scope 2 emissions (with materiality relief).",
+        "Supports flexible Scope 3 categorisation.",
+        "Opposes including IFRS S2 29(b)–29(d) because it would make cross-industry comparisons difficult and misleading.",
+        "Does not support including 29(f) (internal carbon price)."
+      ],
+      "key_rationale": [
+        "Including IFRS S2 29(b)–29(d) would make cross-industry comparisons very difficult and highly misleading, reducing usefulness to users.",
+        "Does not support disclosure of internal carbon price (29(f)).",
+        "Supports other disclosures (Scope 2 market- and location-based with materiality relief, and flexible Scope 3 categorisation) that would be more useful to users."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Ampol_edsr1_ampol",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Scope 3 emissions disclosure should not be required in its current form unless data reliability and verification issues are addressed",
+        "Reporting periods should be aligned or the mismatch should be otherwise resolved to ensure investor usefulness, without imposing undue burden"
+      ],
+      "key_rationale": [
+        "Scope 3 emissions data is unreliable because it relies largely on third-party data and is difficult to verify",
+        "Differences in reporting periods between emissions (NGERs June year-end) and financial reporting (December year-end) would provide little meaning to investors",
+        "Aligning reporting periods would impose undue burden"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Anthesis Australia Pty_edsr1_anthesis",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The ASRS would improve reporting and disclosure by enabling more effective measurement and management of transition and physical climate risks.",
+        "Cross-industry metric disclosures are considered useful and familiar to entities already reporting under TCFD, and are unlikely to substantially increase disclosure burden.",
+        "Remuneration linkage and scenario analysis disclosures would improve user understanding of executive accountability and risk/opportunity exposures, supporting efficient capital allocation."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "APRA_edsr1_apra",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Closer alignment with the ISSB baseline (including IFRS S1 for general sustainability) is recommended to ensure information remains decision-useful."
+      ],
+      "key_rationale": [
+        "APRA argues that the AASB’s proposed deviations would diminish the usefulness of climate-related financial information by reducing the quality of entity-specific disclosures and comparability across markets.",
+        "APRA contends that making financed emissions and Scope 3 optional, allowing prior-period Scope 3 data, and limiting scope to climate-only would impair transition-risk disclosure quality and connectivity with financial reporting and regulatory capital."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "ASIC_edsr1_asic",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "ASIC views the proposed mandatory climate reporting reforms as critical for enabling high-quality climate-related disclosures from large businesses and financial institutions.",
+        "The reforms are expected to support efficient capital allocation and better decision-making by investors and other end users.",
+        "ASIC notes IOSCO’s endorsement of IFRS S1 and IFRS S2 as promoting globally consistent and comparable disclosures that help assess sustainability risks and opportunities."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "ATCO_edsr1_atco",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Clarification is needed on the relationship between a ‘Sustainability Report’ and financial disclosure information (e.g., whether a separate report is required if other disclosures are already published).",
+        "Guidance is needed on how companies should represent ‘climate statements’ and related ‘notes to the statements’ in disclosures."
+      ],
+      "key_rationale": [
+        "ATCO agrees the proposed climate-related financial information would be useful to users.",
+        "ATCO requests clarification on reporting structure and whether separate sustainability reporting is required alongside existing financial disclosures.",
+        "ATCO highlights the need for clarity on presentation of climate statements and accompanying notes within relevant disclosures."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Aurizon_edsr1_aurizon",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Guidance is needed to ensure disclosure of climate-related risks is consistent and comparable within competitive markets and across industry sectors.",
+        "Clear communication regarding materiality is needed for preparers and users of sustainability reporting information.",
+        "Materiality assessments are subjective and interrelationships between risks and opportunities are intricate, which may lead to omitted or inaccurate disclosures—guidance should address this uncertainty."
+      ],
+      "key_rationale": [
+        "The organization welcomes the development of a standard for disclosure of climate-related financial information and agrees in principle with the objective and scope.",
+        "They emphasize the need for guidance to ensure consistency and comparability across markets and sectors.",
+        "They highlight that clear communication on materiality is necessary, given the subjective nature of materiality and the risk of omissions or inaccuracies due to uncertainty."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australasian Council of Auditors-General (ACAG)_edsr1_acag",
+      "position": "qualified_disagree",
+      "strength": "weak",
+      "conditions": [
+        "Until the AASB provides guidance, it is difficult to comment on whether the proposals would result in useful information.",
+        "Additional research and implementation insights are required, including understanding who the users are and their information needs."
+      ],
+      "key_rationale": [
+        "ACAG indicates that more research and additional guidance are needed before assessing usefulness to users.",
+        "Implementation challenges and user information needs are not sufficiently addressed without further AASB guidance."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "Australian Banking Association (ABA)_edsr1_aba",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Complementary work across Government and the private sector is needed to address data and analytical challenges in Australian climate data to realise full benefits.",
+        "Engagement is expected regarding the CFR’s planned assessment of sustainability-related data challenges and recommendations due by end-2024."
+      ],
+      "key_rationale": [
+        "ISSB-aligned disclosure standards will increase useful climate-related information for users.",
+        "Alignment with international standards and practices enhances usefulness and comparability.",
+        "Full benefits depend on addressing Australian climate data and analytical challenges through coordinated work."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Finance Industry Association (AFIA)_edsr1_afia",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports climate-related disclosure obligations and alignment with ISSB to create a global baseline that improves clarity, comparability, and decision-usefulness for investors and other users.",
+        "Emphasises the need for common baseline, interoperable definitions/concepts, and guidance on materiality and scenarios to enhance usefulness.",
+        "Warns that misalignment in methodologies could impair comparability, and notes that where risks are not material, disclosure of that fact is useful, provided flexibility and proportionality manage cost and complexity."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Financial Markets Association (AFMA)_edsr1_afma",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Address key enablers: consolidated, machine-readable, democratised data accessible to all",
+        "Use consistent baseline assumptions and scenario analysis with common definitions",
+        "Streamline integration with NGER data",
+        "Improve resourcing, assurance, and data tools to avoid inaccuracies in initial disclosures (especially Scope 3)",
+        "Clarify financed emissions, including for prudential HQLA holdings"
+      ],
+      "key_rationale": [
+        "AFMA expects the proposals to yield useful information if key enablers (data quality/accessibility, consistency, and integration) are addressed",
+        "Current gaps in resourcing, assurance, and data tools may lead to data inaccuracies, particularly for Scope 3, reducing usefulness",
+        "Clarifying financed emissions (including for prudential HQLA holdings) would improve the usefulness of the information to users"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Forrest Products Association (AFPA)_edsr1_afpa",
+      "position": "mixed",
+      "strength": "moderate",
+      "conditions": [
+        "Opposes allowing entities to self-select industry-based metrics via ANZSIC because it would undermine consistent and comparable reporting.",
+        "Supports a mandated, standardised approach using a standardised index table rather than an open-ended self-selection approach."
+      ],
+      "key_rationale": [
+        "Self-selection of industry-based metrics via ANZSIC would lead to inconsistent reporting across entities within the same industry, reducing comparability.",
+        "A standardised index table is needed to help stakeholders find relevant information and reduce the risk of unfavourable information being hidden.",
+        "Disclosing links to remuneration is strongly supported as a strong signal that sustainability responsibilities are taken seriously."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Information Industry Association (AIIA)_edsr1_aiia",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Supports climate disclosures to improve transparency and drive progress against climate change.",
+        "Interoperability between government requirements and AASB standards would streamline use for investors/stakeholders and reduce compliance risks for business.",
+        "Parent-level disclosures and avoiding multiple jurisdiction reporting formats would improve comparability and integration into financial reporting; also suggests adding GHG emissions intensity as a secondary requirement to enhance comparability and assessment of climate responsiveness."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Institute of Company Directors (AICD)_edsr1_aicd",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "The mandatory climate-related disclosure regime should remain internationally aligned with the ISSB standards to preserve comparability.",
+        "Any deviations from ISSB requirements should not undermine international comparability.",
+        "The requirement to apply ANZSIC classifications for voluntary industry metrics should be reconsidered if it is unhelpful to users and obscures comparability.",
+        "For NFPs and Group 3 entities, full climate disclosures should not be replaced with limited disclosures that reduce usefulness and risk poor-quality generalized reporting or non-compliance."
+      ],
+      "key_rationale": [
+        "The AICD supports a mandatory climate-related financial disclosure regime that is internationally aligned and aims for high-quality, comparable, and useful disclosures.",
+        "Proposed deviations from ISSB standards could undermine international comparability, reducing usefulness to users.",
+        "Specific proposals (e.g., ANZSIC classification for voluntary disclosures) and reduced disclosure requirements for certain entities may obscure comparability and lead to poor-quality or non-compliant disclosures with limited user benefit."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Lot Feeders Association (ALFA)_edsr1_alfa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Adequate provision must be given to allow for fit-for-purpose reporting development.",
+        "Ongoing engagement is needed to establish expertise to support agricultural entities to report meaningful climate-related financial information.",
+        "Reporting benefits should not outweigh the cost and effort required to prepare such reporting.",
+        "Avoid onerous requirements such as a detailed index table displaying all climate-related financial disclosures."
+      ],
+      "key_rationale": [
+        "Climate-related reporting in agriculture is complex due to the natural carbon cycle and requires specialist skills to be accurate.",
+        "Support is contingent on ensuring reporting is fit-for-purpose, supported by engagement and expertise, and that benefits do not outweigh costs and effort.",
+        "Certain mandatory disclosure requirements (e.g., detailed index tables) are onerous and unacceptable for farming enterprises."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Australian Pork Limited (APL)_edsr1_apl",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Disclosures should be staged appropriately rather than required as drafted",
+        "They should be harmonised with Treasury policy",
+        "Clear and comparable scenario parameters are needed",
+        "Scope 3 data requirements must be clarified",
+        "Standardized formats are required to avoid inconsistency and duplication",
+        "Collaboration with industry bodies and clearer definitions should occur before requiring farm-level reporting"
+      ],
+      "key_rationale": [
+        "APL acknowledges the disclosures can provide meaningful insight to investors, but usefulness depends on implementation details (staging, harmonisation, and scenario comparability).",
+        "As drafted, unclear Scope 3 requirements and lack of standardized formats could lead to inconsistent, non-comparable, and duplicative information, reducing usefulness to users.",
+        "APL calls for clearer definitions and industry collaboration to improve consistency and comparability before mandating farm-level reporting."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Retailers Association (ARA)_edsr1_ara",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Require disclosure of GHG emissions intensity to improve comparability and completeness of progress information.",
+        "Enable parent-level reporting (with subsidiary exemptions) rather than relying primarily on subsidiary-level reporting.",
+        "Ensure full interoperability with major regimes to improve usability and reduce duplicative reporting.",
+        "Clarify materiality to avoid superfluous disclosures (e.g., entities with no material risks/opportunities should not be required to explain how they reached that conclusion).",
+        "Provide additional guidance on scenario analysis (transition vs physical risks) to improve usefulness and consistency."
+      ],
+      "key_rationale": [
+        "Overall usefulness is supported, particularly due to alignment with ISSB and the focus on climate, which the ARA welcomes.",
+        "Proposed enhancements (emissions intensity, parent-level reporting, interoperability, and clearer materiality) would improve decision usefulness, comparability, and reduce unnecessary burden.",
+        "Better scenario analysis guidance would improve consistency and the quality of information for users."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Retirement Trust (ART)_edsr1_art",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Refine the definition of 'primary users' to better reflect superannuation fund members, potentially adding a superannuation-specific definition of 'user' to clarify reporting purpose and materiality.",
+        "Provide guidance on disclosures (e.g., cross-industry metrics and scenario analysis) to ensure information is useful and compliant for superannuation funds."
+      ],
+      "key_rationale": [
+        "ART supports mandatory climate-related financial reporting and views climate-related information as valuable given its role as both a reporting entity and an investor/user of investee disclosures.",
+        "ART considers the ED’s primary user definition (investor-like knowledge) not readily applicable to superannuation fund members, warranting a clearer user definition to determine material information.",
+        "ART seeks specific guidance on disclosure requirements to ensure the resulting information is useful (including cross-industry metrics and scenario analysis) and meets compliance needs."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Steel Institute (ASI)_edsr1_asi",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Usefulness depends on availability and quality of data across the supply chain.",
+        "Scope 3 reporting should be voluntary until AASB is absolutely certain all reporting participants have access to high quality and accurate data for all requirements.",
+        "Reporting should be aligned with global steel industry best practice, noting some elements are still developing."
+      ],
+      "key_rationale": [
+        "ASI supports climate-related financial reporting as a critical requirement to measure and reduce GHG emissions, which implies potential usefulness.",
+        "Early mandatory Scope 3 reporting could rely on estimates prone to inaccuracy, reducing the usefulness of the resulting information.",
+        "High-quality, accurate supply-chain data and alignment with evolving global industry best practice are necessary for usefulness."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Australian Super_edsr1_aussuper",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "High-quality, transparent, credible, and comparable disclosures would enable users to make better informed decisions.",
+        "Adoption and implementation of the Standards in Australia would support AustralianSuper’s investment decision-making and stewardship activities.",
+        "Alignment with ISSB would provide comparable and consistent information for asset owners and users."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Australian Sustainable Finance Institute_edsr1_asfi",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "In some areas, the exposure draft standards deviate unnecessarily from the ISSB baseline; ASFI implies this should be addressed to avoid added complexity and improve comparability."
+      ],
+      "key_rationale": [
+        "ASFI supports climate reporting standards for Australia and believes they will produce useful climate-related financial information for users and support Australia’s climate goals.",
+        "Unnecessary deviations from the ISSB baseline add complexity for firms operating across multiple jurisdictions and impede comparability and consistency across jurisdictions."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Basford Consulting_edsr1_basfordconsulting",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "The usefulness of climate-related financial information would be improved if the AASB’s modifications to IFRS S1 and IFRS S2 did not reduce usefulness."
+      ],
+      "key_rationale": [
+        "The proposals would result in climate-related financial information that is useful to users overall.",
+        "However, AASB modifications to IFRS S1 and IFRS S2 reduce the usefulness of the information compared with what it should be."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "BDO Australia_edsr1_bdo",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Sustainability information should be consistent with IFRS S1 and IFRS S2 as issued by the ISSB to be useful to users."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "BHP_edsr1_bhp",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Prioritise alignment with international sustainability standards (as applicable to climate-related disclosures)",
+        "Provide clear and consistent requirements in collaboration with the AUASB and Treasury",
+        "Provide additional explanatory guidance on application for reporting entities, particularly on complex areas"
+      ],
+      "key_rationale": [
+        "The proposals have strong potential to provide information useful to users",
+        "Risks may inhibit usefulness, including non-alignment with global standards, inconsistent application across industries and regulatory regimes, inaccuracy of reported information, and inconsistency of the audit approach"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Bloomberg_edsr1_bloomberg",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Bloomberg broadly agrees that the proposed cross-industry metric categories would provide useful information to users.",
+        "The proposals’ emphasis on applying the GHG Protocol, independent validation, and detailed emissions disaggregation (Scopes and, for Scope 1, greenhouse gases) would improve decision-usefulness.",
+        "Additional requirements such as gross and net emissions disclosure, regulatory scheme coverage, physical risk asset-location data, and consistent machine-readable disclosures in a common location would enhance accessibility, comparability, and financial relevance."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "British Columbia Investment Management Corporation (BCI)_edsr1_bci",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "BCI argues the proposals would be less useful to users than a fully IFRS-aligned approach, because omitting industry-specific disclosure items would significantly impair the information.",
+        "BCI states that omitting the GHG Protocol would erode comparability of preparers’ data.",
+        "BCI contends that limiting financial institutions to consideration of financed emissions would reduce usefulness and comparability of disclosures on climate-related transition risks."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Business Council for Sustainable Development Australia (BCSDA)_edsr1_bcsda",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports a robust, investor-focused framework aimed at producing useful climate-related financial information for users",
+        "Emphasises consistent, comprehensive adoption of ISSB Standards that are practically applicable for preparers and useful for investors",
+        "Highlights benefits such as clarity and efficiency, alignment on definitions and guidance, and reporting flexibility that improves global comparability and credibility"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Business Council of Australia (BCA)_edsr1_bca",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "CBA_edsr1_cba",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The proposals would improve usefulness to users through consistency and comparability, including alignment with ISSB guidance.",
+        "Placing climate disclosures within the Sustainability Report in the Annual Financial Report (with navigation aids) and leveraging verified data sources would increase accessibility and decision-usefulness.",
+        "Flexibility in scenario analysis would enhance resilience disclosure usefulness, while avoiding prescriptive remuneration KPI weightings that could add complexity."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Central Coast Council_edsr1_centralcoastcouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission contains no answer to the question.",
+        "The document only lists the question without providing a substantive response."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Chubb Insurance Australia (Chubb)_edsr1_chubb",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Only if the methodologies provide meaningful information when calculating insurance-associated emissions; otherwise usefulness to users/investors is not achieved."
+      ],
+      "key_rationale": [
+        "Chubb remains concerned that the proposed methodologies will not provide meaningful information to the company or its investors when calculating insurance-associated emissions.",
+        "Chubb notes support for alignment with IFRS S2 because it promotes consistent and comparable reporting of climate-related financial information, which would improve usefulness to users under that aligned approach."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "City of Newcastle_edsr1_cityofnewcastle",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Clarify and better define reporting on climate change opportunities (e.g., amount of renewable energy generated and/or climate adaptation action taken).",
+        "Broaden climate resilience assessments to include a wider range of scenarios (e.g., BAU and upper range) with adjusted reporting requirements at higher ranges."
+      ],
+      "key_rationale": [
+        "While the council supports transparency and sharing climate risk, it questions usefulness because the primary users of council financial statements are the Office of Local Government rather than potential investors.",
+        "The proposals need clearer, more specific reporting on climate opportunities and more comprehensive scenario coverage in climate resilience assessments."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Clean Energy Investor Group (CEIG)_edsr1_ceig",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The proposed ASRS standards are likely to produce climate-related financial information that is useful to users.",
+        "This information helps investors assess climate-related risks and opportunities, supporting informed decision-making."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Climate Disclosures Consultation Update_aasb_climatedisclosuresconsultationupdate",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Greater alignment with the IFRS S1 & IFRS S2 baseline is encouraged."
+      ],
+      "key_rationale": [
+        "The response calls for greater alignment with the IFRS S1 and IFRS S2 baseline.",
+        "It implies support for the proposals insofar as they move toward that alignment, but does not explicitly address whether the resulting information would be useful to users."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Climateworks Centre_edsr1_climateworks",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Improved reporting and transparency would produce climate-related financial information that is useful to users.",
+        "Mandatory climate-related disclosure would enable investors, shareholders, and regulators to assess climate- and nature-related risks and the actions entities are taking.",
+        "Specific enhancements (e.g., 1.5°C-aligned and clarified scenarios, credible transition plans, financed emissions, executive remuneration alignment, and digital interoperability) would strengthen usefulness over time."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Clubs Australia_edsr1_clubsaustralia",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission does not explicitly comment on whether the proposals would result in useful climate-related financial information for users.",
+        "No supportive, opposing, or conditional stance is provided regarding the usefulness of the resulting information."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Council of Financial Regulators (CFR) Climate Working Group_edsr1_cfrclimateworkinggroup",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports establishing the ISSB to provide a comprehensive global baseline for sustainability-related disclosure standards.",
+        "Believes the resulting disclosures would provide investors and other capital market participants with information on entities’ sustainability-related risks.",
+        "Argues this information would help users make informed investment decisions."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Curtin University and Macquarie University_edsr1_curtinunimacquaireuni",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Support is expressed with caution on specific areas (e.g., potential burden on preparers for an index table).",
+        "Scope 3 categories should remain aligned to the GHG Protocol for consistency and comparability; transitional relief is acceptable to improve practicability without sacrificing usefulness over time."
+      ],
+      "key_rationale": [
+        "The proposals would enhance the usefulness of climate-related financial information for users through clearer, more standardised and decision-useful disclosures (e.g., explicit explanations when no significant risks/opportunities exist, optional index table, removal of interim reporting requirements).",
+        "They improve comparability and completeness by requiring both market-based and location-based Scope 2 disclosures and by opposing any approach that would treat Scope 3 categories as merely illustrative rather than aligned to the GHG Protocol.",
+        "They promote more informative forward-looking and decision-relevant reporting by enabling flexible scenario analysis and requiring disclosure of climate-linked executive remuneration."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Customer Owned Banking Association (COBA)_edsr1_coba",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Usefulness depends on full alignment with ISSB (streamlining reporting and easing implementation).",
+        "Clear guidance on scenario analysis is needed, including publishing default scenarios and requiring disclosure against both a 1.5°C and a higher warming scenario.",
+        "Avoid dilution of IFRS S2 requirements for financial institutions’ financed emissions, as this could reduce efficacy and usefulness."
+      ],
+      "key_rationale": [
+        "Full alignment with ISSB and clearer scenario analysis guidance would enhance usefulness through streamlining, transparency, and comparability.",
+        "Requiring disclosure against both a 1.5°C and a higher warming scenario (with default scenarios published) would improve clarity and efficiency.",
+        "Diluting IFRS S2 requirements for financed emissions would undermine the disclosure regime’s efficacy; using recognized methodologies (e.g., PCAF and Climate Active) would improve relevance and completeness, including Scope 3."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "David Hardidge_edsr1_davidhardidge",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The submission argues the proposals would not produce climate-related financial information that is useful to users.",
+        "It opposes mandatory Scope 3 disclosures, stating they should not be required.",
+        "It contends scenario analysis would be unhelpful if applied to scenarios that are not realistic, and criticizes unclear guidance on using all reasonable and supportable information without undue cost or effort."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Deakin University IR Centre_edsr1_deakinircentre",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Subject to our responses being accepted",
+        "Usefulness for SMEs depends on who the users are (e.g., in some cases only one shareholder)",
+        "Usefulness is more clearly beneficial if the report is public (customers, suppliers, employees, other stakeholders)"
+      ],
+      "key_rationale": [
+        "Aligning Australia with ISSB and its standards to the maximum extent possible would support usefulness of climate-related financial information",
+        "Usefulness varies by entity type and user group, but for public reporting it can benefit a range of stakeholders and deliver commercial benefits",
+        "For not-for-profits, such information would be helpful for funders and grant providers"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Deloitte_edsr1_deloitte",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Adopting ISSB Standards in Australia is an important milestone toward a global baseline of consistent, high-quality, comparable sustainability information for capital markets.",
+        "Worldwide adoption is needed to achieve true harmonisation and avoid fragmentation.",
+        "Full adoption would minimise compliance costs for internationally operating Australian businesses and enhance credibility with international markets."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Department of Accounting and Corporate Governance at Macquarie University_edsr1_macquireuni",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Include industry-specific guidance on time horizons.",
+        "Clarify ambiguous terms such as “reasonably expected” impacts.",
+        "Provide a quantified table of financial implications of risks and opportunities.",
+        "Include mandatory assurance to bolster credibility and investor confidence.",
+        "Address risks of greenwashing and improve comparability (e.g., AR5 vs AR6 GWP)."
+      ],
+      "key_rationale": [
+        "The submission argues the proposals would improve decision-usefulness by revealing management’s risk assessment, reducing information asymmetry, and providing investor-valued disclosures (including binary climate risk disclosures).",
+        "It contends that design choices like including market-based Scope 2 emissions and cross-industry remuneration disclosures linked to climate enhance company-specific insight and governance/performance signals.",
+        "It notes usefulness could be undermined by greenwashing, subjective/unclear time horizons, ambiguity in impact thresholds, and limited comparability—hence the need for guidance, clarification, quantification, and assurance."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Energy Efficiency Council (EEC)_edsr1_eec",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "CRFD should be designed to support both financial market interests and broader stakeholder interests beyond financial markets, including governments and the community.",
+        "Transition planning disclosure should be a mandatory requirement of CRFD; relying only on disclosure of a transition plan if it exists is not sufficient to meet the policy intent."
+      ],
+      "key_rationale": [
+        "Climate-related disclosure is viewed as an integral tool to help companies and other entities decarbonise their operations.",
+        "Transition planning disclosure is considered the most critical tool for managing transition risks, and the proposed approach does not adequately serve the ultimate policy intent if transition plans are not mandatory."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Environment Institute of Australia and New Zealand (EIANZ)_edsr1_eianz",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The proposed Standards are expected to generate useful climate-related financial information for users.",
+        "The Standards are informed by relevant experience, and improvements are likely to be identified through application over time."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Environmental Defenders Office_edsr1_environmentaldefendersoffice",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The organization states overall that the proposals would result in useful climate-related financial information for users.",
+        "It argues that AASB standards are necessary to drive better quality disclosures.",
+        "It links improved disclosures to better decision-making by investors."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "EY_edsr1_ey",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The organization believes the ASRS Standards will produce climate-related financial information useful to users.",
+        "They argue the proposals are based on the ISSB Standards baseline, which underwent extensive consultation.",
+        "They note the ISSB Standards were developed based on the well-established TCFD framework."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Financial Services Council (FSC)_edsr1_fsc",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Recommend that one of the required scenarios reflect current global policy settings to enhance investor usefulness.",
+        "Recommend mandating transition plans for large companies where climate-related risks are material, with a flexible, facilitative approach during development.",
+        "Suggest adopting mature, internationally-aligned industry guidance (e.g., IFRS S2 industry content) to improve consistency and comparability."
+      ],
+      "key_rationale": [
+        "The FSC considers multiple elements of the proposals conducive to useful information for users, including forward-looking disclosures, allowance for estimates, and using information available without undue cost or effort.",
+        "It supports the proposed requirements for climate resilience assessments using at least two scenarios and transparency around the planned use of carbon credits/offsets.",
+        "It views the approach to industry-based and entity-developed metrics as balancing flexibility and consistency, and argues that mandating transition plans for material risks would further improve usefulness for investors."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Gen Sustainability_edsr1_gensustainability",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Apply standard requirements in a broader, more holistic way rather than narrowly focusing only on climate.",
+        "Use the GRI impact materiality approach to understand all impacts on the economy, environment, and people before managing topics.",
+        "Link impact materiality and the identification of sustainability-related risks and opportunities to cash flow, access to finance, or cost of capital over short, medium, and long term."
+      ],
+      "key_rationale": [
+        "Climate is highly material, but applying standard requirements only to climate is seen as disabling progress on other sustainability issues.",
+        "A holistic impact materiality approach across stakeholder groups, combined with risk and opportunity identification, provides a more complete view of what could affect cash flow, access to finance, or cost of capital.",
+        "Risk is described as pivotal to the process of determining relevant sustainability-related financial impacts."
+      ],
+      "confidence": 0.74
+    },
+    {
+      "org_name": "GHG Offset Services (GHG OS)_edsr1_ghgos",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The submission argues the proposals, as drafted, do not support the current land-sector standard due to omission of GHG removals in core accounting disclosures.",
+        "It contends the proposals rely on contested GHG Protocol approaches, which would reduce reliability and usefulness of the resulting information.",
+        "It states there is insufficient guidance on scenario sources, leading to potentially less useful and misleading information for users."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Governance Institute of Australia (Governance Institute)_edsr1_governanceinstitute",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Modify the proposals to improve overall usefulness of climate-related financial information to users.",
+        "Limit scenario analysis to two scenarios and provide guidance on scenario-analysis models to improve comparability.",
+        "Prescribe GHG Protocol categories for scope 3 to drive consistency across supply chains.",
+        "Align with IFRS S1/S2 to ease comparability.",
+        "Adopt simplified approaches for smaller entities."
+      ],
+      "key_rationale": [
+        "The Institute supports international alignment because it enables international investors to compare and assess risk across capital markets more effectively.",
+        "As drafted, departures from IFRS S1/S2, lack of guidance on scenario-analysis models, non-prescribed scope 3 categorisation, and impractical remuneration disclosures would reduce comparability and usefulness.",
+        "Usefulness would be improved through specific amendments: clearer scenario-analysis requirements, consistent scope 3 categorisation, IFRS alignment, and simplified approaches for smaller entities."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Grant Thornton Australia_edsr1_grantthornton",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The response does not directly address whether the proposals would result in useful climate-related financial information for users.",
+        "It refers to prior answers without providing any substantive assessment or conclusion in this response."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Green Power_edsr1_greenpower",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Align the timing of market-based Scope 2 disclosures with other Scopes (delayed timing is unusual and inconsistent with IFRS S2).",
+        "Require Scope 3 categories per the GHG Protocol to avoid flexibility that would impede comparability."
+      ],
+      "key_rationale": [
+        "Market-based Scope 2 provides key data to investors on progress toward net zero and on risks/opportunities from contractual relationships and procurement actions, and is more accurate than location-based methods.",
+        "Delayed timing for market-based Scope 2 is unusual and inconsistent with IFRS S2.",
+        "Flexibility in Scope 3 categorisation would significantly reduce users’ ability to understand and compare disclosures; using GHG Protocol categories would improve comparability."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Greenbase Pty Ltd_edsr1_greenabase",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Resolve boundary ambiguity (particularly around Scope 1 and 2) to improve transparency and avoid double counting or gaps.",
+        "Require more granular, product-specific metrics (or at minimum absolute emissions disaggregated by product along with product quantities) to improve decision-usefulness for Scope 3."
+      ],
+      "key_rationale": [
+        "Usefulness to users depends on clarifying Scope 1 and 2 boundary choices; ambiguity reduces transparency and impairs aggregation and comparability.",
+        "Aggregated emissions are often not disaggregated by product in practice, so users cannot reliably infer product intensities from aggregated data.",
+        "Product-specific intensities (or disaggregated absolute emissions with product quantities) would increase accuracy and relevancy of Scope 3 reporting and better support understanding of supply-chain carbon risk."
+      ],
+      "confidence": 0.84
+    },
+    {
+      "org_name": "Herbert Smith Freehills (HSF)_edsr1_hsf",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Disclosures required under the ASRS Standards should be reconsidered, particularly regarding forward-looking statements and protections for those statements.",
+        "Australian entities should be given more time to adjust to reporting under the ASRS Standards due to internal uplift and associated financial costs."
+      ],
+      "key_rationale": [
+        "Despite concerns about the extent of required disclosures (including forward-looking statements and lack of protections), the respondent expects the information would be useful to users.",
+        "Additional time is needed for Australian entities to adjust, given the internal uplift required and associated financial costs.",
+        "Reporting under the ASRS Standards is viewed as a necessary step for Australia to align with other jurisdictions that already mandate such disclosures."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "HoTARAC_edsr1_hotarac",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Further work is required before concluding on the overall usefulness of the proposals for public sector users.",
+        "Climate scenario analysis assumptions should be aligned with whole-of-government positions.",
+        "Scope 3 emissions reporting should avoid double counting and manage administrative burden (e.g., via methods to address double counting).",
+        "Harmonising modelling across Commonwealth, States and Territories needs to be resolved."
+      ],
+      "key_rationale": [
+        "Members have divergent views on appropriate reporting levels (entity-level vs whole-of-government), reflecting differing views of who the users are and what they need; this uncertainty affects overall usefulness.",
+        "Potential inconsistencies could reduce usefulness, particularly for climate scenario analysis (need alignment with whole-of-government positions) and the cost/feasibility of agency-specific modelling.",
+        "Agency-level Scope 3 reporting may risk double counting and impose significant administrative burden, requiring methods to address double counting."
+      ],
+      "confidence": 0.72
+    },
+    {
+      "org_name": "Impax Asset Management_edsr1_impax",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Supports the view that disclosures should be useful to investors, including requiring entities with no material climate risks to disclose and explain how they reached that conclusion to improve investment decisions.",
+        "Encourages specific required disclosures (methodologies for Scope 2 and Scope 3 emissions where applicable) and disclosure of the share of executive remuneration linked to climate considerations.",
+        "Views the proposed index table as essential and expects the proposals to provide a more user-friendly reporting framework for stakeholders."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Institute of Public Accountants (IPA)_edsr1_ipa",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Usefulness for smaller large entities (Group 3) depends on proportional requirements and additional guidance to avoid onerous disclosures where information may not be material."
+      ],
+      "key_rationale": [
+        "IPA supports the majority of proposals and considers the proposed disclosures useful to users, including cross-industry metrics, remuneration linkage to climate considerations, and climate resilience disclosures.",
+        "IPA supports judgement-based indexing/location of disclosures in GPFR to help users find information, improving usability."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Insurance Council of Australia (ICA)_edsr1_ica",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The draft ASRS Standards will produce disclosures showing the relationship between climate and financial risks, improving usefulness to users.",
+        "The approach supports the need for transparent, comprehensive disclosure of climate-related financial risks (referencing Mark Carney’s work).",
+        "It aligns with legal expectations regarding directors’ duties to consider and disclose material climate-related financial risks (referencing the Hartford-Davis opinion)."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Kate McNicholl_edsr1_katemcnicholl",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The respondent argues that mandatory standardisation is claimed to benefit investors/finance, but they see no real burden or justification for the approach.",
+        "They assert that climate risk is financial risk, so separating sustainability/climate information into a standalone standardized manner is not justified and undermines sound management and decision-making."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "KPMG_edsr1_kpmg",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Aligning Australian standards with global ISSB standards would meet investor and stakeholder demand for consistent and comparable disclosures, improving usefulness to users.",
+        "Such alignment enhances comparability and enables Australian entities to engage more effectively in global capital markets.",
+        "Cross-industry metric disclosures are expected to provide useful information to users, and permitting voluntary disclosures based on other relevant frameworks would further support shareholder understanding and international comparability."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Tailor the requirements to the local government/public sector sector context.",
+        "Implement requirements in a cost-effective and meaningful manner.",
+        "Balance any benefits against the high costs, noting users’ primary interest may be in climate-related impact reporting rather than financial disclosures."
+      ],
+      "key_rationale": [
+        "For public sector entities, users may primarily value climate-related impact reporting rather than financial disclosures, affecting perceived usefulness.",
+        "The benefits of the proposals must be weighed against potentially high implementation costs.",
+        "Usefulness for local governments depends on sector-specific tailoring and cost-effective, meaningful implementation."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Local Government NSW (LGNSW)_edsr1_lgnsw",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "The cost of preparing climate-related financial disclosures should be balanced with the benefits.",
+        "Information should be tailored and focused on what users value, with attention to whether users are more interested in climate-related impact reporting than financial disclosures."
+      ],
+      "key_rationale": [
+        "LGNSW supports in principle transparent and comprehensive reporting on sustainability matters.",
+        "They are concerned that the usefulness to users depends on balancing disclosure costs against benefits.",
+        "They suggest that user interest may be more aligned with climate-related impact reporting than financial disclosures, implying the proposals may need tailoring to meet user needs."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Maritime Union of Australia (MUA)_edsr1_mua",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Cross-industry metric disclosures under IFRS S2/ASRS 2 would provide useful information to users about performance against climate-related risks and opportunities and should be included in the AASB Standard.",
+        "Supply chain approaches to assessing and disclosing risk have strong merit and help identify risk vulnerabilities essential for informed investor decision-making.",
+        "Requiring an index table in annual reports and disclosing links between climate considerations and executive remuneration would improve transparency and reliability of reporting for user decision-making."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Microsoft_edsr1_microsoft",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Usefulness depends on international alignment and interoperability.",
+        "Climate reporting should be prepared in line with ISSB standards and mandated GHG Protocol (GHGP) categories to enhance comparability."
+      ],
+      "key_rationale": [
+        "Internationally aligned climate frameworks with common guidelines are critical for accurate global measures of progress.",
+        "Reporting aligned with ISSB standards and mandated GHGP categories, supported by an interoperable framework, would enhance comparability and enable better-informed investor decisions.",
+        "Industry-based segmentation and use of new technologies would improve clarity and data quality, and principles-based disclosures that evolve over time would support usefulness."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Minerals Council of Australia (MCA)_edsr1_mca",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [
+        "Overall usefulness depends on proposals prioritising international alignment and minimising duplication.",
+        "An impact assessment is recommended to mitigate the risk of international misalignment."
+      ],
+      "key_rationale": [
+        "Supports Option 3 to present IFRS S1 core content once and cross-reference in ASRS 2, reducing duplication and improving clarity for users.",
+        "Improves comparability and practicality through use of the GHG Protocol’s Scope 3 categories, relief when current-period Scope 3 data is unavailable, and enabling use of NGERS data.",
+        "Reduces reporting burden via a judgement-based approach to locating disclosures and enhances usefulness by requiring explanation when no material climate-related risks exist; cautions against mandating executive remuneration linkage percentages due to comparability concerns."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Monash University_edsr1_monashuniversity",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposed climate risk disclosure standards will result in decision-useful climate-related financial information for investors and other end-users.",
+        "Usefulness depends on disclosures being specific, comprehensive, clear, consistent over time, and comparable within and between entities.",
+        "The requirements under ASRS 1 clause 27 are viewed as a clear articulation aligned with reform principle 3."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "MSCI ESG Research LLC_edsr1_msci",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Standardized, internationally aligned climate disclosure requirements would provide detailed, comparable information to assess companies’ exposure to climate risks.",
+        "Mandatory Scope 1–3 emissions disclosure (including more granular Scope 3 categories) would improve comprehensiveness and enable comparability across peers, supporting decision-useful analysis.",
+        "Recommending mandatory TCFD cross-industry and industry-specific metrics, plus scenario analysis (including high-temperature scenarios), would help investors understand portfolio exposures and better predict financial performance, position, and cash flows."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "National Australia Bank (NAB)_edsr1_nab",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "NAB expects the proposals will produce climate-related financial information that is useful to users of sustainability reports.",
+        "The information would cover physical risks, transition risks, and climate-related opportunities.",
+        "NAB notes reporting maturity varies and climate science evolves, implying ongoing development of best-practice reporting to meet user needs."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "National Farmers Federation (NFF)_edsr1_nff",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The proposals would produce climate-related financial information that is useful to users (investors) by improving quality, verifiability (through assurance), transparency, and comparability of climate-related risks, opportunities, plans, and strategies.",
+        "A national standard would facilitate more efficient capital allocation.",
+        "The main caution is that mandated scenario analysis (including a 1.5°C scenario and another) could discourage investment if scenario ambition increases perceived risks."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Norges Bank Investment Management (NBIM)_edsr1_nbim",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "NBIM supports alignment with the ISSB global baseline and needs consistent, comparable, and reliable information for users.",
+        "The current drafting of ASRS (limiting scope to climate only, removing industry-specific information, and removing certain Scope 3 and financed emissions disclosures) would undermine global comparability and hinder consistency of disclosures for users."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Northern Beaches Council_edsr1_northernbeacherscouncil",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text does not address whether the proposals would result in useful climate-related financial information for users.",
+        "No supportive, opposing, or qualified statements are provided regarding the usefulness of the proposed climate-related financial information."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "NSW Treasury_edsr1_nswtreasury",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The proposed cross-industry metric disclosures would provide useful information to users by promoting comparability and transparency, supporting good corporate governance.",
+        "Scope 3 emissions reporting is important for comparability between entities and for assessing exposure to Scope 3 emissions over time."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Origin_edsr1_origin",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Standards should be reviewed in consultation with entities to ensure they are workable",
+        "Standards should be reviewed with users to ensure the information provided meets their needs"
+      ],
+      "key_rationale": [
+        "The proposals are expected to assist in providing accurate, comparable climate-related financial information",
+        "Ongoing consultation is important to ensure the standards are workable and that the resulting information meets user needs"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Panasonic Australia Pty Ltd_edsr1_panasonic",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission explicitly states it does not provide a response to the matter for comment.",
+        "No views are expressed regarding whether the proposals would produce useful climate-related financial information for users."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Principles for Responsible Investment (PRI)_edsr1_pri",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposals would give investors the information needed to assess portfolio companies’ climate-related risks and opportunities.",
+        "The required detail covers the nature of risks/opportunities, their effects on the company, and how strategy changes will be implemented.",
+        "Progress against existing targets and objectives would be disclosed, which investors need to understand potential changes in impacts."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)_edsr1_jubbandliu",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Australian standards should stay closely aligned to IFRS S1/S2 and ISSB/SASB industry materials",
+        "Selective adoption and altered wording should be avoided to prevent reduced usefulness"
+      ],
+      "key_rationale": [
+        "Capital markets value sustainability-related disclosures, particularly when assured, and analysts incorporate them, improving forecast accuracy",
+        "Deviations from commonly adopted standards and inconsistent wording discourage analyst coverage and can have negative capital market implications, reducing usefulness to users",
+        "Usefulness is maximised when alignment with IFRS S1/S2 and ISSB/SASB industry materials is maintained"
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Property Council of Australia (PCA)_edsr1_pca",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Prefer aligning Australian standards with ISSB (prefers Option 2).",
+        "Use a judgement-based approach rather than an onerous index for helping users locate climate disclosures.",
+        "Maximise usefulness by avoiding mandates for market-sensitive information.",
+        "Provide flexibility for Scope 3 disclosures while capabilities mature.",
+        "Include clear guidance on methodologies (NGER vs GHG Protocol) and data expectations."
+      ],
+      "key_rationale": [
+        "Aligning with ISSB (prefers Option 2) would improve users’ ability to interpret and compare disclosures across jurisdictions.",
+        "Cross-industry metrics and disclosure on how climate considerations are factored into executive remuneration would be useful to users and preparers.",
+        "Usefulness is enhanced by requiring both location- and market-based Scope 2 emissions (aligned with the GHG Protocol) and by avoiding overly burdensome or market-sensitive requirements while providing clear methodology guidance."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "PwC_edsr1_pwc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response explicitly states that the proposals would result in climate-related financial information useful to users.",
+        "No qualifications, conditions, or reservations are mentioned."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "QBE Insurance Group_edsr1_qbe",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Red Meat Advisory Council (RMAC)_edsr1_rmac",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Industry reporting at a national supply-chain level may be feasible, but business-level disclosures are extremely challenging.",
+        "For Scope 3, disclosures may be unreliable or not comparable due to limitations in data and measurement tools."
+      ],
+      "key_rationale": [
+        "Business-level climate disclosures are extremely challenging due to limited and untimely data, technical difficulty, uncertainty in on-farm emissions accounting, and immature measurement tools.",
+        "Calculating Scope 3 emissions inherited from on-farm production is particularly difficult, leading to disclosures that may not be reliable or comparable.",
+        "Because of these issues, the resulting information—especially for Scope 3—may not be useful to users."
+      ],
+      "confidence": 0.82
+    },
+    {
+      "org_name": "Responsible Investment Association Australasia (RIAA)_edsr1_riaa",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "While RIAA supports globally aligned, robust, comprehensive and comparable disclosures (including specific elements like IFRS S2 metrics, both market- and location-based Scope 2, executive remuneration linkages, and scenario analysis), it does not support the proposals overall as drafted.",
+        "RIAA argues that departures from ISSB alignment—such as climate-only scope, removal of SASB references, ANZSIC-only classification, NGER-specific conversions/methodologies, and optional financed emissions—would reduce alignment, consistency and comparability, undermining usefulness for users across jurisdictions.",
+        "RIAA notes usability improvements (e.g., a streamlined index table) but considers the overall effect negative due to reduced comparability and consistency."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Scyne Advisory_edsr1_scyneadvisory",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Additional, public-sector-specific guidance must be developed.",
+        "Clarify reporting entity, value-chain boundaries, and identification of primary users in a multi-stakeholder public sector environment.",
+        "Ensure reporting is supported by appropriate application and implementation guidance to enable cost-effective, useful information."
+      ],
+      "key_rationale": [
+        "In its current form, ambiguity around the reporting entity, value-chain boundaries, and primary users could hinder the usefulness of information.",
+        "Without appropriate application and implementation guidance, reporting may not be cost-effective or enable the public sector to provide useful information to users.",
+        "Meaningful reporting is achievable if tailored guidance is provided for reporting level, strategy disclosures, governance and risk processes, and alignment of metrics and targets."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Social and Environmental Sustainability in Organisations (SESIO) Research Group (Swinburne)_edsr1_sesio",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The response explicitly states that the proposals will result in climate-related financial information that is useful to users.",
+        "No qualifications, concerns, or alternative conditions are mentioned."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "org_name": "Sustainability Compliance team USYD_edsr1_usyd",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposals would produce climate-related financial information that is useful for comparing companies’ emissions performance and associated financial impacts and implications.",
+        "Such comparability would benefit both investors and the general public, including ESG-motivated investors seeking information on financial risk and impacts."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "T. Rowe Price_edsr1_troweprice",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Enhance usefulness by closer alignment with ISSB, including requiring GHG Protocol categorization for Scope 3 sources.",
+        "For relevant financial institutions, require financed emissions.",
+        "Incorporate industry-based guidance (SASB) amended for international applicability.",
+        "Ensure timely Scope 1–2 disclosures aligned with financial results to improve decision usefulness and comparability."
+      ],
+      "key_rationale": [
+        "Climate-related disclosures are useful because they help quantify environmental and social risks and opportunities and inform assessment of management’s approach.",
+        "Support for regulation covering Scope 1, 2, and material Scope 3 emissions, but user usefulness would be improved through specific alignment and implementation details (ISSB/GRG Protocol/SASB).",
+        "Timeliness and alignment of Scope 1–2 disclosures with financial results are important for decision-usefulness and comparability."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Telstra_edsr1_telstra",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [
+        "The submission text contains no substantive answer to whether the proposals would result in useful climate-related financial information.",
+        "The excerpt only references missing content (e.g., Telstra's table of comments) and provides no position or reasoning."
+      ],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "The Australian Industry Group (AI)_edsr1_aigroup",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Allow flexibility in reporting level (parent vs subsidiary) to improve investment-relevant usefulness, provided Australian risks and opportunities are captured."
+      ],
+      "key_rationale": [
+        "ED SR1 is considered a good basis for mirroring international reporting approaches, with preference for consistency with international standards and interoperability with US and EU regimes.",
+        "Cross-industry metrics are viewed as useful for investors and businesses operating across jurisdictions.",
+        "Flexibility in reporting level would further enhance investment-relevant usefulness if Australian risks and opportunities are included."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "The Investor Group on Climate Change (IGCC)_edsr1_igcc",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Argues that internationally aligned, high-quality disclosures improve transparency, consistency, and comparability, making information more decision-useful for investors and other users.",
+        "Highlights specific elements that enhance usefulness, including scope 3 emissions, cross-industry metrics, market-based scope 2, and executive remuneration disclosures linked to climate considerations.",
+        "Notes that scenario analysis (at least a 1.5°C pathway plus a higher-warming scenario) and clear disclosure location/indexing, along with guidance for superannuation and asset managers, support relevance and better risk assessment and portfolio management."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "org_name": "Thinkstep ANZ_edsr1_thinkstepanz",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "The proposed approach is generally aligned with international standards.",
+        "The proposed disclosure content will be useful to users."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "UniSuper_edsr1_unisuper",
+      "position": "disagree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "The proposals will not result in climate-related financial information useful to users of superannuation fund reporting.",
+        "They would impose significant cost and compliance burden on superfunds that is not commensurate with the benefits to reporting."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "University Pension Plan (UPP)_edsr1_upp",
+      "position": "disagree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "UPP argues the proposed standards would fall short of providing users with sufficient sustainability-related financial information for investment decisions, stewardship, and target setting.",
+        "UPP contends that removing industry-specific disclosure requirements and not requiring the GHG Protocol would reduce the quality and international comparability of emissions data.",
+        "UPP believes limiting disclosures to financed emissions would reduce usefulness and comparability of transition risk information for financial institutions."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "UNSW_edsr1_unsw",
+      "position": "no_response",
+      "strength": "weak",
+      "conditions": [],
+      "key_rationale": [],
+      "confidence": 0.98
+    },
+    {
+      "org_name": "Victoria University and Michael Jensen & Associates_edsr1_vicunimichaeljensenassociates",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "Cross-industry metric disclosures should not discriminate against SMEs.",
+        "Scope 3 requirements should not impose burdens that undermine participation in supply chains.",
+        "Executive remuneration-related disclosures should be reconsidered given usefulness and data availability for SMEs.",
+        "Metrics should be designed to reflect strategic priorities and the adoption process, and should account for data quality limitations in SMEs."
+      ],
+      "key_rationale": [
+        "The submission argues that some proposed disclosures would be less useful because they could discriminate against SMEs and create disproportionate burdens (including for Scope 3), potentially undermining participation in supply chains.",
+        "It contends that certain disclosure types (e.g., executive remuneration-related and ex-post outcome-focused metrics) may not reflect strategic priorities or practical adoption processes, and that low SME data quality could make aggregate information meaningless.",
+        "It advocates using AI to proactively capture and analyse data to improve reporting quality and reduce burdens."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Water Services Association of Australia (WSAA)_edsr1_wsaa",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Usefulness to users should be enhanced by adopting sector-specific metrics aligned with existing National Water Initiative indicators and international best practice.",
+        "Industry-based guidance/metrics should be published to avoid utilities making inconsistent interpretations that reduce usefulness."
+      ],
+      "key_rationale": [
+        "WSAA is broadly supportive because standardising and aligning climate-related disclosures provides consistency and certainty on reporting requirements.",
+        "User usefulness would be improved through water-sector, sector-specific metrics aligned with existing indicators and international best practice.",
+        "Without industry-based guidance/metrics, utilities would interpret requirements differently, creating inefficiencies and inconsistencies that could reduce decision-usefulness."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Waverly Council NSW_edsr1_waverlynsw",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Support for mandatory Scope 3 emissions to enable a comprehensive understanding of upstream and downstream impacts needed to achieve Net Zero and other targets.",
+        "Scope 3 reporting helps identify emission hotspots and provides insights to prioritise and implement effective emissions reduction strategies.",
+        "Mandating a single climate scenario for not-for-profit entities would create a robust, comparable baseline aligned with the Paris Agreement and global best practices."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Westpac Group_edsr1_westpac",
+      "position": "agree",
+      "strength": "moderate",
+      "conditions": [],
+      "key_rationale": [
+        "Increasing standardisation and specifying a single upper-temperature scenario improves comparability and usability for primary users.",
+        "Aligning emissions reporting with NGER and regulatory reporting with AASB reduces costs and provides a single external source of truth, benefiting investors.",
+        "Industry sector-based disclosure and a pro-forma template for financed emissions would improve consistency and comparability without adding unnecessary complexity."
+      ],
+      "confidence": 0.78
+    },
+    {
+      "org_name": "Whitehaven Coal_edsr1_whitehavencoal",
+      "position": "qualified_agree",
+      "strength": "moderate",
+      "conditions": [
+        "Any additional climate-related remuneration disclosures should be integrated within the existing remuneration report to avoid fragmentation.",
+        "The proposed percentage-based climate-related remuneration metric is simplistic and may be skewed by accounting treatment of share-based payments; this should be addressed to preserve usefulness."
+      ],
+      "key_rationale": [
+        "Alignment with ISSB IFRS S1 and S2 would improve comparability and consistency of climate-related disclosures across jurisdictions, enhancing usefulness for capital market participants.",
+        "Consistency in CO2e conversion with the NGER Scheme and allowing Scope 3 prior-year data would avoid duplication and is unlikely to materially affect decision usefulness.",
+        "While supporting the overall disclosure alignment, the percentage-based climate-related remuneration metric is viewed as potentially misleading and eroding usefulness."
+      ],
+      "confidence": 0.86
+    },
+    {
+      "org_name": "Yarra Capital Management (YCM)_edsr1_ycm",
+      "position": "agree",
+      "strength": "strong",
+      "conditions": [],
+      "key_rationale": [
+        "Standardising climate-related financial disclosures to align with global standards would be useful to users of financial information.",
+        "Improved disclosures would support investors in making investment decisions."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "org_name": "Zenith Investment Partners_edsr1_zenith",
+      "position": "qualified_disagree",
+      "strength": "moderate",
+      "conditions": [
+        "The proposals may work for companies, but not for the funds management industry and their investors as currently designed.",
+        "ISSB disclosures are not designed as a disclosure tool for MISs."
+      ],
+      "key_rationale": [
+        "Treasury’s draft legislation may improve comparability and decision-useful information for companies, but the same outcome is not likely for the funds management industry and investors.",
+        "ISSB disclosures are designed for companies issuing debt and/or equity, not for managed investment schemes (MISs).",
+        "MIS annual reports are rarely central to investors’ decision-making and are often not publicly available, reducing usefulness of the disclosures."
+      ],
+      "confidence": 0.86
+    }
+  ],
+  "themes": {
+    "international_alignment": {
+      "theme_name": "international_alignment",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Alignment is viewed as reducing fragmentation and helping achieve a consistent reporting foundation for capital markets.",
+        "Alignment is framed as enabling decision-usefulness for investors operating across jurisdictions.",
+        "Long-term investors support alignment with the ISSB global baseline for consistent, comparable, and reliable information.",
+        "Emphasis on consistent baseline assumptions and scenario analysis with common definitions to maintain alignment and comparability.",
+        "Standardized climate-related disclosure requirements would be internationally aligned and improve comparability for investors and policy makers."
+      ],
+      "organizations": [
+        "ABS_edsr1_abs",
+        "ACSI_edsr1_acsi",
+        "Norges Bank Investment Management (NBIM)",
+        "Origin",
+        "Australian Banking Association (ABA)",
+        "Australian Finance Industry Association (AFIA)",
+        "Deakin University IR Centre",
+        "Professor Christine Jubb (Swinburne Uni) and Dr Zihan Liu (The university of Otago)",
+        "Chubb Insurance Australia",
+        "Principles for Responsible Investment (PRI)",
+        "AALC_edsr1_aalc",
+        "The Australian Industry Group (AI)",
+        "T. Rowe Price",
+        "Customer Owned Banking Association (COBA)",
+        "MSCI ESG Research LLC",
+        "KPMG_edsr1_kpmg",
+        "Deloitte",
+        "Yarra Capital Management (YCM)",
+        "Bloomberg",
+        "Sustainability Compliance team USYD",
+        "Investor Group on Climate Change (IGCC)",
+        "Insurance Council of Australia (ICA)_edsr1_ica",
+        "Australian Institute of Company Directors (AICD)",
+        "Whitehaven Coal",
+        "BCI",
+        "Australian Information Industry Association (AIIA)",
+        "BHP",
+        "ACCA_edsr1_acca",
+        "BDO Australia",
+        "EY",
+        "Australian Financial Markets Association (AFMA)",
+        "Thinkstep ANZ",
+        "Curtin University and Macquarie University",
+        "The Adamantem Group_edsr1_the-adamantem-group"
+      ],
+      "representative_quote": "ACCA supports the proposals’ intent and emphasizes that usefulness to users depends on global consistency, comparability and reliability. Alignment with the ISSB’s IFRS Sustainability Disclosure Standards makes reports more relevant to users across jurisdictions, reduces investor uncertainty, improves..."
+    },
+    "reporting_burden": {
+      "theme_name": "reporting_burden",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Overall usefulness is discussed alongside cautions about specific areas that may increase compliance effort if not well specified.",
+        "Concerns are raised about complexity/clarity in requirements such as scenario analysis and what constitutes “use all reasonable and supportable information,” which could affect implementation feasibility.",
+        "At least one respondent argues the proposals would create significant cost and burden that is not commensurate with the benefits for their users.",
+        "Calls for adequate provision and engagement to build expertise for fit-for-purpose reporting, particularly for agricultural entities.",
+        "Need for staging/harmonisation with Treasury policy and clearer parameters to avoid entities being ahead of policy without clarity."
+      ],
+      "organizations": [
+        "Australian Pork Limited (APL)",
+        "Australian Information Industry Association (AIIA)",
+        "Australasian Council of Auditors-General (ACAG)",
+        "University Pension Plan (UPP)",
+        "Scyne Advisory",
+        "EY",
+        "Australian Financial Markets Association (AFMA)",
+        "Australian Lot Feeders Association (ALFA)",
+        "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+        "Herbert Smith Freehills (HSF)_edsr1_hsf",
+        "David Hardidge",
+        "UniSuper",
+        "Curtin University and Macquarie University",
+        "Customer Owned Banking Association (COBA)",
+        "Deloitte"
+      ],
+      "representative_quote": "ACAG suggests more research and additional guidance are required, noting that until the AASB provides such guidance it is difficult to comment on implementation challenges, including understanding users and their information needs. AIIA emphasizes interoperability between government requirements and AASB standards to streamline use and reduce compliance risks. ALFA argues adequate provision must be given to develop fit-for-purpose reporting and ongoing engagement to establish expertise for agricultural entities. APL cautions that usefulness depends on staging and harmonisation with Treasury policy, warning that as drafted entities may be ahead of policy and lack clarity."
+    },
+    "industry_metrics": {
+      "theme_name": "industry_metrics",
+      "present": true,
+      "sentiment": "concerned",
+      "key_arguments": [
+        "Comparability depends on consistent inclusion of required metrics and methodologies.",
+        "Some proposed metric inclusions are criticized as making cross-industry comparisons difficult or misleading.",
+        "Emphasis on consistent baseline assumptions and scenario analysis to support comparability even when metrics vary.",
+        "Cross-industry metric disclosures are supported as useful for comparing performance relative to climate-related risks and opportunities.",
+        "Removing industry-specific information/metrics may reduce the usefulness of disclosures for investors."
+      ],
+      "organizations": [
+        "Norges Bank Investment Management (NBIM)",
+        "Australian Retailers Association (ARA)",
+        "Australian Pork Limited (APL)",
+        "Bloomberg",
+        "BHP",
+        "AALC_edsr1_aalc",
+        "NSW Treasury",
+        "Australian Forrest Products Association (AFPA)",
+        "BDO Australia",
+        "Australian Financial Markets Association (AFMA)",
+        "Australian Lot Feeders Association (ALFA)",
+        "Institute of Public Accountants (IPA)_edsr1_ipa",
+        "Impax Asset Management_edsr1_impax",
+        "Alinta Energy_edsr1_alintaenergy",
+        "BCI",
+        "Chubb Insurance Australia"
+      ],
+      "representative_quote": "The AALC explicitly supports cross-industry metric disclosures set out in IFRS S2/ASRS 2 as providing useful information on performance relative to climate-related risks and opportunities. In contrast, Alinta Energy states that including IFRS S2 29(b)–29(d) would 'make cross-industry comparisons very difficult and highly misleading' and does not support including 29(f) (internal carbon price)."
+    },
+    "materiality": {
+      "theme_name": "materiality",
+      "present": true,
+      "sentiment": "supportive",
+      "key_arguments": [
+        "Views that disclosures of immaterial assessments can still be useful because they reveal management’s risk assessment and reduce information asymmetry.",
+        "Materiality/threshold concepts are linked to whether disclosures are meaningful and decision-useful, including concerns about clarity where requirements may be interpreted too broadly.",
+        "Entities with no material climate-related risks should still disclose that fact and explain how the conclusion was reached to support investor decision-making.",
+        "Support for requiring entities with no significant climate-related risks/opportunities to explain that conclusion, improving transparency for users.",
+        "Boundary and metric granularity issues can affect transparency, aggregation, and comparability (e.g., avoiding double counting or gaps)."
+      ],
+      "organizations": [
+        "Department of Accounting and Corporate Governance at Macquarie University",
+        "Greenbase Pty Ltd_edsr1_greenabase",
+        "EY",
+        "Deakin University IR Centre",
+        "Impax Asset Management_edsr1_impax",
+        "David Hardidge",
+        "Curtin University and Macquarie University"
+      ],
+      "representative_quote": "Department of Accounting and Corporate Governance at Macquarie University: “It considers disclosures of immaterial assessments to be useful for users and investors because they reveal management’s risk assessment and reduce information asymmetry; binary disclosures of climate risks are valued…”"
+    },
+    "not_for_profit": {
+      "theme_name": "not_for_profit",
+      "present": true,
+      "sentiment": "neutral",
+      "key_arguments": [
+        "Explicit consideration of how proposals should apply to SMEs and not-for-profit (NFP) entities.",
+        "A public-sector-focused respondent warns that ambiguity around the reporting entity, value-chain boundaries, and primary users in a multi-stakeholder public sector environment could hinder usefulness.",
+        "General-purpose financial report usefulness is limited for some users, with disclosures potentially serving other purposes such as data confrontation.",
+        "The concern implies that without NFP/public-sector-specific guidance, the proposals may not produce decision-useful information for those contexts.",
+        "Application level should be considered (individual agency vs whole-of-government/whole-of-state), with reporting determined by jurisdiction."
+      ],
+      "organizations": [
+        "ABS_edsr1_abs",
+        "Environment Institute of Australia and New Zealand (EIANZ)",
+        "Australasian Council of Auditors-General (ACAG)",
+        "Scyne Advisory",
+        "Energy Efficiency Council (EEC)",
+        "Australian Financial Markets Association (AFMA)",
+        "Deakin University IR Centre",
+        "Environmental Defenders Office",
+        "Local Government Association of Queensland (LGAQ)_edsr1_lgaq",
+        "HoTARAC_edsr1_hotarac",
+        "Curtin University and Macquarie University"
+      ],
+      "representative_quote": "ABS has limited use of general-purpose financial reports. Information provided through disclosures are beneficial for data confrontation purposes. While not a primary user of general-purpose reports, information that can be incorporated into NGER scheme reporting may be of use..."
+    }
+  },
+  "report": "# Question 33: Summary\n\n## Question\nWould the proposals result overall in climate-related financial information that is useful to users?\n\n## Response Overview\n- Total Responses: 108\n- Classifications Completed: 108\n\n## Position Breakdown\n- **agree**: 41 (38.0%)\n- **disagree**: 8 (7.4%)\n- **mixed**: 2 (1.9%)\n- **no_response**: 10 (9.3%)\n- **qualified_agree**: 39 (36.1%)\n- **qualified_disagree**: 8 (7.4%)\n\n## Themes Identified\n\n### international_alignment\n- **Sentiment**: supportive\n- **Organizations**: 34\n- **Key Arguments**:\n  - Alignment is viewed as reducing fragmentation and helping achieve a consistent reporting foundation for capital markets.\n  - Alignment is framed as enabling decision-usefulness for investors operating across jurisdictions.\n  - Long-term investors support alignment with the ISSB global baseline for consistent, comparable, and reliable information.\n\n> ACCA supports the proposals’ intent and emphasizes that usefulness to users depends on global consistency, comparability and reliability. Alignment with the ISSB’s IFRS Sustainability Disclosure Standards makes reports more relevant to users across jurisdictions, reduces investor uncertainty, improves...\n\n### reporting_burden\n- **Sentiment**: concerned\n- **Organizations**: 15\n- **Key Arguments**:\n  - Overall usefulness is discussed alongside cautions about specific areas that may increase compliance effort if not well specified.\n  - Concerns are raised about complexity/clarity in requirements such as scenario analysis and what constitutes “use all reasonable and supportable information,” which could affect implementation feasibility.\n  - At least one respondent argues the proposals would create significant cost and burden that is not commensurate with the benefits for their users.\n\n> ACAG suggests more research and additional guidance are required, noting that until the AASB provides such guidance it is difficult to comment on implementation challenges, including understanding users and their information needs. AIIA emphasizes interoperability between government requirements and AASB standards to streamline use and reduce compliance risks. ALFA argues adequate provision must be given to develop fit-for-purpose reporting and ongoing engagement to establish expertise for agricultural entities. APL cautions that usefulness depends on staging and harmonisation with Treasury policy, warning that as drafted entities may be ahead of policy and lack clarity.\n\n### industry_metrics\n- **Sentiment**: concerned\n- **Organizations**: 16\n- **Key Arguments**:\n  - Comparability depends on consistent inclusion of required metrics and methodologies.\n  - Some proposed metric inclusions are criticized as making cross-industry comparisons difficult or misleading.\n  - Emphasis on consistent baseline assumptions and scenario analysis to support comparability even when metrics vary.\n\n> The AALC explicitly supports cross-industry metric disclosures set out in IFRS S2/ASRS 2 as providing useful information on performance relative to climate-related risks and opportunities. In contrast, Alinta Energy states that including IFRS S2 29(b)–29(d) would 'make cross-industry comparisons very difficult and highly misleading' and does not support including 29(f) (internal carbon price).\n\n### materiality\n- **Sentiment**: supportive\n- **Organizations**: 7\n- **Key Arguments**:\n  - Views that disclosures of immaterial assessments can still be useful because they reveal management’s risk assessment and reduce information asymmetry.\n  - Materiality/threshold concepts are linked to whether disclosures are meaningful and decision-useful, including concerns about clarity where requirements may be interpreted too broadly.\n  - Entities with no material climate-related risks should still disclose that fact and explain how the conclusion was reached to support investor decision-making.\n\n> Department of Accounting and Corporate Governance at Macquarie University: “It considers disclosures of immaterial assessments to be useful for users and investors because they reveal management’s risk assessment and reduce information asymmetry; binary disclosures of climate risks are valued…”\n\n### not_for_profit\n- **Sentiment**: neutral\n- **Organizations**: 11\n- **Key Arguments**:\n  - Explicit consideration of how proposals should apply to SMEs and not-for-profit (NFP) entities.\n  - A public-sector-focused respondent warns that ambiguity around the reporting entity, value-chain boundaries, and primary users in a multi-stakeholder public sector environment could hinder usefulness.\n  - General-purpose financial report usefulness is limited for some users, with disclosures potentially serving other purposes such as data confrontation.\n\n> ABS has limited use of general-purpose financial reports. Information provided through disclosures are beneficial for data confrontation purposes. While not a primary user of general-purpose reports, information that can be incorporated into NGER scheme reporting may be of use...\n\n"
+}
